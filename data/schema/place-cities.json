@@ -1,0 +1,12 @@
+{
+  "_comment": "Landmarks and businesses that pin an event to one city when its source gives no city. Matched as whole phrases, ignoring case, in the venue, title, and description of events stored as Other. ignore lists names that contain a city but are not places in it. See Get-WbCityClue in ingestion/scripts/lib/Cities.ps1.",
+  "places": {},
+  "ignore": [
+    "North Saint Paul",
+    "North St. Paul",
+    "South Saint Paul",
+    "South St. Paul",
+    "West Saint Paul",
+    "West St. Paul"
+  ]
+}

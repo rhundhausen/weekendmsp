@@ -1,0 +1,14 @@
+out/
+testResults.xml
+website/public/
+website/resources/
+.hugo_build.lock
+.env.ps1
+.secrets.local.md
+website/.wrangler/
+
+# Build output from the shared code (github.com/rhundhausen/weekend): its checkout, the Worker it
+# copies into website/, and Hugo's cache.
+.core/
+website/worker/
+website/.cache/

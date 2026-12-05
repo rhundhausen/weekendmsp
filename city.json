@@ -1,0 +1,60 @@
+{
+  "_comment": "WeekendMSP's facts for the shared code (github.com/rhundhausen/weekend). Format: the core's ingestion/schema/city.schema.json. STUB: the cities, ZIP codes, and centers are a first pass and need checking against the real coverage area. ZIP 55416 is mostly St. Louis Park, so it is listed there ahead of the Minneapolis range. ZIPs 55305 and 55343 are left out on purpose: Hopkins and Minnetonka share them, so other clues decide. West, North, and South St. Paul are their own cities, not Saint Paul (see data/schema/place-cities.json).",
+  "siteName": "WeekendMSP",
+  "domain": "weekendmsp.com",
+  "repo": "rhundhausen/weekendmsp",
+  "cityName": "Minneapolis",
+  "timeZone": "America/Chicago",
+  "state": { "code": "MN", "name": "Minnesota" },
+  "cities": ["Minneapolis", "Saint Paul", "Bloomington", "Edina", "St. Louis Park", "Minnetonka", "Eden Prairie", "Roseville", "Maple Grove", "Stillwater"],
+  "cityAliases": {
+    "St. Paul": "Saint Paul",
+    "St Paul": "Saint Paul",
+    "Saint Louis Park": "St. Louis Park",
+    "St Louis Park": "St. Louis Park"
+  },
+  "ambiguousCities": [],
+  "zipCodes": {
+    "55416": "St. Louis Park", "55426": "St. Louis Park",
+    "55454": "Minneapolis", "55455": "Minneapolis",
+    "55114": "Saint Paul", "55116": "Saint Paul", "55117": "Saint Paul", "55119": "Saint Paul",
+    "55130": "Saint Paul", "55155": "Saint Paul",
+    "55420": "Bloomington", "55425": "Bloomington", "55431": "Bloomington", "55437": "Bloomington",
+    "55438": "Bloomington",
+    "55424": "Edina", "55435": "Edina", "55436": "Edina", "55439": "Edina",
+    "55345": "Minnetonka",
+    "55344": "Eden Prairie", "55346": "Eden Prairie", "55347": "Eden Prairie",
+    "55113": "Roseville",
+    "55311": "Maple Grove", "55369": "Maple Grove",
+    "55082": "Stillwater"
+  },
+  "zipRanges": [
+    { "from": "55401", "to": "55419", "city": "Minneapolis" },
+    { "from": "55101", "to": "55108", "city": "Saint Paul" }
+  ],
+  "titleAbbreviations": {
+    "umn": "university of minnesota"
+  },
+  "searchAliases": {
+    "umn": ["university of minnesota"]
+  },
+  "coordinates": { "lat": 44.978, "lon": -93.265 },
+  "cityCenters": {
+    "Minneapolis": { "lat": 44.978, "lon": -93.265 },
+    "Saint Paul": { "lat": 44.954, "lon": -93.090 },
+    "Bloomington": { "lat": 44.841, "lon": -93.298 },
+    "Edina": { "lat": 44.890, "lon": -93.350 },
+    "St. Louis Park": { "lat": 44.948, "lon": -93.348 },
+    "Minnetonka": { "lat": 44.921, "lon": -93.469 },
+    "Eden Prairie": { "lat": 44.855, "lon": -93.471 },
+    "Roseville": { "lat": 45.006, "lon": -93.157 },
+    "Maple Grove": { "lat": 45.072, "lon": -93.456 },
+    "Stillwater": { "lat": 45.056, "lon": -92.806 }
+  },
+  "description": "Upcoming events in Minneapolis, Saint Paul, and the rest of the Twin Cities.",
+  "logDatabase": "weekendmsp-log",
+  "about": {
+    "intro": "WeekendMSP lists upcoming events in Minneapolis, Saint Paul, and the suburbs around them, from Bloomington and Edina out to Maple Grove and Stillwater. Concerts, theater, games, markets, festivals, library programs, classes, races, auctions and estate sales: if a public calendar lists it, it shows up here.",
+    "story": "WeekendMSP is the sister site of <a href=\"https://weekendboise.com\">WeekendBoise</a>, which Richard Hundhausen built so he could see what was happening around Boise without hunting through dozens of separate websites. WeekendMSP runs on the same core, pointed at the Twin Cities' public calendars, and is refreshed every night."
+  }
+}

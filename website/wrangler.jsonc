@@ -1,0 +1,25 @@
+{
+  "name": "weekendmsp",
+  "compatibility_date": "2026-11-05",
+  // Builds with the shared code (github.com/rhundhausen/weekend, its main branch) as the Hugo
+  // theme. Its build.sh also copies the core's Worker into worker/, which "main" points at.
+  "build": {
+    "command": "rm -rf ../.core && git clone --depth 1 https://github.com/rhundhausen/weekend ../.core && bash ../.core/website/build.sh"
+  },
+  // The Worker handles only /api/* (the visitor log); every other request is a static file.
+  "main": "worker/index.js",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*"]
+  },
+  // Deletes visitor log rows older than 90 days, once a day at 10:00 UTC.
+  "triggers": {
+    "crons": ["0 10 * * *"]
+  },
+  // The visitor log's database (see website/README.md, "Visitor log").
+  "d1_databases": [
+    { "binding": "LOG_DB", "database_name": "weekendmsp-log", "database_id": "971a10ea-9d3a-490f-8089-aed27c7624ec" }
+  ]
+}
