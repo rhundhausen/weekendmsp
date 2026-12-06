@@ -1,4 +1,21 @@
 {
   "_comment": "Display-only shortening for the event grid, so rows fit on one line. Stored data keeps the full names, and search matches both. Each pair is [long, short], matched as whole words ignoring case, applied in order to titles and venues.",
-  "phrases": []
+  "phrases": [
+    [
+      "Ordway Center for the Performing Arts",
+      "Ordway"
+    ],
+    [
+      "University of Minnesota",
+      "U of M"
+    ],
+    [
+      "University of St. Thomas",
+      "St. Thomas"
+    ],
+    [
+      "Various Twin Cities locations",
+      "Various locations"
+    ]
+  ]
 }

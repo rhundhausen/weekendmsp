@@ -1,7 +1,13 @@
 {
   "keepUpper": [
+    "CHS",
     "MN",
+    "MOA",
+    "MPR",
     "MSP",
+    "SPCO",
+    "TCO",
+    "TPT",
     "UMN"
   ],
   "forms": {},

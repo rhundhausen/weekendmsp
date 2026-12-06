@@ -1,4 +1,77 @@
 {
   "_comment": "Maps other spellings of a venue to one venueKey and name, so sources merge. Keys are slugs from Get-VenueKey. See the core's docs/schema.md (github.com/rhundhausen/weekend).",
-  "aliases": {}
+  "aliases": {
+    "7th-street-entry": {
+      "key": "7th-st-entry",
+      "name": "7th St Entry"
+    },
+    "armory": {
+      "key": "the-armory",
+      "name": "The Armory"
+    },
+    "fillmore-minneapolis": {
+      "key": "the-fillmore",
+      "name": "The Fillmore"
+    },
+    "mariucci-arena": {
+      "key": "3m-arena-at-mariucci",
+      "name": "3M Arena at Mariucci"
+    },
+    "mia": {
+      "key": "minneapolis-institute-of-art",
+      "name": "Minneapolis Institute of Art"
+    },
+    "minneapolis-armory": {
+      "key": "the-armory",
+      "name": "The Armory"
+    },
+    "northrop-auditorium": {
+      "key": "northrop",
+      "name": "Northrop"
+    },
+    "ordway": {
+      "key": "ordway-center-for-the-performing-arts",
+      "name": "Ordway Center for the Performing Arts"
+    },
+    "ordway-center": {
+      "key": "ordway-center-for-the-performing-arts",
+      "name": "Ordway Center for the Performing Arts"
+    },
+    "orpheum-theater": {
+      "key": "orpheum-theatre",
+      "name": "Orpheum Theatre"
+    },
+    "palace-theater": {
+      "key": "palace-theatre",
+      "name": "Palace Theatre"
+    },
+    "state-theater": {
+      "key": "state-theatre",
+      "name": "State Theatre"
+    },
+    "the-cedar": {
+      "key": "cedar-cultural-center",
+      "name": "Cedar Cultural Center"
+    },
+    "the-dakota": {
+      "key": "dakota-jazz-club",
+      "name": "Dakota Jazz Club"
+    },
+    "the-fitzgerald-theater": {
+      "key": "fitzgerald-theater",
+      "name": "Fitzgerald Theater"
+    },
+    "the-orpheum-theatre": {
+      "key": "orpheum-theatre",
+      "name": "Orpheum Theatre"
+    },
+    "us-bank-stadium": {
+      "key": "u-s-bank-stadium",
+      "name": "U.S. Bank Stadium"
+    },
+    "xcel-energy-center": {
+      "key": "grand-casino-arena",
+      "name": "Grand Casino Arena"
+    }
+  }
 }
