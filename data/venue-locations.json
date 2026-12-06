@@ -1,4 +1,15 @@
 {
+  "21st-century-bank-event-center": {
+    "lat": 45.185757999322,
+    "lon": -93.552479058077,
+    "address": "12716 Main Street, Rogers, MN 55374",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "3m-arena-at-mariucci": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
   "4291-queen-ave-s-minneapolis-mn-55410": {
     "lat": 44.9246459,
     "lon": -93.3110986,
@@ -6,8 +17,81 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "8418-tamarack-village": {
+    "lat": 44.937975394381,
+    "lon": -92.934789688573,
+    "address": "8418 Tamarack Village, Woodbury, MN 55125, MN",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "aaw-gallery-of-wood-art-landmark-center": {
+    "lat": 44.945187045152,
+    "lon": -93.097104494194,
+    "address": "75 5th St. W., Suite 222, Saint Paul, MN 55104",
+    "from": "address",
+    "checked": "2026-12-06"
+  },
+  "all-around-rosemount": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
+  "amc-southdale-16": {
+    "address": "400 Southdale Ctr, Edina, MN 55435, MN",
+    "from": "none",
+    "checked": "2026-12-06"
+  },
+  "american-swedish-institute": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
   "anoka-county": {
     "from": "placeholder",
+    "checked": "2026-12-06"
+  },
+  "anoka-county-government-center": {
+    "lat": 45.2498901,
+    "lon": -93.4138053,
+    "address": "2100 3rd Ave N, Anoka, MN 55303",
+    "from": "zip",
+    "checked": "2026-12-06"
+  },
+  "anoka-county-highway-building": {
+    "lat": 45.219139652442,
+    "lon": -93.299287323471,
+    "address": "1440 Bunker Lake Blvd NW, Andover, MN 55304",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "antlers-park": {
+    "lat": 44.659178361976,
+    "lon": -93.261002050359,
+    "address": "20141 Ipava Avenue, Lakeville, MN 55044",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "banquet-room": {
+    "lat": 44.63923401439,
+    "lon": -93.144161863665,
+    "address": "325 Oak Street, Farmington, MN 55024",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "baseline-tennis-courts": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
+  "bell-museum": {
+    "lat": 44.991625561076,
+    "lon": -93.189389640937,
+    "address": "2088 Larpenteur Avenue W, St Paul, 55113",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "blaine-city-hall": {
+    "lat": 45.165397449066,
+    "lon": -93.209772095509,
+    "address": "10801 Town Square Drive NE, Blaine, MN 55449",
+    "from": "page",
     "checked": "2026-12-06"
   },
   "bottineau-park": {
@@ -24,11 +108,140 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "buffalo-community-center": {
+    "lat": 45.174405249332,
+    "lon": -93.876118920575,
+    "address": "206 Central Ave, Buffalo, MN",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "burnsville-ice-center": {
+    "lat": 44.763120098937,
+    "lon": -93.270318292923,
+    "address": "251 Civic Center Parkway, Burnsville, MN 55337",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "carl-w-kroening-nature-center": {
     "lat": 45.0480936,
     "lon": -93.2831006,
     "address": "4900 Mississippi Court, Minneapolis, MN 55430",
     "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "central-park": {
+    "lat": 45.100179854025,
+    "lon": -93.434572629934,
+    "address": "12000 Central Park Way, Maple Grove, MN 55369",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "central-service-center": {
+    "lat": 44.8913803,
+    "lon": -92.9638515,
+    "address": "1261 Woodlane Drive, Woodbury, MN 55125",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "chaska-public-safety-facility": {
+    "lat": 44.805316831452,
+    "lon": -93.609673340951,
+    "address": "301 Engler Blvd, Chaska, MN 55318",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "city-council-chambers-at-city-hall": {
+    "lat": 44.884746999737,
+    "lon": -93.146888239612,
+    "address": "1101 Victoria Curve, Mendota Heights, MN 55118",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "city-hall": {
+    "lat": 44.897454970432,
+    "lon": -93.085235064838,
+    "address": "1616 Humboldt Ave, West St. Paul, MN 55118",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "city-of-blaine": {
+    "lat": 45.165397449066,
+    "lon": -93.209772095509,
+    "address": "10801 Town Square Drive NE, Blaine, MN 55449",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "city-of-chaska": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
+  "city-of-falcon-heights": {
+    "lat": 44.991754320529,
+    "lon": -93.185981190386,
+    "address": "2077 Larpenteur Ave W, Falcon Heights, MN 55113",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "city-of-farmington": {
+    "lat": 44.638788520494,
+    "lon": -93.145285774811,
+    "address": "430 Third Street, Farmington, MN 55024",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "city-of-golden-valley": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
+  "city-of-maplewood": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
+  "city-of-oakdale": {
+    "lat": 44.971142981235,
+    "lon": -92.964642653901,
+    "address": "1584 Hadley Avenue N, Oakdale, MN 55128",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "city-of-prior-lake": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
+  "city-of-rosemount": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
+  "city-of-roseville": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
+  "club-corner": {
+    "lat": 44.716582429627,
+    "lon": -93.433820413707,
+    "address": "16210 Eagle Creek Ave SE, Prior Lake, MN 55372",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "club-prior": {
+    "lat": 44.716582429627,
+    "lon": -93.433820413707,
+    "address": "16210 Eagle Creek Ave SE, Prior Lake, MN 55372",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "coon-rapids-fire-station-3": {
+    "lat": 45.172022146729,
+    "lon": -93.347093146346,
+    "address": "3150 111th Ave., Coon Rapids, MN 55433",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "coon-rapids-ice-center": {
+    "lat": 45.169673283872,
+    "lon": -93.339949830143,
+    "address": "11000 Crooked Lake Blvd., Coon Rapids, MN 55433",
+    "from": "page",
     "checked": "2026-12-06"
   },
   "creekview-recreation-center": {
@@ -38,11 +251,51 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "crooners-supper-club": {
+    "address": "6161 Hwy 65 NE, Minneapolis, MN 55432, MN",
+    "from": "none",
+    "checked": "2026-12-06"
+  },
+  "davannis-pizza-and-hot-hoagies": {
+    "lat": 44.888116767362,
+    "lon": -93.308570516886,
+    "address": "6345 Penn Ave S, Richfield, MN",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "daytons-holiday-market": {
+    "lat": 44.976848099895,
+    "lon": -93.27235105426,
+    "address": "700 Nicollet Mall, Minneapolis, MN 55402",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "discovery-center": {
+    "lat": 45.012978566669,
+    "lon": -92.964417416546,
+    "address": "4444 Hadley Avenue N, Oakdale, MN 55128",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "dodge-nature-preschool": {
     "lat": 44.8942035,
     "lon": -93.0965272,
     "address": "1715 Charlton Street, West St. Paul, MN 55118",
     "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "doubletree-hotel": {
+    "lat": 44.86164,
+    "lon": -93.3530252,
+    "address": "7800 Normandale Blvd, Bloomington, MN 55439",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "doubletree-hotel-bloomington-mn": {
+    "lat": 44.860097435873,
+    "lon": -93.245152201161,
+    "address": "2020 American Boulevard E, Bloomington, MN 55425",
+    "from": "page",
     "checked": "2026-12-06"
   },
   "elliot-park": {
@@ -52,11 +305,46 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "f-k-weyerhaeuser-aud-landmark-center": {
+    "lat": 44.945187045152,
+    "lon": -93.097104494194,
+    "address": "75 5th St. W., Saint Paul, MN 55102",
+    "from": "address",
+    "checked": "2026-12-06"
+  },
+  "falcon-heights-city-hall": {
+    "lat": 44.991754320529,
+    "lon": -93.185981190386,
+    "address": "2077 Larpenteur Ave W, Falcon Heights, MN 55113",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "forest-lake-city-center": {
+    "lat": 45.267516195694,
+    "lon": -92.983631371717,
+    "address": "1408 Lake St. South, Forest Lake, MN 55025",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "fox-den-board-game-cafe": {
+    "lat": 44.777967486312,
+    "lon": -93.279882176832,
+    "address": "12450 River Ridge Ln #300, Burnsville, MN",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "fuller-park": {
     "lat": 44.9157593,
     "lon": -93.2848109,
     "address": "4800 Grand Ave S, Minneapolis, MN 55419",
     "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "games-by-james-southdale": {
+    "lat": 44.883204950576,
+    "lon": -93.325546391621,
+    "address": "2510 Southdale Center, Edina, MN",
+    "from": "page",
     "checked": "2026-12-06"
   },
   "garlough-environmental-magnet-elementary-school": {
@@ -73,6 +361,13 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "historic-courthouse": {
+    "lat": 45.052143922181,
+    "lon": -92.807305315875,
+    "address": "101 West Pine Street, Stillwater, MN 55082",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "icehouse-mpls": {
     "lat": 44.9562887,
     "lon": -93.2783393,
@@ -80,11 +375,29 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "jean-k-freeman-aquatic-center": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
+  "johnsville-library": {
+    "lat": 45.1963868,
+    "lon": -93.2441069,
+    "address": "12461 Oak Park Blvd., Blaine, MN 55434",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "keewaydin-park": {
     "lat": 44.9074817,
     "lon": -93.22849,
     "address": "3030 E 53rd St, Minneapolis, MN 55417",
     "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "lake-elmo-park-reserve": {
+    "lat": 44.971224899571,
+    "lon": -92.903222283679,
+    "address": "1515 Keats Avenue North, Lake Elmo, MN 55042",
+    "from": "page",
     "checked": "2026-12-06"
   },
   "lake-harriet": {
@@ -112,11 +425,46 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "lakeville-area-arts-center": {
+    "lat": 44.646416949708,
+    "lon": -93.242927013368,
+    "address": "20965 Holyoke Avenue, Lakeville, MN 55044",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "landmark-center": {
+    "lat": 44.945187045152,
+    "lon": -93.097104494194,
+    "address": "75 5th St W, Saint Paul, MN 55102",
+    "from": "address",
+    "checked": "2026-12-06"
+  },
+  "landmark-center-cortile": {
+    "lat": 44.945187045152,
+    "lon": -93.097104494194,
+    "address": "75 W 5th St, St. Paul, MN 55102",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "landmark-center-courtroom-317": {
     "lat": 44.945308,
     "lon": -93.097105,
     "address": "75 W 5th St, MN 55102",
     "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "little-canada-city-center": {
+    "lat": 45.020829766027,
+    "lon": -93.078209824157,
+    "address": "515 Little Canada Road East, Little Canada, MN 55117",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "lodestone-coffee-and-games-llc": {
+    "lat": 44.952706235256,
+    "lon": -93.417530364328,
+    "address": "10982 Cedar Lk Rd S, Minnetonka, MN",
+    "from": "page",
     "checked": "2026-12-06"
   },
   "longfellow-park": {
@@ -146,6 +494,34 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "main-property-main-office-entrance": {
+    "lat": 44.890903282732,
+    "lon": -93.100696260571,
+    "address": "365 Marie Avenue W, West St. Paul, MN 55118",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "mall-of-america": {
+    "lat": 44.853707169663,
+    "lon": -93.239345559565,
+    "address": "60 E Broadway, Bloomington, MN 55425, MN",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "maple-grove-arboretum": {
+    "lat": 45.12509161103,
+    "lon": -93.461724007021,
+    "address": "9400 Fernbrook Lane N, Maple Grove, MN 55369",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "maple-grove-community-center": {
+    "lat": 45.104561374885,
+    "lon": -93.439921334538,
+    "address": "12951 Weaver Lake Road, Maple Grove, MN 55369",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "marshall-terrace-park": {
     "lat": 45.0176775,
     "lon": -93.2731966,
@@ -157,11 +533,43 @@
     "from": "placeholder",
     "checked": "2026-12-06"
   },
+  "minneapolis-parks": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
+  "minnesota-museum-of-american-art": {
+    "lat": 44.947114951969,
+    "lon": -93.09043007652,
+    "address": "350 Robert Street North, St. Paul, MN 55101",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "monticello-public-library": {
+    "lat": 45.302081470375,
+    "lon": -93.798542844426,
+    "address": "200 West 6th Street, Monticello, MN",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "morris-park": {
     "lat": 44.9027659,
     "lon": -93.2159101,
     "address": "5531 39th Ave S, Minneapolis, MN 55417",
     "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "municipal-center-city-hall": {
+    "lat": 44.881653241928,
+    "lon": -93.267995548259,
+    "address": "6700 Portland Avenue, Richfield, MN 55423",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "musser-cortile-landmark-center": {
+    "lat": 44.945187045152,
+    "lon": -93.097104494194,
+    "address": "75 5th St. W., Saint Paul, MN 55102",
+    "from": "address",
     "checked": "2026-12-06"
   },
   "nicollet-island": {
@@ -178,11 +586,47 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "nordic-center": {
+    "lat": 44.971224899571,
+    "lon": -92.903222283679,
+    "address": "1515 Keats Avenue North, Lake Elmo, MN 55042",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "northtown-library": {
+    "lat": 45.1615089,
+    "lon": -93.2500015,
+    "address": "711 County Rd 10 NE, Blaine, MN 55434",
+    "from": "zip",
+    "checked": "2026-12-06"
+  },
+  "online": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
   "ordway-concert-hall": {
     "lat": 44.9446237,
     "lon": -93.0982893,
     "address": "345 Washington St, St. Paul, MN 55102",
     "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "par-3-community-golf-course": {
+    "lat": 44.895219806138,
+    "lon": -93.118725883349,
+    "address": "1695 Dodd Road, Mendota Heights, MN 55118",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "park-square-theater": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
+  "parkway-theater": {
+    "lat": 44.915808358139,
+    "lon": -93.26272290228,
+    "address": "4814 Chicago Ave, Minneapolis, MN 55417",
+    "from": "page",
     "checked": "2026-12-06"
   },
   "pearl-park-recreation-center": {
@@ -199,11 +643,72 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "pine-point-regional-park": {
+    "lat": 45.121945102118,
+    "lon": -92.837105923361,
+    "address": "11900 Norell Avenue North, Stillwater, MN 55082",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "please-register-to-receive-weekly-locations": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
+  "police-and-public-works-campus": {
+    "lat": 44.746522652585,
+    "lon": -93.115988582744,
+    "address": "14041 Biscayne Avenue, Rosemount, MN 55068",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "railway-crossing-at-golden-hills-dr": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
+  "recycling-technologies-green-lights-recycling": {
+    "lat": 45.150980651545,
+    "lon": -93.232430400769,
+    "address": "1525 - 99th Lane NE, Blaine, MN 55449",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "ridder-arena": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
+  "riverdale-village-shopping-center": {
+    "lat": 45.201156106757,
+    "lon": -93.352648377784,
+    "address": "12761 Riverdale Blvd., Coon Rapids, MN 55448",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "room-772": {
+    "lat": 45.2498901,
+    "lon": -93.4138053,
+    "address": "2100 3rd Ave N, Anoka, MN 55303",
+    "from": "zip",
+    "checked": "2026-12-06"
+  },
+  "rosemount-city-hall": {
+    "lat": 44.739268064167,
+    "lon": -93.123635611125,
+    "address": "2875 145th St W, Rosemount, MN 55068",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "saint-anthony-park-united-church-of-christ": {
     "lat": 44.9811464,
     "lon": -93.1903004,
     "address": "2129 Commonwealth Ave, St. Paul, 55108",
     "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "science-museum-of-minnesota": {
+    "lat": 44.943274416736,
+    "lon": -93.098341978235,
+    "address": "120 West Kellogg Blvd., St. Paul, MN 55102",
+    "from": "page",
     "checked": "2026-12-06"
   },
   "shepard-farm-in-cottage-grove": {
@@ -213,6 +718,34 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "southdale-center": {
+    "lat": 44.883208592959,
+    "lon": -93.325362744432,
+    "address": "10 Southdale Ctr, Edina, MN 55435, MN",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "st-paul-tap": {
+    "lat": 44.930676289986,
+    "lon": -93.135454060753,
+    "address": "825 Jefferson Ave, St Paul, MN 55102",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "steve-michaud-park": {
+    "lat": 44.703742516103,
+    "lon": -93.25824536676,
+    "address": "17100 Ipava Avenue, Lakeville, MN 55044",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "stillwater-public-library": {
+    "lat": 45.057200476936,
+    "lon": -92.809392080653,
+    "address": "224 3rd St N, Stillwater, MN 55082",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "theodore-wirth-park": {
     "lat": 44.9609095,
     "lon": -93.3246285,
@@ -220,8 +753,77 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "theodore-wirth-regional-park": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
+  "thompson-county-park-dakota-lodge": {
+    "lat": 44.911365662145,
+    "lon": -93.068491506095,
+    "address": "1200 Stassen Ln, West St. Paul, MN 55118",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "town-green": {
+    "lat": 45.1141068,
+    "lon": -93.4375895,
+    "address": "7991 Main Street N, Maple Grove, MN 55369",
+    "from": "zip",
+    "checked": "2026-12-06"
+  },
+  "troubador-wine-bar": {
+    "lat": 44.951493618173,
+    "lon": -93.29817786411,
+    "address": "2827 Hennepin Ave, Minneapolis, MN 55408",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "union-depot": {
+    "lat": 44.947320430349,
+    "lon": -93.086114054195,
+    "address": "240 Kellogg Blvd E, Saint Paul, MN 55101",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "university-of-minnesota": {
     "from": "placeholder",
+    "checked": "2026-12-06"
+  },
+  "university-of-minnesota-school-of-music": {
+    "lat": 44.97005100395,
+    "lon": -93.242344081247,
+    "address": "2106 S 4th St #100, Minneapolis, MN 55455",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "university-of-st-thomas": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
+  "unnamed-lake": {
+    "lat": 44.83067906238,
+    "lon": -93.064386838467,
+    "address": "8150 Barbara Ave, Inver Grove Heights, MN 55077",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "uptown": {
+    "address": "Uptown, Minneapolis, MN, USA, Minneapolis, MN, Minneapolis, MN",
+    "from": "none",
+    "checked": "2026-12-06"
+  },
+  "village-hall-including-kitchen": {
+    "lat": 44.763232496957,
+    "lon": -93.625368089505,
+    "address": "316 Broadway Street, Carver, MN 55315",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "walker-art-center": {
+    "lat": 44.968844941449,
+    "lon": -93.288437664072,
+    "address": "725 Vineland Pl, Minneapolis, MN 55403",
+    "from": "page",
     "checked": "2026-12-06"
   },
   "westminster-hall-at-westminster-presbyterian-church": {
