@@ -17,6 +17,10 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "56-brewing": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
   "8418-tamarack-village": {
     "lat": 44.937975394381,
     "lon": -92.934789688573,
@@ -123,6 +127,20 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "brooklyn-park-community-activity-center": {
+    "lat": 45.108943971429,
+    "lon": -93.351508476432,
+    "address": "5600 85th Ave N, Brooklyn Park, MN 55443",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "brooklyn-park-operations-and-maintenance": {
+    "lat": 45.105304814388,
+    "lon": -93.341212579987,
+    "address": "8300 Noble Ave N, Brooklyn Park, MN 55443",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "bryant-square-park": {
     "lat": 44.9461045,
     "lon": -93.2903539,
@@ -173,6 +191,13 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "central-lutheran-church": {
+    "lat": 44.970489172569,
+    "lon": -93.272711678048,
+    "address": "333 South 12th Street, Minneapolis, MN 55404",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "central-park": {
     "lat": 45.100179854025,
     "lon": -93.434572629934,
@@ -220,6 +245,10 @@
     "lon": -93.209772095509,
     "address": "10801 Town Square Drive NE, Blaine, MN 55449",
     "from": "page",
+    "checked": "2026-12-06"
+  },
+  "city-of-brooklyn-park": {
+    "from": "none",
     "checked": "2026-12-06"
   },
   "city-of-chaska": {
@@ -285,6 +314,13 @@
     "lat": 44.988459934315,
     "lon": -93.254805034776,
     "address": "400 E Hennepin Ave, Minneapolis, MN 55414",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "community-activity-center": {
+    "lat": 45.108943971429,
+    "lon": -93.351508476432,
+    "address": "5600 85th Ave. N., Brooklyn Park, MN 55443",
     "from": "page",
     "checked": "2026-12-06"
   },
@@ -367,6 +403,20 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "dreamers-vault": {
+    "lat": 44.992019405994,
+    "lon": -93.147476121246,
+    "address": "1143 Larpentuer Ave W, Roseville, MN",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "dreamers-vault-champlin": {
+    "lat": 45.163881431084,
+    "lon": -93.393302327572,
+    "address": "11591 Theatre Dr N, Champlin, MN 55316",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "dunwoody-college-of-technology": {
     "lat": 44.972122076927,
     "lon": -93.289708976033,
@@ -414,6 +464,13 @@
     "from": "none",
     "checked": "2026-12-06"
   },
+  "fire-hall": {
+    "lat": 44.468157739491,
+    "lon": -93.899175307047,
+    "address": "950 Kingsway Drive, Le Sueur, MN 56058",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "forest-lake-city-center": {
     "lat": 45.267516195694,
     "lon": -92.983631371717,
@@ -440,6 +497,13 @@
     "lon": -93.2848109,
     "address": "4800 Grand Ave S, Minneapolis, MN 55419",
     "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "galaxy-games": {
+    "lat": 44.804681590702,
+    "lon": -93.144421445964,
+    "address": "1095 Diffley Road, Eagan, MN",
+    "from": "page",
     "checked": "2026-12-06"
   },
   "games-by-james-southdale": {
@@ -514,6 +578,13 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "historic-eidem-farm": {
+    "lat": 45.137512276376,
+    "lon": -93.336866703904,
+    "address": "4345 101st Ave N, Brooklyn Park, MN 55443",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "historic-memorial-chapel": {
     "lat": 44.9716037,
     "lon": -93.2865024,
@@ -572,6 +643,10 @@
     "lon": -93.22849,
     "address": "3030 E 53rd St, Minneapolis, MN 55417",
     "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "lake-city-area-arts": {
+    "from": "none",
     "checked": "2026-12-06"
   },
   "lake-elmo-park-reserve": {
@@ -691,6 +766,13 @@
     "from": "none",
     "checked": "2026-12-06"
   },
+  "magers-and-quinn": {
+    "lat": 44.947657965161,
+    "lon": -93.298369035829,
+    "address": "3038 Hennepin Ave., Minneapolis, 55408",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "main-property-farm-entrance": {
     "lat": 44.8949219,
     "lon": -93.0982894,
@@ -747,6 +829,13 @@
   },
   "minneapolis-parks": {
     "from": "none",
+    "checked": "2026-12-06"
+  },
+  "minneapolis-salsa-bachata-dance": {
+    "lat": 44.960766850875,
+    "lon": -93.189476659831,
+    "address": "2161 University Ave W Ste. 208, Saint Paul, mn",
+    "from": "page",
     "checked": "2026-12-06"
   },
   "minnesota-museum-of-american-art": {
@@ -830,15 +919,29 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "north-hennepin-community-college": {
+    "lat": 45.108821985645,
+    "lon": -93.373052336944,
+    "address": "7411 85th Ave N, Brooklyn Park, MN 55445",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "northtown-library": {
-    "lat": 45.1589755,
-    "lon": -93.2504263,
+    "lat": 45.1615089,
+    "lon": -93.2500015,
     "address": "711 County Rd 10 NE, Blaine, MN 55434",
     "from": "zip",
     "checked": "2026-12-06"
   },
   "online": {
     "from": "none",
+    "checked": "2026-12-06"
+  },
+  "open-book": {
+    "lat": 44.975822956903,
+    "lon": -93.254351284876,
+    "address": "1011 S Washington Ave #101, Minneapolis, MN 55415",
+    "from": "page",
     "checked": "2026-12-06"
   },
   "orchestra-hall": {
@@ -862,6 +965,13 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "paradise-center-for-the-arts": {
+    "lat": 44.29389787417,
+    "lon": -93.268287449326,
+    "address": "321 Central Ave N, Faribault, 55021",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "park-square-theater": {
     "from": "none",
     "checked": "2026-12-06"
@@ -878,6 +988,13 @@
     "lon": -93.2686878,
     "address": "414 E Diamond Lake Road, Minneapolis, 55419",
     "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "perpich-center-for-arts-education": {
+    "lat": 44.984390784249,
+    "lon": -93.356945611484,
+    "address": "6125 Olson Memorial Highway, Golden Valley, MN 55422",
+    "from": "page",
     "checked": "2026-12-06"
   },
   "pershing-park": {
@@ -983,6 +1100,13 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "saint-marks-episcopal-cathedral": {
+    "lat": 44.968031927133,
+    "lon": -93.286145072247,
+    "address": "519 Oak Grove Street, Minneapolis, 55403",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "saint-paul-rivercentre": {
     "lat": 44.94360633471,
     "lon": -93.10016867641,
@@ -1004,6 +1128,13 @@
   "seasons-52": {
     "address": "8930 Tamiami Trail N, Naples, FL 34108",
     "from": "none",
+    "checked": "2026-12-06"
+  },
+  "sebastian-joes-kingfield": {
+    "lat": 44.925014691504,
+    "lon": -93.277850074592,
+    "address": "4301 Nicollet Ave, Minneapolis, MN",
+    "from": "page",
     "checked": "2026-12-06"
   },
   "second-harvest-heartland": {
@@ -1071,6 +1202,14 @@
     "lon": -93.253098890151,
     "address": "681 17th Ave NE, Minneapolis, MN 55413",
     "from": "page",
+    "checked": "2026-12-06"
+  },
+  "summit-brewing": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
+  "surly-brewing": {
+    "from": "none",
     "checked": "2026-12-06"
   },
   "target-center": {
@@ -1253,11 +1392,25 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "wework-729-n-washington-ave": {
+    "lat": 44.987825698838,
+    "lon": -93.277293679067,
+    "address": "729 N Washington Ave, Suite 600, Minneapolis, MN",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "wooddale-church-edina-campus": {
     "lat": 44.902502,
     "lon": -93.339254,
     "address": "5532 Wooddale Ave, Minneapolis, MN 55424",
     "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "zanewood-recreation-center": {
+    "lat": 45.083166360692,
+    "lon": -93.355949913825,
+    "address": "7150 Zane Ave N, Brooklyn Park",
+    "from": "page",
     "checked": "2026-12-06"
   }
 }
