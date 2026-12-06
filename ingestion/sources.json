@@ -51,7 +51,7 @@
     {
       "name": "56-brewing",
       "displayName": "56 Brewing",
-      "status": "ready",
+      "status": "running",
       "adapter": "tribe",
       "url": "https://www.56brewing.com/wp-json/tribe/events/v1/events",
       "robotsChecked": "2026-12-05",
@@ -61,7 +61,8 @@
       "venue": "56 Brewing",
       "venueKey": "56-brewing",
       "priority": 20,
-      "notes": "2026-12-05: The Events Calendar REST API (tribe) answers and robots.txt allows it. Not running: brewery calendars are phase 3 in the research file, and this one lists food trucks, happy hours and watch parties with its events (808 upcoming), so it needs a title filter. Earlier: Area: Minneapolis (NE). Own calendar; regular live music, Art-A-Whirl and Nershfest. From the 2026-12-04 source research, \"Breweries, taprooms and cideries\"."
+      "notes": "Configured 2026-12-06: The Events Calendar REST API (tribe), robots.txt allows it; the title filter keeps music, tournaments and club nights, and drops happy hours, food trucks and taproom hours. Terms not read. Earlier: Area: Minneapolis (NE). Own calendar; regular live music, Art-A-Whirl and Nershfest. From the 2026-12-04 source research, \"Breweries, taprooms and cideries\".",
+      "excludeTitlePattern": "(?i)^(?!.*\\b(live music|tournament|films club|crokinole|meet-?up|beer &|social|trivia|market|fest))"
     },
     {
       "displayName": "A New Day Auctions",
@@ -847,7 +848,7 @@
     {
       "name": "central-lutheran-church",
       "displayName": "Central Lutheran Church",
-      "status": "ready",
+      "status": "running",
       "adapter": "tribe",
       "url": "https://www.centralmpls.org/wp-json/tribe/events/v1/events",
       "robotsChecked": "2026-12-06",
@@ -857,7 +858,8 @@
       "venue": "Central Lutheran Church",
       "venueKey": "central-lutheran-church",
       "priority": 20,
-      "notes": "Feed found 2026-12-06, not running: 2,389 entries, nearly all worship services, meals and staff items; it needs a filter that keeps only concerts. Earlier: Area: Minneapolis. Organ and choral performances, confirm. From the 2026-12-04 source research, \"Church and cathedral concerts (12)\"."
+      "notes": "Configured 2026-12-06: The Events Calendar REST API (tribe), robots.txt allows it; the title filter keeps only concerts and music events, since the calendar is mostly services and staff items. Terms not read. Earlier: Area: Minneapolis. Organ and choral performances, confirm. From the 2026-12-04 source research, \"Church and cathedral concerts (12)\".",
+      "excludeTitlePattern": "(?i)rehearsal|training|^(?!.*\\b(concerts?|recitals?|organ|choirs?|choral|carols?|music|evensong|vespers|messiah|festival))"
     },
     {
       "displayName": "Chanhassen 4th of July Celebration",
@@ -1005,6 +1007,22 @@
       "maxPages": 2,
       "excludeTitlePattern": "(?i)\\bmeetings?\\b|\\bhearings?\\b|\\bclosed\\b|\\bboard of\\b|\\bcommission\\b|\\bsession\\b|\\bauthority\\b|\\badvis(ing|ory)\\b|\\bcouncil\\b|\\bcommittee\\b|\\btask force\\b|\\belection\\b|\\bcancel+ed\\b|\\bboard\\b|\\bclos(es|ure|ures|ing)\\b|\\boffices?\\b|\\btest event\\b|^(christmas|new year|thanksgiving|memorial|labor|independence|veterans|presidents|martin luther king|juneteenth)[^:|]*\\b(day|eve|holiday)\\b",
       "notes": "Configured 2026-12-05: CivicPlus calendar (scrape, civicplus), robots.txt allows Calendar.aspx with a 10 second Crawl-delay, so maxPages is 2 months; the page opens as a month grid the reader cannot use, so the url asks for the list view; dry run found 96 events. Terms not read."
+    },
+    {
+      "name": "city-of-brooklyn-park",
+      "displayName": "City of Brooklyn Park",
+      "status": "running",
+      "adapter": "tribe",
+      "url": "https://www.brooklynpark.org/wp-json/tribe/events/v1/events",
+      "robotsChecked": "2026-12-06",
+      "category": "community-civic",
+      "inferCategory": true,
+      "city": "Brooklyn Park",
+      "venue": "City of Brooklyn Park",
+      "venueKey": "city-of-brooklyn-park",
+      "priority": 20,
+      "excludeTitlePattern": "(?i)\\bmeetings?\\b|\\bhearings?\\b|\\bclosed\\b|\\bboard of\\b|\\bcommission\\b|\\bsession\\b|\\bauthority\\b|\\badvis(ing|ory)\\b|\\bcouncil\\b|\\bcommittee\\b|\\btask force\\b|\\belection\\b|\\bcancel+ed\\b|\\bboard\\b|\\bclos(es|ure|ures|ing)\\b|\\boffices?\\b|\\btest event\\b|^(christmas|new year|thanksgiving|memorial|labor|independence|veterans|presidents|martin luther king|juneteenth)[^:|]*\\b(day|eve|holiday)\\b",
+      "notes": "Configured 2026-12-06: The Events Calendar REST API (tribe), robots.txt allows it; the city calendar, which also carries Historic Eidem Farm events; meetings are filtered out. Terms not read."
     },
     {
       "name": "city-of-burnsville",
@@ -1776,7 +1794,7 @@
     {
       "name": "day-block-brewing",
       "displayName": "Day Block Brewing",
-      "status": "ready",
+      "status": "running",
       "adapter": "tribe",
       "url": "https://www.dayblockbrewing.com/wp-json/tribe/events/v1/events",
       "robotsChecked": "2026-12-06",
@@ -1786,7 +1804,8 @@
       "venue": "Day Block Brewing",
       "venueKey": "day-block-brewing",
       "priority": 20,
-      "notes": "Feed found 2026-12-06, not running: a brewery calendar, held with the other breweries; 177 entries, many of them weekly specials and watch parties. Earlier: Area: Minneapolis. Live music several nights a week. From the 2026-12-04 source research, \"Breweries, taprooms and cideries\"."
+      "notes": "Configured 2026-12-06: The Events Calendar REST API (tribe), robots.txt allows it; weekly specials are filtered out, leaving the live music and watch parties. Terms not read. Earlier: Area: Minneapolis. Live music several nights a week. From the 2026-12-04 source research, \"Breweries, taprooms and cideries\".",
+      "excludeTitlePattern": "(?i)\\bneighborhood night\\b|pints & greens|\\bdate night\\b|\\bclosed\\b|happy hour"
     },
     {
       "displayName": "Deardorff Orchards",
@@ -2196,10 +2215,19 @@
       "notes": "Probed 2026-12-06: robots.txt allows the site, but it has no Events Calendar API, iCal export, RSS event feed or schema.org event data on its home or /events page, so no existing adapter can read it without a custom reader. Earlier: Area: South metro. New in 2026. From the 2026-12-04 source research, \"Estate sale companies to approach\"."
     },
     {
+      "name": "visit-faribault",
       "displayName": "Faribault",
-      "status": "idea",
+      "status": "running",
+      "adapter": "tribe",
+      "url": "https://visitfaribault.com/wp-json/tribe/events/v1/events",
+      "robotsChecked": "2026-12-06",
       "category": "community-civic",
-      "notes": "Area: Faribault. Outer ring; city and chamber calendars. From the 2026-12-04 source research, \"More venues, parks and outer-ring towns\"; not probed."
+      "inferCategory": true,
+      "city": "Outer MN",
+      "venue": "Faribault",
+      "venueKey": "faribault",
+      "priority": 20,
+      "notes": "Configured 2026-12-06: The Events Calendar REST API (tribe) on the visitor bureau site, robots.txt allows it; lists under Outer MN. Terms not read. Earlier: Area: Faribault. Outer ring; city and chamber calendars. From the 2026-12-04 source research, \"More venues, parks and outer-ring towns\"."
     },
     {
       "displayName": "Fatbike Frozen Forty",
@@ -2627,7 +2655,7 @@
       "displayName": "Historic Eidem Farm",
       "status": "idea",
       "category": "community-civic",
-      "notes": "Area: Brooklyn Park. Seasonal farm events. From the 2026-12-04 source research, \"Kids and family programming\"; not probed."
+      "notes": "2026-12-06: covered by the City of Brooklyn Park calendar (city-of-brooklyn-park), which lists its events. Area: Brooklyn Park. Seasonal farm events. From the 2026-12-04 source research, \"Kids and family programming\"; not probed."
     },
     {
       "displayName": "Historic Fort Snelling",
@@ -2795,9 +2823,10 @@
     },
     {
       "displayName": "Hutchinson",
-      "status": "idea",
       "category": "community-civic",
-      "notes": "Area: Hutchinson. Outer ring; city and chamber calendars. From the 2026-12-04 source research, \"More venues, parks and outer-ring towns\"; not probed."
+      "status": "investigating",
+      "url": "https://hutchinsonmn.gov/events/",
+      "notes": "Probed 2026-12-06: The Events Calendar REST API (tribe) answers with 314 entries, but they are city boards and commissions; after the meeting filter only a finance team meeting was left, so it is not running. Earlier: Area: Hutchinson. Outer ring; city and chamber calendars. From the 2026-12-04 source research, \"More venues, parks and outer-ring towns\"."
     },
     {
       "displayName": "Hyland Hills Ski Area",
@@ -2929,10 +2958,22 @@
       "notes": "Area: Minneapolis (Uptown). Landmark Theatres location. From the 2026-12-04 source research, \"Cinemas and film\"; not probed."
     },
     {
+      "name": "lake-city-chamber",
       "displayName": "Lake City",
-      "status": "idea",
+      "status": "running",
+      "adapter": "scrape",
+      "scrapeMode": "chambermaster",
+      "url": "https://public.lakecity.org/events/calendar/",
+      "robotsChecked": "2026-12-06",
       "category": "community-civic",
-      "notes": "Area: Lake City. Outer ring; city and chamber calendars. From the 2026-12-04 source research, \"More venues, parks and outer-ring towns\"; not probed."
+      "inferCategory": true,
+      "city": "Outer MN",
+      "venue": "Lake City",
+      "venueKey": "lake-city",
+      "priority": 20,
+      "maxPages": 2,
+      "notes": "Configured 2026-12-06: ChamberMaster calendar on the chamber site; lists under Outer MN. Terms not read. Earlier: Area: Lake City. Outer ring; city and chamber calendars. From the 2026-12-04 source research, \"More venues, parks and outer-ring towns\".",
+      "excludeTitlePattern": "(?i)\\bribbon cutting\\b|\\bnetworking\\b|\\bambassadors?\\b|\\bboard\\b|\\bcommittee\\b|\\bmembers? only\\b|\\bbusiness after hours\\b|\\bcoffee connection\\b|\\bleads?\\b|\\bwebinar\\b|\\bluncheon\\b|\\bmeeting\\b|\\bchamber\\b|\\bworship\\b|\\bclosed\\b|\\bvirtual\\b|\\bchambernet\\b|\\bopen hours\\b|\\b(rotary|kiwanis|lions) club\\b"
     },
     {
       "displayName": "Lake Harriet Bandshell",
@@ -3029,10 +3070,22 @@
       "notes": "LGBTQ+ events. From the 2026-12-04 source research, \"Additional media and discovery\"; not probed."
     },
     {
+      "name": "city-of-le-sueur",
       "displayName": "Le Sueur",
-      "status": "idea",
+      "status": "running",
+      "adapter": "scrape",
+      "scrapeMode": "civicplus",
+      "url": "https://cityoflesueur.com/calendar.aspx?view=list",
+      "robotsChecked": "2026-12-06",
       "category": "community-civic",
-      "notes": "Area: Le Sueur. Outer ring; city and chamber calendars. From the 2026-12-04 source research, \"More venues, parks and outer-ring towns\"; not probed."
+      "inferCategory": true,
+      "city": "Outer MN",
+      "venue": "City of Le Sueur",
+      "venueKey": "city-of-le-sueur",
+      "priority": 20,
+      "maxPages": 2,
+      "excludeTitlePattern": "(?i)\\bmeetings?\\b|\\bhearings?\\b|\\bclosed\\b|\\bboard of\\b|\\bcommission\\b|\\bsession\\b|\\bauthority\\b|\\badvis(ing|ory)\\b|\\bcouncil\\b|\\bcommittee\\b|\\btask force\\b|\\belection\\b|\\bcancel+ed\\b|\\bboard\\b|\\bclos(es|ure|ures|ing)\\b|\\boffices?\\b|\\btest event\\b|^(christmas|new year|thanksgiving|memorial|labor|independence|veterans|presidents|martin luther king|juneteenth)[^:|]*\\b(day|eve|holiday)\\b",
+      "notes": "Configured 2026-12-06: CivicPlus calendar in list view, robots.txt allows it; lists under Outer MN; meetings are filtered out. Terms not read. Earlier: Area: Le Sueur. Outer ring; city and chamber calendars. From the 2026-12-04 source research, \"More venues, parks and outer-ring towns\"."
     },
     {
       "displayName": "Lebanon Hills Regional Park",
@@ -3533,10 +3586,19 @@
       "notes": "Probed 2026-12-06: business.mplschamber.com answered with a bot challenge or 403; it was not retried. Earlier: Area: Minneapolis and 11 counties. Defines the region as 11 counties and western Wisconsin. From the 2026-12-04 source research, \"Chambers and downtown associations\"."
     },
     {
+      "name": "meetup-minneapolis-salsa-meetup-group",
       "displayName": "Minneapolis Salsa and Bachata Meetup",
-      "status": "idea",
+      "status": "running",
+      "adapter": "meetup",
+      "url": "https://www.meetup.com/minneapolis-salsa-meetup-group/events/ical/",
+      "robotsChecked": "2026-12-06",
       "category": "nightlife-social",
-      "notes": "Area: Minneapolis. Classes and socials. From the 2026-12-04 source research, \"Dance: swing, salsa, folk and ballroom\"; not probed."
+      "inferCategory": true,
+      "city": "Minneapolis",
+      "venue": "Minneapolis Salsa and Bachata Meetup",
+      "venueKey": "meetup-minneapolis-salsa-meetup-group",
+      "priority": 70,
+      "notes": "Configured 2026-12-06: Meetup group; each new event's page gives its venue and city, so online events and other cities are dropped. Terms not read. Earlier: Area: Minneapolis. Classes and socials. From the 2026-12-04 source research, \"Dance: swing, salsa, folk and ballroom\"."
     },
     {
       "displayName": "Minneapolis Sculpture Garden Art Fair",
@@ -3729,10 +3791,19 @@
       "notes": "Family event calendar. From the 2026-12-04 source research, \"Additional media and discovery\"; not probed."
     },
     {
+      "name": "meetup-msp-pathfinders",
       "displayName": "Minnesota Pathfinder and Starfinder Society",
-      "status": "idea",
+      "status": "running",
+      "adapter": "meetup",
+      "url": "https://www.meetup.com/msp-pathfinders/events/ical/",
+      "robotsChecked": "2026-12-06",
       "category": "nightlife-social",
-      "notes": "Organized play at game cafes. From the 2026-12-04 source research, \"Gaming, comics and conventions (28)\"; not probed."
+      "inferCategory": true,
+      "city": "Minneapolis",
+      "venue": "Minnesota Pathfinder and Starfinder Society",
+      "venueKey": "meetup-msp-pathfinders",
+      "priority": 70,
+      "notes": "Configured 2026-12-06: Meetup group; each new event's page gives its venue and city, so online events and other cities are dropped. Terms not read. Earlier: Organized play at game cafes. From the 2026-12-04 source research, \"Gaming, comics and conventions (28)\"."
     },
     {
       "displayName": "Minnesota Playlist",
@@ -3931,7 +4002,7 @@
     {
       "name": "modist-brewing",
       "displayName": "Modist Brewing",
-      "status": "ready",
+      "status": "running",
       "adapter": "tribe",
       "url": "https://www.modistbrewing.com/wp-json/tribe/events/v1/events",
       "robotsChecked": "2026-12-05",
@@ -3941,7 +4012,8 @@
       "venue": "Modist Brewing",
       "venueKey": "modist-brewing",
       "priority": 20,
-      "notes": "2026-12-05: The Events Calendar REST API (tribe) answers and robots.txt allows it. Not running: brewery calendars are phase 3 in the research file, and this one lists food trucks, happy hours and watch parties with its events (527 upcoming), so it needs a title filter. Earlier: Area: Minneapolis. DJ nights. From the 2026-12-04 source research, \"Breweries, taprooms and cideries\"."
+      "notes": "Configured 2026-12-06: The Events Calendar REST API (tribe), robots.txt allows it; happy hours are filtered out. Terms not read. Earlier: Area: Minneapolis. DJ nights. From the 2026-12-04 source research, \"Breweries, taprooms and cideries\".",
+      "excludeTitlePattern": "(?i)happy hour|\\bclosed\\b"
     },
     {
       "displayName": "Moguls Con",
@@ -4128,10 +4200,19 @@
       "notes": "Area: North metro. Rum River Art Guild tour. From the 2026-12-04 source research, \"Art crawls, studio tours and galleries\"; not probed."
     },
     {
+      "name": "meetup-north-loop-girl-walk",
       "displayName": "North Loop Girls Who Walk",
-      "status": "idea",
+      "status": "running",
+      "adapter": "meetup",
+      "url": "https://www.meetup.com/north-loop-girl-walk/events/ical/",
+      "robotsChecked": "2026-12-06",
       "category": "outdoors-recreation",
-      "notes": "Social walks. From the 2026-12-04 source research, \"Outdoor, walking and cycling groups\"; not probed."
+      "inferCategory": true,
+      "city": "Minneapolis",
+      "venue": "North Loop Girls Who Walk",
+      "venueKey": "meetup-north-loop-girl-walk",
+      "priority": 70,
+      "notes": "Configured 2026-12-06: Meetup group; each new event's page gives its venue and city, so online events and other cities are dropped. Terms not read. Earlier: Social walks. From the 2026-12-04 source research, \"Outdoor, walking and cycling groups\"."
     },
     {
       "displayName": "North Metro Secret Trails Hiking Group",
@@ -4324,9 +4405,10 @@
     },
     {
       "displayName": "Outdoor Introverts",
-      "status": "idea",
       "category": "outdoors-recreation",
-      "notes": "Walks and hikes. From the 2026-12-04 source research, \"Outdoor, walking and cycling groups\"; not probed."
+      "status": "investigating",
+      "url": "https://www.meetup.com/outdoor-introverts-mn/",
+      "notes": "Probed 2026-12-06: the Meetup iCal feed answered 403, which is not retried. Earlier: Walks and hikes. From the 2026-12-04 source research, \"Outdoor, walking and cycling groups\"."
     },
     {
       "displayName": "Outdoor Queers",
@@ -4439,7 +4521,7 @@
     {
       "name": "perpich-center",
       "displayName": "Perpich Arts High School calendar",
-      "status": "ready",
+      "status": "running",
       "adapter": "tribe",
       "url": "https://perpich.mn.gov/wp-json/tribe/events/v1/events",
       "robotsChecked": "2026-12-06",
@@ -4449,7 +4531,8 @@
       "venue": "Perpich Center for Arts Education",
       "venueKey": "perpich-center-for-arts-education",
       "priority": 20,
-      "notes": "Feed found 2026-12-06, not running: 58 entries, mostly board meetings and school deadlines; it needs a filter that keeps only public performances. Earlier: Area: Golden Valley. Concerts, theater, dance and exhibitions; free ticket reservations. From the 2026-12-04 source research, \"School and youth arts\"."
+      "notes": "Configured 2026-12-06: The Events Calendar REST API (tribe), robots.txt allows it; the title filter keeps only public performances, readings and exhibitions. Terms not read. Earlier: Area: Golden Valley. Concerts, theater, dance and exhibitions; free ticket reservations. From the 2026-12-04 source research, \"School and youth arts\".",
+      "excludeTitlePattern": "(?i)relicensure|^(?!.*\\b(concerts?|performances?|reading|exhibitions?|sound works|art market|theater department|presents|showcase))"
     },
     {
       "displayName": "Phoenix Games",
@@ -4830,7 +4913,7 @@
     {
       "name": "saint-marks-cathedral",
       "displayName": "Saint Mark's Episcopal Cathedral Music Series",
-      "status": "ready",
+      "status": "running",
       "adapter": "tribe",
       "url": "https://ourcathedral.org/wp-json/tribe/events/v1/events",
       "robotsChecked": "2026-12-05",
@@ -4841,7 +4924,8 @@
       "venueKey": "saint-marks-episcopal-cathedral",
       "priority": 20,
       "fixedVenue": true,
-      "notes": "2026-12-05: The Events Calendar REST API (tribe) answers and robots.txt allows it. Not running: 1,140 upcoming events, nearly all worship services; it needs a filter that keeps only the music series. Crawl-delay 10. Earlier: Area: Minneapolis. ourcathedral.org/saint-marks-music-series, one to two public concerts a month, September to May, mostly free. From the 2026-12-04 source research, \"Church and cathedral concerts (12)\"."
+      "notes": "Configured 2026-12-06: The Events Calendar REST API (tribe), robots.txt allows it; the title filter keeps only the music series and special events, since the calendar is mostly services. Terms not read. Earlier: Area: Minneapolis. ourcathedral.org/saint-marks-music-series, one to two public concerts a month, September to May, mostly free. From the 2026-12-04 source research, \"Church and cathedral concerts (12)\".",
+      "excludeTitlePattern": "(?i)^(?!.*\\b(evensong|recitals?|concerts?|carols|christmas|artist talk|taize|compline|music|festival of))"
     },
     {
       "displayName": "Saint Paul Art Collective",
@@ -5424,7 +5508,7 @@
     {
       "name": "summit-brewing",
       "displayName": "Summit Brewing",
-      "status": "ready",
+      "status": "running",
       "adapter": "tribe",
       "url": "https://www.summitbrewing.com/wp-json/tribe/events/v1/events",
       "robotsChecked": "2026-12-05",
@@ -5434,7 +5518,8 @@
       "venue": "Summit Brewing",
       "venueKey": "summit-brewing",
       "priority": 20,
-      "notes": "2026-12-05: The Events Calendar REST API (tribe) answers and robots.txt allows it. Not running: brewery calendars are phase 3 in the research file, and this one lists food trucks, happy hours and watch parties with its events (19 upcoming), so it needs a title filter. Earlier: Area: Saint Paul. Hosts a stop on the 2026 Minnesota Brewery Running Series. From the 2026-12-04 source research, \"Breweries, taprooms and cideries\"."
+      "notes": "Configured 2026-12-06: The Events Calendar REST API (tribe), robots.txt allows it; closures and beer specials are filtered out. Terms not read. Earlier: Area: Saint Paul. Hosts a stop on the 2026 Minnesota Brewery Running Series. From the 2026-12-04 source research, \"Breweries, taprooms and cideries\".",
+      "excludeTitlePattern": "(?i)\\bclosed\\b|featured beer|equipment drive|happy hour"
     },
     {
       "displayName": "Summit Brewing Ratskeller",
@@ -5445,7 +5530,7 @@
     {
       "name": "surly-brewing",
       "displayName": "Surly Brewing",
-      "status": "ready",
+      "status": "running",
       "adapter": "tribe",
       "url": "https://www.surlybrewing.com/wp-json/tribe/events/v1/events",
       "robotsChecked": "2026-12-05",
@@ -5455,7 +5540,8 @@
       "venue": "Surly Brewing",
       "venueKey": "surly-brewing",
       "priority": 20,
-      "notes": "2026-12-05: The Events Calendar REST API (tribe) answers and robots.txt allows it. Not running: brewery calendars are phase 3 in the research file, and this one lists food trucks, happy hours and watch parties with its events (107 upcoming), so it needs a title filter. Named in the research file under community calendars."
+      "notes": "Configured 2026-12-06: The Events Calendar REST API (tribe), robots.txt allows it; televised game listings, closures and the weekly raffle are filtered out. Terms not read.",
+      "excludeTitlePattern": "(?i)\\s@\\s(?!dorit)|\\bclosed\\b|meat raffle|happy hour"
     },
     {
       "displayName": "Surly Brewing Festival Field",
@@ -6269,7 +6355,7 @@
     {
       "name": "utepils-brewing",
       "displayName": "Utepils Brewing",
-      "status": "ready",
+      "status": "running",
       "adapter": "tribe",
       "url": "https://www.utepilsbrewing.com/wp-json/tribe/events/v1/events",
       "robotsChecked": "2026-12-05",
@@ -6279,7 +6365,8 @@
       "venue": "Utepils Brewing",
       "venueKey": "utepils-brewing",
       "priority": 20,
-      "notes": "2026-12-05: The Events Calendar REST API (tribe) answers and robots.txt allows it. Not running: brewery calendars are phase 3 in the research file, and this one lists food trucks, happy hours and watch parties with its events (672 upcoming), so it needs a title filter. Earlier: Area: Minneapolis. Live music, bingo, axe throwing. From the 2026-12-04 source research, \"Breweries, taprooms and cideries\"."
+      "notes": "Configured 2026-12-06: The Events Calendar REST API (tribe), robots.txt allows it; the title filter keeps recurring game nights, music, markets and festivals, and drops happy hours and food trucks. Terms not read. Earlier: Area: Minneapolis. Live music, bingo, axe throwing. From the 2026-12-04 source research, \"Breweries, taprooms and cideries\".",
+      "excludeTitlePattern": "(?i)^(?!.*\\b(trivia|game night|cribbage|friday night live|market|yoga|ute-pa-looza|sociable|fest|music|concert|run|bingo))"
     },
     {
       "displayName": "UW-River Falls",
