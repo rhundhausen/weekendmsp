@@ -1,0 +1,1456 @@
+{
+  "links": {
+    "https://admin.gophersports.com/calendar.aspx?game_id=22988&sport_id=17": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://admin.gophersports.com/calendar.aspx?game_id=23363&sport_id=22": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://admin.tommiesports.com/calendar.aspx?game_id=10093&sport_id=13": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://admin.tommiesports.com/calendar.aspx?game_id=10296&sport_id=4": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://admin.tommiesports.com/calendar.aspx?game_id=10298&sport_id=4": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://admin.tommiesports.com/calendar.aspx?game_id=10301&sport_id=4": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://admin.tommiesports.com/calendar.aspx?game_id=10350&sport_id=11": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://hennepinhistory.org/event/author-signing-at-the-daytons-holiday-market-greg-gaut/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://mmaa.org/mevent/free-monthly-tour-here-now-7/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://mmaa.org/mevent/here-now-art-in-architecture/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://mmaa.org/mevent/here-we-meet-a-concert-for-soprano-and-violin/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://mmaa.org/mevent/twin-cities-bronze-luminous/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://schubert.org/event/free-courtroom-concert-isles-ensemble-3/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://schubert.org/event/free-courtroom-concert-songs-of-the-season-carols-of-minnesota-composers-3/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://smm.org/event/dune-part-three-12-15/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://smm.org/event/dune-part-three-12-17/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://smm.org/event/insider-science-tour-collections-12-11/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.anokacountymn.gov/Calendar.aspx?EID=8038": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.anokacountymn.gov/Calendar.aspx?EID=8280": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.anokacountymn.gov/Calendar.aspx?EID=8281": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.anokacountymn.gov/Calendar.aspx?EID=8294": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.anokacountymn.gov/Calendar.aspx?EID=8357": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.anokacountymn.gov/Calendar.aspx?EID=8400": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.anokacountymn.gov/Calendar.aspx?EID=8475": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.anokacountymn.gov/Calendar.aspx?view=list": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.bellmuseum.umn.edu/event/lost-weekend-planetarium-experience-12-10-26/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.bellmuseum.umn.edu/event/lost-weekend-planetarium-experience-12-11-26/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.bellmuseum.umn.edu/event/lost-weekend-planetarium-experience-12-13-26/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.bellmuseum.umn.edu/event/selections-from-creating-art-thinking-science-a-kids-art-contest/2026-12-06/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.bellmuseum.umn.edu/event/selections-from-creating-art-thinking-science-a-kids-art-contest/2026-12-09/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.bellmuseum.umn.edu/event/selections-from-creating-art-thinking-science-a-kids-art-contest/2026-12-10/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.bellmuseum.umn.edu/event/selections-from-creating-art-thinking-science-a-kids-art-contest/2026-12-11/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.bellmuseum.umn.edu/event/selections-from-creating-art-thinking-science-a-kids-art-contest/2026-12-12/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.bellmuseum.umn.edu/event/selections-from-creating-art-thinking-science-a-kids-art-contest/2026-12-13/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.bellmuseum.umn.edu/event/selections-from-creating-art-thinking-science-a-kids-art-contest/2026-12-16/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.bellmuseum.umn.edu/event/selections-from-creating-art-thinking-science-a-kids-art-contest/2026-12-17/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.blainemn.gov/Calendar.aspx?EID=13035": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.blainemn.gov/Calendar.aspx?EID=13036": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.blainemn.gov/Calendar.aspx?EID=13037": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.blainemn.gov/Calendar.aspx?EID=13038": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.blainemn.gov/Calendar.aspx?EID=13039": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.blainemn.gov/Calendar.aspx?EID=13135": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.blainemn.gov/Calendar.aspx?EID=13136": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.blainemn.gov/Calendar.aspx?EID=13137": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.blainemn.gov/Calendar.aspx?EID=13138": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.blainemn.gov/Calendar.aspx?EID=13139": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.blainemn.gov/Calendar.aspx?EID=13169": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.blainemn.gov/Calendar.aspx?EID=13171": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.blainemn.gov/Calendar.aspx?view=list": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22492": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22495": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22496": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22497": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22498": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22505": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22506": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22507": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22508": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22509": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22510": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22511": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22512": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22513": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22528": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22529": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22530": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22531": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22532": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22533": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22534": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22535": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22536": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22549": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22550": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22551": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22557": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22558": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22559": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22560": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22561": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22562": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22563": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22564": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.burnsvillemn.gov/Calendar.aspx?EID=22612": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.chaskamn.gov/Calendar.aspx?EID=1124": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.cityofcarver.com/Calendar.aspx?EID=1416": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.cityofcarver.com/Calendar.aspx?EID=1418": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.cityofroseville.com/Calendar.aspx?EID=6193": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.cityofroseville.com/Calendar.aspx?EID=6197": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.cityofroseville.com/Calendar.aspx?EID=6232": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.cityofroseville.com/Calendar.aspx?EID=6233": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.coonrapidsmn.gov/Calendar.aspx?EID=5337": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.coonrapidsmn.gov/Calendar.aspx?EID=5386": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.coonrapidsmn.gov/Calendar.aspx?EID=5552": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.dodgenaturecenter.org/event/botanicals-and-bubbles": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.dodgenaturecenter.org/event/helping-habitat-restoration-with-seed-balls": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.dodgenaturecenter.org/event/preschool-information-session": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.dodgenaturecenter.org/event/pride-outside-4/2026-12-10": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.falconheightsmn.gov/Calendar.aspx?EID=1125": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.falconheightsmn.gov/Calendar.aspx?EID=1216": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.falconheightsmn.gov/Calendar.aspx?EID=1217": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.falconheightsmn.gov/Calendar.aspx?EID=1224": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.falconheightsmn.gov/Calendar.aspx?EID=1226": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.farmingtonmn.gov/Calendar.aspx?EID=1367": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.farmingtonmn.gov/Calendar.aspx?EID=1537": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.goldenvalleymn.gov/Calendar.aspx?EID=2623": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.goldenvalleymn.gov/Calendar.aspx?EID=2631": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.lakevillemn.gov/Calendar.aspx?EID=14220": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.lakevillemn.gov/Calendar.aspx?EID=14221": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.lakevillemn.gov/Calendar.aspx?EID=14222": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.lakevillemn.gov/Calendar.aspx?EID=16613": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.lakevillemn.gov/Calendar.aspx?EID=16614": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.lakevillemn.gov/Calendar.aspx?EID=16615": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.lakevillemn.gov/Calendar.aspx?EID=16616": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.landmarkcenter.org/event/48th-annual-holiday-bazaar-2/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.landmarkcenter.org/event/public-building-tour-104/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.landmarkcenter.org/event/star-of-the-north-concert-band-holiday-concert-2/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.landmarkcenter.org/event/sundays-at-landmark-santas-workshop-8/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.landmarkcenter.org/event/twin-cities-gay-mens-chorus-carols-by-candlelight/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.littlecanada.gov/Calendar.aspx?EID=1692": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.littlecanada.gov/Calendar.aspx?EID=1732": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.maplegrovemn.gov/Calendar.aspx?EID=1500": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.maplegrovemn.gov/Calendar.aspx?EID=1501": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.maplegrovemn.gov/Calendar.aspx?EID=1502": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.maplegrovemn.gov/Calendar.aspx?EID=1545": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.maplegrovemn.gov/Calendar.aspx?EID=1623": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.maplewoodmn.gov/Calendar.aspx?EID=7632": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/the-first-draft/events/315881221/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/twin-cities-arcaders/events/317348656/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/twincitiesboardgames/events/317460418/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/twincitiesboardgames/events/317489362/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/twincitiesboardgames/events/317489912/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/twincitiesboardgames/events/317507007/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/twincitiesboardgames/events/317519401/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/twincitiesboardgames/events/317519609/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/twincitiesboardgames/events/317532212/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/twincitiesboardgames/events/317539465/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.mendotaheightsmn.gov/Calendar.aspx?EID=2478": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.mendotaheightsmn.gov/Calendar.aspx?EID=2479": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.mendotaheightsmn.gov/Calendar.aspx?EID=2485": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.mendotaheightsmn.gov/Calendar.aspx?EID=2486": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.mendotaheightsmn.gov/Calendar.aspx?EID=2512": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.mendotaheightsmn.gov/Calendar.aspx?EID=2513": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.mendotaheightsmn.gov/Calendar.aspx?EID=2533": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.mendotaheightsmn.gov/Calendar.aspx?EID=2651": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.mendotaheightsmn.gov/Calendar.aspx?EID=2652": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.minneapolisparks.org/event-calendar/citywide-off-leash-recreation-area-opportunities-open-house-1/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.minneapolisparks.org/event-calendar/citywide-off-leash-recreation-area-opportunities-open-house-2/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.minneapolisparks.org/event-calendar/community-sing-a-long-3/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.minneapolisparks.org/event-calendar/downtown-get-down-holiday-edition/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.minneapolisparks.org/event-calendar/gingerbread-house-party/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.minneapolisparks.org/event-calendar/lake-harriet-buckthorn-slaying-3/2026-12-08/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.minneapolisparks.org/event-calendar/lake-harriet-buckthorn-slaying-3/2026-12-10/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.minneapolisparks.org/event-calendar/lake-harriet-buckthorn-slaying-3/2026-12-15/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.minneapolisparks.org/event-calendar/lake-harriet-buckthorn-slaying-3/2026-12-17/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.minneapolisparks.org/event-calendar/mossy-roots-holiday-wreath-workshop/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.minneapolisparks.org/event-calendar/winter-joy-gingerbread-houses/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.oakdalemn.gov/Calendar.aspx": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.oakdalemn.gov/Calendar.aspx?EID=3388": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.oakdalemn.gov/Calendar.aspx?EID=3389": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.oakdalemn.gov/Calendar.aspx?EID=3744": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1115": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1116": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1117": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1120": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1121": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1134": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1135": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1150": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1151": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1165": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1166": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1182": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1216": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1233": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1263": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1264": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1266": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1295": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1296": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1298": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1327": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1328": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1330": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1345": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1361": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1362": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1380": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1395": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1396": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1408": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1423": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1427": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1446": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1447": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1463": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1478": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1479": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1521": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1522": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1545": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1546": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1548": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.priorlakemn.gov/Calendar.aspx?EID=1612": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.richfieldmn.gov/Calendar.aspx?EID=1645": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.rogersmn.gov/Calendar.aspx?EID=693": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.rosemountmn.gov/Calendar.aspx?EID=9102": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.rosemountmn.gov/Calendar.aspx?EID=9108": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.rosemountmn.gov/Calendar.aspx?EID=9145": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.rosemountmn.gov/Calendar.aspx?EID=9146": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.uniondepot.org/event/2026-holiday-bake-sale/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.uniondepot.org/event/american-red-cross-blood-drive-2/2026-12-17/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.uniondepot.org/event/cpkc-holiday-train-at-union-depot-2/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.uniondepot.org/event/european-christmas-market-4/2026-12-06/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.uniondepot.org/event/european-christmas-market-4/2026-12-11/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.uniondepot.org/event/european-christmas-market-4/2026-12-12/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.uniondepot.org/event/european-christmas-market-4/2026-12-13/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.uniondepot.org/event/free-public-tours/2026-12-16/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.uniondepot.org/event/free-wednesday-yoga-class-at-union-depot-2-2-2/2026-12-09/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.uniondepot.org/event/free-wednesday-yoga-class-at-union-depot-2-2-2/2026-12-16/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.uniondepot.org/event/free-yoga-sculpt-2-2-2/2026-12-07/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.uniondepot.org/event/free-yoga-sculpt-2-2-2/2026-12-14/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.uniondepot.org/event/north-pole-express-at-union-depot-2/2026-12-06/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.uniondepot.org/event/north-pole-express-at-union-depot-2/2026-12-10/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.uniondepot.org/event/north-pole-express-at-union-depot-2/2026-12-11/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.uniondepot.org/event/north-pole-express-at-union-depot-2/2026-12-12/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.uniondepot.org/event/north-pole-express-at-union-depot-2/2026-12-13/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.uniondepot.org/event/saturday-morning-yoga-3-2/2026-12-12/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.washingtoncountymn.gov/Calendar.aspx?EID=7264": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.washingtoncountymn.gov/Calendar.aspx?EID=7288": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.washingtoncountymn.gov/Calendar.aspx?EID=7297": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.washingtoncountymn.gov/Calendar.aspx?EID=7303": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.washingtoncountymn.gov/Calendar.aspx?EID=7305": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.washingtoncountymn.gov/Calendar.aspx?EID=7309": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.washingtoncountymn.gov/Calendar.aspx?EID=7391": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.washingtoncountymn.gov/Calendar.aspx?EID=7463": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.washingtoncountymn.gov/Calendar.aspx?EID=7511": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.washingtoncountymn.gov/Calendar.aspx?EID=7532": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.washingtoncountymn.gov/Calendar.aspx?EID=7533": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.washingtoncountymn.gov/Calendar.aspx?EID=7534": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.wspmn.gov/Calendar.aspx?EID=1994": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.wspmn.gov/Calendar.aspx?EID=1998": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    }
+  }
+}

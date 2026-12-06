@@ -1,0 +1,716 @@
+[
+  {
+    "id": "13b8471158ec",
+    "title": "University of Minnesota Tennis vs UTR College Circuit",
+    "start": "2026-11-06",
+    "end": "2026-11-07",
+    "allDay": true,
+    "venue": "Baseline Tennis Center",
+    "venueKey": "baseline-tennis-center",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://admin.gophersports.com/calendar.aspx?game_id=23248&sport_id=21",
+    "sources": [
+      {
+        "name": "gopher-athletics",
+        "url": "https://admin.gophersports.com/calendar.aspx?game_id=23248&sport_id=21",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "802eb79e6674",
+    "title": "The University of St. Thomas Women's Tennis at UTR Tournament",
+    "start": "2026-11-06",
+    "end": "2026-11-08",
+    "allDay": true,
+    "venue": "Baseline Tennis Courts",
+    "venueKey": "baseline-tennis-courts",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [
+      "college-sports"
+    ],
+    "size": "M",
+    "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10310&sport_id=19",
+    "sources": [
+      {
+        "name": "tommie-athletics",
+        "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10310&sport_id=19",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "98b17c0a0279",
+    "title": "The University of St. Thomas Volleyball vs Omaha - Professor & Staff Appreciation Night / School Supply Kit Giveaway",
+    "start": "2026-11-06T12:00:00-06:00",
+    "end": "2026-11-06T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Minn.",
+    "venueKey": "minn",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://admin.tommiesports.com/calendar.aspx?game_id=9986&sport_id=21",
+    "description": "W 3-1 Streaming Video: https://www.midcosportsplus.com/?school=university-of-st-thomas-minn",
+    "sources": [
+      {
+        "name": "tommie-athletics",
+        "url": "https://admin.tommiesports.com/calendar.aspx?game_id=9986&sport_id=21",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "aeb28cd24a4e",
+    "title": "The University of St. Thomas Women's Swimming & Diving vs Concordia-St. Paul",
+    "start": "2026-11-06T17:00:00-06:00",
+    "end": "2026-11-06T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Minn.",
+    "venueKey": "minn",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [
+      "college-sports"
+    ],
+    "size": "M",
+    "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10250&sport_id=18",
+    "sources": [
+      {
+        "name": "tommie-athletics",
+        "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10250&sport_id=18",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ],
+    "description": "W 161.50-138.50 Streaming Video: https://www.midcosportsplus.com/page/01H5ATT1ABXZW18TCS64D29DWA"
+  },
+  {
+    "id": "a7758318e8fb",
+    "title": "University of Minnesota Volleyball vs Penn State",
+    "start": "2026-11-06T18:00:00-06:00",
+    "end": "2026-11-06T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Maturi Pavilion",
+    "venueKey": "maturi-pavilion",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://admin.gophersports.com/calendar.aspx?game_id=22937&sport_id=23",
+    "description": "L 1-3 TV: B1G+ Streaming Video: https://www.bigtenplus.com/en-int/page/home Streaming Audio: https://admin.gophersports.com/showcase?Live=5894 Tickets: https://gophersports.evenue.net/events/WVB-SG",
+    "sources": [
+      {
+        "name": "gopher-athletics",
+        "url": "https://admin.gophersports.com/calendar.aspx?game_id=22937&sport_id=23",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "8a758edc604a",
+    "title": "The University of St. Thomas Men's Basketball at Minnesota",
+    "start": "2026-11-06T19:00:00-06:00",
+    "end": "2026-11-06T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Minn.",
+    "venueKey": "minn",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [
+      "college-sports"
+    ],
+    "size": "M",
+    "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10084&sport_id=4",
+    "description": "L 62-76 Streaming Video: https://www.peacocktv.com/ Streaming Audio: https://thevarsitynetwork.com/feed/source/oas-1872 Tickets: https://gophersports.com/MBBTickets",
+    "sources": [
+      {
+        "name": "tommie-athletics",
+        "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10084&sport_id=4",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "db89d1d89cbd",
+    "title": "The University of St. Thomas Men's Hockey vs Alaska Anchorage",
+    "start": "2026-11-06T19:00:00-06:00",
+    "end": "2026-11-06T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Minn.",
+    "venueKey": "minn",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [
+      "college-sports",
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10046&sport_id=7",
+    "description": "W 5-2 Radio: 1500 ESPN Streaming Video: https://nchchockey.com/tv/subscriptions?returnTo=/ Streaming Audio: https://admin.tommiesports.com/showcase?Live=640 Tickets: https://tommiesports.evenue.net/list/MH",
+    "sources": [
+      {
+        "name": "tommie-athletics",
+        "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10046&sport_id=7",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "5820da946e6f",
+    "title": "The University of St. Thomas Men's Swimming & Diving vs St. Cloud State",
+    "start": "2026-11-07T10:00:00-06:00",
+    "end": "2026-11-07T13:00:00-06:00",
+    "allDay": false,
+    "venue": "Minn.",
+    "venueKey": "minn",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [
+      "college-sports"
+    ],
+    "size": "M",
+    "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10231&sport_id=9",
+    "description": "L 117-182 Streaming Video: https://www.midcosportsplus.com/page/01H5ATT1ABXZW18TCS64D29DWA",
+    "sources": [
+      {
+        "name": "tommie-athletics",
+        "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10231&sport_id=9",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "86eac2eca5ee",
+    "title": "The University of St. Thomas Men's Hockey vs Alaska Anchorage",
+    "start": "2026-11-07T18:00:00-06:00",
+    "end": "2026-11-07T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Minn.",
+    "venueKey": "minn",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [
+      "college-sports",
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10047&sport_id=7",
+    "description": "W 7-4 Radio: 1500 ESPN Streaming Video: https://nchchockey.com/tv/subscriptions?returnTo=/ Streaming Audio: https://admin.tommiesports.com/showcase?Live=641 Tickets: https://tommiesports.evenue.net/list/MH",
+    "sources": [
+      {
+        "name": "tommie-athletics",
+        "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10047&sport_id=7",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "0f05293f11c7",
+    "title": "The University of St. Thomas Men's Basketball vs Green Bay",
+    "start": "2026-11-08T13:00:00-06:00",
+    "end": "2026-11-08T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Minn.",
+    "venueKey": "minn",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [
+      "college-sports"
+    ],
+    "size": "M",
+    "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10285&sport_id=4",
+    "description": "L 67-76 Streaming Video: https://www.midcosportsplus.com/?school=university-of-st-thomas-minn Streaming Audio: https://thevarsitynetwork.com/feed/source/oas-1872 Tickets: https://tommiesports.evenue.net/",
+    "sources": [
+      {
+        "name": "tommie-athletics",
+        "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10285&sport_id=4",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "6eb7fd226307",
+    "title": "The University of St. Thomas Women's Basketball vs St. Catherine University",
+    "start": "2026-11-10T19:00:00-06:00",
+    "end": "2026-11-10T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Minn.",
+    "venueKey": "minn",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [
+      "college-sports"
+    ],
+    "size": "M",
+    "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10091&sport_id=13",
+    "description": "W 76-29 Streaming Video: https://www.midcosportsplus.com/page/01H5ATT1ABXZW18TCS64D29DWA Tickets: https://tommiesports.evenue.net/list/WB",
+    "sources": [
+      {
+        "name": "tommie-athletics",
+        "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10091&sport_id=13",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "9623f72bcf78",
+    "title": "University of Minnesota Volleyball vs Indiana",
+    "start": "2026-11-11T19:00:00-06:00",
+    "end": "2026-11-11T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Maturi Pavilion",
+    "venueKey": "maturi-pavilion",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://admin.gophersports.com/calendar.aspx?game_id=22930&sport_id=23",
+    "description": "W 3-1 TV: B1G+ Streaming Video: https://www.bigtenplus.com/en-int/page/home Streaming Audio: https://admin.gophersports.com/showcase?Live=5896 Tickets: https://gophersports.evenue.net/events/WVB-SG",
+    "sources": [
+      {
+        "name": "gopher-athletics",
+        "url": "https://admin.gophersports.com/calendar.aspx?game_id=22930&sport_id=23",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "99499e4deb89",
+    "title": "The University of St. Thomas Men's Basketball vs Macalester",
+    "start": "2026-11-11T19:00:00-06:00",
+    "end": "2026-11-11T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Minn.",
+    "venueKey": "minn",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [
+      "college-sports"
+    ],
+    "size": "M",
+    "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10286&sport_id=4",
+    "description": "W 119-82 Streaming Video: https://www.midcosportsplus.com/?school=university-of-st-thomas-minn Streaming Audio: https://thevarsitynetwork.com/feed/source/oas-1872 Tickets: https://tommiesports.evenue.net/",
+    "sources": [
+      {
+        "name": "tommie-athletics",
+        "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10286&sport_id=4",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "2e87c58ada27",
+    "title": "The University of St. Thomas Volleyball vs Oral Roberts - Family Night",
+    "start": "2026-11-12T19:00:00-06:00",
+    "end": "2026-11-12T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Minn.",
+    "venueKey": "minn",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [
+      "family-friendly"
+    ],
+    "size": "M",
+    "url": "https://admin.tommiesports.com/calendar.aspx?game_id=9987&sport_id=21",
+    "description": "W 3-0 Streaming Video: https://www.midcosportsplus.com/?school=university-of-st-thomas-minn",
+    "sources": [
+      {
+        "name": "tommie-athletics",
+        "url": "https://admin.tommiesports.com/calendar.aspx?game_id=9987&sport_id=21",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "d5679568d0b6",
+    "title": "University of Minnesota Women's Hockey vs St. Cloud State",
+    "start": "2026-11-13T18:00:00-06:00",
+    "end": "2026-11-13T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Ridder Arena",
+    "venueKey": "ridder-arena",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [
+      "college-sports",
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://admin.gophersports.com/calendar.aspx?game_id=23461&sport_id=17",
+    "description": "W 3-0 TV: B1G+",
+    "sources": [
+      {
+        "name": "gopher-athletics",
+        "url": "https://admin.gophersports.com/calendar.aspx?game_id=23461&sport_id=17",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "747108f4460b",
+    "title": "The University of St. Thomas Men's Hockey vs North Dakota",
+    "start": "2026-11-13T19:00:00-06:00",
+    "end": "2026-11-13T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Minn.",
+    "venueKey": "minn",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [
+      "college-sports",
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://admin.tommiesports.com/calendar.aspx?game_id=9945&sport_id=7",
+    "description": "L 0-2 Radio: 1500 ESPN Streaming Video: https://nchchockey.com/tv/subscriptions?returnTo=/ Streaming Audio: https://admin.tommiesports.com/showcase?Live=642 Tickets: https://tommiesports.evenue.net/list/MH",
+    "sources": [
+      {
+        "name": "tommie-athletics",
+        "url": "https://admin.tommiesports.com/calendar.aspx?game_id=9945&sport_id=7",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "30f41172470b",
+    "title": "The University of St. Thomas Volleyball vs Kansas City - Senior Day",
+    "start": "2026-11-14T12:00:00-06:00",
+    "end": "2026-11-14T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Minn.",
+    "venueKey": "minn",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://admin.tommiesports.com/calendar.aspx?game_id=9988&sport_id=21",
+    "description": "W 3-2 Streaming Video: https://www.midcosportsplus.com/?school=university-of-st-thomas-minn",
+    "sources": [
+      {
+        "name": "tommie-athletics",
+        "url": "https://admin.tommiesports.com/calendar.aspx?game_id=9988&sport_id=21",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "afd89c369fbd",
+    "title": "The University of St. Thomas Football vs Drake - Senior Day / Military Appreciation Day",
+    "start": "2026-11-14T13:00:00-06:00",
+    "end": "2026-11-14T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Minn.",
+    "venueKey": "minn",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://admin.tommiesports.com/calendar.aspx?game_id=9902&sport_id=2",
+    "description": "W 55-35 Streaming Video: https://www.midcosportsplus.com/page/01H5ATT1ABXZW18TCS64D29DWA Streaming Audio: https://admin.tommiesports.com/showcase?Live=632",
+    "sources": [
+      {
+        "name": "tommie-athletics",
+        "url": "https://admin.tommiesports.com/calendar.aspx?game_id=9902&sport_id=2",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "8e4a4690bd86",
+    "title": "The University of St. Thomas Men's Hockey vs North Dakota",
+    "start": "2026-11-14T19:00:00-06:00",
+    "end": "2026-11-14T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Minn.",
+    "venueKey": "minn",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [
+      "college-sports",
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://admin.tommiesports.com/calendar.aspx?game_id=9946&sport_id=7",
+    "description": "L 2-6 Radio: 1500 ESPN Streaming Video: https://nchchockey.com/tv/subscriptions?returnTo=/ Streaming Audio: https://admin.tommiesports.com/showcase?Live=643 Tickets: https://tommiesports.evenue.net/list/MH",
+    "sources": [
+      {
+        "name": "tommie-athletics",
+        "url": "https://admin.tommiesports.com/calendar.aspx?game_id=9946&sport_id=7",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "ee72c297f18a",
+    "title": "University of Minnesota Volleyball vs Michigan State",
+    "start": "2026-11-14T19:00:00-06:00",
+    "end": "2026-11-14T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Maturi Pavilion",
+    "venueKey": "maturi-pavilion",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://admin.gophersports.com/calendar.aspx?game_id=22944&sport_id=23",
+    "description": "W 3-0 TV: FS2 Streaming Video: https://www.foxsports.com/live/fs2 Streaming Audio: https://admin.gophersports.com/showcase?Live=5897 Tickets: https://gophersports.evenue.net/events/WVB-SG",
+    "sources": [
+      {
+        "name": "gopher-athletics",
+        "url": "https://admin.gophersports.com/calendar.aspx?game_id=22944&sport_id=23",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "fba6ae33a32b",
+    "title": "The University of St. Thomas Men's Basketball vs SEMO",
+    "start": "2026-11-19T19:00:00-06:00",
+    "end": "2026-11-19T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Minn.",
+    "venueKey": "minn",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [
+      "college-sports"
+    ],
+    "size": "M",
+    "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10289&sport_id=4",
+    "description": "W 93-61 Streaming Video: https://www.midcosportsplus.com/?school=university-of-st-thomas-minn Streaming Audio: https://thevarsitynetwork.com/feed/source/oas-1872 Tickets: https://tommiesports.evenue.net/",
+    "sources": [
+      {
+        "name": "tommie-athletics",
+        "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10289&sport_id=4",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "2116cd019196",
+    "title": "The University of St. Thomas Women's Hockey vs Minnesota",
+    "start": "2026-11-20T18:00:00-06:00",
+    "end": "2026-11-20T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Minn.",
+    "venueKey": "minn",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [
+      "college-sports",
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10020&sport_id=16",
+    "description": "L 1-4 Streaming Video: https://www.bigtenplus.com/en-int/page/home Tickets: https://tommiesports.evenue.net/list/WH",
+    "sources": [
+      {
+        "name": "tommie-athletics",
+        "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10020&sport_id=16",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "34f123de6ca8",
+    "title": "University of Minnesota Women's Hockey at St. Thomas",
+    "start": "2026-11-20T18:00:00-06:00",
+    "end": "2026-11-20T21:00:00-06:00",
+    "allDay": false,
+    "venue": "University of Minnesota",
+    "venueKey": "university-of-minnesota",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [
+      "college-sports",
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://admin.gophersports.com/calendar.aspx?game_id=23462&sport_id=17",
+    "description": "W 4-1 TV: B1G+",
+    "sources": [
+      {
+        "name": "gopher-athletics",
+        "url": "https://admin.gophersports.com/calendar.aspx?game_id=23462&sport_id=17",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "3dd28a8cf82d",
+    "title": "The University of St. Thomas Women's Hockey vs Minnesota - Skate with the Tommies",
+    "start": "2026-11-21T14:00:00-06:00",
+    "end": "2026-11-21T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Minn.",
+    "venueKey": "minn",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [
+      "college-sports",
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10021&sport_id=16",
+    "description": "L 1-6 Streaming Video: https://www.bigtenplus.com/en-int/page/home Tickets: https://tommiesports.evenue.net/list/WH",
+    "sources": [
+      {
+        "name": "tommie-athletics",
+        "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10021&sport_id=16",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "734a0d484da6",
+    "title": "University of Minnesota Women's Hockey at St. Thomas",
+    "start": "2026-11-21T14:00:00-06:00",
+    "end": "2026-11-21T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Lee & Penny Anderson Arena",
+    "venueKey": "lee-and-penny-anderson-arena",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [
+      "college-sports",
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://admin.gophersports.com/calendar.aspx?game_id=22985&sport_id=17",
+    "description": "W 6-1 TV: B1G+ Streaming Video: https://www.bigtenplus.com/en-int/page/home Streaming Audio: https://admin.gophersports.com/showcase?Live=5929",
+    "sources": [
+      {
+        "name": "gopher-athletics",
+        "url": "https://admin.gophersports.com/calendar.aspx?game_id=22985&sport_id=17",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "5b4122539953",
+    "title": "The University of St. Thomas Women's Basketball vs Central Michigan - Field Trip Day",
+    "start": "2026-11-24T11:00:00-06:00",
+    "end": "2026-11-24T13:00:00-06:00",
+    "allDay": false,
+    "venue": "Minn.",
+    "venueKey": "minn",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [
+      "college-sports"
+    ],
+    "size": "M",
+    "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10092&sport_id=13",
+    "description": "W 68-40 Streaming Video: https://www.midcosportsplus.com/page/01H5ATT1ABXZW18TCS64D29DWA Tickets: https://tommiesports.evenue.net/list/WB",
+    "sources": [
+      {
+        "name": "tommie-athletics",
+        "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10092&sport_id=13",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "2b01e0913710",
+    "title": "The University of St. Thomas Women's Hockey vs Holy Cross - Pack the Penny ($0.01 tickets)",
+    "start": "2026-11-27T18:00:00-06:00",
+    "end": "2026-11-27T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Minn.",
+    "venueKey": "minn",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [
+      "college-sports",
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10022&sport_id=16",
+    "description": "W 4-0 Streaming Video: https://www.bigtenplus.com/en-int/page/home Tickets: https://tommiesports.evenue.net/list/WH",
+    "sources": [
+      {
+        "name": "tommie-athletics",
+        "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10022&sport_id=16",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "69b42489bb73",
+    "title": "The University of St. Thomas Women's Hockey vs Holy Cross - Tommie Hockey Food Drive",
+    "start": "2026-11-28T13:00:00-06:00",
+    "end": "2026-11-28T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Minn.",
+    "venueKey": "minn",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [
+      "college-sports",
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10023&sport_id=16",
+    "description": "W 1-0 OT Streaming Video: https://www.bigtenplus.com/en-int/page/home Tickets: https://tommiesports.evenue.net/list/WH",
+    "sources": [
+      {
+        "name": "tommie-athletics",
+        "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10023&sport_id=16",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "6e8d775192c0",
+    "title": "University of Minnesota Volleyball vs High Point - Senior Day",
+    "start": "2026-11-28T13:00:00-06:00",
+    "end": "2026-11-28T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Maturi Pavilion",
+    "venueKey": "maturi-pavilion",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://admin.gophersports.com/calendar.aspx?game_id=22952&sport_id=23",
+    "description": "W 3-0 TV: B1G+ Streaming Video: https://www.bigtenplus.com/en-int/page/home Streaming Audio: https://admin.gophersports.com/showcase?Live=5900 Tickets: https://gophersports.evenue.net/events/WVB-SG",
+    "sources": [
+      {
+        "name": "gopher-athletics",
+        "url": "https://admin.gophersports.com/calendar.aspx?game_id=22952&sport_id=23",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "1e36ccc54489",
+    "title": "The University of St. Thomas Men's Hockey vs Bemidji State",
+    "start": "2026-11-28T18:00:00-06:00",
+    "end": "2026-11-28T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Minn.",
+    "venueKey": "minn",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [
+      "college-sports",
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10049&sport_id=7",
+    "description": "W 2-1 OT Radio: 1500 ESPN Streaming Video: https://nchchockey.com/tv/subscriptions?returnTo=/ Streaming Audio: https://admin.tommiesports.com/showcase?Live=647 Tickets: https://tommiesports.evenue.net/list/MH",
+    "sources": [
+      {
+        "name": "tommie-athletics",
+        "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10049&sport_id=7",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  }
+]

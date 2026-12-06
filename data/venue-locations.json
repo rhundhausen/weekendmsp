@@ -1,1 +1,234 @@
-{}
+{
+  "4291-queen-ave-s-minneapolis-mn-55410": {
+    "lat": 44.9246459,
+    "lon": -93.3110986,
+    "address": "4291 Queen Ave S, Minneapolis, MN 55410",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "anoka-county": {
+    "from": "placeholder",
+    "checked": "2026-12-06"
+  },
+  "bottineau-park": {
+    "lat": 45.0077139,
+    "lon": -93.2669727,
+    "address": "2000 Second St NE, Minneapolis, MN 55418",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "bryant-square-park": {
+    "lat": 44.9461045,
+    "lon": -93.2903539,
+    "address": "3101 Bryant Ave S, Minneapolis, MN 55408",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "carl-w-kroening-nature-center": {
+    "lat": 45.0480936,
+    "lon": -93.2831006,
+    "address": "4900 Mississippi Court, Minneapolis, MN 55430",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "creekview-recreation-center": {
+    "lat": 45.0452068,
+    "lon": -93.301536,
+    "address": "5001 Humboldt Ave N, Minneapolis, MN 55430",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "dodge-nature-preschool": {
+    "lat": 44.8942035,
+    "lon": -93.0965272,
+    "address": "1715 Charlton Street, West St. Paul, MN 55118",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "elliot-park": {
+    "lat": 44.9693872,
+    "lon": -93.2597211,
+    "address": "1000 E 14th St, Minneapolis, MN 55404",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "fuller-park": {
+    "lat": 44.9157593,
+    "lon": -93.2848109,
+    "address": "4800 Grand Ave S, Minneapolis, MN 55419",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "garlough-environmental-magnet-elementary-school": {
+    "lat": 44.8936749,
+    "lon": -93.0944911,
+    "address": "1740 Charlton Street, West St. Paul, MN 55118",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "graco-park": {
+    "lat": 44.9956488,
+    "lon": -93.2704026,
+    "address": "Sibley St. NE between 8th Ave. NE and 10th Ave. NE, Minneapolis, MN 55413",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "icehouse-mpls": {
+    "lat": 44.9562887,
+    "lon": -93.2783393,
+    "address": "2528 Nicollet Ave, Minneapolis, 55404",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "keewaydin-park": {
+    "lat": 44.9074817,
+    "lon": -93.22849,
+    "address": "3030 E 53rd St, Minneapolis, MN 55417",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "lake-harriet": {
+    "lat": 44.927901,
+    "lon": -93.3082473,
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "lake-nokomis": {
+    "lat": 44.9114979,
+    "lon": -93.2431014,
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "lake-nokomis-community-center": {
+    "lat": 44.9157107,
+    "lon": -93.2366016,
+    "address": "2401 E Minnehaha Parkway, Minneapolis, MN 55417",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "lake-of-the-isles": {
+    "lat": 44.9583577,
+    "lon": -93.3032469,
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "landmark-center-courtroom-317": {
+    "lat": 44.945308,
+    "lon": -93.097105,
+    "address": "75 W 5th St, MN 55102",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "longfellow-park": {
+    "lat": 44.9400906,
+    "lon": -93.2199535,
+    "address": "3435 36th Ave S, Minneapolis, MN 55406",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "loring-community-arts-center": {
+    "lat": 44.9689767,
+    "lon": -93.2818269,
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "loring-park": {
+    "lat": 44.9649915,
+    "lon": -93.2854596,
+    "address": "Loring Park, Minneapolis, MN 55403",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "main-property-farm-entrance": {
+    "lat": 44.8949219,
+    "lon": -93.0982894,
+    "address": "1701 Charlton Street, West St. Paul, MN 55118",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "marshall-terrace-park": {
+    "lat": 45.0176775,
+    "lon": -93.2731966,
+    "address": "2740 Marshall St NE, Minneapolis, MN 55418",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "minn": {
+    "from": "placeholder",
+    "checked": "2026-12-06"
+  },
+  "morris-park": {
+    "lat": 44.9027659,
+    "lon": -93.2159101,
+    "address": "5531 39th Ave S, Minneapolis, MN 55417",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "nicollet-island": {
+    "lat": 44.9874602,
+    "lon": -93.2648511,
+    "address": "Nicollet Island, Minneapolis, MN 55401",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "nicollet-island-pavilion": {
+    "lat": 44.9847316,
+    "lon": -93.2600873,
+    "address": "40 Power St, Minneapolis, MN 55401",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "ordway-concert-hall": {
+    "lat": 44.9446237,
+    "lon": -93.0982893,
+    "address": "345 Washington St, St. Paul, MN 55102",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "pearl-park-recreation-center": {
+    "lat": 44.9044049,
+    "lon": -93.2686878,
+    "address": "414 E Diamond Lake Road, Minneapolis, 55419",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "pershing-park": {
+    "lat": 44.9158567,
+    "lon": -93.3243725,
+    "address": "3523 W 48th St, Minneapolis, MN 55410",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "saint-anthony-park-united-church-of-christ": {
+    "lat": 44.9811464,
+    "lon": -93.1903004,
+    "address": "2129 Commonwealth Ave, St. Paul, 55108",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "shepard-farm-in-cottage-grove": {
+    "lat": 44.8510656,
+    "lon": -92.9250669,
+    "address": "8946 70th Street S, Cottage Grove, MN 55016",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "theodore-wirth-park": {
+    "lat": 44.9609095,
+    "lon": -93.3246285,
+    "address": "Theodore Wirth Parkway, Golden Valley, MN 55422",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "university-of-minnesota": {
+    "from": "placeholder",
+    "checked": "2026-12-06"
+  },
+  "westminster-hall-at-westminster-presbyterian-church": {
+    "lat": 44.9713136,
+    "lon": -93.2755243,
+    "address": "1200 S Marquette Ave, Minneapolis, MN 55403",
+    "from": "feed",
+    "checked": "2026-12-06"
+  }
+}

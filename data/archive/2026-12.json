@@ -1,0 +1,221 @@
+[
+  {
+    "id": "1c0b596d31d7",
+    "title": "University of Minnesota Men's Swimming & Diving vs Minnesota Invitational",
+    "start": "2026-12-02",
+    "end": "2026-12-04",
+    "allDay": true,
+    "venue": "Jean K. Freeman Aquatic Center",
+    "venueKey": "jean-k-freeman-aquatic-center",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [
+      "college-sports"
+    ],
+    "size": "M",
+    "url": "https://admin.gophersports.com/calendar.aspx?game_id=23171&sport_id=9",
+    "description": "TV: YouTube Streaming Video: https://www.youtube.com/@jeankfreemanaquaticcenter6237/streams",
+    "sources": [
+      {
+        "name": "gopher-athletics",
+        "url": "https://admin.gophersports.com/calendar.aspx?game_id=23171&sport_id=9",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "8ae738c4f83b",
+    "title": "The University of St. Thomas Women's Basketball at Minnesota",
+    "start": "2026-12-02T19:00:00-06:00",
+    "end": "2026-12-02T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Minn.",
+    "venueKey": "minn",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [
+      "college-sports"
+    ],
+    "size": "M",
+    "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10085&sport_id=13",
+    "description": "L 47-55 Streaming Video: https://www.bigtenplus.com/en-int/page/home Tickets: https://gophersports.evenue.net/event/WBB26/WBB05?RSRC=SIDEARM&RDAT=sgl",
+    "sources": [
+      {
+        "name": "tommie-athletics",
+        "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10085&sport_id=13",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "c971c6802a7a",
+    "title": "The University of St. Thomas Men's Basketball vs North Central (MN)",
+    "start": "2026-12-03T19:00:00-06:00",
+    "end": "2026-12-03T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Minn.",
+    "venueKey": "minn",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [
+      "college-sports"
+    ],
+    "size": "M",
+    "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10294&sport_id=4",
+    "description": "W 106-44 Streaming Video: https://www.midcosportsplus.com/?school=university-of-st-thomas-minn Streaming Audio: https://thevarsitynetwork.com/feed/source/oas-1872 Tickets: https://tommiesports.evenue.net/",
+    "sources": [
+      {
+        "name": "tommie-athletics",
+        "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10294&sport_id=4",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "72df92680f0a",
+    "title": "University of Minnesota Women's Hockey vs Wisconsin",
+    "start": "2026-12-04T18:00:00-06:00",
+    "end": "2026-12-04T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Ridder Arena",
+    "venueKey": "ridder-arena",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [
+      "college-sports",
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://admin.gophersports.com/calendar.aspx?game_id=22986&sport_id=17",
+    "description": "L 1-6 TV: B1G+ Streaming Video: https://www.bigtenplus.com/en-int/livestream/2-wisconsin-at-3-minnesota/2276072 Streaming Audio: https://admin.gophersports.com/showcase?Live=5932 Tickets: https://gophersports.evenue.net/events/WHO-SG",
+    "sources": [
+      {
+        "name": "gopher-athletics",
+        "url": "https://admin.gophersports.com/calendar.aspx?game_id=22986&sport_id=17",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "508c90c93846",
+    "title": "The University of St. Thomas Men's Hockey vs Omaha",
+    "start": "2026-12-04T19:00:00-06:00",
+    "end": "2026-12-04T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Minn.",
+    "venueKey": "minn",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [
+      "college-sports",
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://admin.tommiesports.com/calendar.aspx?game_id=9951&sport_id=7",
+    "description": "L 3-4 Radio: 1500 ESPN Streaming Video: https://nchchockey.com/tv/subscriptions?returnTo=/ Streaming Audio: https://admin.tommiesports.com/showcase?Live=648 Tickets: https://tommiesports.evenue.net/list/MH",
+    "sources": [
+      {
+        "name": "tommie-athletics",
+        "url": "https://admin.tommiesports.com/calendar.aspx?game_id=9951&sport_id=7",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "e1ecbb195fc0",
+    "title": "The University of St. Thomas Women's Swimming & Diving at Minnesota Diving Invite",
+    "start": "2026-12-05T13:00:00-06:00",
+    "end": "2026-12-05T16:00:00-06:00",
+    "allDay": false,
+    "venue": "University of St. Thomas",
+    "venueKey": "university-of-st-thomas",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [
+      "college-sports"
+    ],
+    "size": "M",
+    "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10339&sport_id=18",
+    "sources": [
+      {
+        "name": "tommie-athletics",
+        "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10339&sport_id=18",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "27c7f243ec05",
+    "title": "The University of St. Thomas Men's Hockey vs Omaha",
+    "start": "2026-12-05T18:00:00-06:00",
+    "end": "2026-12-05T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Minn.",
+    "venueKey": "minn",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [
+      "college-sports",
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://admin.tommiesports.com/calendar.aspx?game_id=9952&sport_id=7",
+    "description": "L 2-3 Radio: 1500 ESPN Streaming Video: https://nchchockey.com/tv/subscriptions?returnTo=/ Streaming Audio: https://admin.tommiesports.com/showcase?Live=649 Tickets: https://tommiesports.evenue.net/list/MH",
+    "sources": [
+      {
+        "name": "tommie-athletics",
+        "url": "https://admin.tommiesports.com/calendar.aspx?game_id=9952&sport_id=7",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "c0ac2164efac",
+    "title": "University of Minnesota Women's Hockey vs Wisconsin",
+    "start": "2026-12-05T19:00:00-06:00",
+    "end": "2026-12-05T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Ridder Arena",
+    "venueKey": "ridder-arena",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [
+      "college-sports",
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://admin.gophersports.com/calendar.aspx?game_id=22987&sport_id=17",
+    "description": "L 1-4 TV: B1G+ Streaming Video: https://www.bigtenplus.com/en-int/page/home Streaming Audio: https://admin.gophersports.com/showcase?Live=5933 Tickets: https://gophersports.evenue.net/events/WHO-SG",
+    "sources": [
+      {
+        "name": "gopher-athletics",
+        "url": "https://admin.gophersports.com/calendar.aspx?game_id=22987&sport_id=17",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "b18a346814ac",
+    "title": "Adult Open Hockey (18 & older only)",
+    "start": "2026-12-06T09:00:00-06:00",
+    "end": "2026-12-06T10:30:00-06:00",
+    "allDay": false,
+    "venue": "Burnsville Ice Center",
+    "venueKey": "burnsville-ice-center",
+    "city": "Burnsville",
+    "category": "sports",
+    "tags": [
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22491",
+    "description": "Adult Open Hockey is for skaters 18 and older only. We accept the first 30 skaters and 3 goalies on a first come first served in person basis. Helmets are required, and all other gear is recommended.",
+    "sources": [
+      {
+        "name": "city-of-burnsville",
+        "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22491",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  }
+]
