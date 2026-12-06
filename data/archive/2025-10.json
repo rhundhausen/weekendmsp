@@ -1,0 +1,111 @@
+[
+  {
+    "id": "dee777642a15",
+    "title": "Fall Litter Outta Lyndale",
+    "start": "2025-10-04T10:00:00-05:00",
+    "end": "2025-10-04T12:00:00-05:00",
+    "allDay": false,
+    "venue": "SNAC Office (3537 Nicollet Ave)",
+    "venueKey": "snac-office-3537-nicollet-ave",
+    "city": "Minneapolis",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.lyndale.org/events/fall-litter-outta-lyndale",
+    "sources": [
+      {
+        "name": "lyndale-neighborhood-association",
+        "url": "https://www.lyndale.org/events/fall-litter-outta-lyndale",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "8810123ad20b",
+    "title": "E-Waste Collection Event",
+    "start": "2025-10-18T09:00:00-05:00",
+    "end": "2025-10-18T12:00:00-05:00",
+    "allDay": false,
+    "venue": "Bethlehem Lutheran Church",
+    "venueKey": "bethlehem-lutheran-church",
+    "city": "Minneapolis",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.lyndale.org/events/e-waste-collection-event",
+    "sources": [
+      {
+        "name": "lyndale-neighborhood-association",
+        "url": "https://www.lyndale.org/events/e-waste-collection-event",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "0a5e7d571035",
+    "title": "Developers & Nonprofits New Nicollet Mixer",
+    "start": "2025-10-22T16:00:00-05:00",
+    "end": "2025-10-22T17:30:00-05:00",
+    "allDay": false,
+    "venue": "Lyndale Neighborhood Association",
+    "venueKey": "lyndale-neighborhood-association",
+    "city": "Minneapolis",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.lyndale.org/events/developers-nonprofits-new-nicollet-mixer",
+    "sources": [
+      {
+        "name": "lyndale-neighborhood-association",
+        "url": "https://www.lyndale.org/events/developers-nonprofits-new-nicollet-mixer",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "502db91d8060",
+    "title": "Boo'tiful Lyndale Halloween Walk",
+    "start": "2025-10-25T15:00:00-05:00",
+    "end": "2025-10-25T17:00:00-05:00",
+    "allDay": false,
+    "venue": "Painter Park (620 W 34th St)",
+    "venueKey": "painter-park-620-w-34th-st",
+    "city": "Minneapolis",
+    "category": "holiday-seasonal",
+    "tags": [
+      "halloween"
+    ],
+    "size": "M",
+    "url": "https://www.lyndale.org/events/bootiful-lyndale-halloween-walk",
+    "sources": [
+      {
+        "name": "lyndale-neighborhood-association",
+        "url": "https://www.lyndale.org/events/bootiful-lyndale-halloween-walk",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "5263987421f2",
+    "title": "Halloween Harvest Bash",
+    "start": "2025-10-27T18:30:00-05:00",
+    "end": "2025-10-27T19:30:00-05:00",
+    "allDay": false,
+    "venue": "SNAC Office (3537 Nicollet Ave)",
+    "venueKey": "snac-office-3537-nicollet-ave",
+    "city": "Minneapolis",
+    "category": "holiday-seasonal",
+    "tags": [
+      "halloween"
+    ],
+    "size": "M",
+    "url": "https://www.lyndale.org/events/halloween-harvest-bash",
+    "sources": [
+      {
+        "name": "lyndale-neighborhood-association",
+        "url": "https://www.lyndale.org/events/halloween-harvest-bash",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  }
+]

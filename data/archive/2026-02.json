@@ -1,0 +1,25 @@
+[
+  {
+    "id": "cc7176a3dca8",
+    "title": "Lyndale Free Fest",
+    "start": "2026-02-12T17:30:00-06:00",
+    "end": "2026-02-12T19:30:00-06:00",
+    "allDay": false,
+    "venue": "Painter Park",
+    "venueKey": "painter-park",
+    "city": "Minneapolis",
+    "category": "festivals",
+    "tags": [
+      "festival"
+    ],
+    "size": "L",
+    "url": "https://www.lyndale.org/events/free-fest",
+    "sources": [
+      {
+        "name": "lyndale-neighborhood-association",
+        "url": "https://www.lyndale.org/events/free-fest",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  }
+]

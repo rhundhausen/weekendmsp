@@ -1,5 +1,70 @@
 [
   {
+    "id": "ae14f6e2a6d2",
+    "title": "SEEK Sunday",
+    "start": "2026-11-01T11:00:00-06:00",
+    "end": "2026-11-01T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Elm Creek Brewing",
+    "venueKey": "elm-creek-brewing",
+    "city": "Champlin",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.elmcreekbrewing.com/events/d5kk69msrhee354-fepf4-chdzm-wzfaf-s738d-rr5c8-7hrls-z5c23-7yd86-mdlfb-4gsy6-kj4ya-awz3x-2bhrf-ad8rd-38d3e-j8f98",
+    "sources": [
+      {
+        "name": "elm-creek-brewing",
+        "url": "https://www.elmcreekbrewing.com/events/d5kk69msrhee354-fepf4-chdzm-wzfaf-s738d-rr5c8-7hrls-z5c23-7yd86-mdlfb-4gsy6-kj4ya-awz3x-2bhrf-ad8rd-38d3e-j8f98",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "996b6e687d21",
+    "title": "Trivia Night",
+    "start": "2026-11-04T19:00:00-06:00",
+    "end": "2026-11-04T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Elm Creek Brewing",
+    "venueKey": "elm-creek-brewing",
+    "city": "Champlin",
+    "category": "food-drink",
+    "tags": [
+      "trivia"
+    ],
+    "size": "S",
+    "url": "https://www.elmcreekbrewing.com/events/zyccsmfzbp35yt4-lf8bb-r46gj-5zcaw-w4znr-f3j24-wmxkl-8jby4-art59-echzn-nbzac",
+    "sources": [
+      {
+        "name": "elm-creek-brewing",
+        "url": "https://www.elmcreekbrewing.com/events/zyccsmfzbp35yt4-lf8bb-r46gj-5zcaw-w4znr-f3j24-wmxkl-8jby4-art59-echzn-nbzac",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "f4facf900a42",
+    "title": "FREE Meat Raffle",
+    "start": "2026-11-05T18:30:00-06:00",
+    "end": "2026-11-05T20:30:00-06:00",
+    "allDay": false,
+    "venue": "Elm Creek Brewing",
+    "venueKey": "elm-creek-brewing",
+    "city": "Champlin",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.elmcreekbrewing.com/events/ax7zyfgfhs3xsw7-gz47d-t2ts5-2dztk-sjb86-73mg9-44yc9-73c6x-xctzk-2ckje-xcysm-7hjr8-62z5k-6cz2d-xmdr8-kde7p-jt393-nsffs-jtr89-ddkzs-xfm57-l99ba-wk3nm-99z8t",
+    "sources": [
+      {
+        "name": "elm-creek-brewing",
+        "url": "https://www.elmcreekbrewing.com/events/ax7zyfgfhs3xsw7-gz47d-t2ts5-2dztk-sjb86-73mg9-44yc9-73c6x-xctzk-2ckje-xcysm-7hjr8-62z5k-6cz2d-xmdr8-kde7p-jt393-nsffs-jtr89-ddkzs-xfm57-l99ba-wk3nm-99z8t",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
     "id": "13b8471158ec",
     "title": "University of Minnesota Tennis vs UTR College Circuit",
     "start": "2026-11-06",
@@ -244,6 +309,27 @@
         "name": "gopher-athletics",
         "url": "https://admin.gophersports.com/calendar.aspx?game_id=22937&sport_id=23",
         "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "b3debbc9acd2",
+    "title": "Grunge Unplugged",
+    "start": "2026-11-06T18:00:00-06:00",
+    "end": "2026-11-06T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Elm Creek Brewing",
+    "venueKey": "elm-creek-brewing",
+    "city": "Champlin",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.elmcreekbrewing.com/events/grunge-unplugged",
+    "sources": [
+      {
+        "name": "elm-creek-brewing",
+        "url": "https://www.elmcreekbrewing.com/events/grunge-unplugged",
+        "fetchedAt": "2026-12-06T21:32:26Z"
       }
     ]
   },
@@ -638,6 +724,27 @@
     ]
   },
   {
+    "id": "749be985056c",
+    "title": "Art Jam Market",
+    "start": "2026-11-07T13:00:00-06:00",
+    "end": "2026-11-07T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Arbeiter Brewing",
+    "venueKey": "arbeiter-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.arbeiterbrewing.com/events/art-jam-market",
+    "sources": [
+      {
+        "name": "arbeiter-brewing",
+        "url": "https://www.arbeiterbrewing.com/events/art-jam-market",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
     "id": "b31269a8a565",
     "title": "Football vs Martin Luther College - Senior Day",
     "start": "2026-11-07T13:00:00-06:00",
@@ -796,6 +903,27 @@
     ]
   },
   {
+    "id": "3c043b0e4731",
+    "title": "Blue Ox Viewing Party",
+    "start": "2026-11-07T18:00:00-06:00",
+    "end": "2026-11-07T19:00:00-06:00",
+    "allDay": false,
+    "venue": "Elm Creek Brewing",
+    "venueKey": "elm-creek-brewing",
+    "city": "Champlin",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.elmcreekbrewing.com/events/blue-ox-viewing-party",
+    "sources": [
+      {
+        "name": "elm-creek-brewing",
+        "url": "https://www.elmcreekbrewing.com/events/blue-ox-viewing-party",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
     "id": "847683e686c2",
     "title": "The University of St. Thomas Men's Hockey vs Alaska Anchorage",
     "start": "2026-11-07T18:00:00-06:00",
@@ -868,6 +996,27 @@
     ]
   },
   {
+    "id": "6e8247faf992",
+    "title": "SEEK Sunday",
+    "start": "2026-11-08T11:00:00-06:00",
+    "end": "2026-11-08T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Elm Creek Brewing",
+    "venueKey": "elm-creek-brewing",
+    "city": "Champlin",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.elmcreekbrewing.com/events/d5kk69msrhee354-fepf4-chdzm-wzfaf-s738d-rr5c8-7hrls-z5c23-7yd86-mdlfb-4gsy6-kj4ya-awz3x-2bhrf-ad8rd-38d3e-j8f98-wtf6g",
+    "sources": [
+      {
+        "name": "elm-creek-brewing",
+        "url": "https://www.elmcreekbrewing.com/events/d5kk69msrhee354-fepf4-chdzm-wzfaf-s738d-rr5c8-7hrls-z5c23-7yd86-mdlfb-4gsy6-kj4ya-awz3x-2bhrf-ad8rd-38d3e-j8f98-wtf6g",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
     "id": "0f05293f11c7",
     "title": "The University of St. Thomas Men's Basketball vs Green Bay",
     "start": "2026-11-08T13:00:00-06:00",
@@ -916,6 +1065,27 @@
     ]
   },
   {
+    "id": "de98bb67c690",
+    "title": "The Wellness Social: Perfectly Imperfect",
+    "start": "2026-11-09T18:00:00-06:00",
+    "end": "2026-11-09T19:00:00-06:00",
+    "allDay": false,
+    "venue": "Elm Creek Brewing",
+    "venueKey": "elm-creek-brewing",
+    "city": "Champlin",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.elmcreekbrewing.com/events/gae5f31zdjlp9sjnws6bxectl1yq3x",
+    "sources": [
+      {
+        "name": "elm-creek-brewing",
+        "url": "https://www.elmcreekbrewing.com/events/gae5f31zdjlp9sjnws6bxectl1yq3x",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
     "id": "01d375363a3d",
     "title": "JV Men's Basketball vs Hamline University",
     "start": "2026-11-09T19:30:00-06:00",
@@ -956,6 +1126,29 @@
         "name": "concordia-st-paul-athletics",
         "url": "https://cspbears.com/calendar.aspx?game_id=15272&sport_id=14",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "094f0c70d78a",
+    "title": "Trivia Mafia",
+    "start": "2026-11-10T19:00:00-06:00",
+    "end": "2026-11-10T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Arbeiter Brewing",
+    "venueKey": "arbeiter-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [
+      "trivia"
+    ],
+    "size": "S",
+    "url": "https://www.arbeiterbrewing.com/events/trivia-mafia-gwkcc-cbgm6-jftkl-5fllh-2xnsb-z94g4-llpll-k8awc-e4fk9-2fbwc-tbffr-2nrwk-c8yn8-nyr3d-sd8l4-jm7mh-bl4n4-6fgak-7aylg-xlxjz-bw88l-928cp-msre9-wffjy-fppan-bb546-e3nc9",
+    "sources": [
+      {
+        "name": "arbeiter-brewing",
+        "url": "https://www.arbeiterbrewing.com/events/trivia-mafia-gwkcc-cbgm6-jftkl-5fllh-2xnsb-z94g4-llpll-k8awc-e4fk9-2fbwc-tbffr-2nrwk-c8yn8-nyr3d-sd8l4-jm7mh-bl4n4-6fgak-7aylg-xlxjz-bw88l-928cp-msre9-wffjy-fppan-bb546-e3nc9",
+        "fetchedAt": "2026-12-06T21:32:26Z"
       }
     ]
   },
@@ -1004,6 +1197,27 @@
         "name": "tommie-athletics",
         "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10091&sport_id=13",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "13683e3aa91d",
+    "title": "Great Lake Swimmers — caught light tour 2026 with Lucy Michelle & Eamonn Mclain",
+    "start": "2026-11-10T19:30:00-06:00",
+    "end": "2026-11-10T22:30:00-06:00",
+    "allDay": false,
+    "venue": "Cedar Cultural Center",
+    "venueKey": "cedar-cultural-center",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.thecedar.org/events/the-cedar-presents-great-lake-swimmers-caugh-light-tour-2026",
+    "sources": [
+      {
+        "name": "cedar-cultural-center",
+        "url": "https://www.thecedar.org/events/the-cedar-presents-great-lake-swimmers-caugh-light-tour-2026",
+        "fetchedAt": "2026-12-06T21:32:26Z"
       }
     ]
   },
@@ -1076,6 +1290,29 @@
     ]
   },
   {
+    "id": "3a7c087d879a",
+    "title": "Trivia Night",
+    "start": "2026-11-11T19:00:00-06:00",
+    "end": "2026-11-11T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Elm Creek Brewing",
+    "venueKey": "elm-creek-brewing",
+    "city": "Champlin",
+    "category": "food-drink",
+    "tags": [
+      "trivia"
+    ],
+    "size": "S",
+    "url": "https://www.elmcreekbrewing.com/events/zyccsmfzbp35yt4-lf8bb-r46gj-5zcaw-w4znr-f3j24-wmxkl-8jby4-art59-echzn-nbzac-92ttz",
+    "sources": [
+      {
+        "name": "elm-creek-brewing",
+        "url": "https://www.elmcreekbrewing.com/events/zyccsmfzbp35yt4-lf8bb-r46gj-5zcaw-w4znr-f3j24-wmxkl-8jby4-art59-echzn-nbzac-92ttz",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
     "id": "9623f72bcf78",
     "title": "University of Minnesota Volleyball vs Indiana",
     "start": "2026-11-11T19:00:00-06:00",
@@ -1142,6 +1379,48 @@
         "name": "tommie-athletics",
         "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10286&sport_id=4",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "5febddeddc1a",
+    "title": "KRSM DJ Nite",
+    "start": "2026-11-12T17:30:00-06:00",
+    "end": "2026-11-12T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Arbeiter Brewing",
+    "venueKey": "arbeiter-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.arbeiterbrewing.com/events/krsm-dj-nite-2",
+    "sources": [
+      {
+        "name": "arbeiter-brewing",
+        "url": "https://www.arbeiterbrewing.com/events/krsm-dj-nite-2",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "54a8dfff4d5d",
+    "title": "FREE Meat Raffle",
+    "start": "2026-11-12T18:30:00-06:00",
+    "end": "2026-11-12T20:30:00-06:00",
+    "allDay": false,
+    "venue": "Elm Creek Brewing",
+    "venueKey": "elm-creek-brewing",
+    "city": "Champlin",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.elmcreekbrewing.com/events/ax7zyfgfhs3xsw7-gz47d-t2ts5-2dztk-sjb86-73mg9-44yc9-73c6x-xctzk-2ckje-xcysm-7hjr8-62z5k-6cz2d-xmdr8-kde7p-jt393-nsffs-jtr89-ddkzs-xfm57-l99ba-wk3nm-99z8t-c3ky7",
+    "sources": [
+      {
+        "name": "elm-creek-brewing",
+        "url": "https://www.elmcreekbrewing.com/events/ax7zyfgfhs3xsw7-gz47d-t2ts5-2dztk-sjb86-73mg9-44yc9-73c6x-xctzk-2ckje-xcysm-7hjr8-62z5k-6cz2d-xmdr8-kde7p-jt393-nsffs-jtr89-ddkzs-xfm57-l99ba-wk3nm-99z8t-c3ky7",
+        "fetchedAt": "2026-12-06T21:32:26Z"
       }
     ]
   },
@@ -1236,6 +1515,27 @@
         "name": "hamline-athletics",
         "url": "https://hamlineathletics.com/calendar.aspx?game_id=9914&sport_id=6",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "bb98c02a5e3c",
+    "title": "Gill Weather and Eldest Daughter with Meghan Kreidler (of Kiss the Tiger)",
+    "start": "2026-11-12T19:30:00-06:00",
+    "end": "2026-11-12T22:30:00-06:00",
+    "allDay": false,
+    "venue": "Cedar Cultural Center",
+    "venueKey": "cedar-cultural-center",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.thecedar.org/events/gill-weather-and-eldest-daughter",
+    "sources": [
+      {
+        "name": "cedar-cultural-center",
+        "url": "https://www.thecedar.org/events/gill-weather-and-eldest-daughter",
+        "fetchedAt": "2026-12-06T21:32:26Z"
       }
     ]
   },
@@ -1423,6 +1723,29 @@
         "name": "northwestern-st-paul-athletics",
         "url": "https://unweagles.com/calendar.aspx?game_id=15664&sport_id=9",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "0bf68497351b",
+    "title": "Too Big Burlesque",
+    "start": "2026-11-13T20:00:00-06:00",
+    "end": "2026-11-13T23:00:00-06:00",
+    "allDay": false,
+    "venue": "Cedar Cultural Center",
+    "venueKey": "cedar-cultural-center",
+    "city": "Minneapolis",
+    "category": "nightlife-social",
+    "tags": [
+      "burlesque"
+    ],
+    "size": "M",
+    "url": "https://www.thecedar.org/events/too-big-burlesque",
+    "sources": [
+      {
+        "name": "cedar-cultural-center",
+        "url": "https://www.thecedar.org/events/too-big-burlesque",
+        "fetchedAt": "2026-12-06T21:32:26Z"
       }
     ]
   },
@@ -1919,6 +2242,90 @@
     ]
   },
   {
+    "id": "db8b3da291d2",
+    "title": "Chicago Farmer & The Fieldnotes with Thomas Sticha",
+    "start": "2026-11-14T20:00:00-06:00",
+    "end": "2026-11-14T23:00:00-06:00",
+    "allDay": false,
+    "venue": "Cedar Cultural Center",
+    "venueKey": "cedar-cultural-center",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.thecedar.org/events/chicago-farmer",
+    "sources": [
+      {
+        "name": "cedar-cultural-center",
+        "url": "https://www.thecedar.org/events/chicago-farmer",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "64e53a546d88",
+    "title": "SEEK Sunday",
+    "start": "2026-11-15T11:00:00-06:00",
+    "end": "2026-11-15T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Elm Creek Brewing",
+    "venueKey": "elm-creek-brewing",
+    "city": "Champlin",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.elmcreekbrewing.com/events/d5kk69msrhee354-fepf4-chdzm-wzfaf-s738d-rr5c8-7hrls-z5c23-7yd86-mdlfb-4gsy6-kj4ya-awz3x-2bhrf-ad8rd-38d3e-j8f98-wtf6g-ynn39",
+    "sources": [
+      {
+        "name": "elm-creek-brewing",
+        "url": "https://www.elmcreekbrewing.com/events/d5kk69msrhee354-fepf4-chdzm-wzfaf-s738d-rr5c8-7hrls-z5c23-7yd86-mdlfb-4gsy6-kj4ya-awz3x-2bhrf-ad8rd-38d3e-j8f98-wtf6g-ynn39",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "af9725647988",
+    "title": "Thanks Walk",
+    "start": "2026-11-15T12:00:00-06:00",
+    "end": "2026-11-15T14:00:00-06:00",
+    "allDay": false,
+    "venue": "SNAC Office",
+    "venueKey": "snac-office",
+    "city": "Minneapolis",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.lyndale.org/events/thanks-walk-2026",
+    "sources": [
+      {
+        "name": "lyndale-neighborhood-association",
+        "url": "https://www.lyndale.org/events/thanks-walk-2026",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "dd895b8aab04",
+    "title": "Bauhaus Heat Exchange",
+    "start": "2026-11-15T12:00:00-06:00",
+    "end": "2026-11-15T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Bauhaus Brew Labs",
+    "venueKey": "bauhaus-brew-labs",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.bauhausbrewlabs.com/events/71zrt36ud5x912x3p8dmkqkdmyqwqo",
+    "sources": [
+      {
+        "name": "bauhaus-brew-labs",
+        "url": "https://www.bauhausbrewlabs.com/events/71zrt36ud5x912x3p8dmkqkdmyqwqo",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
     "id": "58474e3cc2f8",
     "title": "Men's Basketball vs Simpson College",
     "start": "2026-11-15T15:00:00-06:00",
@@ -1937,6 +2344,71 @@
         "name": "macalester-athletics",
         "url": "https://athletics.macalester.edu/calendar.aspx?game_id=11211&sport_id=2",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "1d3db12dbc16",
+    "title": "The Other Haus Party: Homecoming!",
+    "start": "2026-11-15T19:30:00-06:00",
+    "end": "2026-11-15T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Bauhaus Brew Labs",
+    "venueKey": "bauhaus-brew-labs",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.bauhausbrewlabs.com/events/the-other-haus-party-homecoming",
+    "sources": [
+      {
+        "name": "bauhaus-brew-labs",
+        "url": "https://www.bauhausbrewlabs.com/events/the-other-haus-party-homecoming",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "252e02b9583d",
+    "title": "An Evening with Duo Andalus",
+    "start": "2026-11-15T19:30:00-06:00",
+    "end": "2026-11-15T22:30:00-06:00",
+    "allDay": false,
+    "venue": "Cedar Cultural Center",
+    "venueKey": "cedar-cultural-center",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.thecedar.org/events/an-evening-with-duo-andalus",
+    "sources": [
+      {
+        "name": "cedar-cultural-center",
+        "url": "https://www.thecedar.org/events/an-evening-with-duo-andalus",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "c46a03167302",
+    "title": "Trivia Mafia",
+    "start": "2026-11-17T19:00:00-06:00",
+    "end": "2026-11-17T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Arbeiter Brewing",
+    "venueKey": "arbeiter-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [
+      "trivia"
+    ],
+    "size": "S",
+    "url": "https://www.arbeiterbrewing.com/events/trivia-mafia-gwkcc-cbgm6-jftkl-5fllh-2xnsb-z94g4-llpll-k8awc-e4fk9-2fbwc-tbffr-2nrwk-c8yn8-nyr3d-sd8l4-jm7mh-bl4n4-6fgak-7aylg-xlxjz-bw88l-928cp-msre9-wffjy-fppan-bb546-e3nc9-9j7mf-8rz6k",
+    "sources": [
+      {
+        "name": "arbeiter-brewing",
+        "url": "https://www.arbeiterbrewing.com/events/trivia-mafia-gwkcc-cbgm6-jftkl-5fllh-2xnsb-z94g4-llpll-k8awc-e4fk9-2fbwc-tbffr-2nrwk-c8yn8-nyr3d-sd8l4-jm7mh-bl4n4-6fgak-7aylg-xlxjz-bw88l-928cp-msre9-wffjy-fppan-bb546-e3nc9-9j7mf-8rz6k",
+        "fetchedAt": "2026-12-06T21:32:26Z"
       }
     ]
   },
@@ -2007,6 +2479,29 @@
     ]
   },
   {
+    "id": "d8d612c2bb92",
+    "title": "Trivia Night",
+    "start": "2026-11-18T19:00:00-06:00",
+    "end": "2026-11-18T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Elm Creek Brewing",
+    "venueKey": "elm-creek-brewing",
+    "city": "Champlin",
+    "category": "food-drink",
+    "tags": [
+      "trivia"
+    ],
+    "size": "S",
+    "url": "https://www.elmcreekbrewing.com/events/zyccsmfzbp35yt4-lf8bb-r46gj-5zcaw-w4znr-f3j24-wmxkl-8jby4-art59-echzn-nbzac-92ttz-6g3t4",
+    "sources": [
+      {
+        "name": "elm-creek-brewing",
+        "url": "https://www.elmcreekbrewing.com/events/zyccsmfzbp35yt4-lf8bb-r46gj-5zcaw-w4znr-f3j24-wmxkl-8jby4-art59-echzn-nbzac-92ttz-6g3t4",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
     "id": "4b9f9cde6716",
     "title": "Hamline University Women's Basketball vs Northwestern (Minn)",
     "start": "2026-11-18T19:30:00-06:00",
@@ -2029,6 +2524,27 @@
     ]
   },
   {
+    "id": "2a4ba807255e",
+    "title": "Give to the Max w/The Family Partnership",
+    "start": "2026-11-19T17:00:00-06:00",
+    "end": "2026-11-19T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Arbeiter Brewing",
+    "venueKey": "arbeiter-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.arbeiterbrewing.com/events/give-to-the-max-wthe-family-partnership",
+    "sources": [
+      {
+        "name": "arbeiter-brewing",
+        "url": "https://www.arbeiterbrewing.com/events/give-to-the-max-wthe-family-partnership",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
     "id": "fae02b53ec1c",
     "title": "Swimming & Diving vs WildBear Invite - Finals",
     "start": "2026-11-19T17:30:00-06:00",
@@ -2047,6 +2563,27 @@
         "name": "st-catherine-athletics",
         "url": "https://stkatesathletics.com/calendar.aspx?game_id=5161&sport_id=7",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "197c741dad63",
+    "title": "FREE Meat Raffle",
+    "start": "2026-11-19T18:30:00-06:00",
+    "end": "2026-11-19T20:30:00-06:00",
+    "allDay": false,
+    "venue": "Elm Creek Brewing",
+    "venueKey": "elm-creek-brewing",
+    "city": "Champlin",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.elmcreekbrewing.com/events/ax7zyfgfhs3xsw7-gz47d-t2ts5-2dztk-sjb86-73mg9-44yc9-73c6x-xctzk-2ckje-xcysm-7hjr8-62z5k-6cz2d-xmdr8-kde7p-jt393-nsffs-jtr89-ddkzs-xfm57-l99ba-wk3nm-99z8t-c3ky7-c4rzf",
+    "sources": [
+      {
+        "name": "elm-creek-brewing",
+        "url": "https://www.elmcreekbrewing.com/events/ax7zyfgfhs3xsw7-gz47d-t2ts5-2dztk-sjb86-73mg9-44yc9-73c6x-xctzk-2ckje-xcysm-7hjr8-62z5k-6cz2d-xmdr8-kde7p-jt393-nsffs-jtr89-ddkzs-xfm57-l99ba-wk3nm-99z8t-c3ky7-c4rzf",
+        "fetchedAt": "2026-12-06T21:32:26Z"
       }
     ]
   },
@@ -2121,6 +2658,27 @@
     ]
   },
   {
+    "id": "a5265c0cc323",
+    "title": "JAKE BLOUNT with Sprig of That",
+    "start": "2026-11-19T19:30:00-06:00",
+    "end": "2026-11-19T22:30:00-06:00",
+    "allDay": false,
+    "venue": "Cedar Cultural Center",
+    "venueKey": "cedar-cultural-center",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.thecedar.org/events/the-cedar-presents-jake-blount-with-sprig-of-that",
+    "sources": [
+      {
+        "name": "cedar-cultural-center",
+        "url": "https://www.thecedar.org/events/the-cedar-presents-jake-blount-with-sprig-of-that",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
     "id": "926e331394a1",
     "title": "Augsburg University Women's Wrestling vs Buena Vista University",
     "start": "2026-11-20T17:00:00-06:00",
@@ -2188,6 +2746,27 @@
         "name": "tommie-athletics",
         "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10020&sport_id=16",
         "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "2df2c49ac369",
+    "title": "AfroContigbo Dance & Wellness Company presents Origins to Ovation",
+    "start": "2026-11-20T18:00:00-06:00",
+    "end": "2026-11-20T19:00:00-06:00",
+    "allDay": false,
+    "venue": "Cedar Cultural Center",
+    "venueKey": "cedar-cultural-center",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.thecedar.org/events/orgins-to-ovation",
+    "sources": [
+      {
+        "name": "cedar-cultural-center",
+        "url": "https://www.thecedar.org/events/orgins-to-ovation",
+        "fetchedAt": "2026-12-06T21:32:26Z"
       }
     ]
   },
@@ -2308,6 +2887,27 @@
         "name": "hamline-athletics",
         "url": "https://hamlineathletics.com/calendar.aspx?game_id=9916&sport_id=6",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "f52129b10eb7",
+    "title": "Festive Beats of Afrika",
+    "start": "2026-11-20T20:00:00-06:00",
+    "end": "2026-11-20T23:00:00-06:00",
+    "allDay": false,
+    "venue": "Cedar Cultural Center",
+    "venueKey": "cedar-cultural-center",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.thecedar.org/events/festive-beats-of-afrika-part-2",
+    "sources": [
+      {
+        "name": "cedar-cultural-center",
+        "url": "https://www.thecedar.org/events/festive-beats-of-afrika-part-2",
+        "fetchedAt": "2026-12-06T21:32:26Z"
       }
     ]
   },
@@ -2569,6 +3169,29 @@
     ]
   },
   {
+    "id": "390394e0aadb",
+    "title": "Live Music: Preston Gunderson",
+    "start": "2026-11-21T18:00:00-06:00",
+    "end": "2026-11-21T20:30:00-06:00",
+    "allDay": false,
+    "venue": "Elm Creek Brewing",
+    "venueKey": "elm-creek-brewing",
+    "city": "Champlin",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.elmcreekbrewing.com/events/live-music-preston-gunderson-1",
+    "sources": [
+      {
+        "name": "elm-creek-brewing",
+        "url": "https://www.elmcreekbrewing.com/events/live-music-preston-gunderson-1",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
     "id": "5f038b5cf39f",
     "title": "Augsburg University Men's Ice Hockey vs Saint Mary's University",
     "start": "2026-11-21T19:00:00-06:00",
@@ -2589,6 +3212,92 @@
         "name": "augsburg-athletics",
         "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21318&sport_id=7",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "3345f141c0bf",
+    "title": "An Evening with JOHN GORKA",
+    "start": "2026-11-21T20:00:00-06:00",
+    "end": "2026-11-21T23:00:00-06:00",
+    "allDay": false,
+    "venue": "Cedar Cultural Center",
+    "venueKey": "cedar-cultural-center",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.thecedar.org/events/an-evening-with-john-gorka-2026",
+    "sources": [
+      {
+        "name": "cedar-cultural-center",
+        "url": "https://www.thecedar.org/events/an-evening-with-john-gorka-2026",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "9d2a1cf2b2a8",
+    "title": "SEEK Sunday",
+    "start": "2026-11-22T11:00:00-06:00",
+    "end": "2026-11-22T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Elm Creek Brewing",
+    "venueKey": "elm-creek-brewing",
+    "city": "Champlin",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.elmcreekbrewing.com/events/d5kk69msrhee354-fepf4-chdzm-wzfaf-s738d-rr5c8-7hrls-z5c23-7yd86-mdlfb-4gsy6-kj4ya-awz3x-2bhrf-ad8rd-38d3e-j8f98-wtf6g-ynn39-b2ks5",
+    "sources": [
+      {
+        "name": "elm-creek-brewing",
+        "url": "https://www.elmcreekbrewing.com/events/d5kk69msrhee354-fepf4-chdzm-wzfaf-s738d-rr5c8-7hrls-z5c23-7yd86-mdlfb-4gsy6-kj4ya-awz3x-2bhrf-ad8rd-38d3e-j8f98-wtf6g-ynn39-b2ks5",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "4300bc0ab247",
+    "title": "Turkey Bingo",
+    "start": "2026-11-22T14:00:00-06:00",
+    "end": "2026-11-22T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Elm Creek Brewing",
+    "venueKey": "elm-creek-brewing",
+    "city": "Champlin",
+    "category": "food-drink",
+    "tags": [
+      "bingo"
+    ],
+    "size": "S",
+    "url": "https://www.elmcreekbrewing.com/events/turkey-bingo-2",
+    "sources": [
+      {
+        "name": "elm-creek-brewing",
+        "url": "https://www.elmcreekbrewing.com/events/turkey-bingo-2",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "bc473e384d49",
+    "title": "Postponed - An Evening with Alla Boara",
+    "start": "2026-11-22T19:30:00-06:00",
+    "end": "2026-11-22T22:30:00-06:00",
+    "allDay": false,
+    "venue": "Cedar Cultural Center",
+    "venueKey": "cedar-cultural-center",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.thecedar.org/events/the-cedar-presents-an-evening-with-alla-boara",
+    "sources": [
+      {
+        "name": "cedar-cultural-center",
+        "url": "https://www.thecedar.org/events/the-cedar-presents-an-evening-with-alla-boara",
+        "fetchedAt": "2026-12-06T21:32:26Z"
       }
     ]
   },
@@ -2707,6 +3416,29 @@
     ]
   },
   {
+    "id": "39058babe423",
+    "title": "Trivia Mafia",
+    "start": "2026-11-24T19:00:00-06:00",
+    "end": "2026-11-24T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Arbeiter Brewing",
+    "venueKey": "arbeiter-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [
+      "trivia"
+    ],
+    "size": "S",
+    "url": "https://www.arbeiterbrewing.com/events/trivia-mafia-gwkcc-cbgm6-jftkl-5fllh-2xnsb-z94g4-llpll-k8awc-e4fk9-2fbwc-tbffr-2nrwk-c8yn8-nyr3d-sd8l4-jm7mh-bl4n4-6fgak-7aylg-xlxjz-bw88l-928cp-msre9-wffjy-fppan-bb546-e3nc9-9j7mf-kxt7l",
+    "sources": [
+      {
+        "name": "arbeiter-brewing",
+        "url": "https://www.arbeiterbrewing.com/events/trivia-mafia-gwkcc-cbgm6-jftkl-5fllh-2xnsb-z94g4-llpll-k8awc-e4fk9-2fbwc-tbffr-2nrwk-c8yn8-nyr3d-sd8l4-jm7mh-bl4n4-6fgak-7aylg-xlxjz-bw88l-928cp-msre9-wffjy-fppan-bb546-e3nc9-9j7mf-kxt7l",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
     "id": "46e4ce3a3153",
     "title": "Men's Basketball vs Carleton College",
     "start": "2026-11-24T19:00:00-06:00",
@@ -2817,6 +3549,115 @@
     ]
   },
   {
+    "id": "ce8c9ea5450a",
+    "title": "Bakers Market",
+    "start": "2026-11-25T09:00:00-06:00",
+    "end": "2026-11-25T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Elm Creek Brewing",
+    "venueKey": "elm-creek-brewing",
+    "city": "Champlin",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.elmcreekbrewing.com/events/bakers-market",
+    "sources": [
+      {
+        "name": "elm-creek-brewing",
+        "url": "https://www.elmcreekbrewing.com/events/bakers-market",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "1b122ea543b4",
+    "title": "Live music: Small town radio",
+    "start": "2026-11-25T18:00:00-06:00",
+    "end": "2026-11-25T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Elm Creek Brewing",
+    "venueKey": "elm-creek-brewing",
+    "city": "Champlin",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.elmcreekbrewing.com/events/fkvggdiz8s650yronmwhxcukiv3uds",
+    "sources": [
+      {
+        "name": "elm-creek-brewing",
+        "url": "https://www.elmcreekbrewing.com/events/fkvggdiz8s650yronmwhxcukiv3uds",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "b6d873d9417e",
+    "title": "Free Pie and Charcuterie Raffle",
+    "start": "2026-11-25T18:00:00-06:00",
+    "end": "2026-11-25T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Elm Creek Brewing",
+    "venueKey": "elm-creek-brewing",
+    "city": "Champlin",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.elmcreekbrewing.com/events/pie-and-charcuterie-raffle",
+    "sources": [
+      {
+        "name": "elm-creek-brewing",
+        "url": "https://www.elmcreekbrewing.com/events/pie-and-charcuterie-raffle",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "009f3a356e67",
+    "title": "Thanksgiving Hours",
+    "start": "2026-11-26T13:00:00-06:00",
+    "end": "2026-11-26T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Arbeiter Brewing",
+    "venueKey": "arbeiter-brewing",
+    "city": "Minneapolis",
+    "category": "holiday-seasonal",
+    "tags": [
+      "holiday-event"
+    ],
+    "size": "M",
+    "url": "https://www.arbeiterbrewing.com/events/q0yxkckeirs53lqlxmr77hbjbf90mr",
+    "sources": [
+      {
+        "name": "arbeiter-brewing",
+        "url": "https://www.arbeiterbrewing.com/events/q0yxkckeirs53lqlxmr77hbjbf90mr",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "32a82a469833",
+    "title": "Holidays On Nicollet - Black Friday",
+    "start": "2026-11-27T10:00:00-06:00",
+    "end": "2026-11-27T19:00:00-06:00",
+    "allDay": false,
+    "venue": "IDS Center",
+    "venueKey": "ids-center",
+    "city": "Minneapolis",
+    "category": "markets-shopping",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.mplscraftmarket.com/marketfeed/hon1127",
+    "sources": [
+      {
+        "name": "minneapolis-craft-market",
+        "url": "https://www.mplscraftmarket.com/marketfeed/hon1127",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
     "id": "2b01e0913710",
     "title": "The University of St. Thomas Women's Hockey vs Holy Cross - Pack the Penny ($0.01 tickets)",
     "start": "2026-11-27T18:00:00-06:00",
@@ -2863,6 +3704,141 @@
         "name": "tommie-athletics",
         "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10022&sport_id=16",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "75000e02b9d6",
+    "title": "Makers Market",
+    "start": "2026-11-28T09:00:00-06:00",
+    "end": "2026-11-28T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Elm Creek Brewing",
+    "venueKey": "elm-creek-brewing",
+    "city": "Champlin",
+    "category": "markets-shopping",
+    "tags": [
+      "makers-market"
+    ],
+    "size": "M",
+    "url": "https://www.elmcreekbrewing.com/events/makers-market",
+    "sources": [
+      {
+        "name": "elm-creek-brewing",
+        "url": "https://www.elmcreekbrewing.com/events/makers-market",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "adabf4116ef8",
+    "title": "Field & Festival Holiday Market 2026",
+    "start": "2026-11-28T10:00:00-06:00",
+    "end": "2026-11-28T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Wagners Garden Center",
+    "venueKey": "wagners-garden-center",
+    "city": "Minneapolis",
+    "category": "holiday-seasonal",
+    "tags": [
+      "festival",
+      "holiday-market"
+    ],
+    "size": "L",
+    "url": "https://www.mplscraftmarket.com/marketfeed/field-amp-festival-holiday-market-2024-mnldg-c86je-7lbxc-5f3wl-amb72-sf9gf-hbde9",
+    "sources": [
+      {
+        "name": "minneapolis-craft-market",
+        "url": "https://www.mplscraftmarket.com/marketfeed/field-amp-festival-holiday-market-2024-mnldg-c86je-7lbxc-5f3wl-amb72-sf9gf-hbde9",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "e1f953649390",
+    "title": "Holidays On Nicollet - Small Business Saturday",
+    "start": "2026-11-28T10:00:00-06:00",
+    "end": "2026-11-28T17:00:00-06:00",
+    "allDay": false,
+    "venue": "IDS Center",
+    "venueKey": "ids-center",
+    "city": "Minneapolis",
+    "category": "markets-shopping",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.mplscraftmarket.com/marketfeed/hon1128",
+    "sources": [
+      {
+        "name": "minneapolis-craft-market",
+        "url": "https://www.mplscraftmarket.com/marketfeed/hon1128",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "7630be0063b5",
+    "title": "Read with Raggedy Ann",
+    "start": "2026-11-28T11:00:00-06:00",
+    "end": "2026-11-28T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Norway House",
+    "venueKey": "norway-house",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.norwayhouse.org/event-calendar/troll-stories-in-the-saga-center-2xal3-lcjkh",
+    "sources": [
+      {
+        "name": "norway-house",
+        "url": "https://www.norwayhouse.org/event-calendar/troll-stories-in-the-saga-center-2xal3-lcjkh",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "851ed75faf94",
+    "title": "Quincy Street Makers Market",
+    "start": "2026-11-28T11:00:00-06:00",
+    "end": "2026-11-28T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Quincy Hall",
+    "venueKey": "quincy-hall",
+    "city": "Minneapolis",
+    "category": "markets-shopping",
+    "tags": [
+      "makers-market"
+    ],
+    "size": "M",
+    "url": "https://www.mplscraftmarket.com/marketfeed/quincyhalloct11-e53fn-lft2a",
+    "sources": [
+      {
+        "name": "minneapolis-craft-market",
+        "url": "https://www.mplscraftmarket.com/marketfeed/quincyhalloct11-e53fn-lft2a",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "ce7fdfcf71e1",
+    "title": "A Handmade Holiday Market 2026",
+    "start": "2026-11-28T12:00:00-06:00",
+    "end": "2026-11-28T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Bruhaven Craft Co.",
+    "venueKey": "bruhaven-craft-co",
+    "city": "Minneapolis",
+    "category": "holiday-seasonal",
+    "tags": [
+      "holiday-market"
+    ],
+    "size": "M",
+    "url": "https://www.mplscraftmarket.com/marketfeed/a-handmade-holiday-market-2024-2mbwp-gmhpb-jn8ep-9yss7-hmzgj",
+    "sources": [
+      {
+        "name": "minneapolis-craft-market",
+        "url": "https://www.mplscraftmarket.com/marketfeed/a-handmade-holiday-market-2024-2mbwp-gmhpb-jn8ep-9yss7-hmzgj",
+        "fetchedAt": "2026-12-06T21:32:26Z"
       }
     ]
   },
@@ -2935,6 +3911,27 @@
         "name": "tommie-athletics",
         "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10023&sport_id=16",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "e75f47ea6582",
+    "title": "Lefse with Heidi Eger",
+    "start": "2026-11-28T13:30:00-06:00",
+    "end": "2026-11-28T15:30:00-06:00",
+    "allDay": false,
+    "venue": "Norway House",
+    "venueKey": "norway-house",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.norwayhouse.org/event-calendar/2f8rmbc3achbbkw8h864pf65bb542d-rhxwc",
+    "sources": [
+      {
+        "name": "norway-house",
+        "url": "https://www.norwayhouse.org/event-calendar/2f8rmbc3achbbkw8h864pf65bb542d-rhxwc",
+        "fetchedAt": "2026-12-06T21:32:26Z"
       }
     ]
   },
@@ -3013,6 +4010,135 @@
     ]
   },
   {
+    "id": "243f9a304627",
+    "title": "Pieta Brown & Her Band with special guest Courtney Hartman",
+    "start": "2026-11-28T20:00:00-06:00",
+    "end": "2026-11-28T23:00:00-06:00",
+    "allDay": false,
+    "venue": "Cedar Cultural Center",
+    "venueKey": "cedar-cultural-center",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.thecedar.org/events/pieta-brown",
+    "sources": [
+      {
+        "name": "cedar-cultural-center",
+        "url": "https://www.thecedar.org/events/pieta-brown",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "759a28c0233c",
+    "title": "Holidays On Nicollet",
+    "start": "2026-11-29T10:00:00-06:00",
+    "end": "2026-11-29T17:00:00-06:00",
+    "allDay": false,
+    "venue": "IDS Center",
+    "venueKey": "ids-center",
+    "city": "Minneapolis",
+    "category": "markets-shopping",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.mplscraftmarket.com/marketfeed/hon1129",
+    "sources": [
+      {
+        "name": "minneapolis-craft-market",
+        "url": "https://www.mplscraftmarket.com/marketfeed/hon1129",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "e0c5cdac00af",
+    "title": "Field & Festival Holiday Market 2026",
+    "start": "2026-11-29T10:00:00-06:00",
+    "end": "2026-11-29T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Wagners Garden Center",
+    "venueKey": "wagners-garden-center",
+    "city": "Minneapolis",
+    "category": "holiday-seasonal",
+    "tags": [
+      "festival",
+      "holiday-market"
+    ],
+    "size": "L",
+    "url": "https://www.mplscraftmarket.com/marketfeed/field-amp-festival-holiday-market-2024-mnldg-c86je-7lbxc-5f3wl-amb72-sf9gf-hbde9-ky2ak",
+    "sources": [
+      {
+        "name": "minneapolis-craft-market",
+        "url": "https://www.mplscraftmarket.com/marketfeed/field-amp-festival-holiday-market-2024-mnldg-c86je-7lbxc-5f3wl-amb72-sf9gf-hbde9-ky2ak",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "5176fa819894",
+    "title": "SEEK Sunday",
+    "start": "2026-11-29T11:00:00-06:00",
+    "end": "2026-11-29T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Elm Creek Brewing",
+    "venueKey": "elm-creek-brewing",
+    "city": "Champlin",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.elmcreekbrewing.com/events/d5kk69msrhee354-fepf4-chdzm-wzfaf-s738d-rr5c8-7hrls-z5c23-7yd86-mdlfb-4gsy6-kj4ya-awz3x-2bhrf-ad8rd-38d3e-j8f98-wtf6g-ynn39-b2ks5-kl7gw",
+    "sources": [
+      {
+        "name": "elm-creek-brewing",
+        "url": "https://www.elmcreekbrewing.com/events/d5kk69msrhee354-fepf4-chdzm-wzfaf-s738d-rr5c8-7hrls-z5c23-7yd86-mdlfb-4gsy6-kj4ya-awz3x-2bhrf-ad8rd-38d3e-j8f98-wtf6g-ynn39-b2ks5-kl7gw",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "32e943228934",
+    "title": "Craft Market",
+    "start": "2026-11-29T13:00:00-06:00",
+    "end": "2026-11-29T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Arbeiter Brewing",
+    "venueKey": "arbeiter-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.arbeiterbrewing.com/events/craft-market",
+    "sources": [
+      {
+        "name": "arbeiter-brewing",
+        "url": "https://www.arbeiterbrewing.com/events/craft-market",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "9f16fc2d3342",
+    "title": "Lefse with Heidi Eger",
+    "start": "2026-11-29T13:00:00-06:00",
+    "end": "2026-11-29T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Norway House",
+    "venueKey": "norway-house",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.norwayhouse.org/event-calendar/2f8rmbc3achbbkw8h864pf65bb542d-ch722",
+    "sources": [
+      {
+        "name": "norway-house",
+        "url": "https://www.norwayhouse.org/event-calendar/2f8rmbc3achbbkw8h864pf65bb542d-ch722",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
     "id": "b70826e32b61",
     "title": "Landscape After Battle",
     "start": "2026-11-29T13:15:00-06:00",
@@ -3059,6 +4185,27 @@
     ]
   },
   {
+    "id": "8e5d5b73fa87",
+    "title": "Holidays On Nicollet",
+    "start": "2026-11-30T10:00:00-06:00",
+    "end": "2026-11-30T17:00:00-06:00",
+    "allDay": false,
+    "venue": "IDS Center",
+    "venueKey": "ids-center",
+    "city": "Minneapolis",
+    "category": "markets-shopping",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.mplscraftmarket.com/marketfeed/hon1130",
+    "sources": [
+      {
+        "name": "minneapolis-craft-market",
+        "url": "https://www.mplscraftmarket.com/marketfeed/hon1130",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
     "id": "16b9ac9ffcdd",
     "title": "Landscape After Battle",
     "start": "2026-11-30T15:15:00-06:00",
@@ -3077,6 +4224,27 @@
         "name": "trylon-cinema",
         "url": "https://www.trylon.org/?post_type=film&p=213672",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "f1db756b7623",
+    "title": "Movember Wrap-Up",
+    "start": "2026-11-30T17:30:00-06:00",
+    "end": "2026-11-30T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Arbeiter Brewing",
+    "venueKey": "arbeiter-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.arbeiterbrewing.com/events/movember-wrap-up",
+    "sources": [
+      {
+        "name": "arbeiter-brewing",
+        "url": "https://www.arbeiterbrewing.com/events/movember-wrap-up",
+        "fetchedAt": "2026-12-06T21:32:26Z"
       }
     ]
   },

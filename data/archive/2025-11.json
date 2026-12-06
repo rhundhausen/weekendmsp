@@ -1,0 +1,23 @@
+[
+  {
+    "id": "82625caf40de",
+    "title": "Thanks Walk",
+    "start": "2025-11-16T12:00:00-06:00",
+    "end": "2025-11-16T14:00:00-06:00",
+    "allDay": false,
+    "venue": "SNAC Office (3537 Nicollet Ave)",
+    "venueKey": "snac-office-3537-nicollet-ave",
+    "city": "Minneapolis",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.lyndale.org/events/thanks-walk",
+    "sources": [
+      {
+        "name": "lyndale-neighborhood-association",
+        "url": "https://www.lyndale.org/events/thanks-walk",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  }
+]

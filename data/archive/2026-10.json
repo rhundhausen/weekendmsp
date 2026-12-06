@@ -1,0 +1,354 @@
+[
+  {
+    "id": "8c5331db1570",
+    "title": "Fall Litter Outta Lyndale",
+    "start": "2026-10-03T10:00:00-05:00",
+    "end": "2026-10-03T12:00:00-05:00",
+    "allDay": false,
+    "venue": "SNAC Office",
+    "venueKey": "snac-office",
+    "city": "Minneapolis",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.lyndale.org/events/fall-litter-outta-lyndale-2026",
+    "sources": [
+      {
+        "name": "lyndale-neighborhood-association",
+        "url": "https://www.lyndale.org/events/fall-litter-outta-lyndale-2026",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "b90ad6883367",
+    "title": "Oktoberfresh",
+    "start": "2026-10-03T12:00:00-05:00",
+    "end": "2026-10-03T19:00:00-05:00",
+    "allDay": false,
+    "venue": "Arbeiter Brewing",
+    "venueKey": "arbeiter-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.arbeiterbrewing.com/events/oktoberfresh-1",
+    "sources": [
+      {
+        "name": "arbeiter-brewing",
+        "url": "https://www.arbeiterbrewing.com/events/oktoberfresh-1",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "4adfa4f295ac",
+    "title": "Trivia Mafia",
+    "start": "2026-10-06T19:00:00-05:00",
+    "end": "2026-10-06T21:00:00-05:00",
+    "allDay": false,
+    "venue": "Arbeiter Brewing",
+    "venueKey": "arbeiter-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [
+      "trivia"
+    ],
+    "size": "S",
+    "url": "https://www.arbeiterbrewing.com/events/trivia-mafia-gwkcc-cbgm6-jftkl-5fllh-2xnsb-z94g4-llpll-k8awc-e4fk9-2fbwc-tbffr-2nrwk-c8yn8-nyr3d-sd8l4-jm7mh-bl4n4-6fgak-7aylg-xlxjz-bw88l-928cp-msre9",
+    "sources": [
+      {
+        "name": "arbeiter-brewing",
+        "url": "https://www.arbeiterbrewing.com/events/trivia-mafia-gwkcc-cbgm6-jftkl-5fllh-2xnsb-z94g4-llpll-k8awc-e4fk9-2fbwc-tbffr-2nrwk-c8yn8-nyr3d-sd8l4-jm7mh-bl4n4-6fgak-7aylg-xlxjz-bw88l-928cp-msre9",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "4048ba115a90",
+    "title": "Vintage Market",
+    "start": "2026-10-11T12:00:00-05:00",
+    "end": "2026-10-11T17:00:00-05:00",
+    "allDay": false,
+    "venue": "Arbeiter Brewing",
+    "venueKey": "arbeiter-brewing",
+    "city": "Minneapolis",
+    "category": "markets-shopping",
+    "tags": [
+      "flea-market"
+    ],
+    "size": "M",
+    "url": "https://www.arbeiterbrewing.com/events/vintage-market-jy4ff",
+    "sources": [
+      {
+        "name": "arbeiter-brewing",
+        "url": "https://www.arbeiterbrewing.com/events/vintage-market-jy4ff",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "27f4ece56e6b",
+    "title": "Trivia Mafia",
+    "start": "2026-10-13T19:00:00-05:00",
+    "end": "2026-10-13T21:00:00-05:00",
+    "allDay": false,
+    "venue": "Arbeiter Brewing",
+    "venueKey": "arbeiter-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [
+      "trivia"
+    ],
+    "size": "S",
+    "url": "https://www.arbeiterbrewing.com/events/trivia-mafia-gwkcc-cbgm6-jftkl-5fllh-2xnsb-z94g4-llpll-k8awc-e4fk9-2fbwc-tbffr-2nrwk-c8yn8-nyr3d-sd8l4-jm7mh-bl4n4-6fgak-7aylg-xlxjz-bw88l-928cp-msre9-wffjy",
+    "sources": [
+      {
+        "name": "arbeiter-brewing",
+        "url": "https://www.arbeiterbrewing.com/events/trivia-mafia-gwkcc-cbgm6-jftkl-5fllh-2xnsb-z94g4-llpll-k8awc-e4fk9-2fbwc-tbffr-2nrwk-c8yn8-nyr3d-sd8l4-jm7mh-bl4n4-6fgak-7aylg-xlxjz-bw88l-928cp-msre9-wffjy",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "4337c071528a",
+    "title": "Howl-O-Ween",
+    "start": "2026-10-18T13:00:00-05:00",
+    "end": "2026-10-18T16:00:00-05:00",
+    "allDay": false,
+    "venue": "Arbeiter Brewing",
+    "venueKey": "arbeiter-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.arbeiterbrewing.com/events/howl-o-ween",
+    "sources": [
+      {
+        "name": "arbeiter-brewing",
+        "url": "https://www.arbeiterbrewing.com/events/howl-o-ween",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "e0e730acdd70",
+    "title": "Trivia Mafia",
+    "start": "2026-10-20T19:00:00-05:00",
+    "end": "2026-10-20T21:00:00-05:00",
+    "allDay": false,
+    "venue": "Arbeiter Brewing",
+    "venueKey": "arbeiter-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [
+      "trivia"
+    ],
+    "size": "S",
+    "url": "https://www.arbeiterbrewing.com/events/trivia-mafia-gwkcc-cbgm6-jftkl-5fllh-2xnsb-z94g4-llpll-k8awc-e4fk9-2fbwc-tbffr-2nrwk-c8yn8-nyr3d-sd8l4-jm7mh-bl4n4-6fgak-7aylg-xlxjz-bw88l-928cp-msre9-wffjy-fppan",
+    "sources": [
+      {
+        "name": "arbeiter-brewing",
+        "url": "https://www.arbeiterbrewing.com/events/trivia-mafia-gwkcc-cbgm6-jftkl-5fllh-2xnsb-z94g4-llpll-k8awc-e4fk9-2fbwc-tbffr-2nrwk-c8yn8-nyr3d-sd8l4-jm7mh-bl4n4-6fgak-7aylg-xlxjz-bw88l-928cp-msre9-wffjy-fppan",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "c9f113a7ed8f",
+    "title": "FREE Meat Raffle",
+    "start": "2026-10-22T18:30:00-05:00",
+    "end": "2026-10-22T20:30:00-05:00",
+    "allDay": false,
+    "venue": "Elm Creek Brewing",
+    "venueKey": "elm-creek-brewing",
+    "city": "Champlin",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.elmcreekbrewing.com/events/ax7zyfgfhs3xsw7-gz47d-t2ts5-2dztk-sjb86-73mg9-44yc9-73c6x-xctzk-2ckje-xcysm-7hjr8-62z5k-6cz2d-xmdr8-kde7p-jt393-nsffs-jtr89-ddkzs-xfm57-l99ba-wk3nm",
+    "sources": [
+      {
+        "name": "elm-creek-brewing",
+        "url": "https://www.elmcreekbrewing.com/events/ax7zyfgfhs3xsw7-gz47d-t2ts5-2dztk-sjb86-73mg9-44yc9-73c6x-xctzk-2ckje-xcysm-7hjr8-62z5k-6cz2d-xmdr8-kde7p-jt393-nsffs-jtr89-ddkzs-xfm57-l99ba-wk3nm",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "6dd40be6521a",
+    "title": "FREE Comedy at The Creek",
+    "start": "2026-10-23T18:30:00-05:00",
+    "end": "2026-10-23T20:30:00-05:00",
+    "allDay": false,
+    "venue": "Elm Creek Brewing",
+    "venueKey": "elm-creek-brewing",
+    "city": "Champlin",
+    "category": "performing-arts",
+    "tags": [
+      "comedy"
+    ],
+    "size": "M",
+    "url": "https://www.elmcreekbrewing.com/events/free-comedy-at-the-creek-3-sjbfb-gzm5a",
+    "sources": [
+      {
+        "name": "elm-creek-brewing",
+        "url": "https://www.elmcreekbrewing.com/events/free-comedy-at-the-creek-3-sjbfb-gzm5a",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "50cfbd0bf39f",
+    "title": "Book swap",
+    "start": "2026-10-24T09:00:00-05:00",
+    "end": "2026-10-24T11:00:00-05:00",
+    "allDay": false,
+    "venue": "Elm Creek Brewing",
+    "venueKey": "elm-creek-brewing",
+    "city": "Champlin",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.elmcreekbrewing.com/events/1jla47ywctyi3suyaq7ulq0inygne7",
+    "sources": [
+      {
+        "name": "elm-creek-brewing",
+        "url": "https://www.elmcreekbrewing.com/events/1jla47ywctyi3suyaq7ulq0inygne7",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "6ff1398b9b8f",
+    "title": "Boo'tiful Lyndale Halloween Walk",
+    "start": "2026-10-24T15:00:00-05:00",
+    "end": "2026-10-24T17:00:00-05:00",
+    "allDay": false,
+    "venue": "Painter Park",
+    "venueKey": "painter-park",
+    "city": "Minneapolis",
+    "category": "holiday-seasonal",
+    "tags": [
+      "halloween"
+    ],
+    "size": "M",
+    "url": "https://www.lyndale.org/events/bootiful-lyndale-halloween-walk-2026",
+    "sources": [
+      {
+        "name": "lyndale-neighborhood-association",
+        "url": "https://www.lyndale.org/events/bootiful-lyndale-halloween-walk-2026",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "705082154f2b",
+    "title": "Boo n' Brew",
+    "start": "2026-10-25T12:00:00-05:00",
+    "end": "2026-10-25T16:00:00-05:00",
+    "allDay": false,
+    "venue": "Arbeiter Brewing",
+    "venueKey": "arbeiter-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.arbeiterbrewing.com/events/boo-n-brew",
+    "sources": [
+      {
+        "name": "arbeiter-brewing",
+        "url": "https://www.arbeiterbrewing.com/events/boo-n-brew",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "9b8bd81e5bca",
+    "title": "SEEK Sunday",
+    "start": "2026-10-25T12:00:00-05:00",
+    "end": "2026-10-25T18:00:00-05:00",
+    "allDay": false,
+    "venue": "Elm Creek Brewing",
+    "venueKey": "elm-creek-brewing",
+    "city": "Champlin",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.elmcreekbrewing.com/events/d5kk69msrhee354-fepf4-chdzm-wzfaf-s738d-rr5c8-7hrls-z5c23-7yd86-mdlfb-4gsy6-kj4ya-awz3x-2bhrf-ad8rd-38d3e",
+    "sources": [
+      {
+        "name": "elm-creek-brewing",
+        "url": "https://www.elmcreekbrewing.com/events/d5kk69msrhee354-fepf4-chdzm-wzfaf-s738d-rr5c8-7hrls-z5c23-7yd86-mdlfb-4gsy6-kj4ya-awz3x-2bhrf-ad8rd-38d3e",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "ffbb40a33492",
+    "title": "Trivia Mafia",
+    "start": "2026-10-27T19:00:00-05:00",
+    "end": "2026-10-27T21:00:00-05:00",
+    "allDay": false,
+    "venue": "Arbeiter Brewing",
+    "venueKey": "arbeiter-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [
+      "trivia"
+    ],
+    "size": "S",
+    "url": "https://www.arbeiterbrewing.com/events/trivia-mafia-gwkcc-cbgm6-jftkl-5fllh-2xnsb-z94g4-llpll-k8awc-e4fk9-2fbwc-tbffr-2nrwk-c8yn8-nyr3d-sd8l4-jm7mh-bl4n4-6fgak-7aylg-xlxjz-bw88l-928cp-msre9-wffjy-fppan-bb546",
+    "sources": [
+      {
+        "name": "arbeiter-brewing",
+        "url": "https://www.arbeiterbrewing.com/events/trivia-mafia-gwkcc-cbgm6-jftkl-5fllh-2xnsb-z94g4-llpll-k8awc-e4fk9-2fbwc-tbffr-2nrwk-c8yn8-nyr3d-sd8l4-jm7mh-bl4n4-6fgak-7aylg-xlxjz-bw88l-928cp-msre9-wffjy-fppan-bb546",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "0a04cdd4793d",
+    "title": "Trivia Night",
+    "start": "2026-10-28T19:00:00-05:00",
+    "end": "2026-10-28T20:00:00-05:00",
+    "allDay": false,
+    "venue": "Elm Creek Brewing",
+    "venueKey": "elm-creek-brewing",
+    "city": "Champlin",
+    "category": "food-drink",
+    "tags": [
+      "trivia"
+    ],
+    "size": "S",
+    "url": "https://www.elmcreekbrewing.com/events/zyccsmfzbp35yt4-lf8bb-r46gj-5zcaw-w4znr-f3j24-wmxkl-8jby4-art59-echzn",
+    "sources": [
+      {
+        "name": "elm-creek-brewing",
+        "url": "https://www.elmcreekbrewing.com/events/zyccsmfzbp35yt4-lf8bb-r46gj-5zcaw-w4znr-f3j24-wmxkl-8jby4-art59-echzn",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "3f71056c4c82",
+    "title": "FREE Meat Raffle",
+    "start": "2026-10-29T18:30:00-05:00",
+    "end": "2026-10-29T20:30:00-05:00",
+    "allDay": false,
+    "venue": "Elm Creek Brewing",
+    "venueKey": "elm-creek-brewing",
+    "city": "Champlin",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.elmcreekbrewing.com/events/ax7zyfgfhs3xsw7-gz47d-t2ts5-2dztk-sjb86-73mg9-44yc9-73c6x-xctzk-2ckje-xcysm-7hjr8-62z5k-6cz2d-xmdr8-kde7p-jt393-nsffs-jtr89-ddkzs-xfm57-l99ba-wk3nm-enfyy",
+    "sources": [
+      {
+        "name": "elm-creek-brewing",
+        "url": "https://www.elmcreekbrewing.com/events/ax7zyfgfhs3xsw7-gz47d-t2ts5-2dztk-sjb86-73mg9-44yc9-73c6x-xctzk-2ckje-xcysm-7hjr8-62z5k-6cz2d-xmdr8-kde7p-jt393-nsffs-jtr89-ddkzs-xfm57-l99ba-wk3nm-enfyy",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  }
+]

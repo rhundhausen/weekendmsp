@@ -1,5 +1,47 @@
 [
   {
+    "id": "8da7934cd743",
+    "title": "Holidays On Nicollet",
+    "start": "2026-12-01T10:00:00-06:00",
+    "end": "2026-12-01T17:00:00-06:00",
+    "allDay": false,
+    "venue": "IDS Center",
+    "venueKey": "ids-center",
+    "city": "Minneapolis",
+    "category": "markets-shopping",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.mplscraftmarket.com/marketfeed/hon1201",
+    "sources": [
+      {
+        "name": "minneapolis-craft-market",
+        "url": "https://www.mplscraftmarket.com/marketfeed/hon1201",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "641e0dd94885",
+    "title": "Family History Research in the Bygdelag Special Collections Room",
+    "start": "2026-12-01T13:00:00-06:00",
+    "end": "2026-12-01T15:30:00-06:00",
+    "allDay": false,
+    "venue": "Norway House",
+    "venueKey": "norway-house",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.norwayhouse.org/event-calendar/family-history-research-in-the-bygdelag-special-collections-room-m79g7-fegzr-dsxdf-dn6mt-3h6jx-elryh",
+    "sources": [
+      {
+        "name": "norway-house",
+        "url": "https://www.norwayhouse.org/event-calendar/family-history-research-in-the-bygdelag-special-collections-room-m79g7-fegzr-dsxdf-dn6mt-3h6jx-elryh",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
     "id": "8e32d349f020",
     "title": "Landscape After Battle",
     "start": "2026-12-01T15:15:00-06:00",
@@ -18,6 +60,50 @@
         "name": "trylon-cinema",
         "url": "https://www.trylon.org/?post_type=film&p=213672",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "50ea7b6cdb6a",
+    "title": "Vinterfest: Celebrating our Going Viking Award Honorees",
+    "start": "2026-12-01T17:00:00-06:00",
+    "end": "2026-12-01T20:30:00-06:00",
+    "allDay": false,
+    "venue": "Norway House",
+    "venueKey": "norway-house",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.norwayhouse.org/event-calendar/vinterfest-2026",
+    "sources": [
+      {
+        "name": "norway-house",
+        "url": "https://www.norwayhouse.org/event-calendar/vinterfest-2026",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "d90c9a883b12",
+    "title": "Trivia Mafia",
+    "start": "2026-12-01T19:00:00-06:00",
+    "end": "2026-12-01T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Arbeiter Brewing",
+    "venueKey": "arbeiter-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [
+      "trivia"
+    ],
+    "size": "S",
+    "url": "https://www.arbeiterbrewing.com/events/trivia-mafia-gwkcc-cbgm6-jftkl-5fllh-2xnsb-z94g4-llpll-k8awc-e4fk9-2fbwc-tbffr-2nrwk-c8yn8-nyr3d-sd8l4-jm7mh-bl4n4-6fgak-7aylg-xlxjz-bw88l-928cp-msre9-wffjy-fppan-bb546-e3nc9-9j7mf-kxt7l-5ae8n",
+    "sources": [
+      {
+        "name": "arbeiter-brewing",
+        "url": "https://www.arbeiterbrewing.com/events/trivia-mafia-gwkcc-cbgm6-jftkl-5fllh-2xnsb-z94g4-llpll-k8awc-e4fk9-2fbwc-tbffr-2nrwk-c8yn8-nyr3d-sd8l4-jm7mh-bl4n4-6fgak-7aylg-xlxjz-bw88l-928cp-msre9-wffjy-fppan-bb546-e3nc9-9j7mf-kxt7l-5ae8n",
+        "fetchedAt": "2026-12-06T21:32:26Z"
       }
     ]
   },
@@ -42,6 +128,27 @@
         "name": "gopher-athletics",
         "url": "https://admin.gophersports.com/calendar.aspx?game_id=23171&sport_id=9",
         "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "a25cce50cdd5",
+    "title": "Holidays On Nicollet",
+    "start": "2026-12-02T10:00:00-06:00",
+    "end": "2026-12-02T17:00:00-06:00",
+    "allDay": false,
+    "venue": "IDS Center",
+    "venueKey": "ids-center",
+    "city": "Minneapolis",
+    "category": "markets-shopping",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.mplscraftmarket.com/marketfeed/hon1202",
+    "sources": [
+      {
+        "name": "minneapolis-craft-market",
+        "url": "https://www.mplscraftmarket.com/marketfeed/hon1202",
+        "fetchedAt": "2026-12-06T21:32:26Z"
       }
     ]
   },
@@ -178,6 +285,29 @@
     ]
   },
   {
+    "id": "7cedbffd5fda",
+    "title": "Trivia Mafia",
+    "start": "2026-12-02T19:00:00-06:00",
+    "end": "2026-12-02T20:30:00-06:00",
+    "allDay": false,
+    "venue": "Elm Creek Brewing",
+    "venueKey": "elm-creek-brewing",
+    "city": "Champlin",
+    "category": "food-drink",
+    "tags": [
+      "trivia"
+    ],
+    "size": "S",
+    "url": "https://www.elmcreekbrewing.com/events/n6xgvv1tzby1iqje7zkobye1ogfa3m",
+    "sources": [
+      {
+        "name": "elm-creek-brewing",
+        "url": "https://www.elmcreekbrewing.com/events/n6xgvv1tzby1iqje7zkobye1ogfa3m",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
     "id": "8ae738c4f83b",
     "title": "The University of St. Thomas Women's Basketball at Minnesota",
     "start": "2026-12-02T19:00:00-06:00",
@@ -220,6 +350,48 @@
         "name": "hamline-athletics",
         "url": "https://hamlineathletics.com/calendar.aspx?game_id=9756&sport_id=12",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "03e31c7df32a",
+    "title": "The Wildwoods with LaPlant Road",
+    "start": "2026-12-02T19:30:00-06:00",
+    "end": "2026-12-02T22:30:00-06:00",
+    "allDay": false,
+    "venue": "Cedar Cultural Center",
+    "venueKey": "cedar-cultural-center",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.thecedar.org/events/the-wildwoods-2026",
+    "sources": [
+      {
+        "name": "cedar-cultural-center",
+        "url": "https://www.thecedar.org/events/the-wildwoods-2026",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "343052b23b0b",
+    "title": "Holidays On Nicollet",
+    "start": "2026-12-03T10:00:00-06:00",
+    "end": "2026-12-03T17:00:00-06:00",
+    "allDay": false,
+    "venue": "IDS Center",
+    "venueKey": "ids-center",
+    "city": "Minneapolis",
+    "category": "markets-shopping",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.mplscraftmarket.com/marketfeed/hon1203",
+    "sources": [
+      {
+        "name": "minneapolis-craft-market",
+        "url": "https://www.mplscraftmarket.com/marketfeed/hon1203",
+        "fetchedAt": "2026-12-06T21:32:26Z"
       }
     ]
   },
@@ -294,6 +466,50 @@
     ]
   },
   {
+    "id": "8c2b3b9deaf7",
+    "title": "Free Meat Raffle",
+    "start": "2026-12-03T18:30:00-06:00",
+    "end": "2026-12-03T20:30:00-06:00",
+    "allDay": false,
+    "venue": "Elm Creek Brewing",
+    "venueKey": "elm-creek-brewing",
+    "city": "Champlin",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.elmcreekbrewing.com/events/free-meat-raffle",
+    "sources": [
+      {
+        "name": "elm-creek-brewing",
+        "url": "https://www.elmcreekbrewing.com/events/free-meat-raffle",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "eaaa8e95c0fe",
+    "title": "Movie Night: Gremlins",
+    "start": "2026-12-03T18:30:00-06:00",
+    "end": "2026-12-03T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Arbeiter Brewing",
+    "venueKey": "arbeiter-brewing",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "url": "https://www.arbeiterbrewing.com/events/movie-night-gremlins",
+    "sources": [
+      {
+        "name": "arbeiter-brewing",
+        "url": "https://www.arbeiterbrewing.com/events/movie-night-gremlins",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
     "id": "2766379dc942",
     "title": "The University of St. Thomas Men's Basketball vs North Central (MN)",
     "start": "2026-12-03T19:00:00-06:00",
@@ -342,6 +558,27 @@
     ]
   },
   {
+    "id": "ea35cf1deb17",
+    "title": "An Evening with Peter Mulvey & Friends",
+    "start": "2026-12-03T19:30:00-06:00",
+    "end": "2026-12-03T22:30:00-06:00",
+    "allDay": false,
+    "venue": "Cedar Cultural Center",
+    "venueKey": "cedar-cultural-center",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.thecedar.org/events/an-evening-with-peter-mulvey-and-friends",
+    "sources": [
+      {
+        "name": "cedar-cultural-center",
+        "url": "https://www.thecedar.org/events/an-evening-with-peter-mulvey-and-friends",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
     "id": "f1456d12f5a7",
     "title": "Augsburg University Men's Wrestling vs #6 Augsburg University vs. #10 Loras College",
     "start": "2026-12-03T19:30:00-06:00",
@@ -366,6 +603,27 @@
     ]
   },
   {
+    "id": "81b5ea1d3eac",
+    "title": "Holidays On Nicollet",
+    "start": "2026-12-04T10:00:00-06:00",
+    "end": "2026-12-04T17:00:00-06:00",
+    "allDay": false,
+    "venue": "IDS Center",
+    "venueKey": "ids-center",
+    "city": "Minneapolis",
+    "category": "markets-shopping",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.mplscraftmarket.com/marketfeed/hon1204",
+    "sources": [
+      {
+        "name": "minneapolis-craft-market",
+        "url": "https://www.mplscraftmarket.com/marketfeed/hon1204",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
     "id": "a976089265dd",
     "title": "Reds in 4K",
     "start": "2026-12-04T13:00:00-06:00",
@@ -384,6 +642,48 @@
         "name": "trylon-cinema",
         "url": "https://www.trylon.org/?post_type=film&p=213776",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "a07924dcc47d",
+    "title": "Krumkake with the flavors of Christmas",
+    "start": "2026-12-04T15:00:00-06:00",
+    "end": "2026-12-04T16:30:00-06:00",
+    "allDay": false,
+    "venue": "Norway House",
+    "venueKey": "norway-house",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.norwayhouse.org/event-calendar/krumkake-with-the-flavors-of-christmas-jt7cr-94kba-n8kmp-ksrx6",
+    "sources": [
+      {
+        "name": "norway-house",
+        "url": "https://www.norwayhouse.org/event-calendar/krumkake-with-the-flavors-of-christmas-jt7cr-94kba-n8kmp-ksrx6",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "f2d9eb8b3758",
+    "title": "Early Evening Jazz: Ross Clowser / Josh Granowski",
+    "start": "2026-12-04T16:30:00-06:00",
+    "end": "2026-12-04T18:30:00-06:00",
+    "allDay": false,
+    "venue": "Berlin",
+    "venueKey": "berlin",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.berlinmpls.com/calendar/early-evening-jazz-ross-clowser-josh-granowski-dec-2026",
+    "sources": [
+      {
+        "name": "berlin",
+        "url": "https://www.berlinmpls.com/calendar/early-evening-jazz-ross-clowser-josh-granowski-dec-2026",
+        "fetchedAt": "2026-12-06T21:32:26Z"
       }
     ]
   },
@@ -600,6 +900,27 @@
     ]
   },
   {
+    "id": "49d9932f713f",
+    "title": "Mississippi Hot Club",
+    "start": "2026-12-04T19:30:00-06:00",
+    "end": "2026-12-04T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Berlin",
+    "venueKey": "berlin",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.berlinmpls.com/calendar/mississippi-hot-club-dec-2026",
+    "sources": [
+      {
+        "name": "berlin",
+        "url": "https://www.berlinmpls.com/calendar/mississippi-hot-club-dec-2026",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
     "id": "8138ef4de81d",
     "title": "Concert: Bach's Christmas Oratorio, Dec. 4, 2026",
     "start": "2026-12-04T19:30:00-06:00",
@@ -623,6 +944,48 @@
     ]
   },
   {
+    "id": "93d15b3dd9af",
+    "title": "Dos Santos with KG4 and DJ Miguel Vargas",
+    "start": "2026-12-04T20:00:00-06:00",
+    "end": "2026-12-04T23:00:00-06:00",
+    "allDay": false,
+    "venue": "Cedar Cultural Center",
+    "venueKey": "cedar-cultural-center",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.thecedar.org/events/dos-santos",
+    "sources": [
+      {
+        "name": "cedar-cultural-center",
+        "url": "https://www.thecedar.org/events/dos-santos",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "7980099bfb20",
+    "title": "Late Night Lounge: Rhythm Rotation by DJ McShellen",
+    "start": "2026-12-04T22:30:00-06:00",
+    "end": "2026-12-05T00:30:00-06:00",
+    "allDay": false,
+    "venue": "Berlin",
+    "venueKey": "berlin",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.berlinmpls.com/calendar/late-night-lounge-dj-mcshellen-december-2026",
+    "sources": [
+      {
+        "name": "berlin",
+        "url": "https://www.berlinmpls.com/calendar/late-night-lounge-dj-mcshellen-december-2026",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
     "id": "5875a34b5eb2",
     "title": "Assisted Long Run",
     "start": "2026-12-05T08:00:00-06:00",
@@ -639,6 +1002,72 @@
         "name": "mill-city-running",
         "url": "https://www.millcityrunning.com/pages/calendar#?event-id=85448",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "356a178950ff",
+    "title": "Holidays On Nicollet",
+    "start": "2026-12-05T10:00:00-06:00",
+    "end": "2026-12-05T17:00:00-06:00",
+    "allDay": false,
+    "venue": "IDS Center",
+    "venueKey": "ids-center",
+    "city": "Minneapolis",
+    "category": "markets-shopping",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.mplscraftmarket.com/marketfeed/hon1205",
+    "sources": [
+      {
+        "name": "minneapolis-craft-market",
+        "url": "https://www.mplscraftmarket.com/marketfeed/hon1205",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "43fa25fbd04a",
+    "title": "Field & Festival Holiday Market 2026",
+    "start": "2026-12-05T10:00:00-06:00",
+    "end": "2026-12-05T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Wagners Garden Center",
+    "venueKey": "wagners-garden-center",
+    "city": "Minneapolis",
+    "category": "holiday-seasonal",
+    "tags": [
+      "festival",
+      "holiday-market"
+    ],
+    "size": "L",
+    "url": "https://www.mplscraftmarket.com/marketfeed/field-amp-festival-holiday-market-2024-mnldg-c86je-7lbxc-5f3wl-amb72-sf9gf-hbde9-ky2ak-xsk8m",
+    "sources": [
+      {
+        "name": "minneapolis-craft-market",
+        "url": "https://www.mplscraftmarket.com/marketfeed/field-amp-festival-holiday-market-2024-mnldg-c86je-7lbxc-5f3wl-amb72-sf9gf-hbde9-ky2ak-xsk8m",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "4e5759dd0ef9",
+    "title": "Level Up Your Lefse with Heidi Eger",
+    "start": "2026-12-05T10:30:00-06:00",
+    "end": "2026-12-05T15:30:00-06:00",
+    "allDay": false,
+    "venue": "Norway House",
+    "venueKey": "norway-house",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.norwayhouse.org/event-calendar/level-up-your-lefse-with-heidi-eger",
+    "sources": [
+      {
+        "name": "norway-house",
+        "url": "https://www.norwayhouse.org/event-calendar/level-up-your-lefse-with-heidi-eger",
+        "fetchedAt": "2026-12-06T21:32:26Z"
       }
     ]
   },
@@ -685,6 +1114,71 @@
       }
     ],
     "description": "L 119-175 Streaming Video: https://miacsportsnetwork.com/macalester/?B=4865465"
+  },
+  {
+    "id": "848cdf89f530",
+    "title": "\"The Christmas Wish\" by Lori Evert",
+    "start": "2026-12-05T11:00:00-06:00",
+    "end": "2026-12-05T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Norway House",
+    "venueKey": "norway-house",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.norwayhouse.org/event-calendar/troll-stories-in-the-saga-center-2xal3-yehja",
+    "sources": [
+      {
+        "name": "norway-house",
+        "url": "https://www.norwayhouse.org/event-calendar/troll-stories-in-the-saga-center-2xal3-yehja",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "3e4edfbce980",
+    "title": "A Handmade Holiday Market 2026",
+    "start": "2026-12-05T12:00:00-06:00",
+    "end": "2026-12-05T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Bruhaven Craft Co.",
+    "venueKey": "bruhaven-craft-co",
+    "city": "Minneapolis",
+    "category": "holiday-seasonal",
+    "tags": [
+      "holiday-market"
+    ],
+    "size": "M",
+    "url": "https://www.mplscraftmarket.com/marketfeed/a-handmade-holiday-market-2024-2mbwp-gmhpb-jn8ep-9yss7-hmzgj-r2mpk",
+    "sources": [
+      {
+        "name": "minneapolis-craft-market",
+        "url": "https://www.mplscraftmarket.com/marketfeed/a-handmade-holiday-market-2024-2mbwp-gmhpb-jn8ep-9yss7-hmzgj-r2mpk",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "48c454e77c04",
+    "title": "MPLS Guitars Beer & Gear Market",
+    "start": "2026-12-05T12:00:00-06:00",
+    "end": "2026-12-05T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Arbeiter Brewing",
+    "venueKey": "arbeiter-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.arbeiterbrewing.com/events/mpls-guitars-beer-gear-market",
+    "sources": [
+      {
+        "name": "arbeiter-brewing",
+        "url": "https://www.arbeiterbrewing.com/events/mpls-guitars-beer-gear-market",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
   },
   {
     "id": "3f6c9e61465b",
@@ -957,6 +1451,27 @@
     ]
   },
   {
+    "id": "cd2163919198",
+    "title": "Early Evening Jazz: Dean Magraw + Suwal Singh ft. Fairooz Nazifa",
+    "start": "2026-12-05T16:30:00-06:00",
+    "end": "2026-12-05T18:30:00-06:00",
+    "allDay": false,
+    "venue": "Berlin",
+    "venueKey": "berlin",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.berlinmpls.com/calendar/early-evening-jazz-suwal-singh-dean-magraw",
+    "sources": [
+      {
+        "name": "berlin",
+        "url": "https://www.berlinmpls.com/calendar/early-evening-jazz-suwal-singh-dean-magraw",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
     "id": "27c7f243ec05",
     "title": "The University of St. Thomas Men's Hockey vs Omaha",
     "start": "2026-12-05T18:00:00-06:00",
@@ -1007,6 +1522,29 @@
     ]
   },
   {
+    "id": "b53c27803287",
+    "title": "Live Music: Madeline Kadlec",
+    "start": "2026-12-05T18:00:00-06:00",
+    "end": "2026-12-05T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Elm Creek Brewing",
+    "venueKey": "elm-creek-brewing",
+    "city": "Champlin",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.elmcreekbrewing.com/events/52u0ayud6nu97ov085j2rm27iamtrd",
+    "sources": [
+      {
+        "name": "elm-creek-brewing",
+        "url": "https://www.elmcreekbrewing.com/events/52u0ayud6nu97ov085j2rm27iamtrd",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
     "id": "c0ac2164efac",
     "title": "University of Minnesota Women's Hockey vs Wisconsin",
     "start": "2026-12-05T19:00:00-06:00",
@@ -1028,6 +1566,69 @@
         "name": "gopher-athletics",
         "url": "https://admin.gophersports.com/calendar.aspx?game_id=22987&sport_id=17",
         "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "2324c9b5e906",
+    "title": "Blue Earth Sound",
+    "start": "2026-12-05T19:30:00-06:00",
+    "end": "2026-12-05T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Berlin",
+    "venueKey": "berlin",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.berlinmpls.com/calendar/blue-earth-sound-december-2026",
+    "sources": [
+      {
+        "name": "berlin",
+        "url": "https://www.berlinmpls.com/calendar/blue-earth-sound-december-2026",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "72df021a74a9",
+    "title": "Arlen with Abby Webster",
+    "start": "2026-12-05T20:00:00-06:00",
+    "end": "2026-12-05T23:00:00-06:00",
+    "allDay": false,
+    "venue": "Cedar Cultural Center",
+    "venueKey": "cedar-cultural-center",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.thecedar.org/events/arlen-with-abby-webster",
+    "sources": [
+      {
+        "name": "cedar-cultural-center",
+        "url": "https://www.thecedar.org/events/arlen-with-abby-webster",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "788f161ea3eb",
+    "title": "Late Night Lounge: DJ Maracuya",
+    "start": "2026-12-05T22:30:00-06:00",
+    "end": "2026-12-06T00:30:00-06:00",
+    "allDay": false,
+    "venue": "Berlin",
+    "venueKey": "berlin",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.berlinmpls.com/calendar/late-night-lounge-dj-maracuya-december-2026",
+    "sources": [
+      {
+        "name": "berlin",
+        "url": "https://www.berlinmpls.com/calendar/late-night-lounge-dj-maracuya-december-2026",
+        "fetchedAt": "2026-12-06T21:32:26Z"
       }
     ]
   },
@@ -1100,6 +1701,30 @@
     ]
   },
   {
+    "id": "3d9b30ccc7ed",
+    "title": "Field & Festival Holiday Market 2026",
+    "start": "2026-12-06T10:00:00-06:00",
+    "end": "2026-12-06T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Wagners Garden Center",
+    "venueKey": "wagners-garden-center",
+    "city": "Minneapolis",
+    "category": "holiday-seasonal",
+    "tags": [
+      "festival",
+      "holiday-market"
+    ],
+    "size": "L",
+    "url": "https://www.mplscraftmarket.com/marketfeed/field-amp-festival-holiday-market-2024-mnldg-c86je-7lbxc-5f3wl-amb72-sf9gf-hbde9-ky2ak-xsk8m-rc7r7",
+    "sources": [
+      {
+        "name": "minneapolis-craft-market",
+        "url": "https://www.mplscraftmarket.com/marketfeed/field-amp-festival-holiday-market-2024-mnldg-c86je-7lbxc-5f3wl-amb72-sf9gf-hbde9-ky2ak-xsk8m-rc7r7",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
     "id": "3c5167ebc39d",
     "title": "Public Skating",
     "start": "2026-12-06T12:00:00-06:00",
@@ -1144,6 +1769,140 @@
         "name": "56-brewing",
         "url": "https://56brewing.com/event/beer-clay-cutout-ornaments/",
         "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "94eda7e0450d",
+    "title": "An Eidem Farm Christmas",
+    "start": "2026-12-06T12:00:00-06:00",
+    "end": "2026-12-06T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Historic Eidem Farm",
+    "venueKey": "historic-eidem-farm",
+    "city": "Brooklyn Park",
+    "category": "community-civic",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://www.brooklynpark.org/event/an-eidem-farm-christmas/",
+    "description": "Experience the Christmas traditions from over 100 years ago! Join us on Sunday, December 6 from 12-3 p.m. at Historic Eidem Farm for An Eidem Farm Christmas. St. Nicholas will be onsite handing out candy canes, there will be a cooking demonstration in the house, cookie decorating, activities in t...",
+    "sources": [
+      {
+        "name": "city-of-brooklyn-park",
+        "url": "https://www.brooklynpark.org/event/an-eidem-farm-christmas/",
+        "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "e4f256af4f8e",
+    "title": "Puppies & Portraits Adoption Event",
+    "start": "2026-12-06T12:30:00-06:00",
+    "end": "2026-12-06T14:30:00-06:00",
+    "allDay": false,
+    "venue": "Arbeiter Brewing",
+    "venueKey": "arbeiter-brewing",
+    "city": "Minneapolis",
+    "category": "nightlife-social",
+    "tags": [
+      "pet-adoption"
+    ],
+    "size": "S",
+    "url": "https://www.arbeiterbrewing.com/events/puppies-portraits-adoption-event",
+    "sources": [
+      {
+        "name": "arbeiter-brewing",
+        "url": "https://www.arbeiterbrewing.com/events/puppies-portraits-adoption-event",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "3db61548d59a",
+    "title": "Lefse with Heidi Eger",
+    "start": "2026-12-06T13:00:00-06:00",
+    "end": "2026-12-06T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Norway House",
+    "venueKey": "norway-house",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.norwayhouse.org/event-calendar/2f8rmbc3achbbkw8h864pf65bb542d-rhxwc-3pcj6",
+    "sources": [
+      {
+        "name": "norway-house",
+        "url": "https://www.norwayhouse.org/event-calendar/2f8rmbc3achbbkw8h864pf65bb542d-rhxwc-3pcj6",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "a78428e5fac1",
+    "title": "Dragon Inn in 4K",
+    "start": "2026-12-06T13:15:00-06:00",
+    "end": "2026-12-06T14:15:00-06:00",
+    "allDay": false,
+    "venue": "Trylon Cinema",
+    "venueKey": "trylon-cinema",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.trylon.org/?post_type=film&p=213814",
+    "description": "Sunday, December 6–Tuesday, December 8",
+    "sources": [
+      {
+        "name": "trylon-cinema",
+        "url": "https://www.trylon.org/?post_type=film&p=213814",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "4a83e669d081",
+    "title": "Here, Now: Art in Architecture",
+    "start": "2026-12-06T14:00:00-06:00",
+    "end": "2026-12-06T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Minnesota Museum of American Art",
+    "venueKey": "minnesota-museum-of-american-art",
+    "city": "Saint Paul",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://mmaa.org/mevent/here-now-art-in-architecture/",
+    "description": "Join us—Sunday, 12/6, at 2 pm—for a free guided tour of “HERE, NOW: Selections from the M’s Permanent Collection.” This month’s topic: The art of architecture, and the architecture of art. Get an insider look at the historic Pioneer-Endicott Building. No registration required. Bring your curiosit...",
+    "sources": [
+      {
+        "name": "minnesota-museum-of-american-art",
+        "url": "https://mmaa.org/mevent/here-now-art-in-architecture/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "09a417e8981f",
+    "title": "Vikings v. Carolina Panthers",
+    "start": "2026-12-06T15:25:00-06:00",
+    "allDay": false,
+    "venue": "U.S. Bank Stadium",
+    "venueKey": "u-s-bank-stadium",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [],
+    "size": "XL",
+    "url": "https://www.usbankstadium.com/events/detail/vikings-panthers-2026",
+    "description": "The Minnesota Vikings play at home on Sunday, December 6 against the Carolina Panthers in Week 13 at 3:25 pm CT.",
+    "sources": [
+      {
+        "name": "u-s-bank-stadium",
+        "url": "https://www.usbankstadium.com/events/detail/vikings-panthers-2026",
+        "fetchedAt": "2026-12-06T18:43:18Z"
       }
     ]
   }

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "814b17a4fbb0",
+    "title": "Lyndale Cookie Exchange",
+    "start": "2025-12-13T10:00:00-06:00",
+    "end": "2025-12-13T11:00:00-06:00",
+    "allDay": false,
+    "venue": "SNAC Office (3537 Nicollet Ave)",
+    "venueKey": "snac-office-3537-nicollet-ave",
+    "city": "Minneapolis",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.lyndale.org/events/lyndale-cookie-exchange",
+    "sources": [
+      {
+        "name": "lyndale-neighborhood-association",
+        "url": "https://www.lyndale.org/events/lyndale-cookie-exchange",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  }
+]

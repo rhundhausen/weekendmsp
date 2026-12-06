@@ -1,0 +1,46 @@
+[
+  {
+    "id": "56cb3a045cc2",
+    "title": "Garage Sales Day",
+    "start": "2026-05-16T09:00:00-05:00",
+    "end": "2026-05-16T14:00:00-05:00",
+    "allDay": false,
+    "venue": "Lyndale Neighborhood",
+    "venueKey": "lyndale-neighborhood",
+    "city": "Minneapolis",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.lyndale.org/events/garage-sales-day",
+    "sources": [
+      {
+        "name": "lyndale-neighborhood-association",
+        "url": "https://www.lyndale.org/events/garage-sales-day",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "8c5f6d85305d",
+    "title": "Wheels & Bike Rodeo",
+    "start": "2026-05-16T11:00:00-05:00",
+    "end": "2026-05-16T14:00:00-05:00",
+    "allDay": false,
+    "venue": "Painter Park",
+    "venueKey": "painter-park",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [
+      "rodeo"
+    ],
+    "size": "L",
+    "url": "https://www.lyndale.org/events/wheels-bike-rodeo",
+    "sources": [
+      {
+        "name": "lyndale-neighborhood-association",
+        "url": "https://www.lyndale.org/events/wheels-bike-rodeo",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9e83b448ab27",
+    "title": "Lyndale Book Fest",
+    "start": "2026-04-16T18:00:00-05:00",
+    "end": "2026-04-16T19:30:00-05:00",
+    "allDay": false,
+    "venue": "Painter Park",
+    "venueKey": "painter-park",
+    "city": "Minneapolis",
+    "category": "festivals",
+    "tags": [
+      "festival"
+    ],
+    "size": "L",
+    "url": "https://www.lyndale.org/events/book-fest",
+    "sources": [
+      {
+        "name": "lyndale-neighborhood-association",
+        "url": "https://www.lyndale.org/events/book-fest",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "6650dc0f6ab6",
+    "title": "Spring Litter Outta Lyndale",
+    "start": "2026-04-18T10:00:00-05:00",
+    "end": "2026-04-18T12:00:00-05:00",
+    "allDay": false,
+    "venue": "SNAC Office",
+    "venueKey": "snac-office",
+    "city": "Minneapolis",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.lyndale.org/events/litter-outta-lyndale",
+    "sources": [
+      {
+        "name": "lyndale-neighborhood-association",
+        "url": "https://www.lyndale.org/events/litter-outta-lyndale",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "9761b9fe7bde",
+    "title": "Fix & Repair Clinic",
+    "start": "2026-04-18T12:00:00-05:00",
+    "end": "2026-04-18T15:00:00-05:00",
+    "allDay": false,
+    "venue": "Midtown Global Market",
+    "venueKey": "midtown-global-market",
+    "city": "Minneapolis",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.lyndale.org/events/repair",
+    "sources": [
+      {
+        "name": "lyndale-neighborhood-association",
+        "url": "https://www.lyndale.org/events/repair",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  }
+]

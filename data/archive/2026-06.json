@@ -1,0 +1,48 @@
+[
+  {
+    "id": "80bc24e316af",
+    "title": "Lyndale Plant Sale & Garden Tool Swap",
+    "start": "2026-06-06T10:00:00-05:00",
+    "end": "2026-06-06T14:00:00-05:00",
+    "allDay": false,
+    "venue": "Painter Park",
+    "venueKey": "painter-park",
+    "city": "Minneapolis",
+    "category": "markets-shopping",
+    "tags": [
+      "plant-sale"
+    ],
+    "size": "M",
+    "url": "https://www.lyndale.org/events/lyndale-plant-sale",
+    "sources": [
+      {
+        "name": "lyndale-neighborhood-association",
+        "url": "https://www.lyndale.org/events/lyndale-plant-sale",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "7cf7f9c16189",
+    "title": "Monarch Conservation Workshop at Pillsbury Garden",
+    "start": "2026-06-09T17:00:00-05:00",
+    "end": "2026-06-09T18:00:00-05:00",
+    "allDay": false,
+    "venue": "Pillsbury Garden",
+    "venueKey": "pillsbury-garden",
+    "city": "Minneapolis",
+    "category": "learning-business",
+    "tags": [
+      "workshop"
+    ],
+    "size": "S",
+    "url": "https://www.lyndale.org/events/monarch-conservation-workshop",
+    "sources": [
+      {
+        "name": "lyndale-neighborhood-association",
+        "url": "https://www.lyndale.org/events/monarch-conservation-workshop",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  }
+]
