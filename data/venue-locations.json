@@ -10,6 +10,13 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "318-cafe": {
+    "lat": 44.90173865415,
+    "lon": -93.567966590985,
+    "address": "318 Water Street, Excelsior, MN 55331",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "3m-arena-at-mariucci": {
     "from": "none",
     "checked": "2026-12-06"
@@ -37,6 +44,11 @@
     "lon": -93.097104494194,
     "address": "75 5th St. W., Suite 222, Saint Paul, MN 55104",
     "from": "address",
+    "checked": "2026-12-06"
+  },
+  "afton-state-park-visitor-center": {
+    "address": "Afton State Park Trail, Hastings, MN 55033, USA, Hastings, MN, Hastings, MN",
+    "from": "none",
     "checked": "2026-12-06"
   },
   "all-around-rosemount": {
@@ -77,6 +89,13 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "arbeiter-brewing": {
+    "lat": 44.94723842725,
+    "lon": -93.233553130662,
+    "address": "3038 Minnehaha Avenue, Minneapolis, MN 55406",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "art-classroom": {
     "lat": 44.924426086908,
     "lon": -93.414158896163,
@@ -88,6 +107,20 @@
     "from": "none",
     "checked": "2026-12-06"
   },
+  "bad-weather-brewing": {
+    "lat": 44.938451590314,
+    "lon": -93.110829550285,
+    "address": "414 7th Street, West Saint Paul, MN 55102",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "bad-weather-brewing-company": {
+    "lat": 44.938451590314,
+    "lon": -93.110829550285,
+    "address": "414 7th St W, Saint Paul, MN",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "banquet-room": {
     "lat": 44.63923401439,
     "lon": -93.144161863665,
@@ -95,7 +128,18 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "barrel-theory-beer-company": {
+    "lat": 44.959255450079,
+    "lon": -93.19077489723,
+    "address": "550 Vandalia St #160, St Paul, MN 55114",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "baseline-tennis-courts": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
+  "bauhaus-brew-labs": {
     "from": "none",
     "checked": "2026-12-06"
   },
@@ -104,6 +148,10 @@
     "lon": -93.189389640937,
     "address": "2088 Larpenteur Avenue W, St Paul, 55113",
     "from": "page",
+    "checked": "2026-12-06"
+  },
+  "berlin": {
+    "from": "none",
     "checked": "2026-12-06"
   },
   "bethel-university": {
@@ -142,6 +190,13 @@
     "lat": 45.105304814388,
     "lon": -93.341212579987,
     "address": "8300 Noble Ave N, Brooklyn Park, MN 55443",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "bruhaven-craft-co": {
+    "lat": 44.969664579791,
+    "lon": -93.279415555696,
+    "address": "1368 La Salle Avenue, Minneapolis, MN 55403",
     "from": "page",
     "checked": "2026-12-06"
   },
@@ -192,6 +247,13 @@
     "lat": 44.946602878047,
     "lon": -93.110753875969,
     "address": "239 Selby Avenue, Saint Paul, MN 55102",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "cedar-cultural-center": {
+    "lat": 44.969690705675,
+    "lon": -93.247318964755,
+    "address": "416 Cedar Avenue, Minneapolis, MN 55454",
     "from": "page",
     "checked": "2026-12-06"
   },
@@ -421,6 +483,20 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "dreamers-vault-games-saint-louis-park": {
+    "lat": 44.948880996492,
+    "lon": -93.382052067313,
+    "address": "3015 Utah Ave S, St Louis Park, MN",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "dual-citizen-brewing-company": {
+    "lat": 44.9631096,
+    "lon": -93.1978006,
+    "address": "725 Raymond Avenue, Saint Paul, MN",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "dunwoody-college-of-technology": {
     "lat": 44.972122076927,
     "lon": -93.289708976033,
@@ -435,6 +511,13 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "eat-my-words-books": {
+    "lat": 44.989206062796,
+    "lon": -93.25097076165,
+    "address": "201 6th Street SE Minneapolis United States",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "edina-senior-center": {
     "lat": 44.907953,
     "lon": -93.355778,
@@ -447,6 +530,10 @@
     "lon": -93.2597211,
     "address": "1000 E 14th St, Minneapolis, MN 55404",
     "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "elm-creek-brewing": {
+    "from": "none",
     "checked": "2026-12-06"
   },
   "f-k-weyerhaeuser-aud-landmark-center": {
@@ -603,6 +690,13 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "hourglass-cafe-and-bar": {
+    "lat": 44.936200080131,
+    "lon": -93.114141644926,
+    "address": "560 7th St W, St Paul, MN",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "house-of-hope-presbyterian-church": {
     "lat": 44.9419075,
     "lon": -93.1331342,
@@ -617,6 +711,13 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "hyland-lake-park-reserve-visitor-center": {
+    "lat": 44.823365722615,
+    "lon": -93.378567389028,
+    "address": "10145 E Bush Lake Rd, Bloomington, MN",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "icehouse-mpls": {
     "lat": 44.9562887,
     "lon": -93.2783393,
@@ -624,8 +725,22 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "ids-center": {
+    "lat": 44.976368149496,
+    "lon": -93.272566763495,
+    "address": "747 Nicollet Avenue, Minneapolis, MN 55402",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "jean-k-freeman-aquatic-center": {
     "from": "none",
+    "checked": "2026-12-06"
+  },
+  "jensen-lake-trailhead-lebanon-hills-regional-park": {
+    "lat": 44.7798719,
+    "lon": -93.1608566,
+    "address": "1398 Carriage Hills Drive, Eagan, MN",
+    "from": "page",
     "checked": "2026-12-06"
   },
   "johanna-shores": {
@@ -664,6 +779,13 @@
     "lat": 44.927901,
     "lon": -93.3082473,
     "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "lake-monster-brewing": {
+    "lat": 44.959255450079,
+    "lon": -93.19077489723,
+    "address": "550 Vandalia Street, St Paul, MN",
+    "from": "page",
     "checked": "2026-12-06"
   },
   "lake-nokomis": {
@@ -766,6 +888,13 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "lyndale-lot-mn-river-bottoms": {
+    "lat": 44.8085533,
+    "lon": -93.2887857,
+    "address": "11115 Lyndale Avenue South, Bloomington, MN",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "macalester-college": {
     "from": "none",
     "checked": "2026-12-06"
@@ -817,6 +946,20 @@
     "lon": -93.2731966,
     "address": "2740 Marshall St NE, Minneapolis, MN 55418",
     "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "medicine-lake-plymouth-east-side-beach-parking-lot": {
+    "lat": 45.0153076,
+    "lon": -93.4177469,
+    "address": "1740 east medicine lake blvd, Plymouth, MN",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "midtown-global-market": {
+    "lat": 44.948415781521,
+    "lon": -93.261076928009,
+    "address": "920 E Lake Street, Minneapolis, MN 55407",
+    "from": "page",
     "checked": "2026-12-06"
   },
   "mill-city-running-northeast": {
@@ -884,6 +1027,13 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "murphy-hanrehan-park-reserve": {
+    "lat": 44.7241214,
+    "lon": -93.3487434,
+    "address": "15501 Murphy Lake Boulevard, Savage, MN",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "musser-cortile-landmark-center": {
     "lat": 44.945187045152,
     "lon": -93.097104494194,
@@ -931,10 +1081,17 @@
     "checked": "2026-12-06"
   },
   "northtown-library": {
-    "lat": 45.1615089,
-    "lon": -93.2500015,
+    "lat": 45.1595797,
+    "lon": -93.2502153,
     "address": "711 County Rd 10 NE, Blaine, MN 55434",
     "from": "zip",
+    "checked": "2026-12-06"
+  },
+  "norway-house": {
+    "lat": 44.962661709576,
+    "lon": -93.260831781183,
+    "address": "913 East Franklin Avenue, Minneapolis, MN 55404",
+    "from": "page",
     "checked": "2026-12-06"
   },
   "online": {
@@ -960,6 +1117,20 @@
     "lon": -93.0982893,
     "address": "345 Washington St, St. Paul, MN 55102",
     "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "orpheum-theatre": {
+    "lat": 44.976351126389,
+    "lon": -93.277182452867,
+    "address": "910 Hennepin AVE, Minneapolis, MN 55403",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "pantages-theatre": {
+    "lat": 44.977904159476,
+    "lon": -93.275033959,
+    "address": "710 Hennepin AVE, Minneapolis, MN 55403",
+    "from": "page",
     "checked": "2026-12-06"
   },
   "par-3-community-golf-course": {
@@ -1033,6 +1204,13 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "quincy-hall": {
+    "lat": 45.001381931598,
+    "lon": -93.251137619983,
+    "address": "1325 Quincy Street, Northeast Minneapolis, MN 55413",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "railway-crossing-at-golden-hills-dr": {
     "from": "none",
     "checked": "2026-12-06"
@@ -1041,6 +1219,13 @@
     "lat": 45.150980651545,
     "lon": -93.232430400769,
     "address": "1525 - 99th Lane NE, Blaine, MN 55449",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "richardson-nature-center": {
+    "lat": 44.845643395391,
+    "lon": -93.373025461769,
+    "address": "8737 E Bush Lake Rd, Bloomington, MN",
     "from": "page",
     "checked": "2026-12-06"
   },
@@ -1111,6 +1296,13 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "saint-paul-brewing": {
+    "lat": 44.962962390748,
+    "lon": -93.071075452062,
+    "address": "688 Minnehaha Ave E, St Paul, MN",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "saint-paul-rivercentre": {
     "lat": 44.94360633471,
     "lon": -93.10016867641,
@@ -1127,6 +1319,13 @@
   },
   "scott-county-fairgrounds": {
     "from": "none",
+    "checked": "2026-12-06"
+  },
+  "scott-county-historical-society": {
+    "lat": 44.796970185749,
+    "lon": -93.527755704741,
+    "address": "235 Fuller Street, South Shakopee, MN 55379",
+    "from": "page",
     "checked": "2026-12-06"
   },
   "seasons-52": {
@@ -1162,6 +1361,13 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "snac-office": {
+    "lat": 44.938856417639,
+    "lon": -93.277845710008,
+    "address": "3537 Nicollet Avenue, Minneapolis, MN 55408",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "southdale-center": {
     "lat": 44.883208592959,
     "lon": -93.325362744432,
@@ -1184,6 +1390,13 @@
     "lat": 44.930676289986,
     "lon": -93.135454060753,
     "address": "825 Jefferson Ave, St Paul, MN 55102",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "state-theatre": {
+    "lat": 44.97707081861,
+    "lon": -93.275961367753,
+    "address": "805 Hennepin AVE, Minneapolis, MN 55402",
     "from": "page",
     "checked": "2026-12-06"
   },
@@ -1246,6 +1459,11 @@
     "checked": "2026-12-06"
   },
   "theodore-wirth-regional-park": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
+  "thomas-c-savage-visitor-center-fort-snelling-state-park": {
+    "address": "Fort Snelling State Park Trail, Minneapolis, MN, Minneapolis, MN",
     "from": "none",
     "checked": "2026-12-06"
   },
@@ -1361,6 +1579,13 @@
     "from": "none",
     "checked": "2026-12-06"
   },
+  "wagners-garden-center": {
+    "lat": 44.893876475131,
+    "lon": -93.308748806869,
+    "address": "6024 Penn Avenue, South Minneapolis, MN 55410",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "walker-art-center": {
     "lat": 44.968844941449,
     "lon": -93.288437664072,
@@ -1400,6 +1625,13 @@
     "lat": 44.987825698838,
     "lon": -93.277293679067,
     "address": "729 N Washington Ave, Suite 600, Minneapolis, MN",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "wood-lake-nature-center": {
+    "lat": 44.882277760863,
+    "lon": -93.290618342799,
+    "address": "6710 Lake Shore Drive S, Richfield, MN",
     "from": "page",
     "checked": "2026-12-06"
   },
