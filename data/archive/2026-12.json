@@ -1098,5 +1098,53 @@
         "fetchedAt": "2026-12-06T16:33:14Z"
       }
     ]
+  },
+  {
+    "id": "3c5167ebc39d",
+    "title": "Public Skating",
+    "start": "2026-12-06T12:00:00-06:00",
+    "end": "2026-12-06T13:30:00-06:00",
+    "allDay": false,
+    "venue": "Burnsville Ice Center",
+    "venueKey": "burnsville-ice-center",
+    "city": "Burnsville",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22497",
+    "sources": [
+      {
+        "name": "city-of-burnsville",
+        "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22497",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "8d42fadcf8ca",
+    "title": "Beer & Clay: Cutout Ornaments",
+    "start": "2026-12-06T12:00:00-06:00",
+    "end": "2026-12-06T13:30:00-06:00",
+    "allDay": false,
+    "venue": "56 Brewing",
+    "venueKey": "56-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [
+      "brewery",
+      "kids"
+    ],
+    "size": "S",
+    "costTier": "$$$",
+    "url": "https://56brewing.com/event/beer-clay-cutout-ornaments/",
+    "description": "Come join us at Utepils for a delightful workshop on creating your very own ornaments! Students can make up to three ornaments from the clay slab provided and embellish them with textured rollers or with their own carving. Underglazes will also be provided to add color or paint a design. Beginner...",
+    "sources": [
+      {
+        "name": "56-brewing",
+        "url": "https://56brewing.com/event/beer-clay-cutout-ornaments/",
+        "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
   }
 ]

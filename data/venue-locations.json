@@ -325,6 +325,13 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "day-block-brewing-company": {
+    "lat": 44.975381626341,
+    "lon": -93.253111996286,
+    "address": "1105 S Washington Ave, Minneapolis, MN 55415",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
   "daytons-holiday-market": {
     "lat": 44.976848099895,
     "lon": -93.27235105426,
@@ -756,6 +763,13 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "modist-brewing-company": {
+    "lat": 44.9852671,
+    "lon": -93.2764831,
+    "address": "505 N 3rd St, Minneapolis, 55401",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
   "monticello-public-library": {
     "lat": 45.302081470375,
     "lon": -93.798542844426,
@@ -1184,6 +1198,13 @@
   "uptown": {
     "address": "Uptown, Minneapolis, MN, USA, Minneapolis, MN, Minneapolis, MN",
     "from": "none",
+    "checked": "2026-12-06"
+  },
+  "utepils": {
+    "lat": 44.9790369,
+    "lon": -93.3127737,
+    "address": "225 Thomas Ave N, Minneapolis, MN 55405",
+    "from": "feed",
     "checked": "2026-12-06"
   },
   "village-hall-including-kitchen": {
