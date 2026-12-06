@@ -69,6 +69,17 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "art-classroom": {
+    "lat": 44.924426086908,
+    "lon": -93.414158896163,
+    "address": "1111 Mainstreet, Hopkins, MN 55343",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "augsburg-university": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
   "banquet-room": {
     "lat": 44.63923401439,
     "lon": -93.144161863665,
@@ -119,6 +130,10 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "buetow-music-center-auditorium-300-hamline-ave-n-st-paul-mn-55104-usa": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
   "buffalo-community-center": {
     "lat": 45.174405249332,
     "lon": -93.876118920575,
@@ -138,6 +153,24 @@
     "lon": -93.2831006,
     "address": "4900 Mississippi Court, Minneapolis, MN 55430",
     "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "carpenter-st-croix-nature-center": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
+  "casket-arts": {
+    "lat": 45.005100223331,
+    "lon": -93.253098890151,
+    "address": "681 17th Ave NE, Minneapolis, MN 55413",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "cathedral-of-saint-paul": {
+    "lat": 44.946602878047,
+    "lon": -93.110753875969,
+    "address": "239 Selby Avenue, Saint Paul, MN 55102",
+    "from": "page",
     "checked": "2026-12-06"
   },
   "central-park": {
@@ -248,6 +281,17 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "comedy-corner-underground": {
+    "lat": 44.988459934315,
+    "lon": -93.254805034776,
+    "address": "400 E Hennepin Ave, Minneapolis, MN 55414",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "concordia-university-st-paul": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
   "coon-rapids-fire-station-3": {
     "lat": 45.172022146729,
     "lon": -93.347093146346,
@@ -316,6 +360,13 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "dunwoody-college-of-technology": {
+    "lat": 44.972122076927,
+    "lon": -93.289708976033,
+    "address": "818 Dunwoody Blvd., Minneapolis, MN 55403",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "east-ridge-high-school": {
     "lat": 44.8856927,
     "lon": -92.9333869,
@@ -349,6 +400,11 @@
     "lon": -93.185981190386,
     "address": "2077 Larpenteur Ave W, Falcon Heights, MN 55113",
     "from": "page",
+    "checked": "2026-12-06"
+  },
+  "farlows-on-the-water": {
+    "address": "2080 S McCall Rd, Englewood, FL",
+    "from": "none",
     "checked": "2026-12-06"
   },
   "forest-lake-city-center": {
@@ -393,11 +449,30 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "gibbs-farm": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
   "graco-park": {
     "lat": 44.9956488,
     "lon": -93.2704026,
     "address": "Sibley St. NE between 8th Ave. NE and 10th Ave. NE, Minneapolis, MN 55413",
     "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "graebner-memorial-chapel-1259-carroll-ave-st-paul-mn-55104-usa": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
+  "grand-casino-arena": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
+  "greater-twin-cities-youth-symphonies": {
+    "lat": 44.942205385949,
+    "lon": -93.084042487544,
+    "address": "10 River Park Plaza, Suite 730, St. Paul, MN 55107",
+    "from": "page",
     "checked": "2026-12-06"
   },
   "gustavus-adolphus-lutheran-church": {
@@ -407,10 +482,35 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "hamline-university": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
+  "hastings-chamber-of-commerce-and-tourism-bureau": {
+    "lat": 44.744416160542,
+    "lon": -92.853938817245,
+    "address": "200 2nd St W, Hastings, MN 55033",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "hidden-greens-golf-course": {
+    "lat": 44.658866182054,
+    "lon": -92.844569236784,
+    "address": "12977 200th St E, Hastings, MN 55033",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "historic-courthouse": {
     "lat": 45.052143922181,
     "lon": -92.807305315875,
     "address": "101 West Pine Street, Stillwater, MN 55082",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "historic-memorial-chapel": {
+    "lat": 44.9716037,
+    "lon": -93.2865024,
+    "address": "3600 Hennepin Avenue, Minneapolis, MN 55408",
     "from": "page",
     "checked": "2026-12-06"
   },
@@ -506,6 +606,13 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "lakewood-cemetery": {
+    "lat": 44.9716037,
+    "lon": -93.2865024,
+    "address": "3600 Hennepin Avenue, Minneapolis, MN 55408",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "landmark-center": {
     "lat": 44.945187045152,
     "lon": -93.097104494194,
@@ -525,6 +632,11 @@
     "lon": -93.097105,
     "address": "75 W 5th St, MN 55102",
     "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "las-sendas-golf-club": {
+    "address": "7555 E Eagle Crest Drive, Mesa, AZ 85207",
+    "from": "none",
     "checked": "2026-12-06"
   },
   "letoile-du-nord-french-immersion": {
@@ -566,6 +678,10 @@
     "lon": -93.2854596,
     "address": "Loring Park, Minneapolis, MN 55403",
     "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "macalester-college": {
+    "from": "none",
     "checked": "2026-12-06"
   },
   "main-property-farm-entrance": {
@@ -610,8 +726,16 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "mill-city-running-northeast": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
   "minn": {
     "from": "placeholder",
+    "checked": "2026-12-06"
+  },
+  "minneapolis-convention-center": {
+    "from": "none",
     "checked": "2026-12-06"
   },
   "minneapolis-parks": {
@@ -660,6 +784,17 @@
     "from": "address",
     "checked": "2026-12-06"
   },
+  "mve-biological-solutions": {
+    "lat": 44.551182671753,
+    "lon": -93.579538265613,
+    "address": "201 7th St NW, New Prague, MN 56071",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "new-prague": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
   "nicollet-island": {
     "lat": 44.9874602,
     "lon": -93.2648511,
@@ -682,8 +817,8 @@
     "checked": "2026-12-06"
   },
   "northtown-library": {
-    "lat": 45.1615089,
-    "lon": -93.2500015,
+    "lat": 45.1589755,
+    "lon": -93.2504263,
     "address": "711 County Rd 10 NE, Blaine, MN 55434",
     "from": "zip",
     "checked": "2026-12-06"
@@ -747,6 +882,13 @@
   },
   "please-register-to-receive-weekly-locations": {
     "from": "none",
+    "checked": "2026-12-06"
+  },
+  "plymouth-congregational-church": {
+    "lat": 44.964032607113,
+    "lon": -93.279246019626,
+    "address": "1919 LaSalle Avenue, Minneapolis, MN 55403",
+    "from": "page",
     "checked": "2026-12-06"
   },
   "police-and-public-works-campus": {
@@ -813,6 +955,13 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "roy-wilkins-auditorium": {
+    "lat": 44.94360633471,
+    "lon": -93.10016867641,
+    "address": "175 West Kellogg Boulevard, Saint Paul, 55102",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "saint-anthony-park-united-church-of-christ": {
     "lat": 44.9811464,
     "lon": -93.1903004,
@@ -820,11 +969,27 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "saint-paul-rivercentre": {
+    "lat": 44.94360633471,
+    "lon": -93.10016867641,
+    "address": "175 West Kellogg Boulevard, Saint Paul, 55102",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "science-museum-of-minnesota": {
     "lat": 44.943274416736,
     "lon": -93.098341978235,
     "address": "120 West Kellogg Blvd., St. Paul, MN 55102",
     "from": "page",
+    "checked": "2026-12-06"
+  },
+  "scott-county-fairgrounds": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
+  "seasons-52": {
+    "address": "8930 Tamiami Trail N, Naples, FL 34108",
+    "from": "none",
     "checked": "2026-12-06"
   },
   "second-harvest-heartland": {
@@ -887,11 +1052,33 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "studio-302-casket-arts-carriage-house-casket-arts": {
+    "lat": 45.005100223331,
+    "lon": -93.253098890151,
+    "address": "681 17th Ave NE, Minneapolis, MN 55413",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "target-center": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
   "ted-mann-concert-hall": {
     "lat": 44.9706865,
     "lon": -93.2417622,
     "address": "2128 S 4th St, Minneapolis, MN 55455",
     "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "the-e-m-pearson-theatre-312-hamline-ave-n-st-paul-mn-55104-usa": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
+  "theater": {
+    "lat": 44.924426086908,
+    "lon": -93.414158896163,
+    "address": "1111 Mainstreet, Hopkins, MN 55343",
+    "from": "page",
     "checked": "2026-12-06"
   },
   "theodore-wirth-park": {
@@ -926,6 +1113,27 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "trylon-cinema": {
+    "lat": 44.943003753544,
+    "lon": -93.23156831462,
+    "address": "2820 E 33rd St, Minneapolis, MN 55406",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "twin-city-model-railroad-museum": {
+    "lat": 44.962185248912,
+    "lon": -93.185665261067,
+    "address": "668 Transfer Road, Suite 8, Saint Paul, MN 55114",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "u-s-bank-stadium": {
+    "lat": 44.9736154,
+    "lon": -93.2574663,
+    "address": "401 Chicago Avenue, Minneapolis, MN 55415",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "union-depot": {
     "lat": 44.947320430349,
     "lon": -93.086114054195,
@@ -940,11 +1148,19 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "university-of-minnesota": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
   "university-of-minnesota-school-of-music": {
     "lat": 44.97005100395,
     "lon": -93.242344081247,
     "address": "2106 S 4th St #100, Minneapolis, MN 55455",
     "from": "page",
+    "checked": "2026-12-06"
+  },
+  "university-of-northwestern-st-paul": {
+    "from": "none",
     "checked": "2026-12-06"
   },
   "university-of-st-thomas": {
@@ -977,6 +1193,10 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "virtual-sign-up-to-receive-a-meeting-link": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
   "walker-art-center": {
     "lat": 44.968844941449,
     "lon": -93.288437664072,
@@ -989,6 +1209,13 @@
     "lon": -93.5107454,
     "address": "Peony Lane North, Plymouth, MN 55446",
     "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "welcome-center-community-meeting-room": {
+    "lat": 44.9716037,
+    "lon": -93.2865024,
+    "address": "3600 Hennepin Ave, Minneapolis, 55408",
+    "from": "page",
     "checked": "2026-12-06"
   },
   "westminster-hall-at-westminster-presbyterian-church": {
