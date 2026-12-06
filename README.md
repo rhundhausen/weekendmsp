@@ -1,6 +1,6 @@
 # WeekendMSP
 
-WeekendMSP is an automated reader of public event calendars in the Minneapolis-Saint Paul area of Minnesota (Minneapolis, Saint Paul, Bloomington, Edina, St. Louis Park, Minnetonka, Eden Prairie, Roseville, Maple Grove, Stillwater and nearby). It collects upcoming events into one non-commercial calendar, published at [weekendmsp.com](https://weekendmsp.com).
+WeekendMSP is an automated reader of public event calendars in the Minneapolis-Saint Paul area of Minnesota (Minneapolis, Saint Paul, and the suburbs of Anoka, Carver, Dakota, Hennepin, Ramsey, Scott and Washington counties, plus nearby towns). It collects upcoming events into one non-commercial calendar, published at [weekendmsp.com](https://weekendmsp.com).
 
 This page is for site owners who see the WeekendMSP bot in their logs.
 
