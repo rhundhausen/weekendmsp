@@ -1,5 +1,27 @@
 [
   {
+    "id": "8e32d349f020",
+    "title": "Landscape After Battle",
+    "start": "2026-12-01T15:15:00-06:00",
+    "end": "2026-12-01T16:15:00-06:00",
+    "allDay": false,
+    "venue": "Trylon Cinema",
+    "venueKey": "trylon-cinema",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.trylon.org/?post_type=film&p=213672",
+    "description": "Sunday, November 29–Tuesday, December 1",
+    "sources": [
+      {
+        "name": "trylon-cinema",
+        "url": "https://www.trylon.org/?post_type=film&p=213672",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
     "id": "1c0b596d31d7",
     "title": "University of Minnesota Men's Swimming & Diving vs Minnesota Invitational",
     "start": "2026-12-02",
@@ -20,6 +42,138 @@
         "name": "gopher-athletics",
         "url": "https://admin.gophersports.com/calendar.aspx?game_id=23171&sport_id=9",
         "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "5e098e567483",
+    "title": "Tape Freaks",
+    "start": "2026-12-02T15:00:00-06:00",
+    "end": "2026-12-02T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Trylon Cinema",
+    "venueKey": "trylon-cinema",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.trylon.org/film/tape-freaks/",
+    "description": "First Wednesdays Every Month",
+    "sources": [
+      {
+        "name": "trylon-cinema",
+        "url": "https://www.trylon.org/film/tape-freaks/",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "0d2957a61fe3",
+    "title": "Women's Basketball vs Martin Luther College",
+    "start": "2026-12-02T17:00:00-06:00",
+    "end": "2026-12-02T19:00:00-06:00",
+    "allDay": false,
+    "venue": "University of Northwestern, St. Paul",
+    "venueKey": "university-of-northwestern-st-paul",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://unweagles.com/calendar.aspx?game_id=15791&sport_id=10",
+    "description": "W 81-46 Streaming Video: https://umacsportsnetwork.com/unorthwesterneagles/",
+    "sources": [
+      {
+        "name": "northwestern-st-paul-athletics",
+        "url": "https://unweagles.com/calendar.aspx?game_id=15791&sport_id=10",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "be625a737442",
+    "title": "Men's Basketball vs Martin Luther College",
+    "start": "2026-12-02T18:45:00-06:00",
+    "end": "2026-12-02T20:45:00-06:00",
+    "allDay": false,
+    "venue": "University of Northwestern, St. Paul",
+    "venueKey": "university-of-northwestern-st-paul",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://unweagles.com/calendar.aspx?game_id=15669&sport_id=9",
+    "description": "L 78-82 Streaming Video: https://umacsportsnetwork.com/unorthwesterneagles/",
+    "sources": [
+      {
+        "name": "northwestern-st-paul-athletics",
+        "url": "https://unweagles.com/calendar.aspx?game_id=15669&sport_id=9",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "0118fe6fecff",
+    "title": "Augsburg University Men's Basketball vs #8 Gustavus Adolphus College - Augsburg Pep Band!",
+    "start": "2026-12-02T19:00:00-06:00",
+    "end": "2026-12-02T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Augsburg University",
+    "venueKey": "augsburg-university",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21250&sport_id=4",
+    "description": "L 72-92 Streaming Video: https://miacsportsnetwork.com/augsburg/?B=4663530 Tickets: https://athletics.augsburg.edu/sports/2022/9/26/tickets.aspx",
+    "sources": [
+      {
+        "name": "augsburg-athletics",
+        "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21250&sport_id=4",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "27b059bc50a2",
+    "title": "Women's Basketball vs Saint Mary's University (Minn.)",
+    "start": "2026-12-02T19:00:00-06:00",
+    "end": "2026-12-02T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Macalester College",
+    "venueKey": "macalester-college",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://athletics.macalester.edu/calendar.aspx?game_id=11183&sport_id=3",
+    "description": "L 51-67 Streaming Video: https://miacsportsnetwork.com/macalester/?B=4865787",
+    "sources": [
+      {
+        "name": "macalester-athletics",
+        "url": "https://athletics.macalester.edu/calendar.aspx?game_id=11183&sport_id=3",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "2c4e8d1cabc2",
+    "title": "Women's Basketball vs St. Catherine University",
+    "start": "2026-12-02T19:00:00-06:00",
+    "end": "2026-12-02T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Bethel University",
+    "venueKey": "bethel-university",
+    "city": "Arden Hills",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://athletics.bethel.edu/calendar.aspx?game_id=19468&sport_id=11",
+    "description": "W 55-47 Streaming Video: https://miacsportsnetwork.com/bethelmn/",
+    "sources": [
+      {
+        "name": "bethel-athletics",
+        "url": "https://athletics.bethel.edu/calendar.aspx?game_id=19468&sport_id=11",
+        "fetchedAt": "2026-12-06T18:43:18Z"
       }
     ]
   },
@@ -48,6 +202,122 @@
     ]
   },
   {
+    "id": "fa881003d361",
+    "title": "Hamline University Women's Basketball vs Saint Benedict",
+    "start": "2026-12-02T19:00:00-06:00",
+    "end": "2026-12-02T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Hamline University",
+    "venueKey": "hamline-university",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://hamlineathletics.com/calendar.aspx?game_id=9756&sport_id=12",
+    "description": "W 65-52 Streaming Video: https://miacsportsnetwork.com/hamline",
+    "sources": [
+      {
+        "name": "hamline-athletics",
+        "url": "https://hamlineathletics.com/calendar.aspx?game_id=9756&sport_id=12",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "a41a1b11b002",
+    "title": "L.A. Confidential",
+    "start": "2026-12-03T13:00:00-06:00",
+    "end": "2026-12-03T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Trylon Cinema",
+    "venueKey": "trylon-cinema",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.trylon.org/?post_type=film&p=212998",
+    "description": "Thursday, December 3",
+    "sources": [
+      {
+        "name": "trylon-cinema",
+        "url": "https://www.trylon.org/?post_type=film&p=212998",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "b6ec2ab85740",
+    "title": "Augsburg University Men's Wrestling vs #10 Loras College vs. #11 University of Wisconsin-Eau Claire",
+    "start": "2026-12-03T16:30:00-06:00",
+    "end": "2026-12-03T19:30:00-06:00",
+    "allDay": false,
+    "venue": "Augsburg University",
+    "venueKey": "augsburg-university",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [
+      "combat-sports"
+    ],
+    "size": "M",
+    "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21382&sport_id=19",
+    "description": "UW-Eau Claire 27, Loras 12 Streaming Video: https://miacsportsnetwork.com/augsburg/?B=4663888 Tickets: https://athletics.augsburg.edu/sports/2022/9/26/tickets.aspx",
+    "sources": [
+      {
+        "name": "augsburg-athletics",
+        "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21382&sport_id=19",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "fc0fb283b8a9",
+    "title": "Augsburg University Men's Wrestling vs #6 Augsburg University vs. #11 University of Wisconsin-Eau Claire",
+    "start": "2026-12-03T18:00:00-06:00",
+    "end": "2026-12-03T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Augsburg University",
+    "venueKey": "augsburg-university",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [
+      "combat-sports"
+    ],
+    "size": "M",
+    "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21383&sport_id=19",
+    "description": "W 36-6 Streaming Video: https://miacsportsnetwork.com/augsburg/?B=4663888 Tickets: https://athletics.augsburg.edu/sports/2022/9/26/tickets.aspx",
+    "sources": [
+      {
+        "name": "augsburg-athletics",
+        "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21383&sport_id=19",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "2766379dc942",
+    "title": "The University of St. Thomas Men's Basketball vs North Central (MN)",
+    "start": "2026-12-03T19:00:00-06:00",
+    "end": "2026-12-03T21:00:00-06:00",
+    "allDay": false,
+    "venue": "University of St. Thomas",
+    "venueKey": "university-of-st-thomas",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [
+      "college-sports"
+    ],
+    "size": "M",
+    "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10294&sport_id=4",
+    "description": "W 106-44 Streaming Video: https://www.midcosportsplus.com/?school=university-of-st-thomas-minn Streaming Audio: https://thevarsitynetwork.com/feed/source/oas-1872 Tickets: https://tommiesports.evenue.net/",
+    "sources": [
+      {
+        "name": "tommie-athletics",
+        "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10294&sport_id=4",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
     "id": "c971c6802a7a",
     "title": "The University of St. Thomas Men's Basketball vs North Central (MN)",
     "start": "2026-12-03T19:00:00-06:00",
@@ -68,6 +338,95 @@
         "name": "tommie-athletics",
         "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10294&sport_id=4",
         "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "f1456d12f5a7",
+    "title": "Augsburg University Men's Wrestling vs #6 Augsburg University vs. #10 Loras College",
+    "start": "2026-12-03T19:30:00-06:00",
+    "end": "2026-12-03T22:30:00-06:00",
+    "allDay": false,
+    "venue": "Augsburg University",
+    "venueKey": "augsburg-university",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [
+      "combat-sports"
+    ],
+    "size": "M",
+    "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21384&sport_id=19",
+    "description": "W 42-0 Streaming Video: https://miacsportsnetwork.com/augsburg/?B=4663888 Tickets: https://athletics.augsburg.edu/sports/2022/9/26/tickets.aspx",
+    "sources": [
+      {
+        "name": "augsburg-athletics",
+        "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21384&sport_id=19",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "a976089265dd",
+    "title": "Reds in 4K",
+    "start": "2026-12-04T13:00:00-06:00",
+    "end": "2026-12-04T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Trylon Cinema",
+    "venueKey": "trylon-cinema",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.trylon.org/?post_type=film&p=213776",
+    "description": "Friday, December 4–Sunday, December 6",
+    "sources": [
+      {
+        "name": "trylon-cinema",
+        "url": "https://www.trylon.org/?post_type=film&p=213776",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "0714d388d1d7",
+    "title": "Men's Basketball vs Maranatha Baptist University",
+    "start": "2026-12-04T17:00:00-06:00",
+    "end": "2026-12-04T19:00:00-06:00",
+    "allDay": false,
+    "venue": "Macalester College",
+    "venueKey": "macalester-college",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://athletics.macalester.edu/calendar.aspx?game_id=11229&sport_id=2",
+    "description": "W 116-65 Streaming Video: https://miacsportsnetwork.com/macalester/?B=4865160",
+    "sources": [
+      {
+        "name": "macalester-athletics",
+        "url": "https://athletics.macalester.edu/calendar.aspx?game_id=11229&sport_id=2",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "ab86ebcaeb5c",
+    "title": "Hamline University Women's Gymnastics vs Intrasquad",
+    "start": "2026-12-04T17:00:00-06:00",
+    "end": "2026-12-04T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Hamline University",
+    "venueKey": "hamline-university",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://hamlineathletics.com/calendar.aspx?game_id=9938&sport_id=14",
+    "sources": [
+      {
+        "name": "hamline-athletics",
+        "url": "https://hamlineathletics.com/calendar.aspx?game_id=9938&sport_id=14",
+        "fetchedAt": "2026-12-06T18:43:18Z"
       }
     ]
   },
@@ -97,6 +456,28 @@
     ]
   },
   {
+    "id": "253b403d8b7b",
+    "title": "Women's Basketball vs Maranatha Baptist University",
+    "start": "2026-12-04T19:00:00-06:00",
+    "end": "2026-12-04T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Macalester College",
+    "venueKey": "macalester-college",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://athletics.macalester.edu/calendar.aspx?game_id=11184&sport_id=3",
+    "description": "W 111-15 Streaming Video: https://miacsportsnetwork.com/macalester/?B=4865277",
+    "sources": [
+      {
+        "name": "macalester-athletics",
+        "url": "https://athletics.macalester.edu/calendar.aspx?game_id=11184&sport_id=3",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
     "id": "508c90c93846",
     "title": "The University of St. Thomas Men's Hockey vs Omaha",
     "start": "2026-12-04T19:00:00-06:00",
@@ -118,6 +499,278 @@
         "name": "tommie-athletics",
         "url": "https://admin.tommiesports.com/calendar.aspx?game_id=9951&sport_id=7",
         "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "626c8bb9e8c8",
+    "title": "Hockey vs Bethel University",
+    "start": "2026-12-04T19:00:00-06:00",
+    "end": "2026-12-04T22:00:00-06:00",
+    "allDay": false,
+    "venue": "St. Catherine University",
+    "venueKey": "st-catherine-university",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://stkatesathletics.com/calendar.aspx?game_id=5183&sport_id=5",
+    "description": "W 5-0 Streaming Video: https://miacsportsnetwork.com/stkates/",
+    "sources": [
+      {
+        "name": "st-catherine-athletics",
+        "url": "https://stkatesathletics.com/calendar.aspx?game_id=5183&sport_id=5",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "ba72f0f0b4f9",
+    "title": "Augsburg University Men's Ice Hockey vs Concordia College-Moorhead",
+    "start": "2026-12-04T19:00:00-06:00",
+    "end": "2026-12-04T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Augsburg University",
+    "venueKey": "augsburg-university",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21319&sport_id=7",
+    "description": "W 5-4 Streaming Video: https://miacsportsnetwork.com/augsburg/?B=4661952 Tickets: https://athletics.augsburg.edu/sports/2022/9/26/tickets.aspx",
+    "sources": [
+      {
+        "name": "augsburg-athletics",
+        "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21319&sport_id=7",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "dbc1baccdd0e",
+    "title": "The University of St. Thomas Men's Hockey vs Omaha",
+    "start": "2026-12-04T19:00:00-06:00",
+    "end": "2026-12-04T22:00:00-06:00",
+    "allDay": false,
+    "venue": "University of St. Thomas",
+    "venueKey": "university-of-st-thomas",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [
+      "college-sports",
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://admin.tommiesports.com/calendar.aspx?game_id=9951&sport_id=7",
+    "description": "L 3-4 Radio: 1500 ESPN Streaming Video: https://nchchockey.com/tv/subscriptions?returnTo=/ Streaming Audio: https://admin.tommiesports.com/showcase?Live=648 Tickets: https://tommiesports.evenue.net/list/MH",
+    "sources": [
+      {
+        "name": "tommie-athletics",
+        "url": "https://admin.tommiesports.com/calendar.aspx?game_id=9951&sport_id=7",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "df65c4006d18",
+    "title": "Hamline University Men's Ice Hockey vs Saint Mary's University (Minn.)",
+    "start": "2026-12-04T19:07:00-06:00",
+    "end": "2026-12-04T22:07:00-06:00",
+    "allDay": false,
+    "venue": "Hamline University",
+    "venueKey": "hamline-university",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://hamlineathletics.com/calendar.aspx?game_id=9918&sport_id=6",
+    "description": "W 3-2 Streaming Video: https://miacsportsnetwork.com/hamline/",
+    "sources": [
+      {
+        "name": "hamline-athletics",
+        "url": "https://hamlineathletics.com/calendar.aspx?game_id=9918&sport_id=6",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "8138ef4de81d",
+    "title": "Concert: Bach's Christmas Oratorio, Dec. 4, 2026",
+    "start": "2026-12-04T19:30:00-06:00",
+    "end": "2026-12-04T21:30:00-06:00",
+    "allDay": false,
+    "venue": "Saint Thomas More Catholic Church",
+    "venueKey": "saint-thomas-more-catholic-church",
+    "city": "Saint Paul",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://vocalessence.org/event/concert-bachs-christmas-oratorio-dec-4-2026/",
+    "sources": [
+      {
+        "name": "vocalessence",
+        "url": "https://vocalessence.org/event/concert-bachs-christmas-oratorio-dec-4-2026/",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "5875a34b5eb2",
+    "title": "Assisted Long Run",
+    "start": "2026-12-05T08:00:00-06:00",
+    "allDay": false,
+    "venue": "Mill City Running Highland",
+    "venueKey": "mill-city-running-highland",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.millcityrunning.com/pages/calendar#?event-id=85448",
+    "sources": [
+      {
+        "name": "mill-city-running",
+        "url": "https://www.millcityrunning.com/pages/calendar#?event-id=85448",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "ba36caf3e1d4",
+    "title": "Swimming & Diving vs St. Kate's Invite - Senior Day",
+    "start": "2026-12-05T10:30:00-06:00",
+    "end": "2026-12-05T13:30:00-06:00",
+    "allDay": false,
+    "venue": "St. Catherine University",
+    "venueKey": "st-catherine-university",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://stkatesathletics.com/calendar.aspx?game_id=5164&sport_id=7",
+    "description": "Streaming Video: https://miacsportsnetwork.com/stkates/",
+    "sources": [
+      {
+        "name": "st-catherine-athletics",
+        "url": "https://stkatesathletics.com/calendar.aspx?game_id=5164&sport_id=7",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "531c78320bff",
+    "title": "Men's Swimming & Diving vs Gustavus Adolphus College",
+    "start": "2026-12-05T11:00:00-06:00",
+    "end": "2026-12-05T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Macalester College",
+    "venueKey": "macalester-college",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://athletics.macalester.edu/calendar.aspx?game_id=11167&sport_id=13",
+    "sources": [
+      {
+        "name": "macalester-athletics",
+        "url": "https://athletics.macalester.edu/calendar.aspx?game_id=11167&sport_id=13",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ],
+    "description": "L 119-175 Streaming Video: https://miacsportsnetwork.com/macalester/?B=4865465"
+  },
+  {
+    "id": "3f6c9e61465b",
+    "title": "Reds in 4K",
+    "start": "2026-12-05T13:00:00-06:00",
+    "end": "2026-12-05T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Trylon Cinema",
+    "venueKey": "trylon-cinema",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.trylon.org/?post_type=film&p=213776",
+    "description": "Friday, December 4–Sunday, December 6",
+    "sources": [
+      {
+        "name": "trylon-cinema",
+        "url": "https://www.trylon.org/?post_type=film&p=213776",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "a0809307e8f0",
+    "title": "Women's Basketball vs Maranatha Baptist University",
+    "start": "2026-12-05T13:00:00-06:00",
+    "end": "2026-12-05T15:00:00-06:00",
+    "allDay": false,
+    "venue": "University of Northwestern, St. Paul",
+    "venueKey": "university-of-northwestern-st-paul",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://unweagles.com/calendar.aspx?game_id=15792&sport_id=10",
+    "description": "W 99-24 Streaming Video: https://umacsportsnetwork.com/unorthwesterneagles/",
+    "sources": [
+      {
+        "name": "northwestern-st-paul-athletics",
+        "url": "https://unweagles.com/calendar.aspx?game_id=15792&sport_id=10",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "b0b533f768a8",
+    "title": "Hamline University Men's Basketball vs University of Wisconsin-Eau Claire",
+    "start": "2026-12-05T13:00:00-06:00",
+    "end": "2026-12-05T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Hamline University",
+    "venueKey": "hamline-university",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://hamlineathletics.com/calendar.aspx?game_id=9838&sport_id=4",
+    "description": "W 93-83 Streaming Video: https://miacsportsnetwork.com/hamline/",
+    "sources": [
+      {
+        "name": "hamline-athletics",
+        "url": "https://hamlineathletics.com/calendar.aspx?game_id=9838&sport_id=4",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "d18ddf67a136",
+    "title": "Augsburg University Men's Basketball vs Carleton College",
+    "start": "2026-12-05T13:00:00-06:00",
+    "end": "2026-12-05T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Augsburg University",
+    "venueKey": "augsburg-university",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21251&sport_id=4",
+    "description": "W 74-62 Streaming Video: https://miacsportsnetwork.com/augsburg/?B=4663554 Tickets: https://athletics.augsburg.edu/sports/2022/9/26/tickets.aspx",
+    "sources": [
+      {
+        "name": "augsburg-athletics",
+        "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21251&sport_id=4",
+        "fetchedAt": "2026-12-06T18:43:18Z"
       }
     ]
   },
@@ -145,6 +798,165 @@
     ]
   },
   {
+    "id": "256a366ac47d",
+    "title": "Concordia University St. Paul Men's Basketball vs #17 St. Cloud State",
+    "start": "2026-12-05T14:00:00-06:00",
+    "end": "2026-12-05T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Concordia University, St. Paul",
+    "venueKey": "concordia-university-st-paul",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://cspbears.com/calendar.aspx?game_id=15338&sport_id=4",
+    "description": "L 82-96 Streaming Video: https://midcosportsplus.com/?school=concordia-university-st-paul",
+    "sources": [
+      {
+        "name": "concordia-st-paul-athletics",
+        "url": "https://cspbears.com/calendar.aspx?game_id=15338&sport_id=4",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "80f83127d5bc",
+    "title": "Hamline University Women's Ice Hockey vs Saint Mary's University (Minn.)",
+    "start": "2026-12-05T14:00:00-06:00",
+    "end": "2026-12-05T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Hamline University",
+    "venueKey": "hamline-university",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://hamlineathletics.com/calendar.aspx?game_id=9892&sport_id=15",
+    "description": "W 5-2 Streaming Video: https://miacsportsnetwork.com/hamline/",
+    "sources": [
+      {
+        "name": "hamline-athletics",
+        "url": "https://hamlineathletics.com/calendar.aspx?game_id=9892&sport_id=15",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "ec756281c6c4",
+    "title": "Augsburg University Men's Ice Hockey vs Concordia College-Moorhead",
+    "start": "2026-12-05T14:00:00-06:00",
+    "end": "2026-12-05T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Augsburg University",
+    "venueKey": "augsburg-university",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21320&sport_id=7",
+    "description": "L 2-6 Streaming Video: https://miacsportsnetwork.com/augsburg/?B=4661964 Tickets: https://athletics.augsburg.edu/sports/2022/9/26/tickets.aspx",
+    "sources": [
+      {
+        "name": "augsburg-athletics",
+        "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21320&sport_id=7",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "bba731fa8627",
+    "title": "Augsburg University Women's Basketball vs Carleton College",
+    "start": "2026-12-05T15:00:00-06:00",
+    "end": "2026-12-05T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Augsburg University",
+    "venueKey": "augsburg-university",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21284&sport_id=11",
+    "description": "L 67-76 Streaming Video: https://miacsportsnetwork.com/augsburg/?B=4663707 Tickets: https://athletics.augsburg.edu/sports/2022/9/26/tickets.aspx",
+    "sources": [
+      {
+        "name": "augsburg-athletics",
+        "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21284&sport_id=11",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "bc93dcf89c6b",
+    "title": "Men's Basketball vs Maranatha Baptist University - Faculty Appreciation Day",
+    "start": "2026-12-05T15:00:00-06:00",
+    "end": "2026-12-05T17:00:00-06:00",
+    "allDay": false,
+    "venue": "University of Northwestern, St. Paul",
+    "venueKey": "university-of-northwestern-st-paul",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://unweagles.com/calendar.aspx?game_id=15670&sport_id=9",
+    "description": "W 98-41 Streaming Video: https://umacsportsnetwork.com/unorthwesterneagles/",
+    "sources": [
+      {
+        "name": "northwestern-st-paul-athletics",
+        "url": "https://unweagles.com/calendar.aspx?game_id=15670&sport_id=9",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "20c354ab86cb",
+    "title": "Concordia University St. Paul Women's Basketball vs St. Cloud State",
+    "start": "2026-12-05T16:00:00-06:00",
+    "end": "2026-12-05T18:00:00-06:00",
+    "allDay": false,
+    "venue": "Concordia University, St. Paul",
+    "venueKey": "concordia-university-st-paul",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://cspbears.com/calendar.aspx?game_id=15295&sport_id=9",
+    "description": "W 66-62 Streaming Video: https://midcosportsplus.com/?school=concordia-university-st-paul Tickets: https://concordia-university-st-paul-vq3d.vivenushop.com/section/basketball-r2py",
+    "sources": [
+      {
+        "name": "concordia-st-paul-athletics",
+        "url": "https://cspbears.com/calendar.aspx?game_id=15295&sport_id=9",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "cc57317288e9",
+    "title": "Concert: Bach's Christmas Oratorio, Dec. 5, 2026",
+    "start": "2026-12-05T16:00:00-06:00",
+    "end": "2026-12-05T18:00:00-06:00",
+    "allDay": false,
+    "venue": "Westwood Lutheran Church",
+    "venueKey": "westwood-lutheran-church",
+    "city": "St. Louis Park",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://vocalessence.org/event/concert-bachs-christmas-oratorio-dec-5-2026/",
+    "sources": [
+      {
+        "name": "vocalessence",
+        "url": "https://vocalessence.org/event/concert-bachs-christmas-oratorio-dec-5-2026/",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
     "id": "27c7f243ec05",
     "title": "The University of St. Thomas Men's Hockey vs Omaha",
     "start": "2026-12-05T18:00:00-06:00",
@@ -166,6 +978,31 @@
         "name": "tommie-athletics",
         "url": "https://admin.tommiesports.com/calendar.aspx?game_id=9952&sport_id=7",
         "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "577cb5a764e3",
+    "title": "The University of St. Thomas Men's Hockey vs Omaha",
+    "start": "2026-12-05T18:00:00-06:00",
+    "end": "2026-12-05T21:00:00-06:00",
+    "allDay": false,
+    "venue": "University of St. Thomas",
+    "venueKey": "university-of-st-thomas",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [
+      "college-sports",
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://admin.tommiesports.com/calendar.aspx?game_id=9952&sport_id=7",
+    "description": "L 2-3 Radio: 1500 ESPN Streaming Video: https://nchchockey.com/tv/subscriptions?returnTo=/ Streaming Audio: https://admin.tommiesports.com/showcase?Live=649 Tickets: https://tommiesports.evenue.net/list/MH",
+    "sources": [
+      {
+        "name": "tommie-athletics",
+        "url": "https://admin.tommiesports.com/calendar.aspx?game_id=9952&sport_id=7",
+        "fetchedAt": "2026-12-06T18:43:18Z"
       }
     ]
   },
@@ -214,6 +1051,50 @@
       {
         "name": "city-of-burnsville",
         "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22491",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "bbfd7c8c2b93",
+    "title": "Saint Paul Ice Fishing & Winter Sports Show",
+    "start": "2026-12-06T09:00:00-06:00",
+    "allDay": false,
+    "venue": "Saint Paul RiverCentre",
+    "venueKey": "saint-paul-rivercentre",
+    "city": "Saint Paul",
+    "category": "outdoors-recreation",
+    "tags": [
+      "fishing"
+    ],
+    "size": "L",
+    "url": "https://www.rivercentre.org/events/detail/st-paul-ice-fishing-and-winter-sports-show",
+    "description": "Join us for the 33rd Annual Saint Paul Ice Fishing & Winter Sports Show . The largest ice fishing show is a must-attend at Saint Paul RiverCentre December 4-6, 2026. The show features 190+ exhibitors, with 35 new exhibitors, showcasing an array of fish houses, augers, underwater cameras, shelter...",
+    "sources": [
+      {
+        "name": "saint-paul-rivercentre",
+        "url": "https://www.rivercentre.org/events/detail/st-paul-ice-fishing-and-winter-sports-show",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "d3575c8ca323",
+    "title": "Secret Holiday Shop",
+    "start": "2026-12-06T09:00:00-06:00",
+    "end": "2026-12-06T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Thompson County Park - Dakota Lodge",
+    "venueKey": "thompson-county-park-dakota-lodge",
+    "city": "West St. Paul",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.wspmn.gov/Calendar.aspx?EID=1998",
+    "sources": [
+      {
+        "name": "city-of-west-st-paul",
+        "url": "https://www.wspmn.gov/Calendar.aspx?EID=1998",
         "fetchedAt": "2026-12-06T16:33:14Z"
       }
     ]

@@ -87,6 +87,10 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "bethel-university": {
+    "from": "placeholder",
+    "checked": "2026-12-06"
+  },
   "blaine-city-hall": {
     "lat": 45.165397449066,
     "lon": -93.209772095509,
@@ -98,6 +102,13 @@
     "lat": 45.0077139,
     "lon": -93.2669727,
     "address": "2000 Second St NE, Minneapolis, MN 55418",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "boutwells-landing": {
+    "lat": 45.0304007,
+    "lon": -92.8315167,
+    "address": "13575 58th Street, Oak Park Heights, MN 55082",
     "from": "feed",
     "checked": "2026-12-06"
   },
@@ -148,6 +159,13 @@
     "lon": -93.609673340951,
     "address": "301 Engler Blvd, Chaska, MN 55318",
     "from": "page",
+    "checked": "2026-12-06"
+  },
+  "church-of-st-matthew": {
+    "lat": 44.9306464,
+    "lon": -93.086366,
+    "address": "510 Hall Ave, Saint Paul, 55107",
+    "from": "feed",
     "checked": "2026-12-06"
   },
   "city-council-chambers-at-city-hall": {
@@ -298,6 +316,20 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "east-ridge-high-school": {
+    "lat": 44.8856927,
+    "lon": -92.9333869,
+    "address": "4200 Pioneer Dr, Woodbury, MN 55129",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "edina-senior-center": {
+    "lat": 44.907953,
+    "lon": -93.355778,
+    "address": "5280 Grandview Square #101, Edina, MN 55436",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
   "elliot-park": {
     "lat": 44.9693872,
     "lon": -93.2597211,
@@ -333,6 +365,13 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "friendship-village-of-bloomington": {
+    "lat": 44.8568972,
+    "lon": -93.391105,
+    "address": "8100 Highwood Dr., Bloomington, MN 55438",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
   "fuller-park": {
     "lat": 44.9157593,
     "lon": -93.2848109,
@@ -361,11 +400,39 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "gustavus-adolphus-lutheran-church": {
+    "lat": 44.9912954,
+    "lon": -93.0670233,
+    "address": "1669 Arcade St, Saint Paul, MN 55106",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
   "historic-courthouse": {
     "lat": 45.052143922181,
     "lon": -92.807305315875,
     "address": "101 West Pine Street, Stillwater, MN 55082",
     "from": "page",
+    "checked": "2026-12-06"
+  },
+  "hopkins-high-school": {
+    "lat": 44.9577893,
+    "lon": -93.41259,
+    "address": "2400 Royals Dr, Minnetonka, MN",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "house-of-hope-presbyterian-church": {
+    "lat": 44.9419075,
+    "lon": -93.1331342,
+    "address": "797 Summit Avenue, Saint Paul, MN 55105",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "house-of-hope-sanctuary": {
+    "lat": 44.9419075,
+    "lon": -93.1331342,
+    "address": "797 Summit Ave, Saint Paul, 55105",
+    "from": "feed",
     "checked": "2026-12-06"
   },
   "icehouse-mpls": {
@@ -377,6 +444,13 @@
   },
   "jean-k-freeman-aquatic-center": {
     "from": "none",
+    "checked": "2026-12-06"
+  },
+  "johanna-shores": {
+    "lat": 45.0373248,
+    "lon": -93.1752508,
+    "address": "3200 Lake Johanna Blvd, Arden Hills, MN 55112",
+    "from": "feed",
     "checked": "2026-12-06"
   },
   "johnsville-library": {
@@ -450,6 +524,13 @@
     "lat": 44.945308,
     "lon": -93.097105,
     "address": "75 W 5th St, MN 55102",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "letoile-du-nord-french-immersion": {
+    "lat": 44.9707082,
+    "lon": -93.0265961,
+    "address": "1760 Ames Pl E, St. Paul, MN 55106",
     "from": "feed",
     "checked": "2026-12-06"
   },
@@ -544,6 +625,13 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "minnesota-veterans-home": {
+    "lat": 44.91395,
+    "lon": -93.2044938,
+    "address": "Minnehaha Avenue, Minneapolis, MN 55417",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
   "monticello-public-library": {
     "lat": 45.302081470375,
     "lon": -93.798542844426,
@@ -602,6 +690,13 @@
   },
   "online": {
     "from": "none",
+    "checked": "2026-12-06"
+  },
+  "orchestra-hall": {
+    "lat": 44.97283,
+    "lon": -93.275539,
+    "address": "1111 Nicollet Mall, Minneapolis, MN",
+    "from": "feed",
     "checked": "2026-12-06"
   },
   "ordway-concert-hall": {
@@ -683,6 +778,13 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "riverview-spanish-english-dual-immersion": {
+    "lat": 44.9328031,
+    "lon": -93.0767957,
+    "address": "160 Isabel St. E, Saint Paul, MN",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
   "room-772": {
     "lat": 45.2498901,
     "lon": -93.4138053,
@@ -695,6 +797,20 @@
     "lon": -93.123635611125,
     "address": "2875 145th St W, Rosemount, MN 55068",
     "from": "page",
+    "checked": "2026-12-06"
+  },
+  "roseville-area-high-school": {
+    "lat": 45.01218,
+    "lon": -93.1519065,
+    "address": "1240 County Road B2 W, Roseville, MN",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "roseville-lutheran-church": {
+    "lat": 44.999221,
+    "lon": -93.15179,
+    "address": "1215 Roselawn Ave W, Saint Paul, MN",
+    "from": "feed",
     "checked": "2026-12-06"
   },
   "saint-anthony-park-united-church-of-christ": {
@@ -711,6 +827,20 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "second-harvest-heartland": {
+    "lat": 45.0835417,
+    "lon": -93.3834026,
+    "address": "7101 Winnetka Ave N, Brooklyn Park, 55428",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "sheldon-theatre": {
+    "lat": 44.564027,
+    "lon": -92.535013,
+    "address": "443 West 3rd St, Red Wing, 55066",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
   "shepard-farm-in-cottage-grove": {
     "lat": 44.8510656,
     "lon": -92.9250669,
@@ -723,6 +853,17 @@
     "lon": -93.325362744432,
     "address": "10 Southdale Ctr, Edina, MN 55435, MN",
     "from": "page",
+    "checked": "2026-12-06"
+  },
+  "st-andrews-lutheran-church": {
+    "lat": 45.0596539,
+    "lon": -92.9477363,
+    "address": "900 Stillwater Rd., Mahtomedi, MN 55115",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "st-catherine-university": {
+    "from": "placeholder",
     "checked": "2026-12-06"
   },
   "st-paul-tap": {
@@ -744,6 +885,13 @@
     "lon": -92.809392080653,
     "address": "224 3rd St N, Stillwater, MN 55082",
     "from": "page",
+    "checked": "2026-12-06"
+  },
+  "ted-mann-concert-hall": {
+    "lat": 44.9706865,
+    "lon": -93.2417622,
+    "address": "2128 S 4th St, Minneapolis, MN 55455",
+    "from": "feed",
     "checked": "2026-12-06"
   },
   "theodore-wirth-park": {
@@ -785,8 +933,11 @@
     "from": "page",
     "checked": "2026-12-06"
   },
-  "university-of-minnesota": {
-    "from": "placeholder",
+  "union-gospel-mission-twin-cities-mens-campus": {
+    "lat": 44.9585417,
+    "lon": -93.0857717,
+    "address": "435 University Ave E, St. Paul, MN 55130",
+    "from": "feed",
     "checked": "2026-12-06"
   },
   "university-of-minnesota-school-of-music": {
@@ -797,7 +948,14 @@
     "checked": "2026-12-06"
   },
   "university-of-st-thomas": {
-    "from": "none",
+    "from": "placeholder",
+    "checked": "2026-12-06"
+  },
+  "university-of-wisconsin-river-falls": {
+    "lat": 44.8548025,
+    "lon": -92.6229834,
+    "address": "410 S 3rd St, River Falls, WI 54022",
+    "from": "feed",
     "checked": "2026-12-06"
   },
   "unnamed-lake": {
@@ -826,10 +984,31 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "wayzata-high-school": {
+    "lat": 45.0450821,
+    "lon": -93.5107454,
+    "address": "Peony Lane North, Plymouth, MN 55446",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
   "westminster-hall-at-westminster-presbyterian-church": {
     "lat": 44.9713136,
     "lon": -93.2755243,
     "address": "1200 S Marquette Ave, Minneapolis, MN 55403",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "westminster-presbyterian-church": {
+    "lat": 44.971443,
+    "lon": -93.274928,
+    "address": "1200 S Marquette Ave, Minneapolis, MN 55403",
+    "from": "feed",
+    "checked": "2026-12-06"
+  },
+  "wooddale-church-edina-campus": {
+    "lat": 44.902502,
+    "lon": -93.339254,
+    "address": "5532 Wooddale Ave, Minneapolis, MN 55424",
     "from": "feed",
     "checked": "2026-12-06"
   }
