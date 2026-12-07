@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-07T02:44:44Z",
+  "asOf": "2026-12-07T06:00:00Z",
   "sources": {
     "318-cafe": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "f6ca57490b85",
@@ -28,34 +28,8 @@
       ]
     },
     "56-brewing": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
-        {
-          "id": "8d42fadcf8ca",
-          "title": "Beer & Clay: Cutout Ornaments",
-          "start": "2026-12-06T12:00:00-06:00",
-          "end": "2026-12-06T13:30:00-06:00",
-          "allDay": false,
-          "venue": "56 Brewing",
-          "venueKey": "56-brewing",
-          "city": "Minneapolis",
-          "category": "food-drink",
-          "tags": [
-            "brewery",
-            "kids"
-          ],
-          "size": "S",
-          "costTier": "$$$",
-          "url": "https://56brewing.com/event/beer-clay-cutout-ornaments/",
-          "description": "Come join us at Utepils for a delightful workshop on creating your very own ornaments! Students can make up to three ornaments from the clay slab provided and embellish them with textured rollers or with their own carving. Underglazes will also be provided to add color or paint a design. Beginner...",
-          "sources": [
-            {
-              "name": "56-brewing",
-              "url": "https://56brewing.com/event/beer-clay-cutout-ornaments/",
-              "fetchedAt": "2026-12-06T19:48:09Z"
-            }
-          ]
-        },
         {
           "id": "38a45bac3f1b",
           "title": "Breaking Thread: Fly Tie Meet-up",
@@ -2931,34 +2905,8 @@
       ]
     },
     "american-swedish-institute": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
-        {
-          "id": "9f49a29508bc",
-          "title": "Julmarknad – Sunday Market & Festival",
-          "start": "2026-12-06T10:00:00-06:00",
-          "end": "2026-12-06T16:00:00-06:00",
-          "allDay": false,
-          "venue": "American Swedish Institute",
-          "venueKey": "american-swedish-institute",
-          "city": "Minneapolis",
-          "category": "festivals",
-          "tags": [
-            "family-friendly",
-            "festival"
-          ],
-          "size": "M",
-          "costTier": "$$",
-          "url": "https://asimn.org/events-calendar/julmarknad-sunday-market-festival/",
-          "description": "ASI’s Julmarknad is a 3-day Scandinavian marketplace featuring 60 artisans, pop-up musical performances, family crafts, story time, and festival foods. The sights and sounds of a Scandinavian marketplace come to ASI during the first weekend in December at one of the region’s largest handcraft mar...",
-          "sources": [
-            {
-              "name": "american-swedish-institute",
-              "url": "https://asimn.org/events-calendar/julmarknad-sunday-market-festival/",
-              "fetchedAt": "2026-12-06T16:33:14Z"
-            }
-          ]
-        },
         {
           "id": "f0a32070204e",
           "title": "Nordic Table Demo: Glögg Party with Kristi Bissell",
@@ -5574,7 +5522,7 @@
       ]
     },
     "ananya-dance-theatre": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "b47b23e519bf",
@@ -5837,7 +5785,7 @@
       ]
     },
     "anoka-county": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "7821433a028a",
@@ -6087,7 +6035,7 @@
       ]
     },
     "arbeiter-brewing": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "4df0c063ffac",
@@ -6850,54 +6798,8 @@
       ]
     },
     "augsburg-athletics": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
-        {
-          "id": "73ce2cd78066",
-          "title": "Augsburg University Men's Ice Hockey vs #RV/RV University of Wisconsin-Eau Claire",
-          "start": "2026-11-06T17:00:00-06:00",
-          "end": "2026-11-06T20:00:00-06:00",
-          "allDay": false,
-          "venue": "Augsburg University",
-          "venueKey": "augsburg-university",
-          "city": "Minneapolis",
-          "category": "sports",
-          "tags": [
-            "hockey"
-          ],
-          "size": "L",
-          "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21315&sport_id=7",
-          "description": "L 1-3 Streaming Video: https://miacsportsnetwork.com/augsburg/?B=4661940 Tickets: https://athletics.augsburg.edu/sports/2022/9/26/tickets.aspx",
-          "sources": [
-            {
-              "name": "augsburg-athletics",
-              "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21315&sport_id=7",
-              "fetchedAt": "2026-12-06T18:43:18Z"
-            }
-          ]
-        },
-        {
-          "id": "671547864014",
-          "title": "Augsburg University Volleyball vs #15 University of Wisconsin-Eau Claire",
-          "start": "2026-11-06T19:00:00-06:00",
-          "end": "2026-11-06T21:00:00-06:00",
-          "allDay": false,
-          "venue": "Augsburg University",
-          "venueKey": "augsburg-university",
-          "city": "Minneapolis",
-          "category": "sports",
-          "tags": [],
-          "size": "M",
-          "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21238&sport_id=18",
-          "description": "L 1-3 (25-16, 25-13, 17-25, 25-16) Streaming Video: https://miacsportsnetwork.com/augsburg/?B=4772832 Tickets: https://athletics.augsburg.edu/sports/2022/9/26/tickets.aspx",
-          "sources": [
-            {
-              "name": "augsburg-athletics",
-              "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21238&sport_id=18",
-              "fetchedAt": "2026-12-06T18:43:18Z"
-            }
-          ]
-        },
         {
           "id": "2e5720cf281b",
           "title": "Augsburg University Women's Basketball vs University of Wisconsin-Stout Polytechnic",
@@ -8270,11 +8172,11 @@
           "category": "sports",
           "tags": [],
           "size": "M",
-          "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21451&sport_id=1",
+          "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21449&sport_id=1",
           "sources": [
             {
               "name": "augsburg-athletics",
-              "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21451&sport_id=1",
+              "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21449&sport_id=1",
               "fetchedAt": "2026-12-06T18:43:18Z"
             }
           ]
@@ -8290,11 +8192,11 @@
           "category": "sports",
           "tags": [],
           "size": "M",
-          "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21449&sport_id=1",
+          "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21451&sport_id=1",
           "sources": [
             {
               "name": "augsburg-athletics",
-              "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21449&sport_id=1",
+              "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21451&sport_id=1",
               "fetchedAt": "2026-12-06T18:43:18Z"
             }
           ]
@@ -8974,29 +8876,8 @@
       ]
     },
     "bad-weather-brewing": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
-        {
-          "id": "34e92bd90a03",
-          "title": "Elderberry Ominous tapping",
-          "start": "2026-12-06T12:00:00-06:00",
-          "end": "2026-12-06T21:00:00-06:00",
-          "allDay": false,
-          "venue": "Bad Weather Brewing",
-          "venueKey": "bad-weather-brewing",
-          "city": "Saint Paul",
-          "category": "food-drink",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.badweatherbrewery.com/events/2026/12/6/elderberry-ominous-tapping",
-          "sources": [
-            {
-              "name": "bad-weather-brewing",
-              "url": "https://www.badweatherbrewery.com/events/2026/12/6/elderberry-ominous-tapping",
-              "fetchedAt": "2026-12-06T21:32:26Z"
-            }
-          ]
-        },
         {
           "id": "4fe46f14fb33",
           "title": "Munich Helles Tapping",
@@ -9153,7 +9034,7 @@
       ]
     },
     "bauhaus-brew-labs": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "666aa45b4169",
@@ -9244,33 +9125,8 @@
       ]
     },
     "bell-museum": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
-        {
-          "id": "b2d393565c33",
-          "title": "Selections from Creating Art, Thinking Science, a Kid’s Art Contest",
-          "start": "2026-12-06T10:00:00-06:00",
-          "end": "2026-12-06T16:00:00-06:00",
-          "allDay": false,
-          "venue": "Bell Museum",
-          "venueKey": "bell-museum",
-          "city": "Saint Paul",
-          "category": "arts-culture",
-          "tags": [
-            "kids",
-            "museum"
-          ],
-          "size": "S",
-          "url": "https://www.bellmuseum.umn.edu/event/selections-from-creating-art-thinking-science-a-kids-art-contest/2026-12-06/",
-          "description": "View winning art work from a collaborative project between St. Paul 5th graders and the Bell Museum! Students from the St. Paul Public School district learned about Minnesota wildlife food chains and created art pieces based on what they learned. Come see their work in a pop up display in our Ima...",
-          "sources": [
-            {
-              "name": "bell-museum",
-              "url": "https://www.bellmuseum.umn.edu/event/selections-from-creating-art-thinking-science-a-kids-art-contest/2026-12-06/",
-              "fetchedAt": "2026-12-06T16:33:14Z"
-            }
-          ]
-        },
         {
           "id": "81ba21be4ef2",
           "title": "Selections from Creating Art, Thinking Science, a Kid’s Art Contest",
@@ -10355,7 +10211,7 @@
       ]
     },
     "berlin": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "f2d9eb8b3758",
@@ -11584,7 +11440,7 @@
       ]
     },
     "bethel-athletics": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "272ef54cda42",
@@ -13095,7 +12951,7 @@
       ]
     },
     "casket-arts": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "3c82d5ca8fd8",
@@ -13144,7 +13000,7 @@
       ]
     },
     "cedar-cultural-center": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "13683e3aa91d",
@@ -14415,7 +14271,7 @@
       ]
     },
     "central-lutheran-church": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "173bd4f5e312",
@@ -14447,19 +14303,19 @@
       ]
     },
     "city-of-andover": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": []
     },
     "city-of-apple-valley": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": []
     },
     "city-of-arden-hills": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": []
     },
     "city-of-blaine": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "e7104b2163b6",
@@ -16447,35 +16303,8 @@
       ]
     },
     "city-of-brooklyn-park": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
-        {
-          "id": "94eda7e0450d",
-          "title": "An Eidem Farm Christmas",
-          "start": "2026-12-06T12:00:00-06:00",
-          "end": "2026-12-06T15:00:00-06:00",
-          "allDay": false,
-          "venue": "Historic Eidem Farm",
-          "venueKey": "historic-eidem-farm",
-          "city": "Brooklyn Park",
-          "category": "community-civic",
-          "tags": [
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://www.brooklynpark.org/event/an-eidem-farm-christmas/",
-          "description": "Experience the Christmas traditions from over 100 years ago! Join us on Sunday, December 6 from 12-3 p.m. at Historic Eidem Farm for An Eidem Farm Christmas. St. Nicholas will be onsite handing out candy canes, there will be a cooking demonstration in the house, cookie decorating, activities in t...",
-          "location": {
-            "address": "4345 101st Ave N, Brooklyn Park, MN 55443"
-          },
-          "sources": [
-            {
-              "name": "city-of-brooklyn-park",
-              "url": "https://www.brooklynpark.org/event/an-eidem-farm-christmas/",
-              "fetchedAt": "2026-12-06T19:48:09Z"
-            }
-          ]
-        },
         {
           "id": "2290b5389014",
           "title": "Community Band Concert",
@@ -16872,54 +16701,8 @@
       ]
     },
     "city-of-burnsville": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
-        {
-          "id": "b18a346814ac",
-          "title": "Adult Open Hockey (18 & older only)",
-          "start": "2026-12-06T09:00:00-06:00",
-          "end": "2026-12-06T10:30:00-06:00",
-          "allDay": false,
-          "venue": "Burnsville Ice Center",
-          "venueKey": "burnsville-ice-center",
-          "city": "Burnsville",
-          "category": "sports",
-          "tags": [
-            "hockey"
-          ],
-          "size": "L",
-          "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22491",
-          "description": "Adult Open Hockey is for skaters 18 and older only. We accept the first 30 skaters and 3 goalies on a first come first served in person basis. Helmets are required, and all other gear is recommended.",
-          "sources": [
-            {
-              "name": "city-of-burnsville",
-              "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22491",
-              "fetchedAt": "2026-12-06T16:33:14Z"
-            }
-          ]
-        },
-        {
-          "id": "3c5167ebc39d",
-          "title": "Public Skating",
-          "start": "2026-12-06T12:00:00-06:00",
-          "end": "2026-12-06T13:30:00-06:00",
-          "allDay": false,
-          "venue": "Burnsville Ice Center",
-          "venueKey": "burnsville-ice-center",
-          "city": "Burnsville",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "costTier": "$",
-          "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22497",
-          "sources": [
-            {
-              "name": "city-of-burnsville",
-              "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22497",
-              "fetchedAt": "2026-12-06T16:33:14Z"
-            }
-          ]
-        },
         {
           "id": "3545ef4e7f87",
           "title": "Developmental Hockey Ice",
@@ -18911,7 +18694,7 @@
       ]
     },
     "city-of-carver": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "d558db382b8b",
@@ -18960,7 +18743,7 @@
       ]
     },
     "city-of-chaska": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "e0432d6181d0",
@@ -19010,7 +18793,7 @@
       ]
     },
     "city-of-coon-rapids": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "62876356b60b",
@@ -19081,15 +18864,15 @@
       ]
     },
     "city-of-cottage-grove": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": []
     },
     "city-of-excelsior": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": []
     },
     "city-of-falcon-heights": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "93794372b05b",
@@ -19222,7 +19005,7 @@
       ]
     },
     "city-of-farmington": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "79c603b36a24",
@@ -19269,7 +19052,7 @@
       ]
     },
     "city-of-golden-valley": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "987f96f99473",
@@ -19316,41 +19099,20 @@
       ]
     },
     "city-of-hopkins": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": []
     },
     "city-of-inver-grove-heights": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": []
     },
     "city-of-lake-elmo": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": []
     },
     "city-of-lakeville": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
-        {
-          "id": "5e93ecb5a44d",
-          "title": "Monroe Crossing: A Bluegrass Christmas",
-          "start": "2026-12-06T15:00:00-06:00",
-          "end": "2026-12-06T17:00:00-06:00",
-          "allDay": false,
-          "venue": "Lakeville Area Arts Center",
-          "venueKey": "lakeville-area-arts-center",
-          "city": "Lakeville",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.lakevillemn.gov/Calendar.aspx?EID=16613",
-          "sources": [
-            {
-              "name": "city-of-lakeville",
-              "url": "https://www.lakevillemn.gov/Calendar.aspx?EID=16613",
-              "fetchedAt": "2026-12-06T16:33:14Z"
-            }
-          ]
-        },
         {
           "id": "7f11834e8eb0",
           "title": "Music Together | Free Demo",
@@ -19504,7 +19266,7 @@
       ]
     },
     "city-of-le-sueur": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "d14844ebb472",
@@ -19532,7 +19294,7 @@
       ]
     },
     "city-of-little-canada": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "46ac4115a45c",
@@ -19581,29 +19343,8 @@
       ]
     },
     "city-of-maple-grove": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
-        {
-          "id": "5559b7285060",
-          "title": "Candlelight Memorial - 2026",
-          "start": "2026-12-06T19:00:00-06:00",
-          "end": "2026-12-06T20:00:00-06:00",
-          "allDay": false,
-          "venue": "Maple Grove Arboretum",
-          "venueKey": "maple-grove-arboretum",
-          "city": "Maple Grove",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.maplegrovemn.gov/Calendar.aspx?EID=1500",
-          "sources": [
-            {
-              "name": "city-of-maple-grove",
-              "url": "https://www.maplegrovemn.gov/Calendar.aspx?EID=1500",
-              "fetchedAt": "2026-12-06T16:33:14Z"
-            }
-          ]
-        },
         {
           "id": "8486fb7b7bbd",
           "title": "Indoor Farmers Market - 2026",
@@ -19746,7 +19487,7 @@
       ]
     },
     "city-of-maplewood": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "9f35a95db414",
@@ -19772,7 +19513,7 @@
       ]
     },
     "city-of-mendota-heights": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "58630af7204a",
@@ -20141,11 +19882,11 @@
       ]
     },
     "city-of-north-st-paul": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": []
     },
     "city-of-oakdale": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "8fc84ec1c23f",
@@ -20383,7 +20124,7 @@
       ]
     },
     "city-of-prior-lake": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "46d81f949f1b",
@@ -22085,7 +21826,7 @@
       ]
     },
     "city-of-richfield": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "3f10d5e3f4a1",
@@ -22134,11 +21875,11 @@
       ]
     },
     "city-of-robbinsdale": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": []
     },
     "city-of-rogers": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "253886bb46d0",
@@ -22167,7 +21908,7 @@
       ]
     },
     "city-of-rosemount": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "9926aedff704",
@@ -22263,7 +22004,7 @@
       ]
     },
     "city-of-roseville": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "5ab5f1f18785",
@@ -22282,29 +22023,6 @@
             {
               "name": "city-of-roseville",
               "url": "https://www.cityofroseville.com/Calendar.aspx?EID=6232",
-              "fetchedAt": "2026-12-06T16:33:14Z"
-            }
-          ]
-        },
-        {
-          "id": "025ef99dc36d",
-          "title": "Holiday Craft Fair",
-          "start": "2026-12-05T10:00:00-06:00",
-          "end": "2026-12-06T16:00:00-06:00",
-          "allDay": false,
-          "venue": "City of Roseville",
-          "venueKey": "city-of-roseville",
-          "city": "Roseville",
-          "category": "markets-shopping",
-          "tags": [
-            "makers-market"
-          ],
-          "size": "M",
-          "url": "https://www.cityofroseville.com/Calendar.aspx?EID=6197",
-          "sources": [
-            {
-              "name": "city-of-roseville",
-              "url": "https://www.cityofroseville.com/Calendar.aspx?EID=6197",
               "fetchedAt": "2026-12-06T16:33:14Z"
             }
           ]
@@ -22398,7 +22116,7 @@
       ]
     },
     "city-of-stillwater": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "73b06801b1af",
@@ -22427,15 +22145,15 @@
       ]
     },
     "city-of-waconia": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": []
     },
     "city-of-wayzata": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": []
     },
     "city-of-west-st-paul": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "48428220bfc4",
@@ -22459,36 +22177,15 @@
               "fetchedAt": "2026-12-06T16:33:14Z"
             }
           ]
-        },
-        {
-          "id": "d3575c8ca323",
-          "title": "Secret Holiday Shop",
-          "start": "2026-12-06T09:00:00-06:00",
-          "end": "2026-12-06T11:00:00-06:00",
-          "allDay": false,
-          "venue": "Thompson County Park - Dakota Lodge",
-          "venueKey": "thompson-county-park-dakota-lodge",
-          "city": "West St. Paul",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.wspmn.gov/Calendar.aspx?EID=1998",
-          "sources": [
-            {
-              "name": "city-of-west-st-paul",
-              "url": "https://www.wspmn.gov/Calendar.aspx?EID=1998",
-              "fetchedAt": "2026-12-06T16:33:14Z"
-            }
-          ]
         }
       ]
     },
     "city-of-white-bear-lake": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": []
     },
     "comedy-corner-underground": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "8ddca00ca0b7",
@@ -23593,7 +23290,7 @@
       ]
     },
     "concordia-st-paul": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "3262d2b6f5c3",
@@ -23870,52 +23567,8 @@
       ]
     },
     "concordia-st-paul-athletics": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
-        {
-          "id": "0ae9c30eab93",
-          "title": "Concordia University St. Paul Swimming & Diving vs Minnesota State",
-          "start": "2026-11-06T16:00:00-06:00",
-          "end": "2026-11-06T19:00:00-06:00",
-          "allDay": false,
-          "venue": "Concordia University, St. Paul",
-          "venueKey": "concordia-university-st-paul",
-          "city": "Saint Paul",
-          "category": "sports",
-          "tags": [],
-          "size": "M",
-          "url": "https://cspbears.com/calendar.aspx?game_id=15363&sport_id=22",
-          "description": "L 83.50-215.50",
-          "sources": [
-            {
-              "name": "concordia-st-paul-athletics",
-              "url": "https://cspbears.com/calendar.aspx?game_id=15363&sport_id=22",
-              "fetchedAt": "2026-12-06T18:43:18Z"
-            }
-          ]
-        },
-        {
-          "id": "3878501959c7",
-          "title": "Concordia University St. Paul Volleyball vs #4 Wayne State (Neb.)",
-          "start": "2026-11-06T18:00:00-06:00",
-          "end": "2026-11-06T20:00:00-06:00",
-          "allDay": false,
-          "venue": "Concordia University, St. Paul",
-          "venueKey": "concordia-university-st-paul",
-          "city": "Saint Paul",
-          "category": "sports",
-          "tags": [],
-          "size": "M",
-          "url": "https://cspbears.com/calendar.aspx?game_id=15249&sport_id=14",
-          "description": "L 0-3 Streaming Video: https://midcosportsplus.com/?school=concordia-university-st-paul",
-          "sources": [
-            {
-              "name": "concordia-st-paul-athletics",
-              "url": "https://cspbears.com/calendar.aspx?game_id=15249&sport_id=14",
-              "fetchedAt": "2026-12-06T18:43:18Z"
-            }
-          ]
-        },
         {
           "id": "35db9d512b78",
           "title": "Concordia University St. Paul Football vs Southwest Minnesota State",
@@ -25429,35 +25082,8 @@
       ]
     },
     "day-block-brewing": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
-        {
-          "id": "93faf2e2badd",
-          "title": "Vikings vs Panthers Pre-Party & Watch Party",
-          "start": "2026-12-06T11:00:00-06:00",
-          "end": "2026-12-06T19:00:00-06:00",
-          "allDay": false,
-          "venue": "Day Block Brewing Company",
-          "venueKey": "day-block-brewing-company",
-          "city": "Minneapolis",
-          "category": "food-drink",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.dayblockbrewing.com/live-events/vikings-vs-panthers-pre-party-watch-party/",
-          "description": "GET DIRECTIONS SKOL Vikings! Game Day vs. the Panthers Join us before the game or stick around to watch on our massive **150″ screens! We’re opening at 11am and are just blocks from U.S. Bank Stadium. Enjoy our game-day lunch buffet featuring pizza, Mexican pulled pork, and BBQ chicken. We have a...",
-          "location": {
-            "lat": 44.975381626341,
-            "lon": -93.253111996286,
-            "address": "1105 S Washington Ave, Minneapolis, MN 55415"
-          },
-          "sources": [
-            {
-              "name": "day-block-brewing",
-              "url": "https://www.dayblockbrewing.com/live-events/vikings-vs-panthers-pre-party-watch-party/",
-              "fetchedAt": "2026-12-06T19:48:09Z"
-            }
-          ]
-        },
         {
           "id": "e4f5cacf8ffc",
           "title": "The Paramedics | Always Tired",
@@ -25757,7 +25383,7 @@
       ]
     },
     "dodge-nature-center": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "aed2dd21537c",
@@ -27253,7 +26879,7 @@
       ]
     },
     "dunwoody-college": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "f945ed41f96a",
@@ -27553,7 +27179,7 @@
       ]
     },
     "eat-my-words": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "ac9888bc678e",
@@ -27600,7 +27226,7 @@
       ]
     },
     "elm-creek-brewing": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "c9f113a7ed8f",
@@ -28414,51 +28040,8 @@
       ]
     },
     "gopher-athletics": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
-        {
-          "id": "13b8471158ec",
-          "title": "University of Minnesota Tennis vs UTR College Circuit",
-          "start": "2026-11-06",
-          "end": "2026-11-07",
-          "allDay": true,
-          "venue": "Baseline Tennis Center",
-          "venueKey": "baseline-tennis-center",
-          "city": "Minneapolis",
-          "category": "sports",
-          "tags": [],
-          "size": "M",
-          "url": "https://admin.gophersports.com/calendar.aspx?game_id=23248&sport_id=21",
-          "sources": [
-            {
-              "name": "gopher-athletics",
-              "url": "https://admin.gophersports.com/calendar.aspx?game_id=23248&sport_id=21",
-              "fetchedAt": "2026-12-06T16:33:14Z"
-            }
-          ]
-        },
-        {
-          "id": "a7758318e8fb",
-          "title": "University of Minnesota Volleyball vs Penn State",
-          "start": "2026-11-06T18:00:00-06:00",
-          "end": "2026-11-06T20:00:00-06:00",
-          "allDay": false,
-          "venue": "Maturi Pavilion",
-          "venueKey": "maturi-pavilion",
-          "city": "Minneapolis",
-          "category": "sports",
-          "tags": [],
-          "size": "M",
-          "url": "https://admin.gophersports.com/calendar.aspx?game_id=22937&sport_id=23",
-          "description": "L 1-3 TV: B1G+ Streaming Video: https://www.bigtenplus.com/en-int/page/home Streaming Audio: https://admin.gophersports.com/showcase?Live=5894 Tickets: https://gophersports.evenue.net/events/WVB-SG",
-          "sources": [
-            {
-              "name": "gopher-athletics",
-              "url": "https://admin.gophersports.com/calendar.aspx?game_id=22937&sport_id=23",
-              "fetchedAt": "2026-12-06T16:33:14Z"
-            }
-          ]
-        },
         {
           "id": "9623f72bcf78",
           "title": "University of Minnesota Volleyball vs Indiana",
@@ -29211,7 +28794,7 @@
       ]
     },
     "grand-casino-arena": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "dba8f4d2d0ee",
@@ -30586,7 +30169,7 @@
       ]
     },
     "gtcys": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "0f3a38d29d22",
@@ -31974,76 +31557,8 @@
       ]
     },
     "hamline-athletics": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
-        {
-          "id": "884559ca9c08",
-          "title": "Hamline University Women's Swimming & Diving vs Saint John's (Minn.) / Saint Benedict",
-          "start": "2026-11-06T17:00:00-06:00",
-          "end": "2026-11-06T20:00:00-06:00",
-          "allDay": false,
-          "venue": "Hamline University",
-          "venueKey": "hamline-university",
-          "city": "Saint Paul",
-          "category": "sports",
-          "tags": [],
-          "size": "M",
-          "url": "https://hamlineathletics.com/calendar.aspx?game_id=9875&sport_id=17",
-          "description": "2nd of 2 (61.00) Streaming Video: https://miacsportsnetwork.com/hamline/",
-          "sources": [
-            {
-              "name": "hamline-athletics",
-              "url": "https://hamlineathletics.com/calendar.aspx?game_id=9875&sport_id=17",
-              "fetchedAt": "2026-12-06T18:43:18Z"
-            }
-          ]
-        },
-        {
-          "id": "d9e6ea5a889d",
-          "title": "Hamline University Men's Swimming & Diving vs Saint John's (Minn.) / Saint Benedict",
-          "start": "2026-11-06T17:00:00-06:00",
-          "end": "2026-11-06T20:00:00-06:00",
-          "allDay": false,
-          "venue": "Hamline University",
-          "venueKey": "hamline-university",
-          "city": "Saint Paul",
-          "category": "sports",
-          "tags": [],
-          "size": "M",
-          "url": "https://hamlineathletics.com/calendar.aspx?game_id=9862&sport_id=8",
-          "description": "2nd of 2 (60.50) Streaming Video: https://miacsportsnetwork.com/hamline/",
-          "sources": [
-            {
-              "name": "hamline-athletics",
-              "url": "https://hamlineathletics.com/calendar.aspx?game_id=9862&sport_id=8",
-              "fetchedAt": "2026-12-06T18:43:18Z"
-            }
-          ]
-        },
-        {
-          "id": "ea95d07d699d",
-          "title": "Hamline University Women's Ice Hockey vs University of Wisconsin-Superior",
-          "start": "2026-11-06T18:00:00-06:00",
-          "end": "2026-11-06T21:00:00-06:00",
-          "allDay": false,
-          "venue": "Hamline University",
-          "venueKey": "hamline-university",
-          "city": "Saint Paul",
-          "category": "sports",
-          "tags": [
-            "hockey"
-          ],
-          "size": "L",
-          "url": "https://hamlineathletics.com/calendar.aspx?game_id=9885&sport_id=15",
-          "description": "W 7-1 Streaming Video: https://miacsportsnetwork.com/hamline/",
-          "sources": [
-            {
-              "name": "hamline-athletics",
-              "url": "https://hamlineathletics.com/calendar.aspx?game_id=9885&sport_id=15",
-              "fetchedAt": "2026-12-06T18:43:18Z"
-            }
-          ]
-        },
         {
           "id": "05553d0da132",
           "title": "Hamline University Football vs St. Olaf",
@@ -34117,7 +33632,7 @@
       ]
     },
     "hastings-chamber": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "9ad0ce5a1ce6",
@@ -34232,7 +33747,7 @@
       ]
     },
     "hennepin-history-museum": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "0c42b10a0b26",
@@ -34264,7 +33779,7 @@
       ]
     },
     "hopkins-center-for-the-arts": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "9ef355c7ef91",
@@ -34336,7 +33851,7 @@
       ]
     },
     "lake-city-chamber": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "6941dffd1423",
@@ -34363,33 +33878,8 @@
       ]
     },
     "lakewood-cemetery": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
-        {
-          "id": "c44a56493a62",
-          "title": "Music in the Chapel: Lux String Quartet",
-          "start": "2026-12-06T15:00:00-06:00",
-          "end": "2026-12-06T16:00:00-06:00",
-          "allDay": false,
-          "venue": "Lakewood Cemetery",
-          "venueKey": "lakewood-cemetery",
-          "city": "Minneapolis",
-          "category": "arts-culture",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.lakewoodcemetery.org/event/music-in-the-chapel-lux-string-quartet/",
-          "description": "[vc_row][vc_column][vc_column_text css=””] Music in the Chapel The Music in the Chapel series showcases an eclectic range of performers and local musicians. Immerse yourself in the acoustic and visual charms of Lakewood’s historic Memorial Chapel as we welcome Lux String Quartet for this special...",
-          "location": {
-            "address": "3600 Hennepin Avenue, Minneapolis, MN 55408"
-          },
-          "sources": [
-            {
-              "name": "lakewood-cemetery",
-              "url": "https://www.lakewoodcemetery.org/event/music-in-the-chapel-lux-string-quartet/",
-              "fetchedAt": "2026-12-06T18:43:18Z"
-            }
-          ]
-        },
         {
           "id": "556e1f04feff",
           "title": "December Death Cafe at Lakewood",
@@ -34740,37 +34230,8 @@
       ]
     },
     "landmark-center": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
-        {
-          "id": "2bc9cc14ef0b",
-          "title": "48th Annual Holiday Bazaar",
-          "start": "2026-12-06T10:00:00-06:00",
-          "end": "2026-12-06T17:00:00-06:00",
-          "allDay": false,
-          "venue": "Landmark Center",
-          "venueKey": "landmark-center",
-          "city": "Saint Paul",
-          "category": "holiday-seasonal",
-          "tags": [
-            "holiday-market",
-            "kids"
-          ],
-          "size": "M",
-          "costTier": "$",
-          "url": "https://www.landmarkcenter.org/event/48th-annual-holiday-bazaar-2/",
-          "description": "Friday, December 4: 10am-7pm (Twilight Shopping 4 -7 pm)* Saturday, December 5: 10am-5pm Sunday, December 6: 10am-5pm From December 4-6, discover beautiful, handcrafted gifts created by some of the area’s finest artists and makers at the 48th annual Holiday Bazaar, held in the stunning and histor...",
-          "location": {
-            "address": "75 5th St W, Saint Paul, MN 55102"
-          },
-          "sources": [
-            {
-              "name": "landmark-center",
-              "url": "https://www.landmarkcenter.org/event/48th-annual-holiday-bazaar-2/",
-              "fetchedAt": "2026-12-06T16:33:14Z"
-            }
-          ]
-        },
         {
           "id": "7886de1994e5",
           "title": "Twin Cities Gay Men’s Chorus: Carols by Candlelight",
@@ -35459,7 +34920,7 @@
       ]
     },
     "loppet-foundation": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "009787da5984",
@@ -35736,7 +35197,7 @@
       ]
     },
     "lyndale-neighborhood-association": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "dee777642a15",
@@ -36240,7 +35701,7 @@
       ]
     },
     "macalester-athletics": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "4dba16e10e09",
@@ -37451,11 +36912,11 @@
       ]
     },
     "meetup-geekgaming": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": []
     },
     "meetup-minneapolis-salsa-meetup-group": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "6db7e2f19765",
@@ -37718,7 +37179,7 @@
       ]
     },
     "meetup-mnd-dandrpg": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "aaf02efc6a15",
@@ -37985,7 +37446,7 @@
       ]
     },
     "meetup-msp-pathfinders": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "adab4ff297fd",
@@ -38247,7 +37708,7 @@
       ]
     },
     "meetup-north-loop-girl-walk": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "60aff08ba348",
@@ -38477,7 +37938,7 @@
       ]
     },
     "meetup-saintpaulgamegroup": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "b904dc4cd284",
@@ -38675,11 +38136,11 @@
       ]
     },
     "meetup-slow-walk-twin-cities": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": []
     },
     "meetup-the-first-draft": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "5d084850fea9",
@@ -38954,7 +38415,7 @@
       ]
     },
     "meetup-twin-cities-arcaders": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "060602ac92c7",
@@ -39089,7 +38550,7 @@
       ]
     },
     "meetup-twin-cities-hikers": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "25a35e0b8c4a",
@@ -39366,7 +38827,7 @@
       ]
     },
     "meetup-twincitiesboardgames": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "3c3b3d10af32",
@@ -39614,11 +39075,11 @@
       ]
     },
     "meetup-vegan-adventure-club": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": []
     },
     "midtown-global-market": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "e30bde77d1fa",
@@ -39776,7 +39237,7 @@
       ]
     },
     "mill-city-running": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "5875a34b5eb2",
@@ -39861,7 +39322,7 @@
       ]
     },
     "minneapolis-craft-market": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "32a82a469833",
@@ -40746,38 +40207,8 @@
       ]
     },
     "minneapolis-parks": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
-        {
-          "id": "3ec1e8d9e38b",
-          "title": "Downtown Get-Down: Holiday Edition",
-          "start": "2026-12-06T18:00:00-06:00",
-          "end": "2026-12-06T20:30:00-06:00",
-          "allDay": false,
-          "venue": "Nicollet Island Pavilion",
-          "venueKey": "nicollet-island-pavilion",
-          "city": "Minneapolis",
-          "category": "outdoors-recreation",
-          "tags": [
-            "free-admission"
-          ],
-          "size": "S",
-          "costTier": "free",
-          "url": "https://www.minneapolisparks.org/event-calendar/downtown-get-down-holiday-edition/",
-          "description": "Line Dancing with Billie Sunday, December 6 Nicollet Island Pavilion Lessons: 6-7 pm Open Dance: 7-8:30 pm We’re back for year two! Join Billie for an evening of line dancing, holiday cheer, and a little silliness at Nicollet Island Pavilion. Dress in your holiday best—whether that’s the Grinch,...",
-          "location": {
-            "lat": 44.9847316,
-            "lon": -93.2600873,
-            "address": "40 Power St, Minneapolis, MN 55401"
-          },
-          "sources": [
-            {
-              "name": "minneapolis-parks",
-              "url": "https://www.minneapolisparks.org/event-calendar/downtown-get-down-holiday-edition/",
-              "fetchedAt": "2026-12-06T16:33:14Z"
-            }
-          ]
-        },
         {
           "id": "e63d16c23183",
           "title": "Lake Harriet Buckthorn Slaying",
@@ -42077,31 +41508,8 @@
       ]
     },
     "minnesota-museum-of-american-art": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
-        {
-          "id": "4a83e669d081",
-          "title": "Here, Now: Art in Architecture",
-          "start": "2026-12-06T14:00:00-06:00",
-          "end": "2026-12-06T15:00:00-06:00",
-          "allDay": false,
-          "venue": "Minnesota Museum of American Art",
-          "venueKey": "minnesota-museum-of-american-art",
-          "city": "Saint Paul",
-          "category": "arts-culture",
-          "tags": [],
-          "size": "S",
-          "costTier": "free",
-          "url": "https://mmaa.org/mevent/here-now-art-in-architecture/",
-          "description": "Join us—Sunday, 12/6, at 2 pm—for a free guided tour of “HERE, NOW: Selections from the M’s Permanent Collection.” This month’s topic: The art of architecture, and the architecture of art. Get an insider look at the historic Pioneer-Endicott Building. No registration required. Bring your curiosit...",
-          "sources": [
-            {
-              "name": "minnesota-museum-of-american-art",
-              "url": "https://mmaa.org/mevent/here-now-art-in-architecture/",
-              "fetchedAt": "2026-12-06T16:33:14Z"
-            }
-          ]
-        },
         {
           "id": "9d2ca9d3638a",
           "title": "Free Monthly Tour: Here, Now",
@@ -42197,36 +41605,8 @@
       ]
     },
     "modist-brewing": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
-        {
-          "id": "f646315444dd",
-          "title": "Bookish brew launch with Tropes & Trifles!",
-          "start": "2026-12-06T16:00:00-06:00",
-          "end": "2026-12-06T17:30:00-06:00",
-          "allDay": false,
-          "venue": "Modist Brewing Company",
-          "venueKey": "modist-brewing-company",
-          "city": "Minneapolis",
-          "category": "food-drink",
-          "tags": [],
-          "size": "S",
-          "costTier": "$",
-          "url": "https://modistbrewing.com/events/bookish-brew-launch-with-tropes-trifles/",
-          "description": "“Sometimes I saw her: She would come out of her room with a basin, or a plate, or a tray in her hand, go down to the kitchen and shortly return, generally (oh romantic reader, forgive me for telling the plain truth!) bearing a pot of porter.” — Jane Eyre Join us for a bookish beer launch, celebra...",
-          "location": {
-            "lat": 44.9852671,
-            "lon": -93.2764831,
-            "address": "505 N 3rd St, Minneapolis, 55401"
-          },
-          "sources": [
-            {
-              "name": "modist-brewing",
-              "url": "https://modistbrewing.com/events/bookish-brew-launch-with-tropes-trifles/",
-              "fetchedAt": "2026-12-06T19:48:09Z"
-            }
-          ]
-        },
         {
           "id": "d0dcc2d95fc3",
           "title": "Impaler Meet & Greet + Beer Launch",
@@ -42288,7 +41668,7 @@
       ]
     },
     "neighborhood-roots": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "fbd74e4db823",
@@ -42362,7 +41742,7 @@
       ]
     },
     "new-prague-chamber": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "8af75214da59",
@@ -42410,34 +41790,12 @@
       ]
     },
     "northeast-farmers-market": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": []
     },
     "northwestern-st-paul-athletics": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
-        {
-          "id": "13d6ca8522f8",
-          "title": "(RV) Volleyball vs Bethany Lutheran College",
-          "start": "2026-11-06T19:00:00-06:00",
-          "end": "2026-11-06T21:00:00-06:00",
-          "allDay": false,
-          "venue": "University of Northwestern, St. Paul",
-          "venueKey": "university-of-northwestern-st-paul",
-          "city": "Saint Paul",
-          "category": "sports",
-          "tags": [],
-          "size": "M",
-          "url": "https://unweagles.com/calendar.aspx?game_id=15622&sport_id=8",
-          "description": "W 3-0 Streaming Video: https://umacsportsnetwork.com/unorthwesterneagles/ Tickets: https://secure.touchnet.com/C22859_ustores/web/store_cat.jsp?STOREID=62&CATID=231&SINGLESTORE=true",
-          "sources": [
-            {
-              "name": "northwestern-st-paul-athletics",
-              "url": "https://unweagles.com/calendar.aspx?game_id=15622&sport_id=8",
-              "fetchedAt": "2026-12-06T18:43:18Z"
-            }
-          ]
-        },
         {
           "id": "d47a4bb69276",
           "title": "(RV) Volleyball vs Martin Luther College - Senior Day",
@@ -43730,7 +43088,7 @@
       ]
     },
     "norway-house": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "7630be0063b5",
@@ -44579,7 +43937,7 @@
       ]
     },
     "orpheum-theatre": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "e58b55368b8e",
@@ -44848,7 +44206,7 @@
       ]
     },
     "pantages-theatre": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "8aecf7849625",
@@ -45113,7 +44471,7 @@
       ]
     },
     "parkway-theater": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "bce198aaf1db",
@@ -45863,7 +45221,7 @@
       ]
     },
     "perpich-center": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "bbf75828570d",
@@ -46531,7 +45889,7 @@
       ]
     },
     "ramsey-county-historical-society": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "f81c2a8a4d54",
@@ -46697,33 +46055,8 @@
       ]
     },
     "saint-marks-cathedral": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
-        {
-          "id": "6d7f63c2c3d7",
-          "title": "Choral Evensong",
-          "start": "2026-12-06T17:00:00-06:00",
-          "end": "2026-12-06T18:00:00-06:00",
-          "allDay": false,
-          "venue": "Saint Mark's Episcopal Cathedral",
-          "venueKey": "saint-marks-episcopal-cathedral",
-          "city": "Minneapolis",
-          "category": "music",
-          "tags": [
-            "choral",
-            "concert"
-          ],
-          "size": "M",
-          "url": "https://ourcathedral.org/event/choral-evensong/2026-12-06/",
-          "description": "Choral evensong with members of the Cathedral Choir or, on selected Sundays, a visiting choir. It is a beautifully structured liturgy rooted in the Book of Common Prayer , blending scripture, prayer, and music into a contemplative evening service.",
-          "sources": [
-            {
-              "name": "saint-marks-cathedral",
-              "url": "https://ourcathedral.org/event/choral-evensong/2026-12-06/",
-              "fetchedAt": "2026-12-06T19:48:09Z"
-            }
-          ]
-        },
         {
           "id": "bcbc5b50a010",
           "title": "Candlelight Taize Service",
@@ -47512,7 +46845,7 @@
       ]
     },
     "saint-paul-rivercentre": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "214881b50af0",
@@ -47820,7 +47153,7 @@
       ]
     },
     "schubert-club": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "979447fe75ae",
@@ -49197,7 +48530,7 @@
       ]
     },
     "science-museum-of-minnesota": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "4993f8473652",
@@ -49782,7 +49115,7 @@
       ]
     },
     "scott-county-fair": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "ab1d9bbce6e8",
@@ -49807,7 +49140,7 @@
       ]
     },
     "scott-county-historical-society": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "9740ee5f6a64",
@@ -49854,7 +49187,7 @@
       ]
     },
     "sheldon-theatre": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "fe238897a5fd",
@@ -49983,7 +49316,7 @@
       ]
     },
     "somali-museum-of-minnesota": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "d7b4b8e02ba4",
@@ -50252,54 +49585,8 @@
       ]
     },
     "st-catherine-athletics": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
-        {
-          "id": "3de6de31adf2",
-          "title": "Hockey vs University of Wisconsin-Stevens Point",
-          "start": "2026-11-06T19:00:00-06:00",
-          "end": "2026-11-06T22:00:00-06:00",
-          "allDay": false,
-          "venue": "St. Catherine University",
-          "venueKey": "st-catherine-university",
-          "city": "Saint Paul",
-          "category": "sports",
-          "tags": [
-            "hockey"
-          ],
-          "size": "L",
-          "url": "https://stkatesathletics.com/calendar.aspx?game_id=5178&sport_id=5",
-          "description": "L 1-2 OT Streaming Video: https://miacsportsnetwork.com/stkates/",
-          "sources": [
-            {
-              "name": "st-catherine-athletics",
-              "url": "https://stkatesathletics.com/calendar.aspx?game_id=5178&sport_id=5",
-              "fetchedAt": "2026-12-06T18:43:18Z"
-            }
-          ]
-        },
-        {
-          "id": "e100b4587b69",
-          "title": "Volleyball vs Bethel University - Senior Night",
-          "start": "2026-11-06T19:00:00-06:00",
-          "end": "2026-11-06T21:00:00-06:00",
-          "allDay": false,
-          "venue": "St. Catherine University",
-          "venueKey": "st-catherine-university",
-          "city": "Saint Paul",
-          "category": "sports",
-          "tags": [],
-          "size": "M",
-          "url": "https://stkatesathletics.com/calendar.aspx?game_id=5049&sport_id=10",
-          "description": "L 0-3 Streaming Video: https://miacsportsnetwork.com/stkates/",
-          "sources": [
-            {
-              "name": "st-catherine-athletics",
-              "url": "https://stkatesathletics.com/calendar.aspx?game_id=5049&sport_id=10",
-              "fetchedAt": "2026-12-06T18:43:18Z"
-            }
-          ]
-        },
         {
           "id": "e8cb139e7b63",
           "title": "Swimming & Diving vs Alumnae Meet",
@@ -51235,7 +50522,7 @@
       ]
     },
     "state-theatre": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "49c0458367c3",
@@ -51501,32 +50788,8 @@
       ]
     },
     "summit-brewing": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
-        {
-          "id": "fcd65f10c46b",
-          "title": "Summit Sundays",
-          "start": "2026-12-06T11:00:00-06:00",
-          "end": "2026-12-06T17:00:00-06:00",
-          "allDay": false,
-          "venue": "Summit Brewing",
-          "venueKey": "summit-brewing",
-          "city": "Saint Paul",
-          "category": "learning-business",
-          "tags": [
-            "conference"
-          ],
-          "size": "S",
-          "costTier": "$",
-          "url": "https://www.summitbrewing.com/event/summit-sundays-19/",
-          "sources": [
-            {
-              "name": "summit-brewing",
-              "url": "https://www.summitbrewing.com/event/summit-sundays-19/",
-              "fetchedAt": "2026-12-06T19:48:09Z"
-            }
-          ]
-        },
         {
           "id": "e59e9ff5c861",
           "title": "Trivia Thursdays in the Ratskeller • The Initials Game Live 2nd & 4th Thursday of the Month",
@@ -51853,30 +51116,8 @@
       ]
     },
     "surly-brewing": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
-        {
-          "id": "f8e0d5f9fe90",
-          "title": "Dorit’s Tavern Cinematic Holiday Pop-Up",
-          "start": "2026-12-06T12:00:00-06:00",
-          "end": "2026-12-06T20:00:00-06:00",
-          "allDay": false,
-          "venue": "Surly Brewing",
-          "venueKey": "surly-brewing",
-          "city": "Minneapolis",
-          "category": "food-drink",
-          "tags": [],
-          "size": "S",
-          "url": "https://surlybrewing.com/event/dorits-tavern-cinematic-holiday-pop-up-3/2026-12-06/",
-          "description": "Dorit’s Tavern is back with a new take on our Surly holiday pop-up! This year, we’re giving Dorit’s a cinematic holiday makeover inspired by the holiday movies we know and love. And yes, we believe a certain action-packed Christmas Eve story belongs in the holiday movie lineup, too. From Tuesday,...",
-          "sources": [
-            {
-              "name": "surly-brewing",
-              "url": "https://surlybrewing.com/event/dorits-tavern-cinematic-holiday-pop-up-3/2026-12-06/",
-              "fetchedAt": "2026-12-06T19:48:09Z"
-            }
-          ]
-        },
         {
           "id": "2aa194e3fdc5",
           "title": "Dorit’s Tavern Cinematic Holiday Pop-Up",
@@ -51962,6 +51203,27 @@
               "name": "surly-brewing",
               "url": "https://surlybrewing.com/event/dorits-tavern-cinematic-holiday-pop-up/2026-12-11/",
               "fetchedAt": "2026-12-06T19:48:09Z"
+            }
+          ]
+        },
+        {
+          "id": "a73603a74386",
+          "title": "Celebration Bowl: South Carolina State vs Prairie View A&M",
+          "start": "2026-12-12T11:00:00-06:00",
+          "end": "2026-12-12T14:30:00-06:00",
+          "allDay": false,
+          "venue": "Surly Brewing",
+          "venueKey": "surly-brewing",
+          "city": "Minneapolis",
+          "category": "food-drink",
+          "tags": [],
+          "size": "S",
+          "url": "https://surlybrewing.com/event/celebration-bowl-south-carolina-state-vs-prairie-view-am/",
+          "sources": [
+            {
+              "name": "surly-brewing",
+              "url": "https://surlybrewing.com/event/celebration-bowl-south-carolina-state-vs-prairie-view-am/",
+              "fetchedAt": "2026-12-07T06:07:20Z"
             }
           ]
         },
@@ -52645,7 +51907,7 @@
       ]
     },
     "target-center": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "f5fd2b7ec040",
@@ -53568,103 +52830,8 @@
       ]
     },
     "tommie-athletics": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
-        {
-          "id": "7a7db65216ff",
-          "title": "The University of St. Thomas Volleyball vs Omaha - Professor & Staff Appreciation Night / School Supply Kit Giveaway",
-          "start": "2026-11-06T12:00:00-06:00",
-          "end": "2026-11-06T14:00:00-06:00",
-          "allDay": false,
-          "venue": "University of St. Thomas",
-          "venueKey": "university-of-st-thomas",
-          "city": "Saint Paul",
-          "category": "sports",
-          "tags": [],
-          "size": "M",
-          "url": "https://admin.tommiesports.com/calendar.aspx?game_id=9986&sport_id=21",
-          "description": "W 3-1 Streaming Video: https://www.midcosportsplus.com/?school=university-of-st-thomas-minn",
-          "sources": [
-            {
-              "name": "tommie-athletics",
-              "url": "https://admin.tommiesports.com/calendar.aspx?game_id=9986&sport_id=21",
-              "fetchedAt": "2026-12-06T18:43:18Z"
-            }
-          ]
-        },
-        {
-          "id": "284ffe2368e9",
-          "title": "The University of St. Thomas Women's Swimming & Diving vs Concordia-St. Paul",
-          "start": "2026-11-06T17:00:00-06:00",
-          "end": "2026-11-06T20:00:00-06:00",
-          "allDay": false,
-          "venue": "University of St. Thomas",
-          "venueKey": "university-of-st-thomas",
-          "city": "Saint Paul",
-          "category": "sports",
-          "tags": [
-            "college-sports"
-          ],
-          "size": "M",
-          "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10250&sport_id=18",
-          "description": "W 236.00-54.00 Streaming Video: https://www.midcosportsplus.com/page/01H5ATT1ABXZW18TCS64D29DWA",
-          "sources": [
-            {
-              "name": "tommie-athletics",
-              "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10250&sport_id=18",
-              "fetchedAt": "2026-12-06T18:43:18Z"
-            }
-          ]
-        },
-        {
-          "id": "ee2066347119",
-          "title": "The University of St. Thomas Women's Swimming & Diving vs Mankato",
-          "start": "2026-11-06T17:00:00-06:00",
-          "end": "2026-11-06T20:00:00-06:00",
-          "allDay": false,
-          "venue": "University of St. Thomas",
-          "venueKey": "university-of-st-thomas",
-          "city": "Saint Paul",
-          "category": "sports",
-          "tags": [
-            "college-sports"
-          ],
-          "size": "M",
-          "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10249&sport_id=18",
-          "description": "W 161.50-138.50 Streaming Video: https://www.midcosportsplus.com/page/01H5ATT1ABXZW18TCS64D29DWA",
-          "sources": [
-            {
-              "name": "tommie-athletics",
-              "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10249&sport_id=18",
-              "fetchedAt": "2026-12-06T18:43:18Z"
-            }
-          ]
-        },
-        {
-          "id": "f6843009e7c5",
-          "title": "The University of St. Thomas Men's Hockey vs Alaska Anchorage",
-          "start": "2026-11-06T19:00:00-06:00",
-          "end": "2026-11-06T22:00:00-06:00",
-          "allDay": false,
-          "venue": "University of St. Thomas",
-          "venueKey": "university-of-st-thomas",
-          "city": "Saint Paul",
-          "category": "sports",
-          "tags": [
-            "college-sports",
-            "hockey"
-          ],
-          "size": "L",
-          "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10046&sport_id=7",
-          "description": "W 5-2 Radio: 1500 ESPN Streaming Video: https://nchchockey.com/tv/subscriptions?returnTo=/ Streaming Audio: https://admin.tommiesports.com/showcase?Live=640 Tickets: https://tommiesports.evenue.net/list/MH",
-          "sources": [
-            {
-              "name": "tommie-athletics",
-              "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10046&sport_id=7",
-              "fetchedAt": "2026-12-06T18:43:18Z"
-            }
-          ]
-        },
         {
           "id": "2bef57ccdda3",
           "title": "The University of St. Thomas Men's Swimming & Diving vs St. Cloud State",
@@ -55399,7 +54566,7 @@
       ]
     },
     "trylon-cinema": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "b70826e32b61",
@@ -56088,7 +55255,7 @@
       ]
     },
     "twin-city-model-railroad-museum": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "f94efdf8c51a",
@@ -56141,7 +55308,7 @@
       ]
     },
     "u-s-bank-stadium": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "270a3c5fcca3",
@@ -56458,58 +55625,8 @@
       ]
     },
     "union-depot": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
-        {
-          "id": "6c55fc8584d0",
-          "title": "North Pole Express at Union Depot",
-          "start": "2026-12-06T10:00:00-06:00",
-          "end": "2026-12-06T16:30:00-06:00",
-          "allDay": false,
-          "venue": "Union Depot",
-          "venueKey": "union-depot",
-          "city": "Saint Paul",
-          "category": "community-civic",
-          "tags": [
-            "kids"
-          ],
-          "size": "M",
-          "url": "https://www.uniondepot.org/event/north-pole-express-at-union-depot-2/2026-12-06/",
-          "description": "All aboard! The North Pole Express is chugging into Union Depot the first two weekends of December. Take a short train ride to the North Pole, meet Santa and his elves and enjoy meeting some entertaining characters along the way! The North Pole Express runs December 4-6 & 10-13, 2026 Thursdays &...",
-          "sources": [
-            {
-              "name": "union-depot",
-              "url": "https://www.uniondepot.org/event/north-pole-express-at-union-depot-2/2026-12-06/",
-              "fetchedAt": "2026-12-06T16:33:14Z"
-            }
-          ]
-        },
-        {
-          "id": "b9fd6eb4d435",
-          "title": "European Christmas Market",
-          "start": "2026-12-06T11:00:00-06:00",
-          "end": "2026-12-06T18:00:00-06:00",
-          "allDay": false,
-          "venue": "Union Depot",
-          "venueKey": "union-depot",
-          "city": "Saint Paul",
-          "category": "holiday-seasonal",
-          "tags": [
-            "free-admission",
-            "holiday-market"
-          ],
-          "size": "M",
-          "costTier": "free",
-          "url": "https://www.uniondepot.org/event/european-christmas-market-4/2026-12-06/",
-          "description": "The European Christmas Market returns to Union Depot for FIVE festive Holiday weekends this year! Visit the largest authentic Christmas Market in Minnesota running through the advent season. The market opens on Friday, November 20 and runs through Sunday, December 20. Visit stpaulchristmasmarket....",
-          "sources": [
-            {
-              "name": "union-depot",
-              "url": "https://www.uniondepot.org/event/european-christmas-market-4/2026-12-06/",
-              "fetchedAt": "2026-12-06T16:33:14Z"
-            }
-          ]
-        },
         {
           "id": "cdda93a4bdfd",
           "title": "Free Monday Yoga",
@@ -65915,36 +65032,8 @@
       ]
     },
     "utepils-brewing": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
-        {
-          "id": "c074e83d9a05",
-          "title": "Yoga Flow with Annie Hayes",
-          "start": "2026-12-06T10:00:00-06:00",
-          "end": "2026-12-06T23:00:00-06:00",
-          "allDay": false,
-          "venue": "Utepils",
-          "venueKey": "utepils",
-          "city": "Minneapolis",
-          "category": "food-drink",
-          "tags": [],
-          "size": "S",
-          "costTier": "$$",
-          "url": "https://utepilsbrewing.com/events/yoga-flow-with-annie-hayes/2026-12-06/",
-          "description": "A relaxed, all-levels yoga class held inside Utepils Brewing—flow, stretch, and unwind, then stick around to enjoy a fresh craft beer with the community. ????‍♀️???? Join us for The Original Yoga + Beer , a laid-back flow designed to wake up your body, lighten your mood, and ease you into the day...",
-          "location": {
-            "lat": 44.9790369,
-            "lon": -93.3127737,
-            "address": "225 Thomas Ave N, Minneapolis, MN 55405"
-          },
-          "sources": [
-            {
-              "name": "utepils-brewing",
-              "url": "https://utepilsbrewing.com/events/yoga-flow-with-annie-hayes/2026-12-06/",
-              "fetchedAt": "2026-12-06T19:48:09Z"
-            }
-          ]
-        },
         {
           "id": "b4461c351156",
           "title": "Analog Game Night",
@@ -74038,7 +73127,7 @@
       ]
     },
     "visit-faribault": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "9f4f7bec8ced",
@@ -74199,7 +73288,7 @@
       ]
     },
     "vocalessence": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "8138ef4de81d",
@@ -74389,7 +73478,7 @@
       ]
     },
     "washington-county": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": [
         {
           "id": "f16bcd6468c0",
@@ -74745,7 +73834,7 @@
       ]
     },
     "washington-county-historical-society": {
-      "fetchedAt": "2026-12-07T02:44:44Z",
+      "fetchedAt": "2026-12-07T06:07:20Z",
       "events": []
     }
   }
