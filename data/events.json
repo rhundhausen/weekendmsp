@@ -88,50 +88,6 @@
     ]
   },
   {
-    "id": "c074e83d9a05",
-    "title": "Yoga Flow with Annie Hayes",
-    "start": "2026-12-06T10:00:00-06:00",
-    "end": "2026-12-06T23:00:00-06:00",
-    "allDay": false,
-    "venue": "Utepils",
-    "venueKey": "utepils",
-    "city": "Minneapolis",
-    "category": "food-drink",
-    "tags": [],
-    "size": "S",
-    "costTier": "$$",
-    "url": "https://utepilsbrewing.com/events/yoga-flow-with-annie-hayes/2026-12-06/",
-    "description": "A relaxed, all-levels yoga class held inside Utepils Brewing—flow, stretch, and unwind, then stick around to enjoy a fresh craft beer with the community. ????‍♀️???? Join us for The Original Yoga + Beer , a laid-back flow designed to wake up your body, lighten your mood, and ease you into the day...",
-    "sources": [
-      {
-        "name": "utepils-brewing",
-        "url": "https://utepilsbrewing.com/events/yoga-flow-with-annie-hayes/2026-12-06/",
-        "fetchedAt": "2026-12-06T19:48:09Z"
-      }
-    ]
-  },
-  {
-    "id": "3ce4445a2354",
-    "title": "The Solomon Sessions 2.0: Grooves and Moods",
-    "start": "2026-12-06T19:00:00-06:00",
-    "end": "2026-12-06T21:30:00-06:00",
-    "allDay": false,
-    "venue": "Berlin",
-    "venueKey": "berlin",
-    "city": "Minneapolis",
-    "category": "music",
-    "tags": [],
-    "size": "M",
-    "url": "https://www.berlinmpls.com/calendar/solomon-parham-residency-week-1",
-    "sources": [
-      {
-        "name": "berlin",
-        "url": "https://www.berlinmpls.com/calendar/solomon-parham-residency-week-1",
-        "fetchedAt": "2026-12-06T21:32:26Z"
-      }
-    ]
-  },
-  {
     "id": "e7104b2163b6",
     "title": "Garbage and Recycling Zone A",
     "start": "2026-12-07",
@@ -6038,6 +5994,27 @@
         "name": "norway-house",
         "url": "https://www.norwayhouse.org/event-calendar/troll-stories-in-the-saga-center-2xal3-lcjkh-pgywf",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "a73603a74386",
+    "title": "Celebration Bowl: South Carolina State vs Prairie View A&M",
+    "start": "2026-12-12T11:00:00-06:00",
+    "end": "2026-12-12T14:30:00-06:00",
+    "allDay": false,
+    "venue": "Surly Brewing",
+    "venueKey": "surly-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://surlybrewing.com/event/celebration-bowl-south-carolina-state-vs-prairie-view-am/",
+    "sources": [
+      {
+        "name": "surly-brewing",
+        "url": "https://surlybrewing.com/event/celebration-bowl-south-carolina-state-vs-prairie-view-am/",
+        "fetchedAt": "2026-12-07T06:07:20Z"
       }
     ]
   },
@@ -34139,11 +34116,11 @@
     "category": "sports",
     "tags": [],
     "size": "M",
-    "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21451&sport_id=1",
+    "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21449&sport_id=1",
     "sources": [
       {
         "name": "augsburg-athletics",
-        "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21451&sport_id=1",
+        "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21449&sport_id=1",
         "fetchedAt": "2026-12-06T18:43:18Z"
       }
     ]
