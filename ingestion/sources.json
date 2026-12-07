@@ -164,12 +164,22 @@
       "notes": "Probed 2026-12-06: robots.txt allows the site, but it has no Events Calendar API, iCal export, RSS event feed or schema.org event data on its home or /events page, so no existing adapter can read it without a custom reader. Earlier: Area: Saint Paul. Rock and club shows. From the 2026-12-04 source research, \"Venues to cover\"."
     },
     {
+      "name": "ananya-dance-theatre",
       "displayName": "Ananya Dance Theatre",
-      "status": "investigating",
-      "url": "https://www.ananyadancetheatre.org/",
+      "status": "running",
+      "adapter": "scrape",
+      "scrapeMode": "jsonld",
+      "url": "https://www.ananyadancetheatre.org/events",
       "robotsChecked": "2026-12-06",
       "category": "performing-arts",
-      "notes": "Probed 2026-12-06: a Squarespace site; its events pages carry no schema.org data or feed an existing adapter can read, so it needs a Squarespace reader in the core. Earlier: Area: Twin Cities. Dance theater. From the 2026-12-04 source research, \"Community and suburban theaters\"."
+      "inferCategory": true,
+      "city": "Saint Paul",
+      "venue": "Ananya Dance Theatre",
+      "venueKey": "ananya-dance-theatre",
+      "priority": 20,
+      "eventLinkPattern": "(?<=href=\")/events/[^\"?#]+",
+      "notes": "Configured 2026-12-06: a Squarespace site; the events list page links each event page, which carries schema.org event data, and robots.txt allows both. The dry run found only past events (the newest about a month old), so it returns nothing until new events are posted; the list puts upcoming events first, so maxPages is 12. Terms not read. Earlier: Area: Twin Cities. Dance theater. From the 2026-12-04 source research, \"Community and suburban theaters\".",
+      "maxPages": 12
     },
     {
       "displayName": "Andover Family Fun Fest",
@@ -331,7 +341,7 @@
       "url": "https://www.ashlandproductions.org/",
       "robotsChecked": "2026-12-06",
       "category": "performing-arts",
-      "notes": "Probed 2026-12-06: a Squarespace site; its events pages carry no schema.org data or feed an existing adapter can read, so it needs a Squarespace reader in the core. Earlier: Area: Maplewood. Community productions. From the 2026-12-04 source research, \"Community and suburban theaters\"."
+      "notes": "Probed 2026-12-06: a Squarespace site; its /calendar list has readable event pages, but they are from 2023 and none is upcoming, so it is not running. Earlier: Area: Maplewood. Community productions. From the 2026-12-04 source research, \"Community and suburban theaters\"."
     },
     {
       "displayName": "AuctionZip Minnesota",
@@ -4305,12 +4315,21 @@
       "notes": "Searched 2026-12-06: no official site found (no official site found; organizer Perfectly Unique Events, listed on craft aggregators). Earlier: Area: Dundas. Near Northfield. From the 2026-12-04 source research, \"Holiday markets and craft shows\"."
     },
     {
+      "name": "neighborhood-roots",
       "displayName": "Neighborhood Roots",
-      "status": "investigating",
+      "status": "running",
+      "adapter": "scrape",
+      "scrapeMode": "jsonld",
       "url": "https://www.neighborhoodrootsmn.org/",
       "robotsChecked": "2026-12-06",
       "category": "markets-shopping",
-      "notes": "Probed 2026-12-06: a Squarespace site; its events pages carry no schema.org data or feed an existing adapter can read, so it needs a Squarespace reader in the core. Earlier: Area: Minneapolis. Runs several neighborhood markets. From the 2026-12-04 source research, \"Farmers markets, named\"."
+      "inferCategory": true,
+      "city": "Minneapolis",
+      "venue": "Neighborhood Roots",
+      "venueKey": "neighborhood-roots",
+      "priority": 20,
+      "eventLinkPattern": "(?<=href=\")/calendar-entries/[^\"?#]+",
+      "notes": "Configured 2026-12-06: a Squarespace site; the events list page links each event page, which carries schema.org event data, and robots.txt allows both. The list is on the home page; dry run found 3 winter markets. Terms not read. Earlier: Area: Minneapolis. Runs several neighborhood markets. From the 2026-12-04 source research, \"Farmers markets, named\"."
     },
     {
       "displayName": "New Native Theatre",
@@ -4732,12 +4751,23 @@
       "notes": "Probed 2026-12-06: a Squarespace site; its events pages carry no schema.org data or feed an existing adapter can read, so it needs a Squarespace reader in the core. Earlier: Area: Saint Paul. From the 2026-12-04 source research, \"Arts, music, theater, museums and family\"."
     },
     {
+      "name": "parkway-theater",
       "displayName": "Parkway Theater",
-      "status": "investigating",
+      "status": "running",
+      "adapter": "scrape",
+      "scrapeMode": "jsonld",
       "url": "https://www.theparkwaytheater.com/",
       "robotsChecked": "2026-12-06",
       "category": "music",
-      "notes": "Probed 2026-12-06: a Squarespace site; its events pages carry no schema.org data or feed an existing adapter can read, so it needs a Squarespace reader in the core. Earlier: Area: Minneapolis. Mid-size concerts and comedy. Also: Area: Metro. From the 2026-12-04 source research, \"Venues to cover\"."
+      "inferCategory": true,
+      "city": "Minneapolis",
+      "venue": "Parkway Theater",
+      "venueKey": "parkway-theater",
+      "priority": 20,
+      "fixedVenue": true,
+      "eventLinkPattern": "(?<=href=\")/all-events/[^\"?#]+",
+      "maxPages": 60,
+      "notes": "Configured 2026-12-06: a Squarespace site; the events list page links each event page, which carries schema.org event data, and robots.txt allows both. The list is on the home page; dry run found 34 upcoming events. Terms not read. Earlier: Area: Minneapolis. Mid-size concerts and comedy. Also: Area: Metro. From the 2026-12-04 source research, \"Venues to cover\"."
     },
     {
       "displayName": "Party on the Plaza",
@@ -5518,14 +5548,6 @@
       "notes": "Area: Minneapolis (Lake Street). Street festival. From the 2026-12-04 source research, \"Cultural centers and community festivals\"; not probed."
     },
     {
-      "displayName": "Somali Museum of Minnesota",
-      "status": "investigating",
-      "url": "https://www.somalimuseum.org/",
-      "robotsChecked": "2026-12-06",
-      "category": "arts-culture",
-      "notes": "Probed 2026-12-06: a Squarespace site; its events pages carry no schema.org data or feed an existing adapter can read, so it needs a Squarespace reader in the core. Earlier: Area: Minneapolis. Community events. From the 2026-12-04 source research, \"Libraries beyond the big two, museums and historical societies\"."
-    },
-    {
       "displayName": "Somali Week",
       "status": "idea",
       "category": "festivals",
@@ -5892,7 +5914,7 @@
       "url": "https://www.tapestryfolkdance.org/",
       "robotsChecked": "2026-12-06",
       "category": "nightlife-social",
-      "notes": "Probed 2026-12-06: a Squarespace site; its events pages carry no schema.org data or feed an existing adapter can read, so it needs a Squarespace reader in the core. Earlier: Area: Minneapolis. Weekly contra dance. From the 2026-12-04 source research, \"Dance: swing, salsa, folk and ballroom\"."
+      "notes": "Probed 2026-12-06: a Squarespace site; its /calendar list has readable event pages, but the newest is from June 2025; current dances are on a script-drawn calendar the reader cannot follow, so it is not running. Earlier: Area: Minneapolis. Weekly contra dance. From the 2026-12-04 source research, \"Dance: swing, salsa, folk and ballroom\"."
     },
     {
       "name": "target-center",
@@ -6059,6 +6081,24 @@
       "venueKey": "sheldon-theatre",
       "priority": 20,
       "notes": "Configured 2026-12-06: The Events Calendar REST API (tribe), robots.txt allows it; Red Wing, so it lists under Outer MN; dry run found 4 events. Terms not read. Earlier: Area: Red Wing. Outer-ring historic theater. From the 2026-12-04 source research, \"More music venues\"."
+    },
+    {
+      "name": "somali-museum-of-minnesota",
+      "displayName": "The Somali Museum",
+      "status": "running",
+      "adapter": "scrape",
+      "scrapeMode": "jsonld",
+      "url": "https://www.somalimuseum.org/events",
+      "robotsChecked": "2026-12-06",
+      "category": "arts-culture",
+      "inferCategory": true,
+      "city": "Minneapolis",
+      "venue": "Somali Museum of Minnesota",
+      "venueKey": "somali-museum-of-minnesota",
+      "priority": 20,
+      "eventLinkPattern": "(?<=href=\")/events/[^\"?#]+",
+      "notes": "Configured 2026-12-06: a Squarespace site; the events list page links each event page, which carries schema.org event data, and robots.txt allows both. The dry run found only past events (the newest about a month old), so it returns nothing until new events are posted; the list puts upcoming events first, so maxPages is 12. Terms not read. Earlier: Area: Minneapolis. Community events. From the 2026-12-04 source research, \"Libraries beyond the big two, museums and historical societies\".",
+      "maxPages": 12
     },
     {
       "name": "meetup-twincitiesboardgames",
