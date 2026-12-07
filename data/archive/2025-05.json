@@ -1,0 +1,92 @@
+[
+  {
+    "id": "ddfbd4e61245",
+    "title": "Thrift Exchange",
+    "start": "2025-05-01T16:00:00-05:00",
+    "end": "2025-05-01T19:00:00-05:00",
+    "allDay": false,
+    "venue": "841 Wilderness Run Road",
+    "venueKey": "841-wilderness-run-road",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/cityofeagan.com/teens",
+    "description": "| Ages 14-18Thursday, May 1 | 4 – 7 p.m.FREE | Trapp Farm Park Hey, high schoolers! The Teen Planning Committee will host a thrift exchange where you can trade your gently used clothes, shoes, and other items for something new and fresh without spending any money. Upgrade your wardrobe and find u...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/teens",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "c3e107e63112",
+    "title": "We Are Fugazi From Washington D.C.",
+    "start": "2025-05-14T19:00:00-05:00",
+    "end": "2025-05-14T23:00:00-05:00",
+    "allDay": false,
+    "venue": "Trylon Cinema",
+    "venueKey": "trylon-cinema",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.soundunseen.com/events/mpls-festival-film-we-are-fugazi-from-washington-dc-6k27e",
+    "sources": [
+      {
+        "name": "sound-unseen",
+        "url": "https://www.soundunseen.com/events/mpls-festival-film-we-are-fugazi-from-washington-dc-6k27e",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "0109a6681c7b",
+    "title": "Holz Farm Spring Festival",
+    "start": "2025-05-18T11:00:00-05:00",
+    "end": "2025-05-18T15:00:00-05:00",
+    "allDay": false,
+    "venue": "4665 Manor Drive",
+    "venueKey": "4665-manor-drive",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival"
+    ],
+    "size": "L",
+    "costTier": "$",
+    "url": "https://cityofeagan.com/holzfarm",
+    "description": "Spring Festival at Historic Holz Farm Sunday, May 18 l 11:00 a.m.- 3:00 p.m. The Friends of the Farm and the City of Eagan invite you to learn about life on the farm. Guests will be able to enjoy a hayride, tour the house and listen to live music! Snacks and souvenirs will be available for purcha...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/holzfarm",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "f106d6abee8c",
+    "title": "Sustainable Eagan Academy",
+    "start": "2025-05-29T19:00:00-05:00",
+    "end": "2025-05-29T20:30:00-05:00",
+    "allDay": false,
+    "venue": "3870 Pilot Knob Road",
+    "venueKey": "3870-pilot-knob-road",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/sustainableeaganacademy",
+    "description": "Join us for this month's session, where we'll discuss the benefits of solar energy, available incentives, and practical tips for installing solar panels at home. For more information about this session, visit cityofeagan.com/sustainableeaganacademy",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/sustainableeaganacademy",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  }
+]

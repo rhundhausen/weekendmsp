@@ -1,5 +1,70 @@
 [
   {
+    "id": "eea0d5b89c04",
+    "title": "First Friday Fun at the Eagan Art House",
+    "start": "2026-02-06T17:30:00-06:00",
+    "end": "2026-02-06T19:00:00-06:00",
+    "allDay": false,
+    "venue": "3981 Lexington Avenue South",
+    "venueKey": "3981-lexington-avenue-south",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/eaganarthouse.org",
+    "description": "Join the Eagan Art House team for some creative fun! Drop in anytime between 5:30 - 7 pm. No registration required, all supplies provided. This month's activity will be Valentine Tissue paper Suncatcher! The Eagan Art House is located at 3981 Lexington Ave S and encourages everyone to live creati...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/eaganarthouse.org",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "a548b18cd3ac",
+    "title": "Indoor Market",
+    "start": "2026-02-11T16:00:00-06:00",
+    "end": "2026-02-11T19:00:00-06:00",
+    "allDay": false,
+    "venue": "1501  Central Parkway",
+    "venueKey": "1501-central-parkway",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "Wednesday, February 11 4:00-7:00 p.m. Eagan Community Center Show the love this February by shopping local at Eagan’s Indoor Market. You will find a variety of locally produced goods that make great gifts for your Valentine or a little something for yourself! Visit cityofeagan.com/marketfest for...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "0eaed29481d8",
+    "title": "Pauline Black: A 2 Tone Story (North American Premiere)",
+    "start": "2026-02-11T19:00:00-06:00",
+    "end": "2026-02-11T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Trylon Cinema",
+    "venueKey": "trylon-cinema",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.soundunseen.com/events/pauline-black-a-2-tone-story-north-american-premiere",
+    "sources": [
+      {
+        "name": "sound-unseen",
+        "url": "https://www.soundunseen.com/events/pauline-black-a-2-tone-story-north-american-premiere",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "cc7176a3dca8",
     "title": "Lyndale Free Fest",
     "start": "2026-02-12T17:30:00-06:00",
@@ -19,6 +84,98 @@
         "name": "lyndale-neighborhood-association",
         "url": "https://www.lyndale.org/events/free-fest",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "7ed87d05e369",
+    "title": "NEW DATE (2/14) Community Skate Night",
+    "start": "2026-02-13",
+    "allDay": true,
+    "venue": "4391 Lexington Avenue",
+    "venueKey": "4391-lexington-avenue",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/community-ice-night-2",
+    "description": "Community Skate Friday, February 13 from 6 - 9 p.m. NEW DATE & TIME - Saturday, February 14 from 10:30 a.m. - 12:30 p.m. Free | Goat Hill Park Lace up your skates for a morning of open skating and snacks! Open skate with no sticks or pucks will be on the covered rink.",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/community-ice-night-2",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "6a64d31b9ebd",
+    "title": "Community Skate - New Time",
+    "start": "2026-02-14T10:30:00-06:00",
+    "end": "2026-02-14T12:30:00-06:00",
+    "allDay": false,
+    "venue": "4391 Lexington Avenue",
+    "venueKey": "4391-lexington-avenue",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/community-skate-new-time",
+    "description": "NEW DATE & TIME - Saturday, February 14 from 10:30 a.m. - 12:30 p.m. Community Skate Free | Goat Hill Park Lace up your skates for a morning of open skating and snacks! Open skate with no sticks or pucks will be on the covered rink.",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/community-skate-new-time",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "e632c930fd60",
+    "title": "Indoor Movie Night",
+    "start": "2026-02-20T18:00:00-06:00",
+    "end": "2026-02-20T20:00:00-06:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "arts-culture",
+    "tags": [
+      "film",
+      "free-admission",
+      "kids"
+    ],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://cityofeagan.com/things-to-do/indoor-movie-night",
+    "description": "Friday, Feb. 20 | 6 p.m. | Free | Rahn Elementary Gym (4424 Sandstone Dr) Grab your blankets and lawn chairs--it's time for Indoor Movie Night! Join us for an evening indoors as Eagan Parks and Recreation teams up with Rahn Elementary School to bring you a special screening of \"Migration\". Come s...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/indoor-movie-night",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "65798d1585ad",
+    "title": "Sustainable Eagan Academy",
+    "start": "2026-02-26T18:30:00-06:00",
+    "end": "2026-02-26T20:00:00-06:00",
+    "allDay": false,
+    "venue": "1501  Central Parkway",
+    "venueKey": "1501-central-parkway",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/cityofeagan.com/sustainableeaganacademy",
+    "description": "Circular Economy: Rethinking Fashion Participate in an engaging evening with expert speakers, a Q&A, and a hands-on activity exploring the environmental impact of fast fashion. Learn practical ways to embrace sustainable alternatives and connect with your community. Register for event reminders a...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/sustainableeaganacademy",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   }

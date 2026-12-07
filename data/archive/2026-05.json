@@ -1,5 +1,48 @@
 [
   {
+    "id": "bc138f0eaa80",
+    "title": "First Friday at Eagan Art House",
+    "start": "2026-05-01T16:30:00-05:00",
+    "end": "2026-05-01T18:30:00-05:00",
+    "allDay": false,
+    "venue": "3981 Lexington Avenue South",
+    "venueKey": "3981-lexington-avenue-south",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/eaganarthouse.org",
+    "description": "First Friday at the Eagan Art House Join the Eagan Art House team for some creative fun! Drop in anytime between 4:30-6:30 p.m.. No registration required. All supplies provided. Projects can typically be completed in under 30 minutes. This month’s project will be Floral Quilling Cards! Recommende...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/eaganarthouse.org",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "11d175bd226c",
+    "title": "Di'anno: Iron Maiden's Lost Singer",
+    "start": "2026-05-13T19:00:00-05:00",
+    "end": "2026-05-13T21:00:00-05:00",
+    "allDay": false,
+    "venue": "Trylon Cinema",
+    "venueKey": "trylon-cinema",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.soundunseen.com/events/dianno-iron-maidens-lost-singer",
+    "sources": [
+      {
+        "name": "sound-unseen",
+        "url": "https://www.soundunseen.com/events/dianno-iron-maidens-lost-singer",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "56cb3a045cc2",
     "title": "Garage Sales Day",
     "start": "2026-05-16T09:00:00-05:00",
@@ -40,6 +83,96 @@
         "name": "lyndale-neighborhood-association",
         "url": "https://www.lyndale.org/events/wheels-bike-rodeo",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "e4bed8a4cc03",
+    "title": "Hmong StoryMap Unveiling Event",
+    "start": "2026-05-16T12:00:00-05:00",
+    "end": "2026-05-16T15:00:00-05:00",
+    "allDay": false,
+    "venue": "Hmong American Farmer's Association Farm",
+    "venueKey": "hmong-american-farmers-association-farm",
+    "city": "Saint Paul",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.hmongmuseummn.org/calendar/storymap-unveiling",
+    "sources": [
+      {
+        "name": "hmong-museum",
+        "url": "https://www.hmongmuseummn.org/calendar/storymap-unveiling",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "1db67ef00171",
+    "title": "Spring Festival at Holz Farm",
+    "start": "2026-05-17T11:00:00-05:00",
+    "end": "2026-05-17T15:00:00-05:00",
+    "allDay": false,
+    "venue": "4665 Manor Drive",
+    "venueKey": "4665-manor-drive",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival"
+    ],
+    "size": "L",
+    "costTier": "$",
+    "url": "https://cityofeagan.com/holzfarm",
+    "description": "Spring Festival Sunday, May 17, 2026 11:00 a.m.- 3:00 p.m. The Friends of the Farm and the City of Eagan invite you to learn about life on the farm. Guests will be able to enjoy a hayride, tour the house and listen to live music! Snacks and souvenirs will be available for purchase from the Genera...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/holzfarm",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "d2e17e359272",
+    "title": "Big Rig Rally",
+    "start": "2026-05-21T16:00:00-05:00",
+    "end": "2026-05-21T19:00:00-05:00",
+    "allDay": false,
+    "venue": "3501 Coachman Point",
+    "venueKey": "3501-coachman-point",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/events",
+    "description": "Big Rig Rally Thursday, May 21 4-7 p.m. Central Maintenance Facility (3501 Coachman Point) Get an up close and behind the scenes look at many of the big rigs that support the City of Eagan’s parks, trails and roads. Guests will see mowers, plow trucks, police and fire vehicles, the famous garbage...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/events",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "f35b2087394c",
+    "title": "Sustainable Eagan Academy",
+    "start": "2026-05-28T18:30:00-05:00",
+    "end": "2026-05-28T20:00:00-05:00",
+    "allDay": false,
+    "venue": "3981 Lexington Avenue South",
+    "venueKey": "3981-lexington-avenue-south",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/cityofeagan.com/sustainableeaganacademy",
+    "description": "Creativity Meets Sustainability Experience the new Eagan Art House and see how the building blends architectural innovation with sustainable design. Participants can also take part in a hands-on creative activity. Space is limited; registration is required. Save your spot for the May SEA session....",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/sustainableeaganacademy",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   }

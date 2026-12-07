@@ -1,5 +1,76 @@
 [
   {
+    "id": "9b54fbfc4aa3",
+    "title": "Eagan Market Fest",
+    "start": "2025-10-01T16:00:00-05:00",
+    "end": "2025-10-01T19:00:00-05:00",
+    "allDay": false,
+    "venue": "4391 Lexington Avenue",
+    "venueKey": "4391-lexington-avenue",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "kids"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "is Growing! Wednesdays | September 3, 10, 17, 24, October 1, 8 4:00 – 7:00 p.m. | Goat Hill Park (4391 Lexington Ave S) www.cityofeagan.com/marketfest Eagan Market Fest is moving to Goat Hill Park (4391 Lexington Ave) for the fall! There is still plenty of great produce and local goods to shop fo...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "e4456c1fe4e4",
+    "title": "2025 Fire Prevention Open House",
+    "start": "2025-10-02T17:00:00-05:00",
+    "end": "2025-10-02T19:00:00-05:00",
+    "allDay": false,
+    "venue": "1001 Station Trail",
+    "venueKey": "1001-station-trail",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [
+      "public-meeting"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/2025-fire-prevention-open-house",
+    "description": "While fire safety should be top of mind year round, October is dedicated to brushing up on fire safety knowledge and skills. It’s also when the Eagan Fire Department invites you to visit a fire station to see the work they do and demonstrate safety tips up close. Plan to attend the annual Fire Sa...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/2025-fire-prevention-open-house",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "576f52479c89",
+    "title": "Community Story Trail",
+    "start": "2025-10-03T16:30:00-05:00",
+    "end": "2025-10-03T18:00:00-05:00",
+    "allDay": false,
+    "venue": "4425 Pilot Knob Road",
+    "venueKey": "4425-pilot-knob-road",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/community-story-trail-5",
+    "description": "October 3, 2025 from 4:30 – 6 p.m. Thomas Lake Park | 4424 Pilot Knob Road Eagan Parks & Recreation brings to you a story trail in collaboration with the Dakota County Library! Come enjoy the beautiful fall weather and read a storyboard book as you stroll along Thomas Lake Park. Then enjoy the bo...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/community-story-trail-5",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "dee777642a15",
     "title": "Fall Litter Outta Lyndale",
     "start": "2025-10-04T10:00:00-05:00",
@@ -17,6 +88,100 @@
         "name": "lyndale-neighborhood-association",
         "url": "https://www.lyndale.org/events/fall-litter-outta-lyndale",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "a589f1449593",
+    "title": "Sustainable Eagan Academy Special Fall Session",
+    "start": "2025-10-06T18:30:00-05:00",
+    "end": "2025-10-06T19:30:00-05:00",
+    "allDay": false,
+    "venue": "1501  Central Parkway",
+    "venueKey": "1501-central-parkway",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/sustainableeaganacademy#meet",
+    "description": "Join us for a special session featuring expert speakers from Electrify Everything MN! You’ll gain knowledge and confidence to tackle home energy projects with this presentation and Q&A. They’ll walk you through key steps to electrify your home, like installing heat pumps, induction stoves, and el...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/sustainableeaganacademy#meet",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "d4d4bc691d65",
+    "title": "Living Your Best Life Senior Expo",
+    "start": "2025-10-07T14:00:00-05:00",
+    "end": "2025-10-07T17:00:00-05:00",
+    "allDay": false,
+    "venue": "1501  Central Parkway",
+    "venueKey": "1501-central-parkway",
+    "city": "Eagan",
+    "category": "learning-business",
+    "tags": [
+      "free-admission",
+      "trade-show"
+    ],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://cityofeagan.com/cityofeagan.com/senior-expo",
+    "description": "Living your Best Life Senior Expo Tuesday, October 7, 2025 2-5pm | Free Admission Eagan Community Center (1501 Central Parkway) Explore ways to live your best life at this year’s Senior Expo. This free event features information for those ages 50 and above and their families. Visit with over 40 o...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/senior-expo",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "189373e9919f",
+    "title": "Eagan Market Fest",
+    "start": "2025-10-08T16:00:00-05:00",
+    "end": "2025-10-08T19:00:00-05:00",
+    "allDay": false,
+    "venue": "4391 Lexington Avenue",
+    "venueKey": "4391-lexington-avenue",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "kids"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "is Growing! Wednesdays | September 3, 10, 17, 24, October 1, 8 4:00 – 7:00 p.m. | Goat Hill Park (4391 Lexington Ave S) www.cityofeagan.com/marketfest Eagan Market Fest is moving to Goat Hill Park (4391 Lexington Ave) for the fall! There is still plenty of great produce and local goods to shop fo...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "8b714dd93417",
+    "title": "Inertia: Re-Making the Crow + James O'barr's the Crow",
+    "start": "2025-10-08T19:00:00-05:00",
+    "end": "2025-10-08T21:00:00-05:00",
+    "allDay": false,
+    "venue": "Trylon Cinema",
+    "venueKey": "trylon-cinema",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.soundunseen.com/events/inertia-re-making-the-crow-james-obarrs-the-crow",
+    "sources": [
+      {
+        "name": "sound-unseen",
+        "url": "https://www.soundunseen.com/events/inertia-re-making-the-crow-james-obarrs-the-crow",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   },
@@ -63,6 +228,53 @@
     ]
   },
   {
+    "id": "afae8025b9aa",
+    "title": "TEEN EVENT: Study and Social",
+    "start": "2025-10-23T16:00:00-05:00",
+    "end": "2025-10-23T18:00:00-05:00",
+    "allDay": false,
+    "venue": "4391 Lexington Avenue",
+    "venueKey": "4391-lexington-avenue",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/cityofeagan.com/teen",
+    "description": "TEEN EVENT: Study and Social October 23, 2025 from 4 – 6 p.m. Goat Hill Park | 4391 Lexington Ave S Homework, snacks, and board games—this isn’t your average study session. Come get stuff done, then destroy your friends in a round of Uno or Jenga. This event is hosted by the Teen Planning Committ...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/teen",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "f4c9f0fe9fc2",
+    "title": "Halloween Trail Walk",
+    "start": "2025-10-25T11:00:00-05:00",
+    "end": "2025-10-25T14:00:00-05:00",
+    "allDay": false,
+    "venue": "Vikings Parkway",
+    "venueKey": "vikings-parkway",
+    "city": "Eagan",
+    "category": "holiday-seasonal",
+    "tags": [
+      "halloween"
+    ],
+    "size": "M",
+    "costTier": "$",
+    "url": "https://cityofeagan.com/cityofeagan.com/halloween",
+    "description": "Visit trick or treat stations, dance to the Monster Mash and play Halloween themed games. This is an outdoor event and will take place rain or shine. Admission tickets will ONLY be available at discovereagan.com.",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/halloween",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "502db91d8060",
     "title": "Boo'tiful Lyndale Halloween Walk",
     "start": "2025-10-25T15:00:00-05:00",
@@ -105,6 +317,27 @@
         "name": "lyndale-neighborhood-association",
         "url": "https://www.lyndale.org/events/halloween-harvest-bash",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "b19b85be58b2",
+    "title": "The Phantom Carriage w/ Live Score",
+    "start": "2025-10-29T19:30:00-05:00",
+    "end": "2025-10-29T21:30:00-05:00",
+    "allDay": false,
+    "venue": "The Parkway Theater",
+    "venueKey": "the-parkway-theater",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.soundunseen.com/events/the-phantom-carriage-w-live-score",
+    "sources": [
+      {
+        "name": "sound-unseen",
+        "url": "https://www.soundunseen.com/events/the-phantom-carriage-w-live-score",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   }

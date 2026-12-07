@@ -1,5 +1,94 @@
 [
   {
+    "id": "01f1fbcba008",
+    "title": "Movie at Dickman Park",
+    "start": "2026-07-02T21:00:00-05:00",
+    "end": "2026-07-02T22:45:00-05:00",
+    "allDay": false,
+    "venue": "Dickman Park",
+    "venueKey": "dickman-park",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "url": "https://stawno.org/calendar/movie-at-dickman-park",
+    "sources": [
+      {
+        "name": "st-anthony-west-neighborhood",
+        "url": "https://stawno.org/calendar/movie-at-dickman-park",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "5875b1ba02cd",
+    "title": "Free Yoga at Dickman Park",
+    "start": "2026-07-07T18:30:00-05:00",
+    "end": "2026-07-07T19:30:00-05:00",
+    "allDay": false,
+    "venue": "Dickman Park",
+    "venueKey": "dickman-park",
+    "city": "Minneapolis",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://stawno.org/calendar/free-yoga-at-dickman-park",
+    "sources": [
+      {
+        "name": "st-anthony-west-neighborhood",
+        "url": "https://stawno.org/calendar/free-yoga-at-dickman-park",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "46ac00155f3b",
+    "title": "Eagan Market Fest",
+    "start": "2026-07-08T16:00:00-05:00",
+    "end": "2026-07-08T20:00:00-05:00",
+    "allDay": false,
+    "venue": "1507 Central Pkwy",
+    "venueKey": "1507-central-pkwy",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "Wednesdays from 4:00-8:00 p.m. Eagan Festival Grounds (1501 Central Parkway) The sights and sounds of Eagan Market Fest are in full swing! Tomatoes, peppers, corn and flowers can be found along with many more varieties of produce. Some vendors have varied schedules, and new products show up each...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "1fb76015e687",
+    "title": "I Want Your Sex",
+    "start": "2026-07-08T19:00:00-05:00",
+    "end": "2026-07-08T21:00:00-05:00",
+    "allDay": false,
+    "venue": "Trylon Cinema",
+    "venueKey": "trylon-cinema",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.soundunseen.com/events/i-want-your-sex",
+    "sources": [
+      {
+        "name": "sound-unseen",
+        "url": "https://www.soundunseen.com/events/i-want-your-sex",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "4379b88bea19",
     "title": "Community Garden Tour & Neighborhood Foraging Walk",
     "start": "2026-07-09T18:00:00-05:00",
@@ -17,6 +106,72 @@
         "name": "lyndale-neighborhood-association",
         "url": "https://www.lyndale.org/events/lyndale-garden-tour",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "fd627376125f",
+    "title": "Lakefest July",
+    "start": "2026-07-10T15:00:00-05:00",
+    "end": "2026-07-10T18:00:00-05:00",
+    "allDay": false,
+    "venue": "1629 Murphy Parkway",
+    "venueKey": "1629-murphy-parkway",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/fishing",
+    "description": "Fish from shore or the pier - all gear is provided - beginners are welcome! No fishing license or registration required Music, food trucks, education, and crafts for all ages Lead fishing tackle exchange",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/fishing",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "d5f19428b171",
+    "title": "First Friday at Eagan Art House",
+    "start": "2026-07-10T16:30:00-05:00",
+    "end": "2026-07-10T18:30:00-05:00",
+    "allDay": false,
+    "venue": "3981 Lexington Avenue South",
+    "venueKey": "3981-lexington-avenue-south",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/eaganarthouse.org",
+    "description": "First Friday at the Eagan Art House Join the Eagan Art House team for some creative fun! Drop in anytime between 4:30-6:30 p.m.. No registration required. All supplies provided. Projects can typically be completed in under 30 minutes. This month’s project will be Moving Paper Fish! Space and supp...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/eaganarthouse.org",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "e1e160e06b27",
+    "title": "Theater in the Park - Frozen Jr.",
+    "start": "2026-07-13T10:30:00-05:00",
+    "end": "2026-07-13T11:30:00-05:00",
+    "allDay": false,
+    "venue": "4391 Lexington Avenue",
+    "venueKey": "4391-lexington-avenue",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/cityofeagan.com/events",
+    "description": "Theater in the Park Monday, July 13, 2026 10:30 a.m. at Goat Hill Park (4391 Lexington Ave) Theater in the Park returns to Eagan with a performance of Frozen Jr. This live theater experience will be performed BY young people FOR young people. Bring a blanket or chair and a picnic lunch and enjoy...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/events",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   },
@@ -42,6 +197,76 @@
     ]
   },
   {
+    "id": "e0ca5faf7496",
+    "title": "Free Yoga at Dickman Park",
+    "start": "2026-07-14T18:30:00-05:00",
+    "end": "2026-07-14T19:30:00-05:00",
+    "allDay": false,
+    "venue": "Dickman Park",
+    "venueKey": "dickman-park",
+    "city": "Minneapolis",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://stawno.org/calendar/free-yoga-at-dickman-park-d2j5t",
+    "sources": [
+      {
+        "name": "st-anthony-west-neighborhood",
+        "url": "https://stawno.org/calendar/free-yoga-at-dickman-park-d2j5t",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "93e15da969b8",
+    "title": "Eagan Market Fest",
+    "start": "2026-07-15T16:00:00-05:00",
+    "end": "2026-07-15T20:00:00-05:00",
+    "allDay": false,
+    "venue": "1507 Central Pkwy",
+    "venueKey": "1507-central-pkwy",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "Wednesdays from 4:00-8:00 p.m. Eagan Festival Grounds (1501 Central Parkway) The sights and sounds of Eagan Market Fest are in full swing! Tomatoes, peppers, corn and flowers can be found along with many more varieties of produce. Some vendors have varied schedules, and new products show up each...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "d2b11d4ef5d8",
+    "title": "Series All Play",
+    "start": "2026-07-17T10:00:00-05:00",
+    "end": "2026-07-17T11:30:00-05:00",
+    "allDay": false,
+    "venue": "1950 Gold Trail",
+    "venueKey": "1950-gold-trail",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [
+      "free-admission"
+    ],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://cityofeagan.com/all-play",
+    "description": "| Free Tuesday | June 16-Aug. 18 | 6-7:30 p.m. Friday | June 26, July 17, Aug. 14 | 10-11:30 a.m. Woodhaven Park Join us weekly for some fun at Series All Play! We welcome and encourage people of all abilities to participate in our programs to try new activities. This series is free and open to t...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/all-play",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "d7b4b8e02ba4",
     "title": "Open Dance: Traditional",
     "start": "2026-07-17T17:00:00-05:00",
@@ -59,6 +284,27 @@
         "name": "somali-museum-of-minnesota",
         "url": "https://www.somalimuseum.org/events/open-dance-5mgtn-t5dzm",
         "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
+    "id": "297956490238",
+    "title": "Community Cleanup",
+    "start": "2026-07-18T10:00:00-05:00",
+    "end": "2026-07-18T12:00:00-05:00",
+    "allDay": false,
+    "venue": "Dickman park",
+    "venueKey": "dickman-park",
+    "city": "Minneapolis",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://stawno.org/calendar/community-cleanup-ma9wt",
+    "sources": [
+      {
+        "name": "st-anthony-west-neighborhood",
+        "url": "https://stawno.org/calendar/community-cleanup-ma9wt",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   },
@@ -82,6 +328,51 @@
         "name": "somali-museum-of-minnesota",
         "url": "https://www.somalimuseum.org/events/young-makers-hgjah-gtrsj-y9lww-ty6t9",
         "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
+    "id": "e8eadcfa3077",
+    "title": "Free Yoga at Dickman Park",
+    "start": "2026-07-21T18:30:00-05:00",
+    "end": "2026-07-21T19:30:00-05:00",
+    "allDay": false,
+    "venue": "Dickman Park",
+    "venueKey": "dickman-park",
+    "city": "Minneapolis",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://stawno.org/calendar/free-yoga-at-dickman-park-d2j5t-8ynl7",
+    "sources": [
+      {
+        "name": "st-anthony-west-neighborhood",
+        "url": "https://stawno.org/calendar/free-yoga-at-dickman-park-d2j5t-8ynl7",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "65f94dac06a4",
+    "title": "Eagan Market Fest",
+    "start": "2026-07-22T16:00:00-05:00",
+    "end": "2026-07-22T20:00:00-05:00",
+    "allDay": false,
+    "venue": "1507 Central Pkwy",
+    "venueKey": "1507-central-pkwy",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "Wednesdays from 4:00-8:00 p.m. Eagan Festival Grounds (1501 Central Parkway) The sights and sounds of Eagan Market Fest are in full swing! Tomatoes, peppers, corn and flowers can be found along with many more varieties of produce. Some vendors have varied schedules, and new products show up each...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   },
@@ -128,6 +419,53 @@
     ]
   },
   {
+    "id": "ebc686873f6e",
+    "title": "Music in the Park- Dakota Valley Symphony and Chorus",
+    "start": "2026-07-23T18:30:00-05:00",
+    "end": "2026-07-23T20:00:00-05:00",
+    "allDay": false,
+    "venue": "1507 Central Pkwy",
+    "venueKey": "1507-central-pkwy",
+    "city": "Eagan",
+    "category": "music",
+    "tags": [
+      "choral",
+      "symphony"
+    ],
+    "size": "M",
+    "url": "https://cityofeagan.com/cityofeagan.com/events",
+    "description": "Thursday, July 23, 2026 6:30-8:00 p.m. at the Eagan Festival Grounds, Bandshell (1501 Central Parkway) The Dakota Valley Symphony and Chorus will be back with their 2026 show “American Salute”. Bring your lawn chair and enjoy the 100- member symphony and chorus!",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/events",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "6ebfe7518774",
+    "title": "Teen Sunset Party",
+    "start": "2026-07-24T19:00:00-05:00",
+    "end": "2026-07-24T21:00:00-05:00",
+    "allDay": false,
+    "venue": "4425 Pilot Knob Road",
+    "venueKey": "4425-pilot-knob-road",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/cityofeagan.com/teens",
+    "description": "It’s a sunset party! Join us for some fun playing sand volleyball and making s’mores at the bonfire. Pack your blankets and snacks to enjoy the summer weather as we wait for sunset. · When: Friday, July 24; 7-9 p.m. · Where: Thomas Lake Park · Cost: Free",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/teens",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "1e34b34a0587",
     "title": "Kids Hour",
     "start": "2026-07-26T16:00:00-05:00",
@@ -147,6 +485,75 @@
         "name": "somali-museum-of-minnesota",
         "url": "https://www.somalimuseum.org/events/young-makers-hgjah-gtrsj-y9lww-ty6t9-hekbh",
         "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
+    "id": "8ce93e92a915",
+    "title": "Free Yoga at Dickman Park",
+    "start": "2026-07-28T18:30:00-05:00",
+    "end": "2026-07-28T19:30:00-05:00",
+    "allDay": false,
+    "venue": "Dickman Park",
+    "venueKey": "dickman-park",
+    "city": "Minneapolis",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://stawno.org/calendar/free-yoga-at-dickman-park-d2j5t-8ynl7-l394z",
+    "sources": [
+      {
+        "name": "st-anthony-west-neighborhood",
+        "url": "https://stawno.org/calendar/free-yoga-at-dickman-park-d2j5t-8ynl7-l394z",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "e768e8f72ffa",
+    "title": "Eagan Market Fest",
+    "start": "2026-07-29T16:00:00-05:00",
+    "end": "2026-07-29T20:00:00-05:00",
+    "allDay": false,
+    "venue": "1507 Central Pkwy",
+    "venueKey": "1507-central-pkwy",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "Wednesdays from 4:00-8:00 p.m. Eagan Festival Grounds (1501 Central Parkway) The sights and sounds of Eagan Market Fest are in full swing! Tomatoes, peppers, corn and flowers can be found along with many more varieties of produce. Some vendors have varied schedules, and new products show up each...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "49d046baa6da",
+    "title": "Sustainable Eagan: Community Film Screening",
+    "start": "2026-07-30T18:00:00-05:00",
+    "end": "2026-07-30T19:30:00-05:00",
+    "allDay": false,
+    "venue": "1501  Central Parkway",
+    "venueKey": "1501-central-parkway",
+    "city": "Eagan",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/sustainable-eagan-special-film-screening",
+    "description": "Film Screening - Rooted: Stories from Minnesota's Farming Future Join us for a screening of this short documentary, a Q&A with the filmmaking team, and leave with a deeper appreciation for local food. Register for event reminders and updates: Rooted: Stories from Minnesota's Farming Future Film S...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/sustainable-eagan-special-film-screening",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   },

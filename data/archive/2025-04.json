@@ -1,0 +1,204 @@
+[
+  {
+    "id": "6b32c5e3910d",
+    "title": "LIFERS",
+    "start": "2025-04-09T19:00:00-05:00",
+    "end": "2025-04-09T21:00:00-05:00",
+    "allDay": false,
+    "venue": "Trylon Cinema",
+    "venueKey": "trylon-cinema",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.soundunseen.com/events/lifers",
+    "sources": [
+      {
+        "name": "sound-unseen",
+        "url": "https://www.soundunseen.com/events/lifers",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "de99a1344771",
+    "title": "Scott Lucas (Local H) + Busey",
+    "start": "2025-04-09T20:00:00-05:00",
+    "end": "2025-04-09T22:00:00-05:00",
+    "allDay": false,
+    "venue": "Cloudland",
+    "venueKey": "cloudland",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.soundunseen.com/events/scott-lucas-local-h-busey",
+    "sources": [
+      {
+        "name": "sound-unseen",
+        "url": "https://www.soundunseen.com/events/scott-lucas-local-h-busey",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "0659f3f4e741",
+    "title": "Earth Week Celebration",
+    "start": "2025-04-19T13:00:00-05:00",
+    "end": "2025-04-19T16:00:00-05:00",
+    "allDay": false,
+    "venue": "841 Wilderness Run Road",
+    "venueKey": "841-wilderness-run-road",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/earth-week",
+    "description": "Join us as we enter spring with our first-ever Earth Day Celebration. Explore educational booths, connect with local businesses, participate in our garden tool swap, and enjoy delicious food from a local vendor. It's a fun day you won't want to miss! For more information about this event, visit c...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/earth-week",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "c2e93805f1c2",
+    "title": "Kids Earth Week Activity",
+    "start": "2025-04-21T17:00:00-05:00",
+    "end": "2025-04-21T19:00:00-05:00",
+    "allDay": false,
+    "venue": "4425 Sandstone Drive",
+    "venueKey": "4425-sandstone-drive",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/earth-week",
+    "description": "Join us for this special event! Kids can create their own suncatcher, enjoy an earth-inspired snack, and take pictures at our veggie-themed photo booth. For more information about this event, visit cityofeagan.com/earth-week",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/earth-week",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "a69065af1764",
+    "title": "Dakota County Bird Workshop",
+    "start": "2025-04-22T17:00:00-05:00",
+    "end": "2025-04-22T19:00:00-05:00",
+    "allDay": false,
+    "venue": "841 Wilderness Run Road",
+    "venueKey": "841-wilderness-run-road",
+    "city": "Eagan",
+    "category": "learning-business",
+    "tags": [
+      "workshop"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/dakota-county-bird-workshop",
+    "description": "Learn about local bird species and connect with fellow bird enthusiasts. Drop by anytime during this event and join in. Whether you're a beginner or an expert, this event offers a fun, educational experience for all. For more information about this event, visit cityofeagan.com/earth-week",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/dakota-county-bird-workshop",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "3f19c9bc9d38",
+    "title": "Eagan's Indoor Market",
+    "start": "2025-04-23T16:00:00-05:00",
+    "end": "2025-04-23T19:00:00-05:00",
+    "allDay": false,
+    "venue": "1501  Central Parkway",
+    "venueKey": "1501-central-parkway",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "Get your favorite local goods on select Wednesday’s in the Oaks Banquet Rooms at the Eagan Community Center. You will find bread, baked goods, sauces, cheese, body products, artisan items and more! Stay up to date by subscribing to the Market Fest email list at cityofeagan.com/marketfest.",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "dde9819ff718",
+    "title": "Dakota Valley Recycling Presentation",
+    "start": "2025-04-23T18:00:00-05:00",
+    "end": "2025-04-23T19:00:00-05:00",
+    "allDay": false,
+    "venue": "1501  Central Parkway",
+    "venueKey": "1501-central-parkway",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/earth-week",
+    "description": "Join Dakota Valley Recycling for an informative session on reducing waste and mastering the basics of recycling. Learn practical tips to reduce your environmental footprint. For more information about this event, visit cityofeagan.com/earth-week",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/earth-week",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "7c7395c0c3e8",
+    "title": "Sustainable Eagan Academy",
+    "start": "2025-04-24T19:00:00-05:00",
+    "end": "2025-04-24T20:30:00-05:00",
+    "allDay": false,
+    "venue": "4425 Sandstone Drive",
+    "venueKey": "4425-sandstone-drive",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/sustainableeaganacademy",
+    "description": "Join us for this month's session to learn how preservation, management, and maintenance play crucial roles in nurturing our city's vibrant green tree canopy. For more information about upcoming sessions, visit cityofeagan.com/sustainableeaganacademy",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/sustainableeaganacademy",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "3dc7ee4920b2",
+    "title": "Arbor Day Celebration",
+    "start": "2025-04-25T18:00:00-05:00",
+    "end": "2025-04-25T19:30:00-05:00",
+    "allDay": false,
+    "venue": "841 Wilderness Run Road",
+    "venueKey": "841-wilderness-run-road",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/arbor-day-celebration",
+    "description": "Help us wrap up Earth Week with our Arbor Day Celebration! Our Forester will present the winners of the kids' poster contest and lead the community in planting trees in honor of Arbor Day. For more information about this event, visit cityofeagan.com/earth-week",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/arbor-day-celebration",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  }
+]

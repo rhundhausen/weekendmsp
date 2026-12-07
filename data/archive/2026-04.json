@@ -1,5 +1,116 @@
 [
   {
+    "id": "a861c378d191",
+    "title": "Indoor Market",
+    "start": "2026-04-08T16:00:00-05:00",
+    "end": "2026-04-08T19:00:00-05:00",
+    "allDay": false,
+    "venue": "1501  Central Parkway",
+    "venueKey": "1501-central-parkway",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "Wednesday, April 8 4:00-7:00 p.m. Eagan Community Center This is your last opportunity to shop Eagan’s Indoor Market! Be sure to get what you will need until Market Fest opens outdoors for the summer on June 3, 2026. Sign up to receive Market Fest emails at https://cityofeagan.com/mf-plan-visit#e...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "b1696bacdc7e",
+    "title": "VINYL",
+    "start": "2026-04-08T19:00:00-05:00",
+    "end": "2026-04-08T21:00:00-05:00",
+    "allDay": false,
+    "venue": "Trylon Cinema",
+    "venueKey": "trylon-cinema",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.soundunseen.com/events/vinyl",
+    "sources": [
+      {
+        "name": "sound-unseen",
+        "url": "https://www.soundunseen.com/events/vinyl",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "f6ad9990d191",
+    "title": "Hmong Museum at iFest",
+    "start": "2026-04-10T10:00:00-05:00",
+    "end": "2026-04-10T22:00:00-05:00",
+    "allDay": false,
+    "venue": "Saint Paul RiverCentre",
+    "venueKey": "saint-paul-rivercentre",
+    "city": "Saint Paul",
+    "category": "arts-culture",
+    "tags": [
+      "museum"
+    ],
+    "size": "L",
+    "url": "https://www.hmongmuseummn.org/calendar/hmong-museum-at-ifest",
+    "sources": [
+      {
+        "name": "hmong-museum",
+        "url": "https://www.hmongmuseummn.org/calendar/hmong-museum-at-ifest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "e2c0820ee72c",
+    "title": "Teen Clothing Swap",
+    "start": "2026-04-10T14:00:00-05:00",
+    "end": "2026-04-10T16:00:00-05:00",
+    "allDay": false,
+    "venue": "1340 Wescott Road",
+    "venueKey": "1340-wescott-road",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/teen",
+    "description": "The Teen Planning Committee is hosting a clothing swap just for teens! Trade your gently used clothing, shoes, and other items for something new–completely free. Take what you need and leave what you don’t. No need to bring items to join. In addition, bring an old t-shirt to learn from Dakota Val...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/teen",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "6d5f45e1ec95",
+    "title": "Hmong Museum at iFest",
+    "start": "2026-04-11T10:00:00-05:00",
+    "end": "2026-04-11T22:00:00-05:00",
+    "allDay": false,
+    "venue": "Saint Paul RiverCentre",
+    "venueKey": "saint-paul-rivercentre",
+    "city": "Saint Paul",
+    "category": "arts-culture",
+    "tags": [
+      "museum"
+    ],
+    "size": "L",
+    "url": "https://www.hmongmuseummn.org/calendar/hmong-museum-at-ifest-04102026",
+    "sources": [
+      {
+        "name": "hmong-museum",
+        "url": "https://www.hmongmuseummn.org/calendar/hmong-museum-at-ifest-04102026",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "9e83b448ab27",
     "title": "Lyndale Book Fest",
     "start": "2026-04-16T18:00:00-05:00",
@@ -61,6 +172,52 @@
         "name": "lyndale-neighborhood-association",
         "url": "https://www.lyndale.org/events/repair",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "49bd845f6658",
+    "title": "Earth Day Celebration",
+    "start": "2026-04-18T13:00:00-05:00",
+    "end": "2026-04-18T16:00:00-05:00",
+    "allDay": false,
+    "venue": "1629 Murphy Parkway",
+    "venueKey": "1629-murphy-parkway",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/earth-month",
+    "description": "This annual community event highlights the City of Eagan's sustainability initiatives through education, action, and celebration. Attendees can explore educational booths, connect with local organizations, and take part in a variety of activities for the whole family. Join Eagan Forestry on a Woo...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/earth-month",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "7c3efef9c1e0",
+    "title": "Sustainable Eagan Academy",
+    "start": "2026-04-23T18:30:00-05:00",
+    "end": "2026-04-23T20:00:00-05:00",
+    "allDay": false,
+    "venue": "1340 Wescott Road",
+    "venueKey": "1340-wescott-road",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/cityofeagan.com/sustainableeaganacademy",
+    "description": "Acting on Climate Celebrate the first year of Eagan's Climate Action Plan and learn what the city is doing—and what you can do—to support these ongoing efforts. Explore ways the community can contribute and create your own personal climate action goals. Register for event reminders and updates ab...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/sustainableeaganacademy",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   }

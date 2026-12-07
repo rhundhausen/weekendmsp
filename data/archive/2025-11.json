@@ -1,5 +1,156 @@
 [
   {
+    "id": "a1ceac1e5be6",
+    "title": "Eagan's Indoor Market",
+    "start": "2025-11-05T16:00:00-06:00",
+    "end": "2025-11-05T19:00:00-06:00",
+    "allDay": false,
+    "venue": "1501  Central Parkway",
+    "venueKey": "1501-central-parkway",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "Eagan’s Indoor Market Wednesdays from 4:00 - 7:00 p.m. at the Eagan Community Center (1501 Central Parkway) 2025 Dates: November 5, 19, December 3, 17 2026 Dates: January 14, February 11, March 11, April 8 Get your favorite local goods on select Wednesday’s in the Oaks Banquet Rooms at the Eagan...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "dd19eff95f98",
+    "title": "First Friday - Gratitude Mail Art",
+    "start": "2025-11-07T17:30:00-06:00",
+    "end": "2025-11-07T19:00:00-06:00",
+    "allDay": false,
+    "venue": "3981 Lexington Avenue South",
+    "venueKey": "3981-lexington-avenue-south",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/11-7-25-gratitude-mail-art",
+    "description": "Join us for our November First Friday event and create unique gratitude cards for someone special. We’ll provide everything you need- even the postage! Design your own seasonal card, write a heartfelt note, and send some cheer to a loved one. First Fridays are a free monthly program at the Eagan...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/11-7-25-gratitude-mail-art",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "f847e128d02d",
+    "title": "Venus Of Mars (Feat. Q&A with Venus De Mars, Lynette Reini-Grandell, and director Emily Goldberg)",
+    "start": "2025-11-12T19:00:00-06:00",
+    "end": "2025-11-12T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Trylon Cinema",
+    "venueKey": "trylon-cinema",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.soundunseen.com/events/venus-of-mars-feat-qa-with-venus-de-mars-and-director-emily-goldberg",
+    "sources": [
+      {
+        "name": "sound-unseen",
+        "url": "https://www.soundunseen.com/events/venus-of-mars-feat-qa-with-venus-de-mars-and-director-emily-goldberg",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "cb8b9d98778d",
+    "title": "Venus Of Mars (Feat. post screening performance by Venus De Mars)",
+    "start": "2025-11-13T20:00:00-06:00",
+    "end": "2025-11-13T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Pops Art Theater",
+    "venueKey": "pops-art-theater",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "url": "https://www.soundunseen.com/events/venus-of-mars",
+    "sources": [
+      {
+        "name": "sound-unseen",
+        "url": "https://www.soundunseen.com/events/venus-of-mars",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "2b4b013ea398",
+    "title": "All The Pretty Horses (classic era lineup) + Big Salt + Bitchslap! +DJ Dana Kazuko",
+    "start": "2025-11-14T19:30:00-06:00",
+    "end": "2025-11-14T23:30:00-06:00",
+    "allDay": false,
+    "venue": "Cloudland",
+    "venueKey": "cloudland",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.soundunseen.com/events/all-the-pretty-horses-classic-era-lineup-big-salt-bitchslap-dj-dana-kazuko",
+    "sources": [
+      {
+        "name": "sound-unseen",
+        "url": "https://www.soundunseen.com/events/all-the-pretty-horses-classic-era-lineup-big-salt-bitchslap-dj-dana-kazuko",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "a4772cb4c460",
+    "title": "Green Blah! The History Of Green Bay Punk Rock, The First Ten Years Or So (Feat. Q&A with director Chris Pretti)",
+    "start": "2025-11-15T16:00:00-06:00",
+    "end": "2025-11-15T19:00:00-06:00",
+    "allDay": false,
+    "venue": "The Main Cinema",
+    "venueKey": "the-main-cinema",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.soundunseen.com/events/green-blah-the-history-of-green-bay-punk-rock-the-first-ten-years-or-so-feat-qa-with-director-chris-pretti",
+    "sources": [
+      {
+        "name": "sound-unseen",
+        "url": "https://www.soundunseen.com/events/green-blah-the-history-of-green-bay-punk-rock-the-first-ten-years-or-so-feat-qa-with-director-chris-pretti",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "d4d4c3407bc8",
+    "title": "Daniel James Gang + Smart Shoppers + Cheap Glue",
+    "start": "2025-11-15T19:30:00-06:00",
+    "end": "2025-11-15T23:00:00-06:00",
+    "allDay": false,
+    "venue": "Cloudland Theater",
+    "venueKey": "cloudland-theater",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.soundunseen.com/events/nato-coles-the-blue-diamond-band-daniel-james-gang-smart-shoppers-cheap-glue",
+    "sources": [
+      {
+        "name": "sound-unseen",
+        "url": "https://www.soundunseen.com/events/nato-coles-the-blue-diamond-band-daniel-james-gang-smart-shoppers-cheap-glue",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "82625caf40de",
     "title": "Thanks Walk",
     "start": "2025-11-16T12:00:00-06:00",
@@ -17,6 +168,50 @@
         "name": "lyndale-neighborhood-association",
         "url": "https://www.lyndale.org/events/thanks-walk",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "c1796d14e206",
+    "title": "Indoor Market",
+    "start": "2025-11-19T16:00:00-06:00",
+    "end": "2025-11-19T19:00:00-06:00",
+    "allDay": false,
+    "venue": "1501  Central Parkway",
+    "venueKey": "1501-central-parkway",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "Get your favorite local goods on select Wednesday’s inside the Oaks Banquet Rooms at the Eagan Community Center. You will find bread, baked goods, sauces, cheese, body products, artisan items and more! Stay up to date by subscribing to the Market Fest email list at cityofeagan.com/marketfest.",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "12249023a930",
+    "title": "Winter Art Sale",
+    "start": "2025-11-22T10:00:00-06:00",
+    "end": "2025-11-22T16:00:00-06:00",
+    "allDay": false,
+    "venue": "1501  Central Parkway",
+    "venueKey": "1501-central-parkway",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/2025-winter-art-sale",
+    "description": "Join us on Saturday, November 22 from 10 a.m.–4 p.m. at the Eagan Community Center. Shop for beautiful gifts. Support your local artists. With over 30+ artists, there is a lot to see! All items are locally made. Parking and admission are free! Find out more at eaganarthouse.org. Please be aware t...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/2025-winter-art-sale",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   }

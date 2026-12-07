@@ -1,5 +1,51 @@
 [
   {
+    "id": "9fb0a5ace6a3",
+    "title": "2026 Fire Prevention Open House",
+    "start": "2026-10-01T17:00:00-05:00",
+    "end": "2026-10-01T19:00:00-05:00",
+    "allDay": false,
+    "venue": "1001 Station Trail",
+    "venueKey": "1001-station-trail",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [
+      "public-meeting"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/2026-fire-prevention-open-house",
+    "description": "While fire safety should be top of mind year round, October is dedicated to brushing up on fire safety knowledge and skills. It’s also when the Eagan Fire Department invites you to visit a fire station to see the work they do and demonstrate safety tips up close. Plan to attend the annual Fire Sa...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/2026-fire-prevention-open-house",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "e22ed5f780fd",
+    "title": "First Friday at Eagan Art House",
+    "start": "2026-10-02T16:30:00-05:00",
+    "end": "2026-10-02T18:30:00-05:00",
+    "allDay": false,
+    "venue": "3981 Lexington Avenue South",
+    "venueKey": "3981-lexington-avenue-south",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/eaganarthouse.org",
+    "description": "First Friday at the Eagan Art House Join the Eagan Art House team for some creative fun! Drop in anytime between 4:30-6:30 p.m.. No registration required. All supplies provided. Projects can typically be completed in under 30 minutes. This month’s project will be Spooky Pop-Up Card! Space and sup...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/eaganarthouse.org",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "8c5331db1570",
     "title": "Fall Litter Outta Lyndale",
     "start": "2026-10-03T10:00:00-05:00",
@@ -88,6 +134,50 @@
     ]
   },
   {
+    "id": "437fa2291716",
+    "title": "Electrify Everything MN - Stay Warm: Heat Pumps Demystified",
+    "start": "2026-10-08T18:00:00-05:00",
+    "end": "2026-10-08T20:00:00-05:00",
+    "allDay": false,
+    "venue": "1501  Central Parkway",
+    "venueKey": "1501-central-parkway",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/cityofeagan.com/sustainableeaganacademy",
+    "description": "Come to the Eagan Community Center to learn about air source heat pumps and how to efficiently heat and cool your home with electricity. This in-person workshop covers how they work, financial incentives, key questions to ask contractors, hands-on activities, and answers to your questions. Sponso...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/sustainableeaganacademy",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "9c8048939eab",
+    "title": "Community Story Trail",
+    "start": "2026-10-09T16:30:00-05:00",
+    "end": "2026-10-09T18:00:00-05:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/community-story-trail-6",
+    "description": "Friday, Oct. 9; 4:30-6 p.m.Thomas Lake Park (4425 Pilot Knob Road)Eagan Parks & Recreation brings to you a story trail in collaboration with the Dakota County Library! Come enjoy the beautiful fall weather and read a storyboard book as you stroll along Thomas Lake Park. New this year--make music...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/community-story-trail-6",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "11236165a58d",
     "title": "Prem | Love: an occupation",
     "start": "2026-10-10T19:30:00-05:00",
@@ -151,6 +241,27 @@
         "name": "arbeiter-brewing",
         "url": "https://www.arbeiterbrewing.com/events/trivia-mafia-gwkcc-cbgm6-jftkl-5fllh-2xnsb-z94g4-llpll-k8awc-e4fk9-2fbwc-tbffr-2nrwk-c8yn8-nyr3d-sd8l4-jm7mh-bl4n4-6fgak-7aylg-xlxjz-bw88l-928cp-msre9-wffjy",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "4308ff7c256c",
+    "title": "POPSTAR: NEVER STOP NEVER STOPPING (10 Year Anniversary)",
+    "start": "2026-10-14T19:00:00-05:00",
+    "end": "2026-10-14T21:00:00-05:00",
+    "allDay": false,
+    "venue": "Trylon Cinema",
+    "venueKey": "trylon-cinema",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.soundunseen.com/events/popstar-never-stop-never-stopping-10-year-anniversary",
+    "sources": [
+      {
+        "name": "sound-unseen",
+        "url": "https://www.soundunseen.com/events/popstar-never-stop-never-stopping-10-year-anniversary",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   },
@@ -264,6 +375,31 @@
     ]
   },
   {
+    "id": "8c782c50e591",
+    "title": "Halloween Trail Walk",
+    "start": "2026-10-24T11:00:00-05:00",
+    "end": "2026-10-24T14:00:00-05:00",
+    "allDay": false,
+    "venue": "Vikings Parkway",
+    "venueKey": "vikings-parkway",
+    "city": "Eagan",
+    "category": "holiday-seasonal",
+    "tags": [
+      "halloween"
+    ],
+    "size": "M",
+    "costTier": "$",
+    "url": "https://cityofeagan.com/cityofeagan.com/events",
+    "description": "Saturday, October 24 11 a.m.- 2 p.m. Visit trick or treat stations, dance to the Monster Mash and play Halloween themed games. This is an outdoor event and will take place rain or shine. Admission tickets will ONLY be available at discovereagan.com.",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/events",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "6ff1398b9b8f",
     "title": "Boo'tiful Lyndale Halloween Walk",
     "start": "2026-10-24T15:00:00-05:00",
@@ -283,6 +419,29 @@
         "name": "lyndale-neighborhood-association",
         "url": "https://www.lyndale.org/events/bootiful-lyndale-halloween-walk-2026",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "45bb9a5f97ec",
+    "title": "Historic Town Hall Open House",
+    "start": "2026-10-25T11:00:00-05:00",
+    "end": "2026-10-25T14:00:00-05:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [
+      "public-meeting"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/historic-town-hall-open-house-2026",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/historic-town-hall-open-house-2026",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   },
@@ -375,6 +534,27 @@
     ]
   },
   {
+    "id": "d4e885d6618b",
+    "title": "HAXAN: WITCHCRAFT THROUGH THE AGES (with live score by Paris 1919)",
+    "start": "2026-10-28T19:30:00-05:00",
+    "end": "2026-10-28T21:30:00-05:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.soundunseen.com/events/haxan-witchcraft-through-the-ages-with-live-score",
+    "sources": [
+      {
+        "name": "sound-unseen",
+        "url": "https://www.soundunseen.com/events/haxan-witchcraft-through-the-ages-with-live-score",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "3f71056c4c82",
     "title": "FREE Meat Raffle",
     "start": "2026-10-29T18:30:00-05:00",
@@ -392,6 +572,30 @@
         "name": "elm-creek-brewing",
         "url": "https://www.elmcreekbrewing.com/events/ax7zyfgfhs3xsw7-gz47d-t2ts5-2dztk-sjb86-73mg9-44yc9-73c6x-xctzk-2ckje-xcysm-7hjr8-62z5k-6cz2d-xmdr8-kde7p-jt393-nsffs-jtr89-ddkzs-xfm57-l99ba-wk3nm-enfyy",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "ba83d3190773",
+    "title": "Halloween at Hmong Museum",
+    "start": "2026-10-31T13:00:00-05:00",
+    "end": "2026-10-31T17:00:00-05:00",
+    "allDay": false,
+    "venue": "Hmong Museum",
+    "venueKey": "hmong-museum",
+    "city": "Saint Paul",
+    "category": "holiday-seasonal",
+    "tags": [
+      "halloween",
+      "museum"
+    ],
+    "size": "M",
+    "url": "https://www.hmongmuseummn.org/calendar/halloween-at-hmong-museum",
+    "sources": [
+      {
+        "name": "hmong-museum",
+        "url": "https://www.hmongmuseummn.org/calendar/halloween-at-hmong-museum",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   },

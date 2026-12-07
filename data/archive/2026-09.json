@@ -1,5 +1,54 @@
 [
   {
+    "id": "108df9ec7b9d",
+    "title": "Eagan Fall Market Fest",
+    "start": "2026-09-02T16:00:00-05:00",
+    "end": "2026-09-02T19:00:00-05:00",
+    "allDay": false,
+    "venue": "4391 Lexington Avenue",
+    "venueKey": "4391-lexington-avenue",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "kids"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "Wednesdays from 4:00-7:00 p.m. Goat Hill Park (4391 Lexington Ave) Eagan Market Fest is moving to Goat Hill Park (4391 Lexington Ave) for the fall! There is still plenty of great produce and local goods to shop for until October 8. The Kids Power of Produce (POP) Club, SNAP/EBT and the Reusable B...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "aed907a6f0a2",
+    "title": "Book Drive at Eagan Market Fest",
+    "start": "2026-09-02T16:00:00-05:00",
+    "end": "2026-09-02T19:00:00-05:00",
+    "allDay": false,
+    "venue": "4391 Lexington Avenue",
+    "venueKey": "4391-lexington-avenue",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/things-to-do/book-drive-at-eagan-market-fest",
+    "description": "Book Drive at Eagan Market FestWednesday, Sept. 2; 4-7 p.m. at Goat Hill Park (4391 Lexington Ave S)Join the Teen Planning Committee for its first-ever book drive at the Eagan Market Fest! Bring your gently used books to the Eagan Market Fest on Sept. 2 from 4-7 p.m. at Goat Hill Park. Collected...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/book-drive-at-eagan-market-fest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "880f15a56215",
     "title": "Our Storied Love",
     "start": "2026-09-02T17:30:00-05:00",
@@ -17,6 +66,396 @@
         "name": "ananya-dance-theatre",
         "url": "https://www.ananyadancetheatre.org/events/our-storied-love-1",
         "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
+    "id": "ef6ab108b7ac",
+    "title": "You Are Not Alone",
+    "start": "2026-09-06T19:00:00-05:00",
+    "end": "2026-09-06T20:00:00-05:00",
+    "allDay": false,
+    "venue": "Memorial For Survivors of Sexual Violence",
+    "venueKey": "memorial-for-survivors-of-sexual-violence",
+    "city": "Minneapolis",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://stawno.org/calendar/you-are-not-alone-97e5l",
+    "sources": [
+      {
+        "name": "st-anthony-west-neighborhood",
+        "url": "https://stawno.org/calendar/you-are-not-alone-97e5l",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "8c86dc572f0c",
+    "title": "Minnesota State Fair: Hmong Textile Demonstrations",
+    "start": "2026-09-07T10:00:00-05:00",
+    "end": "2026-09-07T20:00:00-05:00",
+    "allDay": false,
+    "venue": "Hmong Museum at the Minnesota State Fair Creative Arts Building",
+    "venueKey": "hmong-museum-at-the-minnesota-state-fair-creative-arts-building",
+    "city": "Saint Paul",
+    "category": "festivals",
+    "tags": [
+      "fair"
+    ],
+    "size": "XL",
+    "url": "https://www.hmongmuseummn.org/calendar/minnesota-state-fair-hmong-textile-demonstrations",
+    "sources": [
+      {
+        "name": "hmong-museum",
+        "url": "https://www.hmongmuseummn.org/calendar/minnesota-state-fair-hmong-textile-demonstrations",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "4b6a71e16926",
+    "title": "Eagan Fall Market Fest",
+    "start": "2026-09-09T16:00:00-05:00",
+    "end": "2026-09-09T19:00:00-05:00",
+    "allDay": false,
+    "venue": "4391 Lexington Avenue",
+    "venueKey": "4391-lexington-avenue",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "kids"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "Wednesdays from 4:00-7:00 p.m. Goat Hill Park (4391 Lexington Ave) Eagan Market Fest is moving to Goat Hill Park (4391 Lexington Ave) for the fall! There is still plenty of great produce and local goods to shop for until October 8. The Kids Power of Produce (POP) Club, SNAP/EBT and the Reusable B...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "d3b92db59d7c",
+    "title": "Vive Le Punk",
+    "start": "2026-09-09T19:00:00-05:00",
+    "end": "2026-09-09T21:00:00-05:00",
+    "allDay": false,
+    "venue": "Trylon Cinema",
+    "venueKey": "trylon-cinema",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.soundunseen.com/events/vive-le-punk",
+    "sources": [
+      {
+        "name": "sound-unseen",
+        "url": "https://www.soundunseen.com/events/vive-le-punk",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "d52c8dd7f712",
+    "title": "Teen Clothing Swap",
+    "start": "2026-09-10T17:00:00-05:00",
+    "end": "2026-09-10T19:00:00-05:00",
+    "allDay": false,
+    "venue": "1340 Wescott Road",
+    "venueKey": "1340-wescott-road",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/teen",
+    "description": "The Teen Planning Committee is hosting a clothing swap just for teens! Trade your gently used clothing, shoes, and other items for something new–completely free. Take what you need and leave what you don’t. No need to bring items to join. We’re also accepting donations of homecoming dresses, suit...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/teen",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "86b3bbe28d51",
+    "title": "Electrify Everything MN - Get Amped: The Basics of Electrifying Your Home",
+    "start": "2026-09-10T18:30:00-05:00",
+    "end": "2026-09-10T19:30:00-05:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/cityofeagan.com/sustainableeaganacademy",
+    "description": "Transitioning your home to electric is a bright idea. Join the City of Eagan and Electrify Everything MN at the Eagan Community Center to learn the basics of upgrading to efficient electric HVAC systems and appliances, and explore resources and financial incentives to help make the switch. Regist...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/sustainableeaganacademy",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "1cbbc2b34248",
+    "title": "Eagan Art Block",
+    "start": "2026-09-12",
+    "allDay": true,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/eagan-art-block",
+    "description": "Eagan Art Block is a two-week celebration of art, learning, and community spaces in the heart of Eagan Sept.r 12–26, 2026. Check eaganartblock.com for the full list of daily events!",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/eagan-art-block",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "2f72116c0664",
+    "title": "Crayon Quest",
+    "start": "2026-09-12T05:00:00-05:00",
+    "end": "2026-09-12T22:00:00-05:00",
+    "allDay": false,
+    "venue": "3995 Lexington Avenue South",
+    "venueKey": "3995-lexington-avenue-south",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/crayon-quest-2",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/crayon-quest-2",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "dec2cb9a8c68",
+    "title": "Children’s Art From the Front Lines",
+    "start": "2026-09-12T09:00:00-05:00",
+    "end": "2026-09-12T17:00:00-05:00",
+    "allDay": false,
+    "venue": "1340 Wescott Road",
+    "venueKey": "1340-wescott-road",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/childrens-art-from-the-front-lines-community-discussion-4",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/childrens-art-from-the-front-lines-community-discussion-4",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "e270df10cd85",
+    "title": "Forest Bathing",
+    "start": "2026-09-12T09:00:00-05:00",
+    "end": "2026-09-12T11:00:00-05:00",
+    "allDay": false,
+    "venue": "1220 Diffley Road",
+    "venueKey": "1220-diffley-road",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/forest-bathing-2",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/forest-bathing-2",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "8eab8c9d34a3",
+    "title": "Sound Garden Poetry Workshop",
+    "start": "2026-09-12T10:00:00-05:00",
+    "end": "2026-09-12T13:00:00-05:00",
+    "allDay": false,
+    "venue": "1220 Diffley Road",
+    "venueKey": "1220-diffley-road",
+    "city": "Eagan",
+    "category": "learning-business",
+    "tags": [
+      "workshop"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/sound-garden-poetry-workshop",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/sound-garden-poetry-workshop",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "08435995dd04",
+    "title": "Woodland Student Art Fair",
+    "start": "2026-09-12T11:00:00-05:00",
+    "end": "2026-09-12T13:00:00-05:00",
+    "allDay": false,
+    "venue": "945 Wescott Rd",
+    "venueKey": "945-wescott-rd",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/woodland-student-art-fair",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/woodland-student-art-fair",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "b1b4d1af8f69",
+    "title": "Art on Fire Open House",
+    "start": "2026-09-12T12:00:00-05:00",
+    "end": "2026-09-12T16:00:00-05:00",
+    "allDay": false,
+    "venue": "3981 Lexington Avenue South",
+    "venueKey": "3981-lexington-avenue-south",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [
+      "public-meeting"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/art-on-fire-open-house",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/art-on-fire-open-house",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "c05425ec62b1",
+    "title": "Sound Garden Installation",
+    "start": "2026-09-12T12:00:00-05:00",
+    "end": "2026-09-12T16:00:00-05:00",
+    "allDay": false,
+    "venue": "1220 Diffley Road",
+    "venueKey": "1220-diffley-road",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/sound-garden-installation",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/sound-garden-installation",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "da92ae2c9ad0",
+    "title": "Children’s Art From the Front Lines",
+    "start": "2026-09-13T13:00:00-05:00",
+    "end": "2026-09-13T17:00:00-05:00",
+    "allDay": false,
+    "venue": "1340 Wescott Road",
+    "venueKey": "1340-wescott-road",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/childrens-art-from-the-front-lines-community-discussion-5",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/childrens-art-from-the-front-lines-community-discussion-5",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "38e5f6824396",
+    "title": "Free Sound Bath",
+    "start": "2026-09-13T19:00:00-05:00",
+    "end": "2026-09-13T20:00:00-05:00",
+    "allDay": false,
+    "venue": "3810 Lexington Avenue South",
+    "venueKey": "3810-lexington-avenue-south",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/free-sound-bath-2",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/free-sound-bath-2",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "6b29021d0835",
+    "title": "Children’s Art From the Front Lines",
+    "start": "2026-09-14T09:00:00-05:00",
+    "end": "2026-09-14T20:00:00-05:00",
+    "allDay": false,
+    "venue": "1340 Wescott Road",
+    "venueKey": "1340-wescott-road",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/childrens-art-from-the-front-lines-community-discussion-6",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/childrens-art-from-the-front-lines-community-discussion-6",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "456cab689d62",
+    "title": "You Are Not Alone",
+    "start": "2026-09-15T19:00:00-05:00",
+    "end": "2026-09-15T20:00:00-05:00",
+    "allDay": false,
+    "venue": "Memorial For Survivors of Sexual Violence",
+    "venueKey": "memorial-for-survivors-of-sexual-violence",
+    "city": "Minneapolis",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://stawno.org/calendar/you-are-not-alone-97e5l-4efpg",
+    "sources": [
+      {
+        "name": "st-anthony-west-neighborhood",
+        "url": "https://stawno.org/calendar/you-are-not-alone-97e5l-4efpg",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   },
@@ -44,6 +483,31 @@
     ]
   },
   {
+    "id": "170f9eb38a2e",
+    "title": "Eagan Fall Market Fest",
+    "start": "2026-09-16T16:00:00-05:00",
+    "end": "2026-09-16T19:00:00-05:00",
+    "allDay": false,
+    "venue": "4391 Lexington Avenue",
+    "venueKey": "4391-lexington-avenue",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "kids"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "Wednesdays from 4:00-7:00 p.m. Goat Hill Park (4391 Lexington Ave) Eagan Market Fest is moving to Goat Hill Park (4391 Lexington Ave) for the fall! There is still plenty of great produce and local goods to shop for until October 8. The Kids Power of Produce (POP) Club, SNAP/EBT and the Reusable B...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "61f4337e66fc",
     "title": "Legislative Look Ahead: Transportation & Land Use",
     "start": "2026-09-17T18:30:00-05:00",
@@ -61,6 +525,121 @@
         "name": "arbeiter-brewing",
         "url": "https://www.arbeiterbrewing.com/events/legislative-look-ahead-transportation-land-use",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "06bfed4127b5",
+    "title": "Sound Garden Natural Sculpture Workshop",
+    "start": "2026-09-19T10:00:00-05:00",
+    "end": "2026-09-19T13:00:00-05:00",
+    "allDay": false,
+    "venue": "1220 Diffley Road",
+    "venueKey": "1220-diffley-road",
+    "city": "Eagan",
+    "category": "learning-business",
+    "tags": [
+      "workshop"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/sound-garden-natural-sculpture-workshop",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/sound-garden-natural-sculpture-workshop",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "c662fdaf7b45",
+    "title": "Community Cleanup",
+    "start": "2026-09-19T10:00:00-05:00",
+    "end": "2026-09-19T12:00:00-05:00",
+    "allDay": false,
+    "venue": "NE Fire Station",
+    "venueKey": "ne-fire-station",
+    "city": "Minneapolis",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://stawno.org/calendar/community-cleanup-ma9wt-jp8db-wcnz6",
+    "sources": [
+      {
+        "name": "st-anthony-west-neighborhood",
+        "url": "https://stawno.org/calendar/community-cleanup-ma9wt-jp8db-wcnz6",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "68535ae456c2",
+    "title": "Harvest Festival",
+    "start": "2026-09-19T11:00:00-05:00",
+    "end": "2026-09-19T15:00:00-05:00",
+    "allDay": false,
+    "venue": "4665 Manor Drive",
+    "venueKey": "4665-manor-drive",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "pumpkin-patch"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/holzfarm",
+    "description": "Saturday, September 19, 2026 11 a.m.- 3 p.m. at Historic Holz Farm (4665 Manor Drive) The Friends of the Farm and Eagan Parks & Recreation invite you to join them for a day of fall fun. This 1940s era farm brings you back to yesteryear and what farming was like back in Eagan's early days. Pick yo...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/holzfarm",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "1cc9c7657343",
+    "title": "Sound Garden Music and Sound Workshop",
+    "start": "2026-09-19T14:00:00-05:00",
+    "end": "2026-09-19T16:00:00-05:00",
+    "allDay": false,
+    "venue": "1220 Diffley Road",
+    "venueKey": "1220-diffley-road",
+    "city": "Eagan",
+    "category": "learning-business",
+    "tags": [
+      "workshop"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/sound-garden-music-and-sound-workshop",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/sound-garden-music-and-sound-workshop",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "b5595b1dfc9a",
+    "title": "Herous: Folk Music at the Movies by Fíora Ensemble and Matthew McCright",
+    "start": "2026-09-19T19:30:00-05:00",
+    "end": "2026-09-19T20:30:00-05:00",
+    "allDay": false,
+    "venue": "4180 Lexington Avenue South",
+    "venueKey": "4180-lexington-avenue-south",
+    "city": "Eagan",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/herous-folk-music-at-the-movies-by-fiora-ensemble-and-matthew-mccright",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/herous-folk-music-at-the-movies-by-fiora-ensemble-and-matthew-mccright",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   },
@@ -88,6 +667,171 @@
     ]
   },
   {
+    "id": "5637bf783e10",
+    "title": "Eagan Fall Market Fest",
+    "start": "2026-09-23T16:00:00-05:00",
+    "end": "2026-09-23T19:00:00-05:00",
+    "allDay": false,
+    "venue": "4391 Lexington Avenue",
+    "venueKey": "4391-lexington-avenue",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "kids"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "Wednesdays from 4:00-7:00 p.m. Goat Hill Park (4391 Lexington Ave) Eagan Market Fest is moving to Goat Hill Park (4391 Lexington Ave) for the fall! There is still plenty of great produce and local goods to shop for until October 8. The Kids Power of Produce (POP) Club, SNAP/EBT and the Reusable B...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "a747fce233da",
+    "title": "Miniature Book Binding",
+    "start": "2026-09-23T18:00:00-05:00",
+    "end": "2026-09-23T19:30:00-05:00",
+    "allDay": false,
+    "venue": "1340 Wescott Road",
+    "venueKey": "1340-wescott-road",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/miniature-book-binding",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/miniature-book-binding",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "bfdebbc4cbba",
+    "title": "Eagan Film Festival",
+    "start": "2026-09-25",
+    "end": "2026-09-26",
+    "allDay": true,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "film"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/things-to-do/eagan-film-fest-2026",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/eagan-film-fest-2026",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "b97b0c18b86c",
+    "title": "Eagan Film Festival",
+    "start": "2026-09-25T15:00:00-05:00",
+    "end": "2026-09-25T16:00:00-05:00",
+    "allDay": false,
+    "venue": "2055 Cliff Rd",
+    "venueKey": "2055-cliff-rd",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "film"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/things-to-do/eagan-film-festival",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/eagan-film-festival",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "a2cf5c6512fb",
+    "title": "Outdoor Movie Night",
+    "start": "2026-09-25T19:30:00-05:00",
+    "end": "2026-09-25T21:00:00-05:00",
+    "allDay": false,
+    "venue": "4425 Sandstone Drive",
+    "venueKey": "4425-sandstone-drive",
+    "city": "Eagan",
+    "category": "arts-culture",
+    "tags": [
+      "film",
+      "free-admission"
+    ],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://cityofeagan.com/things-to-do/outdoor-movie-night-3",
+    "description": "Friday, Sept. 25; 7:30 p.m. or darkRahn Elementary School (4424 Sandstone Dr)Join us for a night under the stars at Outdoor Movie Night! Presented in partnership with Rahn Elementary School, Eagan Parks & Recreation will be screening the movie, \"Sketch.\" Bring your blankets and lawn chairs. Event...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/outdoor-movie-night-3",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "f8b6edcb7017",
+    "title": "2026 Historic Riverfront 5K Run/Walk",
+    "start": "2026-09-26T09:00:00-05:00",
+    "end": "2026-09-26T11:00:00-05:00",
+    "allDay": false,
+    "venue": "Boom Island Park",
+    "venueKey": "boom-island-park",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [
+      "race"
+    ],
+    "size": "L",
+    "url": "https://stawno.org/calendar/2026-historic-riverfront-5k-runwalk",
+    "sources": [
+      {
+        "name": "st-anthony-west-neighborhood",
+        "url": "https://stawno.org/calendar/2026-historic-riverfront-5k-runwalk",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "6ad4d3689899",
+    "title": "Children’s Art From the Front Lines: Community Discussion",
+    "start": "2026-09-26T10:00:00-05:00",
+    "end": "2026-09-26T12:00:00-05:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/childrens-art-from-the-front-lines-community-discussion-7",
+    "description": "Virtual conversation with artists from Lozova and Vesele, Ukraine, about their art on display at the Wescott Library from Sept. 12–26.",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/childrens-art-from-the-front-lines-community-discussion-7",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "2f2c50430b6a",
     "title": "Nicollet Open Streets",
     "start": "2026-09-26T11:00:00-05:00",
@@ -105,6 +849,51 @@
         "name": "lyndale-neighborhood-association",
         "url": "https://www.lyndale.org/events/nicollet-open-streets",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "444153825352",
+    "title": "Eagan Film Festival",
+    "start": "2026-09-26T11:00:00-05:00",
+    "end": "2026-09-26T12:00:00-05:00",
+    "allDay": false,
+    "venue": "2055 Cliff Rd",
+    "venueKey": "2055-cliff-rd",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "film"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/things-to-do/eagan-film-festival-2",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/eagan-film-festival-2",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "a02c278a2914",
+    "title": "Sound Garden Closing Event",
+    "start": "2026-09-26T12:00:00-05:00",
+    "end": "2026-09-26T16:00:00-05:00",
+    "allDay": false,
+    "venue": "1220 Diffley Road",
+    "venueKey": "1220-diffley-road",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/sound-garden-closing-event",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/sound-garden-closing-event",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   },
@@ -128,6 +917,31 @@
         "name": "arbeiter-brewing",
         "url": "https://www.arbeiterbrewing.com/events/trivia-mafia-gwkcc-cbgm6-jftkl-5fllh-2xnsb-z94g4-llpll-k8awc-e4fk9-2fbwc-tbffr-2nrwk-c8yn8-nyr3d-sd8l4-jm7mh-bl4n4-6fgak-7aylg-xlxjz-bw88l-928cp",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "63058edcaf6e",
+    "title": "Eagan Fall Market Fest",
+    "start": "2026-09-30T16:00:00-05:00",
+    "end": "2026-09-30T19:00:00-05:00",
+    "allDay": false,
+    "venue": "4391 Lexington Avenue",
+    "venueKey": "4391-lexington-avenue",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "kids"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "Wednesdays from 4:00-7:00 p.m. Goat Hill Park (4391 Lexington Ave) Eagan Market Fest is moving to Goat Hill Park (4391 Lexington Ave) for the fall! There is still plenty of great produce and local goods to shop for until October 8. The Kids Power of Produce (POP) Club, SNAP/EBT and the Reusable B...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   },

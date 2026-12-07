@@ -1,0 +1,46 @@
+[
+  {
+    "id": "b22fdbc88667",
+    "title": "Eagan's Indoor Market",
+    "start": "2025-01-08T16:00:00-06:00",
+    "end": "2025-01-08T19:00:00-06:00",
+    "allDay": false,
+    "venue": "1501  Central Parkway",
+    "venueKey": "1501-central-parkway",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "Get your favorite local goods on select Wednesday’s in the Oaks Banquet Rooms at the Eagan Community Center. You will find bread, baked goods, sauces, cheese, body products, artisan items and more! Stay up to date by subscribing to the Market Fest email list at cityofeagan.com/marketfest.",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "474f6f0846e6",
+    "title": "Sustainable Eagan Academy",
+    "start": "2025-01-30T19:00:00-06:00",
+    "end": "2025-01-30T20:30:00-06:00",
+    "allDay": false,
+    "venue": "1501  Central Parkway",
+    "venueKey": "1501-central-parkway",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/sustainableeaganacademy",
+    "description": "Join us for this month's session to learn easy tips to minimize waste and the basics of recycling properly. For more information about upcoming sessions, visit cityofeagan.com/sustainableeaganacademy",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/sustainableeaganacademy",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  }
+]

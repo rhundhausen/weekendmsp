@@ -1,5 +1,119 @@
 [
   {
+    "id": "f7a2883bfd57",
+    "title": "Storytime for Babies",
+    "start": "2026-12-01T09:30:00-06:00",
+    "end": "2026-12-01T10:15:00-06:00",
+    "allDay": false,
+    "venue": "Heritage Library",
+    "venueKey": "heritage-library",
+    "city": "Lakeville",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/16740255",
+    "description": "Read, play and sing along with your young child in this interactive storytime designed for newborns and babies. For ages birth to age 2 with their caregivers.",
+    "sources": [
+      {
+        "name": "dakota-county-library-heritage",
+        "url": "https://dakotacountylibrary.libcal.com/event/16740255",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "1c8c4a14e40c",
+    "title": "Early Literacy Winter Dance Party",
+    "start": "2026-12-01T10:00:00-06:00",
+    "end": "2026-12-01T10:30:00-06:00",
+    "allDay": false,
+    "venue": "Galaxie Library",
+    "venueKey": "galaxie-library",
+    "city": "Apple Valley",
+    "category": "nightlife-social",
+    "tags": [
+      "dj-night"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/17304669",
+    "description": "Learn and practice early literacy skills while having fun with music and movement at this dance party celebrating winter. Participants are encouraged to dress silly or wear a favorite costume. For youth ages 2–6 and caregivers.",
+    "sources": [
+      {
+        "name": "dakota-county-library-galaxie",
+        "url": "https://dakotacountylibrary.libcal.com/event/17304669",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "2ceac609d865",
+    "title": "Weekly Storytime",
+    "start": "2026-12-01T10:00:00-06:00",
+    "allDay": false,
+    "venue": "Barnes & Noble Maple Grove",
+    "venueKey": "barnes-noble-maple-grove",
+    "city": "Maple Grove",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://stores.barnesandnoble.com/store/2749?view=calendar",
+    "sources": [
+      {
+        "name": "barnes-noble-maple-grove",
+        "url": "https://stores.barnesandnoble.com/store/2749?view=calendar",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "361b6b69e4ad",
+    "title": "1:1 Tech Help",
+    "start": "2026-12-01T10:00:00-06:00",
+    "end": "2026-12-01T11:00:00-06:00",
+    "allDay": false,
+    "venue": "R.H. Stafford Library",
+    "venueKey": "r-h-stafford-library",
+    "city": "Woodbury",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17009286",
+    "description": "Do you need help with technology? Meet one-on-one with a library staff at R.H. Stafford Library for help with your questions and tech issues. We can help you with topics, including: Searching the Internet. Setting up an email account. Using Libby and e-readers. Learning iPhone and Android phone b...",
+    "sources": [
+      {
+        "name": "washington-county-library-r-h-stafford",
+        "url": "https://washcolib.libcal.com/event/17009286",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "7b1e8d8e096f",
+    "title": "Blazing Needles at Cottage Grove Service Center",
+    "start": "2026-12-01T10:00:00-06:00",
+    "end": "2026-12-01T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Park Grove Library",
+    "venueKey": "park-grove-library",
+    "city": "Cottage Grove",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/16092837",
+    "description": "Do you have a needlework project you are working on? Join fellow enthusiasts for camaraderie, inspiration, and ideas on Tuesday mornings from 10 a.m. to noon at Cottage Grove Service Center, 13000 Ravine Parkway South, Cottage Grove. Bring your own project supplies. Come and go as you wish. Join...",
+    "sources": [
+      {
+        "name": "washington-county-library-park-grove",
+        "url": "https://washcolib.libcal.com/event/16092837",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "8da7934cd743",
     "title": "Holidays On Nicollet",
     "start": "2026-12-01T10:00:00-06:00",
@@ -21,6 +135,485 @@
     ]
   },
   {
+    "id": "aae3218f4349",
+    "title": "Feeding Your Baby",
+    "start": "2026-12-01T10:00:00-06:00",
+    "end": "2026-12-01T11:30:00-06:00",
+    "allDay": false,
+    "venue": "Wescott Library",
+    "venueKey": "wescott-library",
+    "city": "Eagan",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/15308330",
+    "description": "Join our international board-certified lactation consultant, a public health nurse, and other parents looking for support with feeding their babies. Share experiences with parents who are also adjusting to life with a baby. Bring your questions or come to listen. You can ask for tips on how to kn...",
+    "sources": [
+      {
+        "name": "dakota-county-library-wescott",
+        "url": "https://dakotacountylibrary.libcal.com/event/15308330",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "c6fc49eef9fa",
+    "title": "Storytime",
+    "start": "2026-12-01T10:00:00-06:00",
+    "end": "2026-12-01T10:30:00-06:00",
+    "allDay": false,
+    "venue": "Hardwood Creek Library",
+    "venueKey": "hardwood-creek-library",
+    "city": "Forest Lake",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/14744079",
+    "description": "Join us Tuesday mornings for storytime at Hardwood Creek Library. This inclusive, welcoming program will use stories, songs, movement and more to help toddlers and preschoolers develop early literacy skills. This storytime is for children of all ages and their caregivers. This storytime will have...",
+    "sources": [
+      {
+        "name": "washington-county-library-hardwood-creek",
+        "url": "https://washcolib.libcal.com/event/14744079",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "fd89ebd8bdc9",
+    "title": "Storytime for Babies",
+    "start": "2026-12-01T10:00:00-06:00",
+    "end": "2026-12-01T10:45:00-06:00",
+    "allDay": false,
+    "venue": "Wentworth Library",
+    "venueKey": "wentworth-library",
+    "city": "West St. Paul",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/16807273",
+    "description": "Read, play and sing along with your young child in this interactive storytime designed for newborns and babies. For ages birth to age 2 with their caregivers.",
+    "sources": [
+      {
+        "name": "dakota-county-library-wentworth",
+        "url": "https://dakotacountylibrary.libcal.com/event/16807273",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "0d41cd7746ee",
+    "title": "Family Storytime",
+    "start": "2026-12-01T10:15:00-06:00",
+    "end": "2026-12-01T10:45:00-06:00",
+    "allDay": false,
+    "venue": "North Central Library",
+    "venueKey": "north-central-library",
+    "city": "Ham Lake",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/17057281",
+    "description": "Share books, songs, and rhymes with your children at this storytime designed to promote school readiness in 2 to 5 year olds. Librarians, caregivers, and children will sing, talk, read, write, and play together to build early literacy skills. Siblings are also welcome! Anoka County Library strive...",
+    "sources": [
+      {
+        "name": "anoka-county-library-north-central",
+        "url": "https://anokacounty.libcal.com/event/17057281",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "78cce9491b93",
+    "title": "Toddler Storytime",
+    "start": "2026-12-01T10:15:00-06:00",
+    "end": "2026-12-01T10:45:00-06:00",
+    "allDay": false,
+    "venue": "Northtown Library",
+    "venueKey": "northtown-library",
+    "city": "Blaine",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/17057514",
+    "description": "Share books, songs, and rhymes with your toddler at this storytime designed for active 2 and 3 year olds. Librarians, caregivers, and children will sing, talk, read, write and play together to build early literacy practices. Siblings are also welcome. Anoka County Library strives to ensure that a...",
+    "sources": [
+      {
+        "name": "anoka-county-library-northtown",
+        "url": "https://anokacounty.libcal.com/event/17057514",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "7ba0aa5581e6",
+    "title": "Baby Storytime",
+    "start": "2026-12-01T10:15:00-06:00",
+    "end": "2026-12-01T10:45:00-06:00",
+    "allDay": false,
+    "venue": "Rum River Library",
+    "venueKey": "rum-river-library",
+    "city": "Anoka",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/17057852",
+    "description": "Enjoy books, songs, rhymes, and playtime with your baby in a storytime specially designed by our early literacy experts for the youngest learners. For babies ages 0–24 months with a caregiver. Registration for baby storytime is for the entire season. Please submit one registration per baby. Careg...",
+    "sources": [
+      {
+        "name": "anoka-county-library-rum-river",
+        "url": "https://anokacounty.libcal.com/event/17057852",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "b51e8906dd6a",
+    "title": "Baby Storytime",
+    "start": "2026-12-01T10:15:00-06:00",
+    "end": "2026-12-01T10:45:00-06:00",
+    "allDay": false,
+    "venue": "Johnsville Library",
+    "venueKey": "johnsville-library",
+    "city": "Blaine",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/17057127",
+    "description": "Enjoy books, songs, rhymes, and playtime with your baby in a storytime specially designed by our early literacy experts for the youngest learners. For babies ages 0–24 months with a caregiver. Registration for baby storytime is for the entire season. Please submit one registration per baby. Careg...",
+    "sources": [
+      {
+        "name": "anoka-county-library-johnsville",
+        "url": "https://anokacounty.libcal.com/event/17057127",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "74508a2adbf6",
+    "title": "Storytime",
+    "start": "2026-12-01T10:30:00-06:00",
+    "end": "2026-12-01T11:00:00-06:00",
+    "allDay": false,
+    "venue": "R.H. Stafford Library",
+    "venueKey": "r-h-stafford-library",
+    "city": "Woodbury",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17179878",
+    "description": "Sing, talk, read, write, and play with us at storytime in R.H. Stafford Library's children's area. Storytime is a great opportunity to meet new friends, socialize, and strengthen early literacy skills. This storytime is recommended for children ages 2-6 and their grown-ups. Registration is not re...",
+    "sources": [
+      {
+        "name": "washington-county-library-r-h-stafford",
+        "url": "https://washcolib.libcal.com/event/17179878",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "8d2c34b83930",
+    "title": "Storytime & Art Cart at Cottage Grove Service Center",
+    "start": "2026-12-01T10:30:00-06:00",
+    "end": "2026-12-01T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Park Grove Library",
+    "venueKey": "park-grove-library",
+    "city": "Cottage Grove",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/16318473",
+    "description": "Join us in singing, talking, reading, writing, and playing at this inclusive, welcoming storytime for families at the Cottage Grove Service Center, 13000 Ravine Parkway South, Cottage Grove, starting at 10:30 a.m. Note: Due to election activities, storytime will temporarily meet in the cafeteria...",
+    "sources": [
+      {
+        "name": "washington-county-library-park-grove",
+        "url": "https://washcolib.libcal.com/event/16318473",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "9e71981fd9d3",
+    "title": "Toddler Early Literacy Class at Shakopee Library",
+    "start": "2026-12-01T10:30:00-06:00",
+    "end": "2026-12-01T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Shakopee Library",
+    "venueKey": "shakopee-library",
+    "city": "Shakopee",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/17214306",
+    "description": "Children and their parents/caregivers are welcome to join us for our FREE and FUN story- and play-based early literacy classes that use the five important early literacy practices of \"Talking, Singing, Reading, Writing & Playing\". Best for ages 18-36 months. Siblings are welcome at the toddler an...",
+    "sources": [
+      {
+        "name": "scott-county-library-shakopee",
+        "url": "https://scottlib.libcal.com/event/17214306",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "dc7f9e769621",
+    "title": "Feeding Your Baby",
+    "start": "2026-12-01T10:30:00-06:00",
+    "end": "2026-12-01T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Heritage Library",
+    "venueKey": "heritage-library",
+    "city": "Lakeville",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/16740273",
+    "description": "Join our international board-certified lactation consultant, a public health nurse, and other parents looking for support with feeding their babies. Share experiences with parents who are also adjusting to life with a baby. Bring your questions or come to listen. You can ask for tips on how to kn...",
+    "sources": [
+      {
+        "name": "dakota-county-library-heritage",
+        "url": "https://dakotacountylibrary.libcal.com/event/16740273",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "de828dd1bb3f",
+    "title": "Family Early Literacy Class at the Jordan Library",
+    "start": "2026-12-01T10:30:00-06:00",
+    "end": "2026-12-01T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Jordan Library",
+    "venueKey": "jordan-library",
+    "city": "Jordan",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/17214835",
+    "description": "Children of all ages and their parents/caregivers are welcome to join us for our FREE and FUN story- and play-based early literacy class that uses the five important pre-readings practices of \"Talk, Sing, Read, Write, and Play.\" Our upcoming themes are: 9/15: Early Literacy Spotlight Event: Sing,...",
+    "sources": [
+      {
+        "name": "scott-county-library-jordan",
+        "url": "https://scottlib.libcal.com/event/17214835",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "e25010e2a9c4",
+    "title": "Toddler Storytime",
+    "start": "2026-12-01T10:30:00-06:00",
+    "end": "2026-12-01T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Waconia Library",
+    "venueKey": "waconia-library",
+    "city": "Waconia",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://carverlib.libcal.com/event/16940288",
+    "description": "Recommended for ages 18-36 months. Toddlers and their caregivers are welcome to join us for 20 minutes of action-packed fun with stories, rhymes, fingerplays, and musical movement for this busy age group. Come shake your sillies out with us!",
+    "sources": [
+      {
+        "name": "carver-county-library-waconia",
+        "url": "https://carverlib.libcal.com/event/16940288",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "ef33b0c3d6e9",
+    "title": "Family Early Literacy Class at the New Prague Library",
+    "start": "2026-12-01T10:30:00-06:00",
+    "end": "2026-12-01T11:00:00-06:00",
+    "allDay": false,
+    "venue": "New Prague Library",
+    "venueKey": "new-prague-library",
+    "city": "New Prague",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/17210990",
+    "description": "Join us for a special early literacy event featuring the New Prague Trojans mascot and the Readmobile! Children and families can enjoy a fun, interactive visit with the Trojan mascot while exploring the Readmobile and discovering the joy of reading. No library card? No problem! Families can check...",
+    "sources": [
+      {
+        "name": "scott-county-library-new-prague",
+        "url": "https://scottlib.libcal.com/event/17210990",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "f6bf8ad0dcfe",
+    "title": "Family Storytime",
+    "start": "2026-12-01T10:30:00-06:00",
+    "end": "2026-12-01T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Chanhassen Library",
+    "venueKey": "chanhassen-library",
+    "city": "Chanhassen",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://carverlib.libcal.com/event/16920852",
+    "description": "All ages with a focus on children age 2 . Children, parents and their caregivers are invited to come and share 30 minutes of stories, music and movement that encourage the development of early literacy skills.",
+    "sources": [
+      {
+        "name": "carver-county-library-chanhassen",
+        "url": "https://carverlib.libcal.com/event/16920852",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "26abddd3a078",
+    "title": "Tuesday Storytime at the Mall of America",
+    "start": "2026-12-01T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Barnes & Noble Mall of America",
+    "venueKey": "barnes-noble-mall-of-america",
+    "city": "Bloomington",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://stores.barnesandnoble.com/store/2969?view=calendar",
+    "sources": [
+      {
+        "name": "barnes-noble-mall-of-america",
+        "url": "https://stores.barnesandnoble.com/store/2969?view=calendar",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "920ba9ea1c2c",
+    "title": "Family Storytime",
+    "start": "2026-12-01T11:00:00-06:00",
+    "end": "2026-12-01T11:30:00-06:00",
+    "allDay": false,
+    "venue": "Northtown Library",
+    "venueKey": "northtown-library",
+    "city": "Blaine",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/17057383",
+    "description": "Share books, songs, and rhymes with your children at this storytime designed to promote school readiness in 2 to 5 year olds. Librarians, caregivers, and children will sing, talk, read, write, and play together to build early literacy skills. Siblings are also welcome! Anoka County Library strive...",
+    "sources": [
+      {
+        "name": "anoka-county-library-northtown",
+        "url": "https://anokacounty.libcal.com/event/17057383",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "e1dfe114e073",
+    "title": "Shakopee Public Computer Aide",
+    "start": "2026-12-01T11:30:00-06:00",
+    "end": "2026-12-01T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Shakopee Library",
+    "venueKey": "shakopee-library",
+    "city": "Shakopee",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/16131042",
+    "description": "Volunteers work on a one-to-one basis with customers in the library. They will assist customers who want help with basic computer skills, the use of the Internet, or with applications provided by the library system.",
+    "sources": [
+      {
+        "name": "scott-county-library-shakopee",
+        "url": "https://scottlib.libcal.com/event/16131042",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "9b748e40a4bf",
+    "title": "1:1 Technology Help",
+    "start": "2026-12-01T12:30:00-06:00",
+    "end": "2026-12-01T13:00:00-06:00",
+    "allDay": false,
+    "venue": "Oakdale Library",
+    "venueKey": "oakdale-library",
+    "city": "Oakdale",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17635057",
+    "description": "Do you need help with a technology issue or have a tech question? Schedule a 30-minute appointment with a technology assistant at Oakdale Library. We offer basic help and instruction for a variety of devices, including laptops, iPhones, Android phones, Kindles, Nooks, iPads, and more. Bring your...",
+    "sources": [
+      {
+        "name": "washington-county-library-oakdale",
+        "url": "https://washcolib.libcal.com/event/17635057",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "295d80f82e08",
+    "title": "Book Club (Puzzlers)",
+    "start": "2026-12-01T13:00:00-06:00",
+    "end": "2026-12-01T14:30:00-06:00",
+    "allDay": false,
+    "venue": "North Central Library",
+    "venueKey": "north-central-library",
+    "city": "Ham Lake",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/17201948",
+    "description": "A combination book club discussion and puzzle solving event. Discuss a book while putting together jigsaw puzzles. This month read will be Theo of Golden by Allen Levi. Anoka County Library strives to ensure that all visitors are able to access library resources, services, and programs. Assistive...",
+    "sources": [
+      {
+        "name": "anoka-county-library-north-central",
+        "url": "https://anokacounty.libcal.com/event/17201948",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "641e0dd94885",
     "title": "Family History Research in the Bygdelag Special Collections Room",
     "start": "2026-12-01T13:00:00-06:00",
@@ -38,6 +631,118 @@
         "name": "norway-house",
         "url": "https://www.norwayhouse.org/event-calendar/family-history-research-in-the-bygdelag-special-collections-room-m79g7-fegzr-dsxdf-dn6mt-3h6jx-elryh",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "346c26abe577",
+    "title": "Farmington Afternoon Book Discussion Group",
+    "start": "2026-12-01T13:30:00-06:00",
+    "end": "2026-12-01T14:30:00-06:00",
+    "allDay": false,
+    "venue": "Farmington Library",
+    "venueKey": "farmington-library",
+    "city": "Farmington",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/15522245",
+    "description": "Discuss a variety of great books with other members of the community. This month’s title is \"Mrs. Endicott's splendid adventure\" by Rhys Bowen. New members are welcome. For adults.",
+    "sources": [
+      {
+        "name": "dakota-county-library-farmington",
+        "url": "https://dakotacountylibrary.libcal.com/event/15522245",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "b57fd4994d0d",
+    "title": "Tech Help Confirmed",
+    "start": "2026-12-01T14:00:00-06:00",
+    "end": "2026-12-01T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Wildwood Library",
+    "venueKey": "wildwood-library",
+    "city": "Mahtomedi",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/18058480",
+    "description": "Get one-on-one tech help with library staff at Wildwood Library in Mahtomedi. We can help you with a range of topics including: Searching the Internet. Print and scan documents. Setting up an email account. Using Libby to get e-books. Learning iPhone and Android phone basics. Troubleshooting lapt...",
+    "sources": [
+      {
+        "name": "washington-county-library-wildwood",
+        "url": "https://washcolib.libcal.com/event/18058480",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "9aa388b3efdb",
+    "title": "Teen Hangout Zone",
+    "start": "2026-12-01T14:30:00-06:00",
+    "end": "2026-12-01T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Kaposia Library",
+    "venueKey": "kaposia-library",
+    "city": "South St. Paul",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/17029616",
+    "description": "Drop-in after school to play games, make crafts and hang out with other teens. For youth ages 12–18.",
+    "sources": [
+      {
+        "name": "dakota-county-library-kaposia",
+        "url": "https://dakotacountylibrary.libcal.com/event/17029616",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "5526ea7799d0",
+    "title": "Prior Lake Public Computer Aide",
+    "start": "2026-12-01T15:00:00-06:00",
+    "end": "2026-12-01T18:00:00-06:00",
+    "allDay": false,
+    "venue": "Prior Lake Library",
+    "venueKey": "prior-lake-library",
+    "city": "Prior Lake",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/16886289",
+    "description": "Volunteers work on a one-to-one basis with customers in the library. They will assist customers who want help with basic computer skills, the use of the Internet, or with applications provided by the library system.",
+    "sources": [
+      {
+        "name": "scott-county-library-prior-lake",
+        "url": "https://scottlib.libcal.com/event/16886289",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "a27bd09a1e02",
+    "title": "Teen Hang Out",
+    "start": "2026-12-01T15:00:00-06:00",
+    "end": "2026-12-01T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Hardwood Creek Library",
+    "venueKey": "hardwood-creek-library",
+    "city": "Forest Lake",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17206358",
+    "description": "Teens are invited to come hang out at Hardwood Creek Library and make a craft! Occasionally, some sessions might also include video games, other activities, or snacks. Teens are always welcome to bring homework and use the space to study. For ages 11–18 only.",
+    "sources": [
+      {
+        "name": "washington-county-library-hardwood-creek",
+        "url": "https://washcolib.libcal.com/event/17206358",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   },
@@ -64,6 +769,190 @@
     ]
   },
   {
+    "id": "a482d72229df",
+    "title": "Book a Tech Tutor",
+    "start": "2026-12-01T15:30:00-06:00",
+    "end": "2026-12-01T17:30:00-06:00",
+    "allDay": false,
+    "venue": "Johnsville Library",
+    "venueKey": "johnsville-library",
+    "city": "Blaine",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/17651491",
+    "description": "Drop in for one-on-one technology help from a Library staff member or volunteer. We can help you set up an email account, use popular software like Microsoft and Google Drive, learn about your cell phone, laptop, or tablet - and more!! Drop ins are offered on a first come first serve basis betwee...",
+    "sources": [
+      {
+        "name": "anoka-county-library-johnsville",
+        "url": "https://anokacounty.libcal.com/event/17651491",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "05d17e5eab76",
+    "title": "Chess Club",
+    "start": "2026-12-01T16:00:00-06:00",
+    "end": "2026-12-01T17:30:00-06:00",
+    "allDay": false,
+    "venue": "Stillwater Public Library",
+    "venueKey": "stillwater-public-library",
+    "city": "Stillwater",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17259188",
+    "description": "Have fun with chess! Learn the basics of chess or improve your game. Master strategies and connect with other chess fans. If you have a chessboard that’s easy to transport, feel free to bring it. For ages 8 and older, including teens and adults.",
+    "sources": [
+      {
+        "name": "stillwater-public-library",
+        "url": "https://washcolib.libcal.com/event/17259188",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "1f739e9f3927",
+    "title": "Book a Tech Tutor",
+    "start": "2026-12-01T16:00:00-06:00",
+    "end": "2026-12-01T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Northtown Library",
+    "venueKey": "northtown-library",
+    "city": "Blaine",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/17259090",
+    "description": "Drop in for one-on-one technology help from a Northtown Library staff member. We can help you set up an email account, use popular software like Microsoft and Google Drive, learn about your cell phone, laptop, or tablet - and more! 30-minute drop-in appointments are offered on a first-come first-...",
+    "sources": [
+      {
+        "name": "anoka-county-library-northtown",
+        "url": "https://anokacounty.libcal.com/event/17259090",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "40e5db4d411c",
+    "title": "Eagan Community Tree Lighting Event",
+    "start": "2026-12-01T16:00:00-06:00",
+    "end": "2026-12-01T18:30:00-06:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "holiday-seasonal",
+    "tags": [
+      "tree-lighting"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/things-to-do/eagan-community-tree-lighting-event",
+    "description": "Eagan Community Center Annual Tree Lighting & Grand Reopening Come celebrate the holidays with us at the Eagan Community Center as we light up the tree and celebrate our Grand Reopening! This completely free community event is packed with holiday fun, family activities, giveaways, and a chance to...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/eagan-community-tree-lighting-event",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "9f45e6adf0b1",
+    "title": "Teen Tuesdays at the Shakopee Library: Cocoa and Gift Making!",
+    "start": "2026-12-01T16:00:00-06:00",
+    "end": "2026-12-01T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Shakopee Library",
+    "venueKey": "shakopee-library",
+    "city": "Shakopee",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/17218405",
+    "description": "For ages 12-18. Join us each Tuesday for a fun activity specifically for teens. 12/1: Cocoa and Gift Making Stop by the library to warm up with some hot cocoa while using your creativity to make gifts for the holidays. All materials provided.",
+    "sources": [
+      {
+        "name": "scott-county-library-shakopee",
+        "url": "https://scottlib.libcal.com/event/17218405",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "f5c21ddae03f",
+    "title": "Code Club",
+    "start": "2026-12-01T16:00:00-06:00",
+    "end": "2026-12-01T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Farmington Library",
+    "venueKey": "farmington-library",
+    "city": "Farmington",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/16845609",
+    "description": "Join us on the first Tuesday each month to meet with other coders, work on projects and learn new tricks in computer programming. Registration required. For youth ages 8–16.",
+    "sources": [
+      {
+        "name": "dakota-county-library-farmington",
+        "url": "https://dakotacountylibrary.libcal.com/event/16845609",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "5ac6dd58a95c",
+    "title": "LEGO Club",
+    "start": "2026-12-01T16:30:00-06:00",
+    "end": "2026-12-01T17:15:00-06:00",
+    "allDay": false,
+    "venue": "Northtown Library",
+    "venueKey": "northtown-library",
+    "city": "Blaine",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/14857940",
+    "description": "Our LEGO club is perfect for kids aged 4 and older and encourages STEM learning while having fun! Join in on the fun by creating something amazing based on our theme provided, get a picture taken with your masterpiece all while learning how to use your creativity, problem-solving, and teamwork. F...",
+    "sources": [
+      {
+        "name": "anoka-county-library-northtown",
+        "url": "https://anokacounty.libcal.com/event/14857940",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "2670702a5f8d",
+    "title": "Adult Programming: Wet-Felting Ornaments at New Prague Library! REGISTRATION REQ. BEGINS 10/20",
+    "start": "2026-12-01T17:00:00-06:00",
+    "end": "2026-12-01T18:00:00-06:00",
+    "allDay": false,
+    "venue": "New Prague Library",
+    "venueKey": "new-prague-library",
+    "city": "New Prague",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/17953014",
+    "description": "For ages 18 Join us to learn how to make beginner level wool-crafts! ZERO artistic skills required and you will leave with handmade crafts and some new skills! Choose between a variety of winter themed shapes to make an ornament that can hang on your tree or around your home. All 18 persons welco...",
+    "sources": [
+      {
+        "name": "scott-county-library-new-prague",
+        "url": "https://scottlib.libcal.com/event/17953014",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "50ea7b6cdb6a",
     "title": "Vinterfest: Celebrating our Going Viking Award Honorees",
     "start": "2026-12-01T17:00:00-06:00",
@@ -81,6 +970,348 @@
         "name": "norway-house",
         "url": "https://www.norwayhouse.org/event-calendar/vinterfest-2026",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "7f07135b4908",
+    "title": "Belle Plaine Friends of the Library Meeting at the Belle Plaine Library",
+    "start": "2026-12-01T17:00:00-06:00",
+    "end": "2026-12-01T18:00:00-06:00",
+    "allDay": false,
+    "venue": "Belle Plaine Library",
+    "venueKey": "belle-plaine-library",
+    "city": "Belle Plaine",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/15902338",
+    "description": "Newcomers welcome! Interested in helping the Belle Plaine Library serve the community? Consider joining the Belle Plaine Friends of the Library. We meet on the first Tuesday of each month to discuss fundraising and how to spend allocated funds at the library.",
+    "sources": [
+      {
+        "name": "scott-county-library-belle-plaine",
+        "url": "https://scottlib.libcal.com/event/15902338",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "af0304264115",
+    "title": "Teen Volunteer Opportunity: Card Writing for Senior Kinship Program",
+    "start": "2026-12-01T17:00:00-06:00",
+    "end": "2026-12-01T18:30:00-06:00",
+    "allDay": false,
+    "venue": "Columbia Heights Public Library",
+    "venueKey": "columbia-heights-public-library",
+    "city": "Columbia Heights",
+    "category": "community-civic",
+    "tags": [
+      "volunteer"
+    ],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/17354716",
+    "description": "Create handmade cards for clients in Anoka County Community Action Program's (ACCAP) Senior Kinship Program. Teen can earn up to 1.5 volunteer hours for participating in this program. Drop in anytime between 5-6:30.",
+    "sources": [
+      {
+        "name": "anoka-county-library-columbia-heights",
+        "url": "https://anokacounty.libcal.com/event/17354716",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "f9e0de38ca75",
+    "title": "Homework Help",
+    "start": "2026-12-01T17:00:00-06:00",
+    "end": "2026-12-01T19:00:00-06:00",
+    "allDay": false,
+    "venue": "Galaxie Library",
+    "venueKey": "galaxie-library",
+    "city": "Apple Valley",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/17619022",
+    "description": "Work with a volunteer tutor for help with homework assignments in any subject. Open to K–12 students, no appointment necessary.",
+    "sources": [
+      {
+        "name": "dakota-county-library-galaxie",
+        "url": "https://dakotacountylibrary.libcal.com/event/17619022",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "58170c2b5880",
+    "title": "Family Storytime",
+    "start": "2026-12-01T17:15:00-06:00",
+    "end": "2026-12-01T17:45:00-06:00",
+    "allDay": false,
+    "venue": "Johnsville Library",
+    "venueKey": "johnsville-library",
+    "city": "Blaine",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/17057215",
+    "description": "Share books, songs, and rhymes with your children at this storytime designed to promote school readiness in 2 to 5 year olds. Librarians, caregivers, and children will sing, talk, read, write, and play together to build early literacy skills. Siblings are also welcome! Anoka County Library strive...",
+    "sources": [
+      {
+        "name": "anoka-county-library-johnsville",
+        "url": "https://anokacounty.libcal.com/event/17057215",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "81a4762876ae",
+    "title": "Drop-In 1:1 Tech Help",
+    "start": "2026-12-01T17:30:00-06:00",
+    "end": "2026-12-01T18:30:00-06:00",
+    "allDay": false,
+    "venue": "Hardwood Creek Library",
+    "venueKey": "hardwood-creek-library",
+    "city": "Forest Lake",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/16102333",
+    "description": "Stop by the Hardwood Creek Library to work one-on-one with a technology assistant. We can provide a range of assistance using and troubleshooting computers, laptops, tablets, eReaders, smartphones, and more. If we can't answer the question, we'll find resources or organizations that can. Service...",
+    "sources": [
+      {
+        "name": "washington-county-library-hardwood-creek",
+        "url": "https://washcolib.libcal.com/event/16102333",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "9b81dd730ee0",
+    "title": "Dog Gone Reading",
+    "start": "2026-12-01T17:30:00-06:00",
+    "end": "2026-12-01T19:00:00-06:00",
+    "allDay": false,
+    "venue": "Wildwood Library",
+    "venueKey": "wildwood-library",
+    "city": "Mahtomedi",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/16877449",
+    "description": "Children in grades K–7 can practice their reading skills by reading with a certified therapy dog and its trainer at Wildwood Library in Mahtomedi. Reading with a therapy dog helps build confidence and make reading fun. Appointments are required. Please sign up for one 15-minute session per child....",
+    "sources": [
+      {
+        "name": "washington-county-library-wildwood",
+        "url": "https://washcolib.libcal.com/event/16877449",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "a17c21ae3742",
+    "title": "Prior Lake Create a Winter Holiday Book Ornament",
+    "start": "2026-12-01T17:30:00-06:00",
+    "end": "2026-12-01T18:30:00-06:00",
+    "allDay": false,
+    "venue": "Prior Lake Library",
+    "venueKey": "prior-lake-library",
+    "city": "Prior Lake",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/17418862",
+    "description": "Join us as we celebrate a love of reading and create a beautiful ornament filled with miniature books. Supplies will be provided. For ages 18 . Registration is required and begins 11/10.",
+    "sources": [
+      {
+        "name": "scott-county-library-prior-lake",
+        "url": "https://scottlib.libcal.com/event/17418862",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "da83bd50dfed",
+    "title": "Dog Gone Reading",
+    "start": "2026-12-01T17:30:00-06:00",
+    "end": "2026-12-01T18:30:00-06:00",
+    "allDay": false,
+    "venue": "Oakdale Library",
+    "venueKey": "oakdale-library",
+    "city": "Oakdale",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/16639570",
+    "description": "Children in grades K–7 can practice their reading skills by reading with a certified therapy dog and its trainer at Oakdale Library. Reading with a therapy dog helps build confidence and make reading fun. An appointment is required. Please sign up for one 20-minute session per child. Appointments...",
+    "sources": [
+      {
+        "name": "washington-county-library-oakdale",
+        "url": "https://washcolib.libcal.com/event/16639570",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "457f21638968",
+    "title": "Let's Make Stuff: Origami Blizzard Books",
+    "start": "2026-12-01T18:00:00-06:00",
+    "end": "2026-12-01T19:30:00-06:00",
+    "allDay": false,
+    "venue": "Wildwood Library",
+    "venueKey": "wildwood-library",
+    "city": "Mahtomedi",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17423320",
+    "description": "Join us for Let’s Make Stuff!, a hands-on creative program where you can get crafty and learn something new by creating an origami blizzard book. This handmade book is folded from a single sheet of paper without glue or sewing. It earned it's name when renowned book artist, Hedi Kyle, who created...",
+    "sources": [
+      {
+        "name": "washington-county-library-wildwood",
+        "url": "https://washcolib.libcal.com/event/17423320",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "ad8785079221",
+    "title": "Tech Help",
+    "start": "2026-12-01T18:00:00-06:00",
+    "end": "2026-12-01T18:30:00-06:00",
+    "allDay": false,
+    "venue": "Stillwater Public Library",
+    "venueKey": "stillwater-public-library",
+    "city": "Stillwater",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17257648",
+    "description": "Click here to make an appointment Examples of what we can help with: email setup and navigation, using a new device, internet basics, Libby setup Examples of what we cannot help with: virus protection, file migration, home visits, website development, video or photo editing Appointment Details: A...",
+    "sources": [
+      {
+        "name": "stillwater-public-library",
+        "url": "https://washcolib.libcal.com/event/17257648",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "d17100d18cc4",
+    "title": "Genealogy Research Appointment",
+    "start": "2026-12-01T18:00:00-06:00",
+    "end": "2026-12-01T19:00:00-06:00",
+    "allDay": false,
+    "venue": "Stillwater Public Library",
+    "venueKey": "stillwater-public-library",
+    "city": "Stillwater",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17153058",
+    "description": "Individual assistance from a genealogist at Stillwater Public Library for an hour. Registration is required. Please visit the Information Desk on the lower level of the library at the appointment start time. Appointments available monthly on the first Tuesday evening from 6-7pm and third Tuesday...",
+    "sources": [
+      {
+        "name": "stillwater-public-library",
+        "url": "https://washcolib.libcal.com/event/17153058",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "1b590524096b",
+    "title": "Storytime for 2s-6s",
+    "start": "2026-12-01T18:30:00-06:00",
+    "end": "2026-12-01T19:15:00-06:00",
+    "allDay": false,
+    "venue": "Wescott Library",
+    "venueKey": "wescott-library",
+    "city": "Eagan",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/17066811",
+    "description": "Read, play, sing, talk and write together with Dakota County children's librarians. Enjoy stories and participate in activities to develop early literacy skills. For children ages 2 and older with their caregivers. Siblings welcome.",
+    "sources": [
+      {
+        "name": "dakota-county-library-wescott",
+        "url": "https://dakotacountylibrary.libcal.com/event/17066811",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "25f4a870b706",
+    "title": "RHS Book Club",
+    "start": "2026-12-01T18:30:00-06:00",
+    "end": "2026-12-01T20:00:00-06:00",
+    "allDay": false,
+    "venue": "R.H. Stafford Library",
+    "venueKey": "r-h-stafford-library",
+    "city": "Woodbury",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/15325688",
+    "description": "This month's selection is Eleanor Oliphant is Completely Fine by Gail Honeyman. Read the monthly selection and join in for the discussion about the title with the group. All are welcome to join the RHS Book Club. The book club usually meets the first Tuesday of the month, except for holidays.",
+    "sources": [
+      {
+        "name": "washington-county-library-r-h-stafford",
+        "url": "https://washcolib.libcal.com/event/15325688",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "ff065257b3d9",
+    "title": "Lake Elmo Book Club",
+    "start": "2026-12-01T18:30:00-06:00",
+    "end": "2026-12-01T19:30:00-06:00",
+    "allDay": false,
+    "venue": "Lake Elmo Library",
+    "venueKey": "lake-elmo-library",
+    "city": "Lake Elmo",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/14909802",
+    "description": "This month's selection is Fahrenheit 451 by Ray Bradbury. The Lake Elmo Book Club meets on the first Tuesday of every month. Copies of the book are available for pick-up approximately one month prior to the meeting date. Registration is not required.",
+    "sources": [
+      {
+        "name": "washington-county-library-lake-elmo",
+        "url": "https://washcolib.libcal.com/event/14909802",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "c401373bffbf",
+    "title": "Julie Klassen - The Widow of Woodlark Cottage",
+    "start": "2026-12-01T19:00:00-06:00",
+    "allDay": false,
+    "venue": "Barnes & Noble Roseville",
+    "venueKey": "barnes-noble-roseville",
+    "city": "Roseville",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://stores.barnesandnoble.com/store/2614?view=calendar",
+    "sources": [
+      {
+        "name": "barnes-noble-roseville",
+        "url": "https://stores.barnesandnoble.com/store/2614?view=calendar",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   },
@@ -132,6 +1363,167 @@
     ]
   },
   {
+    "id": "d1c18e9d265f",
+    "title": "Welcome Wednesday",
+    "start": "2026-12-02",
+    "allDay": true,
+    "venue": "Chaska Library",
+    "venueKey": "chaska-library",
+    "city": "Chaska",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://carverlib.libcal.com/event/16971437",
+    "description": "All ages. Join us for self-directed themed activities – new on Wednesdays but available all week. Ongoing during open hours.",
+    "sources": [
+      {
+        "name": "carver-county-library-chaska",
+        "url": "https://carverlib.libcal.com/event/16971437",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "0e668f279a77",
+    "title": "1:1 Tech Help",
+    "start": "2026-12-02T10:00:00-06:00",
+    "end": "2026-12-02T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Hardwood Creek Library",
+    "venueKey": "hardwood-creek-library",
+    "city": "Forest Lake",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/15934567",
+    "description": "Schedule a time to work one-on-one with a technology assistant at Hardwood Creek Library. We can provide a range of assistance using and troubleshooting computers, laptops, tablets, eReaders, smartphones, and more. If we can't answer the question, we'll find resources or organizations that can.",
+    "sources": [
+      {
+        "name": "washington-county-library-hardwood-creek",
+        "url": "https://washcolib.libcal.com/event/15934567",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "281e08fe2463",
+    "title": "Storytime for 2-6s",
+    "start": "2026-12-02T10:00:00-06:00",
+    "end": "2026-12-02T10:45:00-06:00",
+    "allDay": false,
+    "venue": "Wentworth Library",
+    "venueKey": "wentworth-library",
+    "city": "West St. Paul",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/16807211",
+    "description": "Read, play, sing, talk and write together with Dakota County children's librarians. Enjoy stories and participate in activities to develop early literacy skills. For children ages 2 and older with their caregivers. Siblings welcome.",
+    "sources": [
+      {
+        "name": "dakota-county-library-wentworth",
+        "url": "https://dakotacountylibrary.libcal.com/event/16807211",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "4f6483e4683a",
+    "title": "Children's Storytime",
+    "start": "2026-12-02T10:00:00-06:00",
+    "allDay": false,
+    "venue": "Barnes & Noble City Place (Woodbury)",
+    "venueKey": "barnes-noble-woodbury",
+    "city": "Woodbury",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://stores.barnesandnoble.com/store/3317?view=calendar",
+    "sources": [
+      {
+        "name": "barnes-noble-woodbury",
+        "url": "https://stores.barnesandnoble.com/store/3317?view=calendar",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "58891d9adfea",
+    "title": "Free Coffee with the Library Foundation",
+    "start": "2026-12-02T10:00:00-06:00",
+    "end": "2026-12-02T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Stillwater Public Library",
+    "venueKey": "stillwater-public-library",
+    "city": "Stillwater",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/16002726",
+    "description": "Kickstart your Wednesday with a warm cup and great conversation! Enjoy a complimentary coffee or tea with Stillwater Public Library Foundation board members and volunteers from 10 AM – 12 Noon on the lower level of the library, near the Information Desk. It’s the perfect chance to connect, chat,...",
+    "sources": [
+      {
+        "name": "stillwater-public-library",
+        "url": "https://washcolib.libcal.com/event/16002726",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "68871a4cc325",
+    "title": "Book a Tech Tutor",
+    "start": "2026-12-02T10:00:00-06:00",
+    "end": "2026-12-02T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Northtown Library",
+    "venueKey": "northtown-library",
+    "city": "Blaine",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/17258696",
+    "description": "Drop in for one-on-one technology help from a Northtown Library staff member. We can help you set up an email account, use popular software like Microsoft and Google Drive, learn about your cell phone, laptop, or tablet - and more! 30-minute drop-in appointments are offered on a first-come first-...",
+    "sources": [
+      {
+        "name": "anoka-county-library-northtown",
+        "url": "https://anokacounty.libcal.com/event/17258696",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "9f77b4700596",
+    "title": "Storytime for Babies and Toddlers",
+    "start": "2026-12-02T10:00:00-06:00",
+    "end": "2026-12-02T10:45:00-06:00",
+    "allDay": false,
+    "venue": "Wescott Library",
+    "venueKey": "wescott-library",
+    "city": "Eagan",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/17066898",
+    "description": "Read, play and sing along with your young child in this interactive storytime designed for newborns and babies. For ages birth to Age 2 with their caregivers.",
+    "sources": [
+      {
+        "name": "dakota-county-library-wescott",
+        "url": "https://dakotacountylibrary.libcal.com/event/17066898",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "a25cce50cdd5",
     "title": "Holidays On Nicollet",
     "start": "2026-12-02T10:00:00-06:00",
@@ -149,6 +1541,458 @@
         "name": "minneapolis-craft-market",
         "url": "https://www.mplscraftmarket.com/marketfeed/hon1202",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "ef270a408731",
+    "title": "Storytime for 2s–6s",
+    "start": "2026-12-02T10:00:00-06:00",
+    "end": "2026-12-02T10:30:00-06:00",
+    "allDay": false,
+    "venue": "Heritage Library",
+    "venueKey": "heritage-library",
+    "city": "Lakeville",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/16739938",
+    "description": "Read, play, sing, talk and write together with Dakota County children's librarians. Enjoy stories and participate in activities to develop early literacy skills. For children ages 2 and older with their caregivers. Siblings welcome.",
+    "sources": [
+      {
+        "name": "dakota-county-library-heritage",
+        "url": "https://dakotacountylibrary.libcal.com/event/16739938",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "76f24e58d7a1",
+    "title": "Family Storytime",
+    "start": "2026-12-02T10:15:00-06:00",
+    "end": "2026-12-02T10:45:00-06:00",
+    "allDay": false,
+    "venue": "Johnsville Library",
+    "venueKey": "johnsville-library",
+    "city": "Blaine",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/17057168",
+    "description": "Share books, songs, and rhymes with your children at this storytime designed to promote school readiness in 2 to 5 year olds. Librarians, caregivers, and children will sing, talk, read, write, and play together to build early literacy skills. Siblings are also welcome! Anoka County Library strive...",
+    "sources": [
+      {
+        "name": "anoka-county-library-johnsville",
+        "url": "https://anokacounty.libcal.com/event/17057168",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "ef8b5630d61f",
+    "title": "Baby Storytime",
+    "start": "2026-12-02T10:15:00-06:00",
+    "end": "2026-12-02T10:45:00-06:00",
+    "allDay": false,
+    "venue": "Northtown Library",
+    "venueKey": "northtown-library",
+    "city": "Blaine",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/17057609",
+    "description": "Enjoy books, songs, rhymes, and playtime with your baby in a storytime specially designed by our early literacy experts for the youngest learners. For babies ages 0–24 months with a caregiver. Registration for baby storytime is for the entire season. Please submit one registration per baby. Careg...",
+    "sources": [
+      {
+        "name": "anoka-county-library-northtown",
+        "url": "https://anokacounty.libcal.com/event/17057609",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "5243e94198ee",
+    "title": "Family Storytime",
+    "start": "2026-12-02T10:30:00-06:00",
+    "end": "2026-12-02T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Waconia Library",
+    "venueKey": "waconia-library",
+    "city": "Waconia",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://carverlib.libcal.com/event/16940306",
+    "description": "All ages with a focus on children age 2 . Children, parents and their caregivers are invited to come and share 30 minutes of stories, music and movement that encourage the development of early literacy skills.",
+    "sources": [
+      {
+        "name": "carver-county-library-waconia",
+        "url": "https://carverlib.libcal.com/event/16940306",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "5675a30c08f0",
+    "title": "Music and Movement Storytime at Cottage Grove Service Center",
+    "start": "2026-12-02T10:30:00-06:00",
+    "end": "2026-12-02T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Park Grove Library",
+    "venueKey": "park-grove-library",
+    "city": "Cottage Grove",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/16318528",
+    "description": "Join us at Cottage Grove Service Center, 13000 Ravine Parkway South, Cottage Grove, for a special storytime focused on music and movement! This storytime is great for practicing gross motor, listening, and social skills. We will sing, dance, play, read a story, and learn mindful movements and bre...",
+    "sources": [
+      {
+        "name": "washington-county-library-park-grove",
+        "url": "https://washcolib.libcal.com/event/16318528",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "59482924790b",
+    "title": "Family Storytime",
+    "start": "2026-12-02T10:30:00-06:00",
+    "end": "2026-12-02T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Chaska Library",
+    "venueKey": "chaska-library",
+    "city": "Chaska",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://carverlib.libcal.com/event/16962142",
+    "description": "All ages with a focus on children age 2 . Children, parents and their caregivers are invited to come and share 30 minutes of stories, music and movement that encourage the development of early literacy skills.",
+    "sources": [
+      {
+        "name": "carver-county-library-chaska",
+        "url": "https://carverlib.libcal.com/event/16962142",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "5a00e4c80415",
+    "title": "Family Storytime",
+    "start": "2026-12-02T10:30:00-06:00",
+    "end": "2026-12-02T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Chanhassen Library",
+    "venueKey": "chanhassen-library",
+    "city": "Chanhassen",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://carverlib.libcal.com/event/16920853",
+    "description": "All ages with a focus on children age 2 . Children, parents and their caregivers are invited to come and share 30 minutes of stories, music and movement that encourage the development of early literacy skills.",
+    "sources": [
+      {
+        "name": "carver-county-library-chanhassen",
+        "url": "https://carverlib.libcal.com/event/16920853",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "885e19613c36",
+    "title": "Storytime",
+    "start": "2026-12-02T10:30:00-06:00",
+    "end": "2026-12-02T11:00:00-06:00",
+    "allDay": false,
+    "venue": "R.H. Stafford Library",
+    "venueKey": "r-h-stafford-library",
+    "city": "Woodbury",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17179909",
+    "description": "Join us in the children's area at R.H. Stafford Library for storytime! Together we'll read stories, sing fun songs, and participate in other learning activities to practice our language and social skills. Storytime is designed for developmental ages 2–6. Everyone is always welcome! Registration i...",
+    "sources": [
+      {
+        "name": "washington-county-library-r-h-stafford",
+        "url": "https://washcolib.libcal.com/event/17179909",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "b24f969d66b4",
+    "title": "Toddler Storytime",
+    "start": "2026-12-02T10:30:00-06:00",
+    "end": "2026-12-02T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Victoria Library",
+    "venueKey": "victoria-library",
+    "city": "Victoria",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://carverlib.libcal.com/event/16940059",
+    "description": "Recommended for ages 18-36 months. Toddlers and their caregivers are welcome to join us for 20 minutes of action-packed fun with stories, rhymes, fingerplays, and musical movement for this busy age group. Come shake your sillies out with us!",
+    "sources": [
+      {
+        "name": "carver-county-library-victoria",
+        "url": "https://carverlib.libcal.com/event/16940059",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "b64fd094db84",
+    "title": "Puppet Show: \"The Gingerbread Man, a.k.a. Super-Cookie!\"",
+    "start": "2026-12-02T10:30:00-06:00",
+    "end": "2026-12-02T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Stillwater Public Library",
+    "venueKey": "stillwater-public-library",
+    "city": "Stillwater",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/16843958",
+    "description": "In this version of the classic story, a cheeky gingerbread man insists he is \"Super-Cookie\" and refuses to be eaten. Presented by library staff and assistants. Best for ages 3 and up. No registration is required. This program will take place upstairs in the Margaret Rivers Meeting Room on the upp...",
+    "sources": [
+      {
+        "name": "stillwater-public-library",
+        "url": "https://washcolib.libcal.com/event/16843958",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "c30232aff54d",
+    "title": "Toddler Storytime",
+    "start": "2026-12-02T10:30:00-06:00",
+    "end": "2026-12-02T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Rum River Library",
+    "venueKey": "rum-river-library",
+    "city": "Anoka",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/17058006",
+    "description": "Share books, songs, and rhymes with your toddler at this storytime designed for active 2 and 3 year olds. Librarians, caregivers, and children will sing, talk, read, write and play together to build early literacy practices. Siblings are also welcome. Anoka County Library strives to ensure that a...",
+    "sources": [
+      {
+        "name": "anoka-county-library-rum-river",
+        "url": "https://anokacounty.libcal.com/event/17058006",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "b15abd579376",
+    "title": "Let's Make Stuff: Knitting Take-and-Make",
+    "start": "2026-12-02T12:00:00-06:00",
+    "end": "2026-12-02T19:00:00-06:00",
+    "allDay": false,
+    "venue": "Park Grove Library",
+    "venueKey": "park-grove-library",
+    "city": "Cottage Grove",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17947520",
+    "description": "Learn the basics of knitting when you pick up a take-and-make kit and dive into one of the many self-guided knitting courses on Washington County Library’s online learning platform, Craft & Hobby. Pick up your kit at Cottage Grove Service Center, 13000 Ravine Parkway South, Cottage Grove, then fo...",
+    "sources": [
+      {
+        "name": "washington-county-library-park-grove",
+        "url": "https://washcolib.libcal.com/event/17947520",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "2629695890f9",
+    "title": "Get Help with Medicare",
+    "start": "2026-12-02T12:30:00-06:00",
+    "end": "2026-12-02T16:15:00-06:00",
+    "allDay": false,
+    "venue": "Wildwood Library",
+    "venueKey": "wildwood-library",
+    "city": "Mahtomedi",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17900807",
+    "description": "Do you have questions about Medicare, Medigap (Medicate Supplement), or Medicare Advantage plans? Come to Wildwood Library in Mahtomedi and meet with a volunteer from The Metropolitan Area Agency on Aging(MAAA for individualized Medicare counseling. MAAA is a nonprofit organization that supports...",
+    "sources": [
+      {
+        "name": "washington-county-library-wildwood",
+        "url": "https://washcolib.libcal.com/event/17900807",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "2ecd47d669e8",
+    "title": "Dungeons & Dragons Club for Tween/Teen",
+    "start": "2026-12-02T13:00:00-06:00",
+    "end": "2026-12-02T15:00:00-06:00",
+    "allDay": false,
+    "venue": "R.H. Stafford Library",
+    "venueKey": "r-h-stafford-library",
+    "city": "Woodbury",
+    "category": "nightlife-social",
+    "tags": [
+      "board-games"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17360692",
+    "description": "Join the Dungeons & Dragons Club for Tweens/Teens at R.H. Stafford Library. Led by teen participants, this weekly program is an opportunity to enjoy social time with other young people while practicing reading, math, and cooperation skills. This program is for tweens and teens ages 10 and up. To...",
+    "sources": [
+      {
+        "name": "washington-county-library-r-h-stafford",
+        "url": "https://washcolib.libcal.com/event/17360692",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "73b29a7fba77",
+    "title": "Shakopee Public Computer Aide",
+    "start": "2026-12-02T13:00:00-06:00",
+    "end": "2026-12-02T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Shakopee Library",
+    "venueKey": "shakopee-library",
+    "city": "Shakopee",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/16891975",
+    "description": "Volunteers work on a one-to-one basis with customers in the library. They will assist customers who want help with basic computer skills, the use of the internet, or with applications provided by the library system.",
+    "sources": [
+      {
+        "name": "scott-county-library-shakopee",
+        "url": "https://scottlib.libcal.com/event/16891975",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "d64fce847fb2",
+    "title": "American Mah Jongg",
+    "start": "2026-12-02T13:00:00-06:00",
+    "end": "2026-12-02T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Lake Elmo Library",
+    "venueKey": "lake-elmo-library",
+    "city": "Lake Elmo",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/16989454",
+    "description": "Join us every Wednesday (except holidays) for American Mah Jongg at Lake Elmo Library in the Rosalie E. Wahl Room. This program is intended for players who already understand the basics of American Mah Jongg. If you do not have a 2026 National Mah Jongg League card, the library has cards availabl...",
+    "sources": [
+      {
+        "name": "washington-county-library-lake-elmo",
+        "url": "https://washcolib.libcal.com/event/16989454",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "0f435ea64775",
+    "title": "1:1 Tech Help",
+    "start": "2026-12-02T14:00:00-06:00",
+    "end": "2026-12-02T15:00:00-06:00",
+    "allDay": false,
+    "venue": "R.H. Stafford Library",
+    "venueKey": "r-h-stafford-library",
+    "city": "Woodbury",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17009331",
+    "description": "Do you need help with technology? Meet one-on-one with a library staff at R.H. Stafford Library for help with your questions and tech issues. We can help you with topics, including: Searching the Internet. Setting up an email account. Using Libby and e-readers. Learning iPhone and Android phone b...",
+    "sources": [
+      {
+        "name": "washington-county-library-r-h-stafford",
+        "url": "https://washcolib.libcal.com/event/17009331",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "ce9ec9918bb3",
+    "title": "Maud Hart Lovelace Book Club",
+    "start": "2026-12-02T14:00:00-06:00",
+    "end": "2026-12-02T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Northtown Library",
+    "venueKey": "northtown-library",
+    "city": "Blaine",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/16632897",
+    "description": "This program is ideal for children ages 8-15. Calling all youth who love to read! Let's get together and talk all about the 2026-2027 Maud Hart Lovelace books! This month we will be discussing The Sherlock Society by James Ponti. Anoka County Library strives to ensure that all visitors are able t...",
+    "sources": [
+      {
+        "name": "anoka-county-library-northtown",
+        "url": "https://anokacounty.libcal.com/event/16632897",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "27520086afd1",
+    "title": "Teen Hangout Zone",
+    "start": "2026-12-02T14:30:00-06:00",
+    "end": "2026-12-02T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Kaposia Library",
+    "venueKey": "kaposia-library",
+    "city": "South St. Paul",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/17029617",
+    "description": "Drop-in after school to play games, make crafts and hang out with other teens. For youth ages 12–18.",
+    "sources": [
+      {
+        "name": "dakota-county-library-kaposia",
+        "url": "https://dakotacountylibrary.libcal.com/event/17029617",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   },
@@ -175,6 +2019,193 @@
     ]
   },
   {
+    "id": "80d2b5dd7091",
+    "title": "Eligibility Specialist at the New Prague Library",
+    "start": "2026-12-02T15:00:00-06:00",
+    "end": "2026-12-02T18:00:00-06:00",
+    "allDay": false,
+    "venue": "New Prague Library",
+    "venueKey": "new-prague-library",
+    "city": "New Prague",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/17769892",
+    "description": "Do you have questions about applying for public assistance programs like SNAP, CASH, Emergency Assistance, or Medical Assistance? Scott County Eligibility Specialists from Health & Human Services will be available in the library to provide expert knowledge on the programs and provide hands-on ass...",
+    "sources": [
+      {
+        "name": "scott-county-library-new-prague",
+        "url": "https://scottlib.libcal.com/event/17769892",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "2b3b4a8093c5",
+    "title": "Dungeons & Dragons with John the DM Dad",
+    "start": "2026-12-02T15:30:00-06:00",
+    "end": "2026-12-02T17:30:00-06:00",
+    "allDay": false,
+    "venue": "Rum River Library",
+    "venueKey": "rum-river-library",
+    "city": "Anoka",
+    "category": "nightlife-social",
+    "tags": [
+      "board-games"
+    ],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/17214980",
+    "description": "Join our Dungeons & Dragons campaign for teens! D&D is a fantasy tabletop role-playing game where participants join forces to tell epic stories and go on amazing adventures together. We provide a welcoming space for both beginners and experienced players. Character sheets are provided, allowing t...",
+    "sources": [
+      {
+        "name": "anoka-county-library-rum-river",
+        "url": "https://anokacounty.libcal.com/event/17214980",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "6ec15809ab7f",
+    "title": "Upper Elementary at the Jordan Library - DIY Paper Squishies!",
+    "start": "2026-12-02T15:30:00-06:00",
+    "end": "2026-12-02T16:30:00-06:00",
+    "allDay": false,
+    "venue": "Jordan Library",
+    "venueKey": "jordan-library",
+    "city": "Jordan",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/17246122",
+    "description": "For ages 8-11. Squeeze, squish and create in this program that lets you design your own winter themed paper squishy!",
+    "sources": [
+      {
+        "name": "scott-county-library-jordan",
+        "url": "https://scottlib.libcal.com/event/17246122",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "953cefba13f9",
+    "title": "T-Shirt Tote Bags",
+    "start": "2026-12-02T15:30:00-06:00",
+    "end": "2026-12-02T16:30:00-06:00",
+    "allDay": false,
+    "venue": "Wescott Library",
+    "venueKey": "wescott-library",
+    "city": "Eagan",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/17714620",
+    "description": "Drop in to transform an old t-shirt into a fun tote bag. Bring an old shirt or use one of ours. No sewing required. After you've created your bag, decorate it with fabric markers, pom-poms, or buttons. For youth ages 10–18.",
+    "sources": [
+      {
+        "name": "dakota-county-library-wescott",
+        "url": "https://dakotacountylibrary.libcal.com/event/17714620",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "a0aaccc7d345",
+    "title": "Family Art Cart",
+    "start": "2026-12-02T16:00:00-06:00",
+    "end": "2026-12-02T18:30:00-06:00",
+    "allDay": false,
+    "venue": "Hardwood Creek Library",
+    "venueKey": "hardwood-creek-library",
+    "city": "Forest Lake",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17080488",
+    "description": "Create, imagine, and explore with the Art Cart at Hardwood Creek Library! Try the suggested craft of the week or create something new. Each week, you’ll find a new self‑guided craft in the children’s area with plenty of materials to spark imagination and hands‑on fun. Crafts are intended for chil...",
+    "sources": [
+      {
+        "name": "washington-county-library-hardwood-creek",
+        "url": "https://washcolib.libcal.com/event/17080488",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "ff14db54d0f1",
+    "title": "Beyond the Bookshelf",
+    "start": "2026-12-02T16:15:00-06:00",
+    "end": "2026-12-02T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Hardwood Creek Library",
+    "venueKey": "hardwood-creek-library",
+    "city": "Forest Lake",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17507576",
+    "description": "Do you love building, solving, tinkering, and exploring? Beyond the Bookshelf is a drop-in program that meets every other week for kids ages 7–12. Kids will be introduced to a variety of opportunities: Solve puzzles and brainteasers. Participate in hands-on challenges. Play games. Make and create...",
+    "sources": [
+      {
+        "name": "washington-county-library-hardwood-creek",
+        "url": "https://washcolib.libcal.com/event/17507576",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "c60fbd96351b",
+    "title": "Prior Lake Crafternoon",
+    "start": "2026-12-02T16:30:00-06:00",
+    "end": "2026-12-02T17:30:00-06:00",
+    "allDay": false,
+    "venue": "Prior Lake Library",
+    "venueKey": "prior-lake-library",
+    "city": "Prior Lake",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/17351255",
+    "description": "This is a drop in time to make art, make some friends, and try something new! The library will provide some simple supplies, and you provide the creativity. For ages 8 and up. Siblings welcome.",
+    "sources": [
+      {
+        "name": "scott-county-library-prior-lake",
+        "url": "https://scottlib.libcal.com/event/17351255",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "d905ba0124bb",
+    "title": "Savage Crafternoon",
+    "start": "2026-12-02T16:30:00-06:00",
+    "end": "2026-12-02T17:30:00-06:00",
+    "allDay": false,
+    "venue": "Savage Library",
+    "venueKey": "savage-library",
+    "city": "Savage",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/17351221",
+    "description": "This is a drop in time to make art, make some friends, and try something new! The library will provide some simple supplies, and you provide the creativity. For ages 8 and up. Siblings welcome.",
+    "sources": [
+      {
+        "name": "scott-county-library-savage",
+        "url": "https://scottlib.libcal.com/event/17351221",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "0d2957a61fe3",
     "title": "Women's Basketball vs Martin Luther College",
     "start": "2026-12-02T17:00:00-06:00",
@@ -193,6 +2224,118 @@
         "name": "northwestern-st-paul-athletics",
         "url": "https://unweagles.com/calendar.aspx?game_id=15791&sport_id=10",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "77be7b2f22ce",
+    "title": "Ask an iLAB Mentor: 3D Modeling and Slicing Techniques",
+    "start": "2026-12-02T17:00:00-06:00",
+    "end": "2026-12-02T18:00:00-06:00",
+    "allDay": false,
+    "venue": "Galaxie Library",
+    "venueKey": "galaxie-library",
+    "city": "Apple Valley",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/18080014",
+    "description": "Register for an appointment to get help designing your own 3D model and selecting settings in slicing software that will compliment your 3D design during the printing process. Led by a volunteer iLab mentor. Registration is required. For adults and youth ages 16 and older.",
+    "sources": [
+      {
+        "name": "dakota-county-library-galaxie",
+        "url": "https://dakotacountylibrary.libcal.com/event/18080014",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "a74974c33f45",
+    "title": "Stitches & Giggles",
+    "start": "2026-12-02T17:00:00-06:00",
+    "end": "2026-12-02T19:00:00-06:00",
+    "allDay": false,
+    "venue": "Oakdale Library",
+    "venueKey": "oakdale-library",
+    "city": "Oakdale",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/15715450",
+    "description": "All ages and skill levels are welcome at this knitting, crocheting, and crafting group, which meets every Wednesday at Oakdale Library. Some supplies are available, or you can bring your own project. No registration is necessary. Drop in and make new friends!",
+    "sources": [
+      {
+        "name": "washington-county-library-oakdale",
+        "url": "https://washcolib.libcal.com/event/15715450",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "041dfeb09c11",
+    "title": "Conversation Circle for English Language Learners",
+    "start": "2026-12-02T17:30:00-06:00",
+    "end": "2026-12-02T18:30:00-06:00",
+    "allDay": false,
+    "venue": "Columbia Heights Public Library",
+    "venueKey": "columbia-heights-public-library",
+    "city": "Columbia Heights",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/17910034",
+    "description": "Conversation Circle is a casual gathering of English-language adult learners who meet at the library to practice their speaking skills in a group setting with help from an English-speaking volunteer. No need to register; just come when you can.",
+    "sources": [
+      {
+        "name": "anoka-county-library-columbia-heights",
+        "url": "https://anokacounty.libcal.com/event/17910034",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "e391922d1ab6",
+    "title": "Yoga at Your Library",
+    "start": "2026-12-02T18:00:00-06:00",
+    "end": "2026-12-02T19:00:00-06:00",
+    "allDay": false,
+    "venue": "Chanhassen Library",
+    "venueKey": "chanhassen-library",
+    "city": "Chanhassen",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://carverlib.libcal.com/event/17010671",
+    "description": "Adults. Registration recommended. Create community while making time for your well-being. Join in free weekly classes where you will learn foundational yoga, breathwork, meditation, and more, adaptable for all body types. You only need to register once for the fall series at Chanhassen Library. N...",
+    "sources": [
+      {
+        "name": "carver-county-library-chanhassen",
+        "url": "https://carverlib.libcal.com/event/17010671",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "2434d8ec56eb",
+    "title": "Oakdale Men's Book Club",
+    "start": "2026-12-02T18:30:00-06:00",
+    "end": "2026-12-02T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Oakdale Library",
+    "venueKey": "oakdale-library",
+    "city": "Oakdale",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/15713702",
+    "description": "This month, the club will discuss The greatest sentence ever written by Walter Isaacson. This book club is intended to focus on the male perspective. All are welcome to join. This group meets on the first Wednesday of the month. Read the book, come, and discuss! Books are available at the Oakdale...",
+    "sources": [
+      {
+        "name": "washington-county-library-oakdale",
+        "url": "https://washcolib.libcal.com/event/15713702",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   },
@@ -375,6 +2518,56 @@
     ]
   },
   {
+    "id": "0d4091793f12",
+    "title": "Storytime for Babies and Toddlers",
+    "start": "2026-12-03T09:30:00-06:00",
+    "end": "2026-12-03T10:15:00-06:00",
+    "allDay": false,
+    "venue": "Farmington Library",
+    "venueKey": "farmington-library",
+    "city": "Farmington",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/16751661",
+    "description": "Read, play and sing along with your young child in this interactive storytime designed for newborns, babies, and toddlers. For ages birth to 2 with their caregivers.",
+    "sources": [
+      {
+        "name": "dakota-county-library-farmington",
+        "url": "https://dakotacountylibrary.libcal.com/event/16751661",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "2e368fd5b68e",
+    "title": "Storytime for Babies and Toddlers",
+    "start": "2026-12-03T10:00:00-06:00",
+    "end": "2026-12-03T10:45:00-06:00",
+    "allDay": false,
+    "venue": "Wescott Library",
+    "venueKey": "wescott-library",
+    "city": "Eagan",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/17066946",
+    "description": "Read, play and sing along with your young child in this interactive storytime designed for newborns and babies. For ages birth to Age 2 with their caregivers.",
+    "sources": [
+      {
+        "name": "dakota-county-library-wescott",
+        "url": "https://dakotacountylibrary.libcal.com/event/17066946",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "343052b23b0b",
     "title": "Holidays On Nicollet",
     "start": "2026-12-03T10:00:00-06:00",
@@ -392,6 +2585,437 @@
         "name": "minneapolis-craft-market",
         "url": "https://www.mplscraftmarket.com/marketfeed/hon1203",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "56fb147ba538",
+    "title": "Scott County Law Library at the New Prague Library",
+    "start": "2026-12-03T10:00:00-06:00",
+    "end": "2026-12-03T15:00:00-06:00",
+    "allDay": false,
+    "venue": "New Prague Library",
+    "venueKey": "new-prague-library",
+    "city": "New Prague",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/16084388",
+    "description": "Chat with Scott County Law Librarian about Court forms, Court process, other County forms and Legal Resources. No appointments required. *Allison will be set up in the New Prague Library in the large meeting room.",
+    "sources": [
+      {
+        "name": "scott-county-library-new-prague",
+        "url": "https://scottlib.libcal.com/event/16084388",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "9b76d4d128ae",
+    "title": "Storytime",
+    "start": "2026-12-03T10:00:00-06:00",
+    "end": "2026-12-03T10:30:00-06:00",
+    "allDay": false,
+    "venue": "Hardwood Creek Library",
+    "venueKey": "hardwood-creek-library",
+    "city": "Forest Lake",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/14743974",
+    "description": "Join us Thursday mornings for storytime at Hardwood Creek Library. This inclusive, welcoming program will use stories, songs, movement and more to help toddlers and preschoolers develop early literacy skills. This storytime is for children of all ages and their caregivers. This storytime will hav...",
+    "sources": [
+      {
+        "name": "washington-county-library-hardwood-creek",
+        "url": "https://washcolib.libcal.com/event/14743974",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "b8f4938dd844",
+    "title": "Drop-In Play Date",
+    "start": "2026-12-03T10:00:00-06:00",
+    "end": "2026-12-03T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Oakdale Library",
+    "venueKey": "oakdale-library",
+    "city": "Oakdale",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/16835217",
+    "description": "Join caregivers and children at Oakdale Library on Thursday mornings for a weekly play date. Connect with families in your community while your child plays, explores, and enjoys time together. We’ll provide toys and music, and you bring the fun! This play date is suitable for developmental ages 0–5.",
+    "sources": [
+      {
+        "name": "washington-county-library-oakdale",
+        "url": "https://washcolib.libcal.com/event/16835217",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "4bba6cd53817",
+    "title": "Savage Toddler Early Literacy Class",
+    "start": "2026-12-03T10:30:00-06:00",
+    "end": "2026-12-03T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Savage Library",
+    "venueKey": "savage-library",
+    "city": "Savage",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/17307819",
+    "description": "Children and their parents/caregivers are welcome to join us for our FREE and FUN story- and play-based early literacy classes that use the five important early literacy practices of \"Talking, Singing, Reading, Writing & Playing\". Best for ages 18-36 months. Siblings are welcome at the toddler an...",
+    "sources": [
+      {
+        "name": "scott-county-library-savage",
+        "url": "https://scottlib.libcal.com/event/17307819",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "5538ddd8c0e6",
+    "title": "Storytime",
+    "start": "2026-12-03T10:30:00-06:00",
+    "end": "2026-12-03T11:00:00-06:00",
+    "allDay": false,
+    "venue": "R.H. Stafford Library",
+    "venueKey": "r-h-stafford-library",
+    "city": "Woodbury",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17179879",
+    "description": "Sing, talk, read, write, and play with us at storytime in R.H. Stafford Library's children's area. Storytime is a great opportunity to meet new friends, socialize, and strengthen early literacy skills. This storytime is recommended for children ages 2-6 and their grown-ups. Registration is not re...",
+    "sources": [
+      {
+        "name": "washington-county-library-r-h-stafford",
+        "url": "https://washcolib.libcal.com/event/17179879",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "5a63e0c98a20",
+    "title": "Family Storytime",
+    "start": "2026-12-03T10:30:00-06:00",
+    "end": "2026-12-03T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Chaska Library",
+    "venueKey": "chaska-library",
+    "city": "Chaska",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://carverlib.libcal.com/event/16962162",
+    "description": "All ages with a focus on children age 2 . Children, parents and their caregivers are invited to come and share 30 minutes of stories, music and movement that encourage the development of early literacy skills.",
+    "sources": [
+      {
+        "name": "carver-county-library-chaska",
+        "url": "https://carverlib.libcal.com/event/16962162",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "67ff5023d19e",
+    "title": "Preschool Early Literacy Class at Shakopee Library",
+    "start": "2026-12-03T10:30:00-06:00",
+    "end": "2026-12-03T11:15:00-06:00",
+    "allDay": false,
+    "venue": "Shakopee Library",
+    "venueKey": "shakopee-library",
+    "city": "Shakopee",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/17214228",
+    "description": "Children and their parents/caregivers are welcome to join us for our FREE and FUN story- and play-based early literacy classes that use the five important pre-reading practices of \"Talk, Sing, Read, Write, and Play.\" Best for ages 3-6 years; siblings welcome at preschool and toddler classes. Our...",
+    "sources": [
+      {
+        "name": "scott-county-library-shakopee",
+        "url": "https://scottlib.libcal.com/event/17214228",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "6b201983db30",
+    "title": "Baby Lapsit Storytime",
+    "start": "2026-12-03T10:30:00-06:00",
+    "end": "2026-12-03T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Waconia Library",
+    "venueKey": "waconia-library",
+    "city": "Waconia",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://carverlib.libcal.com/event/16940323",
+    "description": "Birth to 18 months. Babies and their caregivers share quality time in a 20-minute session designed to encourage language development through sharing board books and movement activities, followed by time for visiting and play.",
+    "sources": [
+      {
+        "name": "carver-county-library-waconia",
+        "url": "https://carverlib.libcal.com/event/16940323",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "cc81fac5603b",
+    "title": "Baby Lapsit Storytime",
+    "start": "2026-12-03T10:30:00-06:00",
+    "end": "2026-12-03T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Chanhassen Library",
+    "venueKey": "chanhassen-library",
+    "city": "Chanhassen",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://carverlib.libcal.com/event/16920772",
+    "description": "Birth to 18 months. Babies and their caregivers share quality time in a 20-minute session designed to encourage language development through sharing board books and movement activities, followed by time for visiting and play.",
+    "sources": [
+      {
+        "name": "carver-county-library-chanhassen",
+        "url": "https://carverlib.libcal.com/event/16920772",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "ef6bbb4c89a1",
+    "title": "Prior Lake Baby Lap Sit Early Literacy Class",
+    "start": "2026-12-03T10:30:00-06:00",
+    "end": "2026-12-03T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Prior Lake Library",
+    "venueKey": "prior-lake-library",
+    "city": "Prior Lake",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/17359252",
+    "description": "Babies and their parents/caregivers are welcome to join us for our FREE and FUN story- and play-based early literacy classes that use the five important pre-readings practices of \"Talk, Sing, Read, Write, and Play.\" Best for ages 0-18 months only. Please, for baby safety on the rug, no older sibl...",
+    "sources": [
+      {
+        "name": "scott-county-library-prior-lake",
+        "url": "https://scottlib.libcal.com/event/17359252",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "e3d0cbfb6ad3",
+    "title": "Prior Lake Public Computer Aide",
+    "start": "2026-12-03T11:00:00-06:00",
+    "end": "2026-12-03T13:00:00-06:00",
+    "allDay": false,
+    "venue": "Prior Lake Library",
+    "venueKey": "prior-lake-library",
+    "city": "Prior Lake",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/18107500",
+    "description": "Volunteers work on a one-to-one basis with customers in the library. They will assist customers who want help with basic computer skills, the use of the Internet, or with applications provided by the library system.",
+    "sources": [
+      {
+        "name": "scott-county-library-prior-lake",
+        "url": "https://scottlib.libcal.com/event/18107500",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "26940491c9df",
+    "title": "Baby Storytime",
+    "start": "2026-12-03T11:15:00-06:00",
+    "end": "2026-12-03T11:45:00-06:00",
+    "allDay": false,
+    "venue": "Northtown Library",
+    "venueKey": "northtown-library",
+    "city": "Blaine",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/17057662",
+    "description": "Enjoy books, songs, rhymes, and playtime with your baby in a storytime specially designed by our early literacy experts for the youngest learners. For babies ages 0–24 months with a caregiver. Registration for baby storytime is for the entire season. Please submit one registration per baby. Careg...",
+    "sources": [
+      {
+        "name": "anoka-county-library-northtown",
+        "url": "https://anokacounty.libcal.com/event/17057662",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "a9074fe2b1aa",
+    "title": "ECFE on Wheels December Session",
+    "start": "2026-12-03T11:30:00-06:00",
+    "end": "2026-12-03T12:15:00-06:00",
+    "allDay": false,
+    "venue": "Waconia Library",
+    "venueKey": "waconia-library",
+    "city": "Waconia",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://carverlib.libcal.com/event/17005122",
+    "description": "Birth to age 5. Registration for each child per monthly session is required. Parent/guardian needs to stay with children. Parent education staff provides a free ECFE experience for families, caregivers, and children. There will be circle time, songs, an art activity, and a literacy take home proj...",
+    "sources": [
+      {
+        "name": "carver-county-library-waconia",
+        "url": "https://carverlib.libcal.com/event/17005122",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "f0852ab74935",
+    "title": "Family Storytime",
+    "start": "2026-12-03T11:30:00-06:00",
+    "end": "2026-12-03T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Rum River Library",
+    "venueKey": "rum-river-library",
+    "city": "Anoka",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/17058046",
+    "description": "Share books, songs, and rhymes with your children at this storytime designed to promote school readiness in 2 to 5 year olds. Librarians, caregivers, and children will sing, talk, read, write, and play together to build early literacy skills. Siblings are also welcome! Anoka County Library strive...",
+    "sources": [
+      {
+        "name": "anoka-county-library-rum-river",
+        "url": "https://anokacounty.libcal.com/event/17058046",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "384ed6134676",
+    "title": "Heritage Library Afternoon Book Discussion Group",
+    "start": "2026-12-03T12:30:00-06:00",
+    "end": "2026-12-03T13:30:00-06:00",
+    "allDay": false,
+    "venue": "Heritage Library",
+    "venueKey": "heritage-library",
+    "city": "Lakeville",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/14572386",
+    "description": "Discuss a variety of great books with other members of the community. This month’s title is \"The Frozen River\" by Ariel Lawhon. New members are welcome. For adults.",
+    "sources": [
+      {
+        "name": "dakota-county-library-heritage",
+        "url": "https://dakotacountylibrary.libcal.com/event/14572386",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "0d0b01d0c36d",
+    "title": "Bridge Lessons",
+    "start": "2026-12-03T13:00:00-06:00",
+    "end": "2026-12-03T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Lake Elmo Library",
+    "venueKey": "lake-elmo-library",
+    "city": "Lake Elmo",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/15514580",
+    "description": "Join us at the Lake Elmo Library for Bridge Lessons! Marilyn, a Bridge instructor, will be teaching the card-game to beginners and intermediates. Supplies will be provided. This class is intended for adults. Registration is not required; however, there is a maximum capacity of 8 persons for this...",
+    "sources": [
+      {
+        "name": "washington-county-library-lake-elmo",
+        "url": "https://washcolib.libcal.com/event/15514580",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "7dc76addb72d",
+    "title": "Friends of Wentworth Library Nonfiction Book Club",
+    "start": "2026-12-03T13:00:00-06:00",
+    "end": "2026-12-03T14:30:00-06:00",
+    "allDay": false,
+    "venue": "Wentworth Library",
+    "venueKey": "wentworth-library",
+    "city": "West St. Paul",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/16152998",
+    "description": "Discuss a variety of great books with other members of the community. This month’s title is \"The Gales of November: The Untold Story of the Edmund Fitzgerald\" by John Bacon. New members are welcome. For adults.",
+    "sources": [
+      {
+        "name": "dakota-county-library-wentworth",
+        "url": "https://dakotacountylibrary.libcal.com/event/16152998",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "84601e96343a",
+    "title": "Fiber Arts Club",
+    "start": "2026-12-03T13:00:00-06:00",
+    "end": "2026-12-03T15:00:00-06:00",
+    "allDay": false,
+    "venue": "R.H. Stafford Library",
+    "venueKey": "r-h-stafford-library",
+    "city": "Woodbury",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17620780",
+    "description": "Join the Fiber Arts Club for knitting, crocheting, embroidery, and more. Each month, we will focus on a different project. Supplies will be available to help you get started, or you are welcome to bring your own project to work on. All ages and skill levels are welcome. However, projects are most...",
+    "sources": [
+      {
+        "name": "washington-county-library-r-h-stafford",
+        "url": "https://washcolib.libcal.com/event/17620780",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   },
@@ -418,6 +3042,76 @@
     ]
   },
   {
+    "id": "de98a0e5168f",
+    "title": "Shakopee Public Computer Aide",
+    "start": "2026-12-03T13:00:00-06:00",
+    "end": "2026-12-03T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Shakopee Library",
+    "venueKey": "shakopee-library",
+    "city": "Shakopee",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/16130505",
+    "description": "Volunteers work on a one-to-one basis with customers in the library. They will assist customers who want help with basic computer skills, the use of the Internet, or with applications provided by the library system.",
+    "sources": [
+      {
+        "name": "scott-county-library-shakopee",
+        "url": "https://scottlib.libcal.com/event/16130505",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "22f70cb38a33",
+    "title": "Teen Hangout Zone",
+    "start": "2026-12-03T14:30:00-06:00",
+    "end": "2026-12-03T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Kaposia Library",
+    "venueKey": "kaposia-library",
+    "city": "South St. Paul",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/17029618",
+    "description": "Drop-in after school to play games, make crafts and hang out with other teens. For youth ages 12–18.",
+    "sources": [
+      {
+        "name": "dakota-county-library-kaposia",
+        "url": "https://dakotacountylibrary.libcal.com/event/17029618",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "ac2a1a04726d",
+    "title": "Teen Art Cart",
+    "start": "2026-12-03T14:30:00-06:00",
+    "end": "2026-12-03T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Hardwood Creek Library",
+    "venueKey": "hardwood-creek-library",
+    "city": "Forest Lake",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17206315",
+    "description": "Drop by Hardwood Creek Library after school for time with the Art Cart in the teen area. The Art Cart brings a self-guided craft to the teen area. These crafts are designed to allow teens room to expand upon their own design through creativity and imagination. For ages 11–18 only. This program is...",
+    "sources": [
+      {
+        "name": "washington-county-library-hardwood-creek",
+        "url": "https://washcolib.libcal.com/event/17206315",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "b6ec2ab85740",
     "title": "Augsburg University Men's Wrestling vs #10 Loras College vs. #11 University of Wisconsin-Eau Claire",
     "start": "2026-12-03T16:30:00-06:00",
@@ -438,6 +3132,121 @@
         "name": "augsburg-athletics",
         "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21382&sport_id=19",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "cd2e1404a6bd",
+    "title": "Painting Pines in Watercolor and Gouache",
+    "start": "2026-12-03T16:45:00-06:00",
+    "end": "2026-12-03T18:45:00-06:00",
+    "allDay": false,
+    "venue": "North Central Library",
+    "venueKey": "north-central-library",
+    "city": "Ham Lake",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/17084769",
+    "description": "This program is intended for youth in grades 1st through 8th. Fall into a stunning world of color, texture and natural beauty as we paint beautiful pine trees, crisp mountain landscapes, rich blue skies and more. We will be discussing how to choose a good paper, how to plan out a color palette an...",
+    "sources": [
+      {
+        "name": "anoka-county-library-north-central",
+        "url": "https://anokacounty.libcal.com/event/17084769",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "2b864e99b623",
+    "title": "Family Storytime with Craft",
+    "start": "2026-12-03T18:00:00-06:00",
+    "end": "2026-12-03T18:45:00-06:00",
+    "allDay": false,
+    "venue": "Northtown Library",
+    "venueKey": "northtown-library",
+    "city": "Blaine",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/17119044",
+    "description": "Share books, songs, and rhymes with your children at this storytime designed to promote school readiness in 2 to 5 year olds. Librarians, caregivers, and children will sing, talk, read, write, and play together to build early literacy skills. Siblings are also welcome! After storytime, children c...",
+    "sources": [
+      {
+        "name": "anoka-county-library-northtown",
+        "url": "https://anokacounty.libcal.com/event/17119044",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "4ac4de806952",
+    "title": "Knitting Group",
+    "start": "2026-12-03T18:00:00-06:00",
+    "end": "2026-12-03T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Lake Elmo Library",
+    "venueKey": "lake-elmo-library",
+    "city": "Lake Elmo",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/15560661",
+    "description": "Lake Elmo Library hosts a weekly knitting group every Thursday from 6 to 8 p.m. in the Rosalie E. Wahl Community Room. Bring your current project to work on, share your expertise with others, or simply come to get inspired and converse with this growing community group. Please bring your project...",
+    "sources": [
+      {
+        "name": "washington-county-library-lake-elmo",
+        "url": "https://washcolib.libcal.com/event/15560661",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "4cb197157f03",
+    "title": "Savage Library Between the Covers Book Group",
+    "start": "2026-12-03T18:00:00-06:00",
+    "end": "2026-12-03T19:00:00-06:00",
+    "allDay": false,
+    "venue": "Savage Library",
+    "venueKey": "savage-library",
+    "city": "Savage",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/17954447",
+    "description": "The Savage Library Between the Covers Book Club is a book discussion group that meets monthly on Thursday at 6:00 pm at the Savage Library. We welcome new members! We will read and discuss a variety of books -- both fiction and nonfiction, newer and older books. The book for December will be, \"Ki...",
+    "sources": [
+      {
+        "name": "scott-county-library-savage",
+        "url": "https://scottlib.libcal.com/event/17954447",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "d92a39e0e9b8",
+    "title": "Light Up Victoria Community Event",
+    "start": "2026-12-03T18:00:00-06:00",
+    "end": "2026-12-03T19:30:00-06:00",
+    "allDay": false,
+    "venue": "Victoria Library",
+    "venueKey": "victoria-library",
+    "city": "Victoria",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://carverlib.libcal.com/event/17779984",
+    "description": "All ages. Check out all of the events in Lions Park along with making a winter themed craft courtesy of the Victoria Library. Location: Victoria Lions Pavilion, 1505 82nd St, Victoria, MN 55386 (New Location)",
+    "sources": [
+      {
+        "name": "carver-county-library-victoria",
+        "url": "https://carverlib.libcal.com/event/17779984",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   },
@@ -483,6 +3292,28 @@
         "name": "elm-creek-brewing",
         "url": "https://www.elmcreekbrewing.com/events/free-meat-raffle",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "b4ab50c82222",
+    "title": "Pleasant Hill History Book Discussion Group",
+    "start": "2026-12-03T18:30:00-06:00",
+    "end": "2026-12-03T19:30:00-06:00",
+    "allDay": false,
+    "venue": "Pleasant Hill Library",
+    "venueKey": "pleasant-hill-library",
+    "city": "Hastings",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/15875355",
+    "description": "Discuss a variety of great books with other members of the community. This month’s title is \"The Hiding Place\" by Corrie Ten Boom with Elizabeth & John Sherill. New members are welcome. For adults. This event will take place at the Pleasant Hill Library.",
+    "sources": [
+      {
+        "name": "dakota-county-library-pleasant-hill",
+        "url": "https://dakotacountylibrary.libcal.com/event/15875355",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   },
@@ -603,6 +3434,103 @@
     ]
   },
   {
+    "id": "2098b3352559",
+    "title": "Storytime for 2s-6s",
+    "start": "2026-12-04T09:30:00-06:00",
+    "end": "2026-12-04T10:00:00-06:00",
+    "allDay": false,
+    "venue": "Farmington Library",
+    "venueKey": "farmington-library",
+    "city": "Farmington",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/16751707",
+    "description": "Read, play, sing, talk and write together with Dakota County children's librarians. Enjoy stories and participate in activities to develop early literacy skills. For youth ages 2 and older with their caregivers. Siblings welcome.",
+    "sources": [
+      {
+        "name": "dakota-county-library-farmington",
+        "url": "https://dakotacountylibrary.libcal.com/event/16751707",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "b383d0bc6b2e",
+    "title": "Storytime for Babies",
+    "start": "2026-12-04T09:30:00-06:00",
+    "end": "2026-12-04T10:15:00-06:00",
+    "allDay": false,
+    "venue": "Inver Glen Library",
+    "venueKey": "inver-glen-library",
+    "city": "Inver Grove Heights",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/16764582",
+    "description": "Read, play and sing along with your young child in this interactive storytime designed for newborns and babies. For youth ages birth to age 2 with their caregivers. Siblings welcome.",
+    "sources": [
+      {
+        "name": "dakota-county-library-inver-glen",
+        "url": "https://dakotacountylibrary.libcal.com/event/16764582",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "270150d4d1c4",
+    "title": "Storytime for 2s-6s",
+    "start": "2026-12-04T10:00:00-06:00",
+    "end": "2026-12-04T10:45:00-06:00",
+    "allDay": false,
+    "venue": "Wescott Library",
+    "venueKey": "wescott-library",
+    "city": "Eagan",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/17067071",
+    "description": "Read, play, sing, talk and write together with Dakota County children's librarians. Enjoy stories and participate in activities to develop early literacy skills. For children ages 2 and older with their caregivers. Siblings welcome.",
+    "sources": [
+      {
+        "name": "dakota-county-library-wescott",
+        "url": "https://dakotacountylibrary.libcal.com/event/17067071",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "42f8ed0938ab",
+    "title": "Law Library Visit at the Belle Plaine Library",
+    "start": "2026-12-04T10:00:00-06:00",
+    "end": "2026-12-04T13:00:00-06:00",
+    "allDay": false,
+    "venue": "Belle Plaine Library",
+    "venueKey": "belle-plaine-library",
+    "city": "Belle Plaine",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/17831004",
+    "description": "Chat with the Scott County Law Librarian about court forms, court process, other county forms and legal resources. No appointments required.",
+    "sources": [
+      {
+        "name": "scott-county-library-belle-plaine",
+        "url": "https://scottlib.libcal.com/event/17831004",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "81b5ea1d3eac",
     "title": "Holidays On Nicollet",
     "start": "2026-12-04T10:00:00-06:00",
@@ -620,6 +3548,244 @@
         "name": "minneapolis-craft-market",
         "url": "https://www.mplscraftmarket.com/marketfeed/hon1204",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "902fec3e22e4",
+    "title": "On Our Quilt Time at Cottage Grove Service Center",
+    "start": "2026-12-04T10:00:00-06:00",
+    "end": "2026-12-04T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Park Grove Library",
+    "venueKey": "park-grove-library",
+    "city": "Cottage Grove",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/18086645",
+    "description": "Are you working on a quilting project? Meet fellow quilters from 10 a.m. to 2 p.m. every Friday at Cottage Grove Service Center, 13000 Ravine Parkway South, Cottage Grove, for camaraderie, inspiration, and ideas. Bring your own project supplies, fabric, and sewing machine! Come and go as needed....",
+    "sources": [
+      {
+        "name": "washington-county-library-park-grove",
+        "url": "https://washcolib.libcal.com/event/18086645",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "b5475f880258",
+    "title": "Shakopee Public Computer Aide",
+    "start": "2026-12-04T10:00:00-06:00",
+    "end": "2026-12-04T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Shakopee Library",
+    "venueKey": "shakopee-library",
+    "city": "Shakopee",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/16131336",
+    "description": "Volunteers work on a one-to-one basis with customers in the library. They will assist customers who want help with basic computer skills, the use of the Internet, or with applications provided by the library system.",
+    "sources": [
+      {
+        "name": "scott-county-library-shakopee",
+        "url": "https://scottlib.libcal.com/event/16131336",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "cb7b1f24c598",
+    "title": "Preschool Craft Hour",
+    "start": "2026-12-04T10:15:00-06:00",
+    "end": "2026-12-04T11:15:00-06:00",
+    "allDay": false,
+    "venue": "Johnsville Library",
+    "venueKey": "johnsville-library",
+    "city": "Blaine",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/17087309",
+    "description": "Join us for an engaging hour of reading and hands-on exploration. We’ll dive into a selection of books connected to our learning theme of the day and then create crafts that reinforce the concepts we’ve read about. It’s a fun, interactive way to build skills, spark curiosity, and deepen understan...",
+    "sources": [
+      {
+        "name": "anoka-county-library-johnsville",
+        "url": "https://anokacounty.libcal.com/event/17087309",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "fc35c6b2ceac",
+    "title": "Sensory Friendly Storytime",
+    "start": "2026-12-04T10:15:00-06:00",
+    "end": "2026-12-04T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Northtown Library",
+    "venueKey": "northtown-library",
+    "city": "Blaine",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/17171308",
+    "description": "features interactive books, singing, and music and will incorporate some sensory activities. This program welcomes children of all abilities to create an inclusive environment. Please talk with the presenter prior to the program if you have any questions regarding your child’s needs. Anoka County...",
+    "sources": [
+      {
+        "name": "anoka-county-library-northtown",
+        "url": "https://anokacounty.libcal.com/event/17171308",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "15df2abd3d57",
+    "title": "Storytime",
+    "start": "2026-12-04T10:30:00-06:00",
+    "end": "2026-12-04T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Lake Elmo Library",
+    "venueKey": "lake-elmo-library",
+    "city": "Lake Elmo",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/16752202",
+    "description": "Enjoy stories, songs, fingerplays, and more to encourage the development of early literacy skills in this storytime at Lake Elmo Library. This storytime is for children of all ages and their caregivers. No registration required.",
+    "sources": [
+      {
+        "name": "washington-county-library-lake-elmo",
+        "url": "https://washcolib.libcal.com/event/16752202",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "3f960b3c6dc3",
+    "title": "Music and Movement",
+    "start": "2026-12-04T10:30:00-06:00",
+    "end": "2026-12-04T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Rum River Library",
+    "venueKey": "rum-river-library",
+    "city": "Anoka",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/17224543",
+    "description": "Intended for ages 9 months to 5 years with a caregiver. Children and their caregivers dance, sing and play a variety of instruments together. Please register each child attending. Anoka County Library strives to ensure that all visitors are able to access library resources, services, and programs...",
+    "sources": [
+      {
+        "name": "anoka-county-library-rum-river",
+        "url": "https://anokacounty.libcal.com/event/17224543",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "617fd4db2027",
+    "title": "Story Time Art Creations",
+    "start": "2026-12-04T10:30:00-06:00",
+    "end": "2026-12-04T12:30:00-06:00",
+    "allDay": false,
+    "venue": "Lake Elmo Library",
+    "venueKey": "lake-elmo-library",
+    "city": "Lake Elmo",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/16022945",
+    "description": "Every Friday following story time, come in to create your own art using materials from the Lake Elmo Art Cart. Materials may vary. This program is intended for all ages. This program is funded with money from Minnesota’s Arts and Cultural Heritage Fund.",
+    "sources": [
+      {
+        "name": "washington-county-library-lake-elmo",
+        "url": "https://washcolib.libcal.com/event/16022945",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "64e82f913875",
+    "title": "Family Storytime",
+    "start": "2026-12-04T10:30:00-06:00",
+    "end": "2026-12-04T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Waconia Library",
+    "venueKey": "waconia-library",
+    "city": "Waconia",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://carverlib.libcal.com/event/16940350",
+    "description": "All ages with a focus on children age 2 . Children, parents and their caregivers are invited to come and share 30 minutes of stories, music and movement that encourage the development of early literacy skills.",
+    "sources": [
+      {
+        "name": "carver-county-library-waconia",
+        "url": "https://carverlib.libcal.com/event/16940350",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "a398f43df0c2",
+    "title": "Family Early Literacy Class at the Belle Plaine Library",
+    "start": "2026-12-04T10:30:00-06:00",
+    "end": "2026-12-04T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Belle Plaine Library",
+    "venueKey": "belle-plaine-library",
+    "city": "Belle Plaine",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/17214662",
+    "description": "Children of all ages and their parents/caregivers are welcome to join us for our FREE and FUN story- and play-based early literacy classes that use the five important pre-readings practices of \"Talk, Sing, Read, Write, and Play.\" Our upcoming themes are: 9/25: Early Literacy Spotlight Event: Inte...",
+    "sources": [
+      {
+        "name": "scott-county-library-belle-plaine",
+        "url": "https://scottlib.libcal.com/event/17214662",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "341eb1719e4c",
+    "title": "Let's Sculpt Some Snow People",
+    "start": "2026-12-04T13:00:00-06:00",
+    "end": "2026-12-04T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Rum River Library",
+    "venueKey": "rum-river-library",
+    "city": "Anoka",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/17100899",
+    "description": "This program is intended for youth in grades 1st through 8th. Make yourself a snow person who will never melt! Using clay, underglazes, simple tools and of course our hands we will sculpt snow people sculptures full of character, whimsy, and individuality. Finished projects will be taken, fired i...",
+    "sources": [
+      {
+        "name": "anoka-county-library-rum-river",
+        "url": "https://anokacounty.libcal.com/event/17100899",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   },
@@ -646,6 +3812,126 @@
     ]
   },
   {
+    "id": "ee0ffa52e00e",
+    "title": "Bound by Books at the Belle Plaine Library",
+    "start": "2026-12-04T13:00:00-06:00",
+    "end": "2026-12-04T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Belle Plaine Library",
+    "venueKey": "belle-plaine-library",
+    "city": "Belle Plaine",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/17253214",
+    "description": "This library-sponsored book club for adults meets at the Belle Plaine Library on the first Friday of the month. We will discuss a new book each month. You can register online or call the Belle Plaine Library at 952-873-6767 to be registered or for more information.",
+    "sources": [
+      {
+        "name": "scott-county-library-belle-plaine",
+        "url": "https://scottlib.libcal.com/event/17253214",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "ef0ff23c958b",
+    "title": "Friends of the Chaska Library Pop-up Book Sale",
+    "start": "2026-12-04T13:00:00-06:00",
+    "end": "2026-12-04T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Chaska Library",
+    "venueKey": "chaska-library",
+    "city": "Chaska",
+    "category": "markets-shopping",
+    "tags": [
+      "library-program",
+      "plant-sale"
+    ],
+    "size": "S",
+    "costTier": "$$",
+    "url": "https://carverlib.libcal.com/event/14992003",
+    "description": "Want to add to your personal library while saving money, recycling, and supporting a worthy cause? Join us for a Pop-Up Book Sale! The Friends of the Chaska Library will have a pop-up book sale at the Chaska Library in the fireside room from 1-5 PM. All ages.",
+    "sources": [
+      {
+        "name": "carver-county-library-chaska",
+        "url": "https://carverlib.libcal.com/event/14992003",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "c43ce19c63ef",
+    "title": "ECFE Stories and a Song at the Shakopee Library",
+    "start": "2026-12-04T13:30:00-06:00",
+    "end": "2026-12-04T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Shakopee Library",
+    "venueKey": "shakopee-library",
+    "city": "Shakopee",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/17251859",
+    "description": "Join an Early Childhood Family Education staff (ECFE) at the Shakopee Library for a short (15-20 minutes) drop-in Storytime on select Friday afternoons. We will share a few stories and a song or activity together! Get here early and grab a seat in the Children's area!",
+    "sources": [
+      {
+        "name": "scott-county-library-shakopee",
+        "url": "https://scottlib.libcal.com/event/17251859",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "da60972c7245",
+    "title": "Tech Help",
+    "start": "2026-12-04T14:00:00-06:00",
+    "end": "2026-12-04T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Stillwater Public Library",
+    "venueKey": "stillwater-public-library",
+    "city": "Stillwater",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17257634",
+    "description": "Click here to make an appointment Examples of what we can help with: email setup and navigation, using a new device, internet basics, Libby setup Examples of what we cannot help with: virus protection, file migration, home visits, website development, video or photo editing Appointment Details: A...",
+    "sources": [
+      {
+        "name": "stillwater-public-library",
+        "url": "https://washcolib.libcal.com/event/17257634",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "dd280dac527b",
+    "title": "Teen Hangout Zone",
+    "start": "2026-12-04T14:30:00-06:00",
+    "end": "2026-12-04T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Kaposia Library",
+    "venueKey": "kaposia-library",
+    "city": "South St. Paul",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/17029619",
+    "description": "Drop-in after school to play games, make crafts and hang out with other teens. For youth ages 12–18.",
+    "sources": [
+      {
+        "name": "dakota-county-library-kaposia",
+        "url": "https://dakotacountylibrary.libcal.com/event/17029619",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "a07924dcc47d",
     "title": "Krumkake with the flavors of Christmas",
     "start": "2026-12-04T15:00:00-06:00",
@@ -667,6 +3953,30 @@
     ]
   },
   {
+    "id": "b980cb0e24f8",
+    "title": "Family Art Cart",
+    "start": "2026-12-04T15:00:00-06:00",
+    "end": "2026-12-04T16:30:00-06:00",
+    "allDay": false,
+    "venue": "R.H. Stafford Library",
+    "venueKey": "r-h-stafford-library",
+    "city": "Woodbury",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17632857",
+    "description": "Drop by R.H. Stafford Library in Woodbury on Friday afternoons to create something with our Art Cart. Each week features a different craft to explore. Projects may involve fabric, yarn, beads, drawing or more! Projects are designed for everyone ages 5 and up. A librarian will be available to prov...",
+    "sources": [
+      {
+        "name": "washington-county-library-r-h-stafford",
+        "url": "https://washcolib.libcal.com/event/17632857",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "f2d9eb8b3758",
     "title": "Early Evening Jazz: Ross Clowser / Josh Granowski",
     "start": "2026-12-04T16:30:00-06:00",
@@ -684,6 +3994,28 @@
         "name": "berlin",
         "url": "https://www.berlinmpls.com/calendar/early-evening-jazz-ross-clowser-josh-granowski-dec-2026",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "faf4a29a0354",
+    "title": "First Friday at Eagan Art House",
+    "start": "2026-12-04T16:30:00-06:00",
+    "end": "2026-12-04T18:30:00-06:00",
+    "allDay": false,
+    "venue": "3981 Lexington Avenue South",
+    "venueKey": "3981-lexington-avenue-south",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/eaganarthouse.org",
+    "description": "First Friday at the Eagan Art House Join the Eagan Art House team for some creative fun! Drop in anytime between 4:30-6:30 p.m.. No registration required. All supplies provided. Projects can typically be completed in under 30 minutes. This month’s project will be Handmade Greeting Cards! Space an...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/eaganarthouse.org",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   },
@@ -756,6 +4088,26 @@
     ]
   },
   {
+    "id": "c5ef5e07c1af",
+    "title": "\\\\",
+    "start": "2026-12-04T18:00:00-06:00",
+    "allDay": false,
+    "venue": "Barnes & Noble Greenway Lakes Commons",
+    "venueKey": "barnes-noble-greenway-lakes",
+    "city": "Minneapolis",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://stores.barnesandnoble.com/store/2516?view=calendar",
+    "sources": [
+      {
+        "name": "barnes-noble-greenway-lakes",
+        "url": "https://stores.barnesandnoble.com/store/2516?view=calendar",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "253b403d8b7b",
     "title": "Women's Basketball vs Maranatha Baptist University",
     "start": "2026-12-04T19:00:00-06:00",
@@ -823,6 +4175,28 @@
         "name": "st-catherine-athletics",
         "url": "https://stkatesathletics.com/calendar.aspx?game_id=5183&sport_id=5",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "a6a7147fa1db",
+    "title": "Polar Express Storytime",
+    "start": "2026-12-04T19:00:00-06:00",
+    "allDay": false,
+    "venue": "Barnes & Noble Minnetonka",
+    "venueKey": "barnes-noble-minnetonka",
+    "city": "Minnetonka",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://stores.barnesandnoble.com/store/3533?view=calendar",
+    "sources": [
+      {
+        "name": "barnes-noble-minnetonka",
+        "url": "https://stores.barnesandnoble.com/store/3533?view=calendar",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   },
@@ -1006,6 +4380,74 @@
     ]
   },
   {
+    "id": "702e5d066662",
+    "title": "Layer Up at the Library",
+    "start": "2026-12-05T09:00:00-06:00",
+    "end": "2026-12-05T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Farmington Library",
+    "venueKey": "farmington-library",
+    "city": "Farmington",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/17532260",
+    "description": "Stop by the library and shop for free winter gear for all ages. Presented in partnership with Farmington Lutheran Church.",
+    "sources": [
+      {
+        "name": "dakota-county-library-farmington",
+        "url": "https://dakotacountylibrary.libcal.com/event/17532260",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "d83cd0d6cf8d",
+    "title": "Shakopee Public Computer Aide",
+    "start": "2026-12-05T09:15:00-06:00",
+    "end": "2026-12-05T13:45:00-06:00",
+    "allDay": false,
+    "venue": "Shakopee Library",
+    "venueKey": "shakopee-library",
+    "city": "Shakopee",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/16323581",
+    "description": "Volunteers work on a one-to-one basis with customers in the library. They will assist customers who want help with basic computer skills, the use of the Internet, or with applications provided by the library system.",
+    "sources": [
+      {
+        "name": "scott-county-library-shakopee",
+        "url": "https://scottlib.libcal.com/event/16323581",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "00fe7e332fdc",
+    "title": "Children's Story Time",
+    "start": "2026-12-05T10:00:00-06:00",
+    "allDay": false,
+    "venue": "Barnes & Noble Burnsville",
+    "venueKey": "barnes-noble-burnsville",
+    "city": "Burnsville",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://stores.barnesandnoble.com/store/2096?view=calendar",
+    "sources": [
+      {
+        "name": "barnes-noble-burnsville",
+        "url": "https://stores.barnesandnoble.com/store/2096?view=calendar",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "025ef99dc36d",
     "title": "Holiday Craft Fair",
     "start": "2026-12-05T10:00:00-06:00",
@@ -1029,6 +4471,31 @@
     ]
   },
   {
+    "id": "14ef3fc29ce2",
+    "title": "Friends of the Chaska Library Pop-up Book Sale",
+    "start": "2026-12-05T10:00:00-06:00",
+    "end": "2026-12-05T14:30:00-06:00",
+    "allDay": false,
+    "venue": "Chaska Library",
+    "venueKey": "chaska-library",
+    "city": "Chaska",
+    "category": "markets-shopping",
+    "tags": [
+      "library-program",
+      "plant-sale"
+    ],
+    "size": "S",
+    "url": "https://carverlib.libcal.com/event/14992021",
+    "description": "All ages. Want to add to your personal library while saving money, recycling, and supporting a worthy cause? Join us for a Pop-Up Book Sale! The Friends of the Chaska Library will have a pop-up book sale at the Chaska Library in the fireside room.",
+    "sources": [
+      {
+        "name": "carver-county-library-chaska",
+        "url": "https://carverlib.libcal.com/event/14992021",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "356a178950ff",
     "title": "Holidays On Nicollet",
     "start": "2026-12-05T10:00:00-06:00",
@@ -1046,6 +4513,54 @@
         "name": "minneapolis-craft-market",
         "url": "https://www.mplscraftmarket.com/marketfeed/hon1205",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "36433e34cbba",
+    "title": "Art Kart: Felt Decorations",
+    "start": "2026-12-05T10:00:00-06:00",
+    "end": "2026-12-05T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Wildwood Library",
+    "venueKey": "wildwood-library",
+    "city": "Mahtomedi",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17691513",
+    "description": "The Art Kart at Wildwood in Mahtomedi will be available in the Zephyr room throughout the day for drop-in crafting. Choose from a wide range of supplies or participate in the self-paced activity. All ages welcome. Children age 11 and under must be accompanied by an adult. No registration required.",
+    "sources": [
+      {
+        "name": "washington-county-library-wildwood",
+        "url": "https://washcolib.libcal.com/event/17691513",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "4208d78173b7",
+    "title": "Sensory-Friendly Saturday",
+    "start": "2026-12-05T10:00:00-06:00",
+    "end": "2026-12-05T10:45:00-06:00",
+    "allDay": false,
+    "venue": "Wescott Library",
+    "venueKey": "wescott-library",
+    "city": "Eagan",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/17068393",
+    "description": "Explore books, music, movement and play in a sensory-friendly setting that welcomes children of all abilities including those who have difficulty in large groups, are on the autism spectrum or are sensitive to sensory overload. One registration required per group. For youth ages 3–8 with caregive...",
+    "sources": [
+      {
+        "name": "dakota-county-library-wescott",
+        "url": "https://dakotacountylibrary.libcal.com/event/17068393",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   },
@@ -1074,6 +4589,213 @@
     ]
   },
   {
+    "id": "4ad50cb0784f",
+    "title": "Friends of the Victoria Library Book Sale - cash only",
+    "start": "2026-12-05T10:00:00-06:00",
+    "end": "2026-12-05T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Victoria Library",
+    "venueKey": "victoria-library",
+    "city": "Victoria",
+    "category": "markets-shopping",
+    "tags": [
+      "library-program",
+      "plant-sale"
+    ],
+    "size": "S",
+    "url": "https://carverlib.libcal.com/event/15793022",
+    "description": "Find good deals on gently used books (and more) for all ages. Proceeds from the book sale directly support the Victoria Library's programs, collection and furnishings. Donations are only accepted one month prior to the sale.",
+    "sources": [
+      {
+        "name": "carver-county-library-victoria",
+        "url": "https://carverlib.libcal.com/event/15793022",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "5c8a7758040a",
+    "title": "Storytime at Minneapolis Barnes \\u0026 Noble!",
+    "start": "2026-12-05T10:00:00-06:00",
+    "allDay": false,
+    "venue": "Barnes & Noble Greenway Lakes Commons",
+    "venueKey": "barnes-noble-greenway-lakes",
+    "city": "Minneapolis",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://stores.barnesandnoble.com/store/2516?view=calendar",
+    "sources": [
+      {
+        "name": "barnes-noble-greenway-lakes",
+        "url": "https://stores.barnesandnoble.com/store/2516?view=calendar",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "5e4ffb1588f5",
+    "title": "Waggin' Tales",
+    "start": "2026-12-05T10:00:00-06:00",
+    "end": "2026-12-05T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Robert Trail Library",
+    "venueKey": "robert-trail-library",
+    "city": "Rosemount",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/16103186",
+    "description": "Read to trained therapy dogs in a supportive environment to help build literacy skills and confidence in reading out loud. Event will be held in the Children's Area. For youth ages 5–10.",
+    "sources": [
+      {
+        "name": "dakota-county-library-robert-trail",
+        "url": "https://dakotacountylibrary.libcal.com/event/16103186",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "a7465bc38ab3",
+    "title": "Hometown Holiday",
+    "start": "2026-12-05T10:00:00-06:00",
+    "end": "2026-12-05T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Chaska Library",
+    "venueKey": "chaska-library",
+    "city": "Chaska",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://carverlib.libcal.com/event/16966313",
+    "description": "All Ages. Come celebrate with the downtown Chaska community. Treats, activities, and crafts will be available. The Eastern Carver County Holiday Band will play from 11:00AM-11:30AM.",
+    "sources": [
+      {
+        "name": "carver-county-library-chaska",
+        "url": "https://carverlib.libcal.com/event/16966313",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "ad7e34b3aaa5",
+    "title": "Make and Take: Vinyl Decals",
+    "start": "2026-12-05T10:00:00-06:00",
+    "end": "2026-12-05T11:30:00-06:00",
+    "allDay": false,
+    "venue": "Galaxie Library",
+    "venueKey": "galaxie-library",
+    "city": "Apple Valley",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/17760498",
+    "description": "Learn how to create vinyl decals using the Silhouette Cameo® paper cutter. Select from the library's supply of vinyl paper or bring your own. Registration required. For adults and youth ages 12 and older.",
+    "sources": [
+      {
+        "name": "dakota-county-library-galaxie",
+        "url": "https://dakotacountylibrary.libcal.com/event/17760498",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "b1e7b1b6959e",
+    "title": "Christmas Bazaar 2026",
+    "start": "2026-12-05T10:00:00-06:00",
+    "end": "2026-12-05T16:00:00-06:00",
+    "allDay": false,
+    "venue": "St. Lawrence Church",
+    "venueKey": "st-lawrence-church",
+    "city": "Minneapolis",
+    "category": "holiday-seasonal",
+    "tags": [
+      "holiday-market"
+    ],
+    "size": "M",
+    "url": "https://www.eastbankmpls.org/calendar/xmas-bazaar-1",
+    "sources": [
+      {
+        "name": "east-bank-neighborhoods",
+        "url": "https://www.eastbankmpls.org/calendar/xmas-bazaar-1",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "f9ec7fcf36d9",
+    "title": "CHANchats: Coffee with Communities of Belonging",
+    "start": "2026-12-05T10:00:00-06:00",
+    "end": "2026-12-05T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Chanhassen Library",
+    "venueKey": "chanhassen-library",
+    "city": "Chanhassen",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://carverlib.libcal.com/event/16967341",
+    "description": "Adults. Drop by weekly in the library lobby to possibly meet someone new and learn about this community building initiative. BYOC (Bring Your Own Coffee). On the second Saturday of each month, the group instead gathers inside the library's large meeting room for a CHANforum special topic or activ...",
+    "sources": [
+      {
+        "name": "carver-county-library-chanhassen",
+        "url": "https://carverlib.libcal.com/event/16967341",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "be4e42bcccb8",
+    "title": "Family Storytime",
+    "start": "2026-12-05T10:15:00-06:00",
+    "end": "2026-12-05T10:45:00-06:00",
+    "allDay": false,
+    "venue": "Northtown Library",
+    "venueKey": "northtown-library",
+    "city": "Blaine",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/17057492",
+    "description": "Share books, songs, and rhymes with your children at this storytime designed to promote school readiness in 2 to 5 year olds. Librarians, caregivers, and children will sing, talk, read, write, and play together to build early literacy skills. Siblings are also welcome! Anoka County Library strive...",
+    "sources": [
+      {
+        "name": "anoka-county-library-northtown",
+        "url": "https://anokacounty.libcal.com/event/17057492",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "33235b6c442d",
+    "title": "500 Cards",
+    "start": "2026-12-05T10:30:00-06:00",
+    "end": "2026-12-05T13:00:00-06:00",
+    "allDay": false,
+    "venue": "Lake Elmo Library",
+    "venueKey": "lake-elmo-library",
+    "city": "Lake Elmo",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/13908635",
+    "description": "Join us for a weekly card game in Meeting Room A B at the Lake Elmo Library. This program is intended for adults. Registration is not required.",
+    "sources": [
+      {
+        "name": "washington-county-library-lake-elmo",
+        "url": "https://washcolib.libcal.com/event/13908635",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "4e5759dd0ef9",
     "title": "Level Up Your Lefse with Heidi Eger",
     "start": "2026-12-05T10:30:00-06:00",
@@ -1091,6 +4813,124 @@
         "name": "norway-house",
         "url": "https://www.norwayhouse.org/event-calendar/level-up-your-lefse-with-heidi-eger",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "598c1ef1b8a3",
+    "title": "Holiday Ornaments/Winter Crafts Make and Take at the New Prague Library- Registration Required Begins 11/14",
+    "start": "2026-12-05T10:30:00-06:00",
+    "end": "2026-12-05T12:00:00-06:00",
+    "allDay": false,
+    "venue": "New Prague Library",
+    "venueKey": "new-prague-library",
+    "city": "New Prague",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://scottlib.libcal.com/event/17727636",
+    "description": "Kids ages 5-12 are invited to join us for Make and Take Holiday ornaments/Winter Crafts! Kids will make five different ornaments/crafts and a holiday card to keep, or give as gifts. Refreshments will be served, and holiday music will be in the air. Registration is required, as materials and space...",
+    "sources": [
+      {
+        "name": "scott-county-library-new-prague",
+        "url": "https://scottlib.libcal.com/event/17727636",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "60c43bdf73ab",
+    "title": "Duniya Drum and Dance",
+    "start": "2026-12-05T10:30:00-06:00",
+    "end": "2026-12-05T11:15:00-06:00",
+    "allDay": false,
+    "venue": "Hardwood Creek Library",
+    "venueKey": "hardwood-creek-library",
+    "city": "Forest Lake",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17217018",
+    "description": "Join members of Duniya Drum & Dance on a journey to Guinea West Africa. Learn about traditional instruments, rhythms, and dances in this high energy interactive performance and presentation that is fun for all ages! This program is funded with money from Minnesota’s Arts and Cultural Heritage Fund.",
+    "sources": [
+      {
+        "name": "washington-county-library-hardwood-creek",
+        "url": "https://washcolib.libcal.com/event/17217018",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "632ffeb0859a",
+    "title": "Animals of the St. Croix River Valley with Carpenter Nature Center",
+    "start": "2026-12-05T10:30:00-06:00",
+    "end": "2026-12-05T11:30:00-06:00",
+    "allDay": false,
+    "venue": "Stillwater Public Library",
+    "venueKey": "stillwater-public-library",
+    "city": "Stillwater",
+    "category": "outdoors-recreation",
+    "tags": [
+      "nature-program"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/16909128",
+    "description": "Learn about some amazing animals that call the St. Croix River Valley their home, and meet them up close! This program is presented by Carpenter Nature Center.",
+    "sources": [
+      {
+        "name": "stillwater-public-library",
+        "url": "https://washcolib.libcal.com/event/16909128",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "8d3c5205983a",
+    "title": "Storytime with Barnes \\u0026 Noble",
+    "start": "2026-12-05T10:30:00-06:00",
+    "allDay": false,
+    "venue": "Barnes & Noble Eagan",
+    "venueKey": "barnes-noble-eagan",
+    "city": "Eagan",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://stores.barnesandnoble.com/store/2820?view=calendar",
+    "sources": [
+      {
+        "name": "barnes-noble-eagan",
+        "url": "https://stores.barnesandnoble.com/store/2820?view=calendar",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "9e436a125167",
+    "title": "Tails for Reading",
+    "start": "2026-12-05T10:30:00-06:00",
+    "end": "2026-12-05T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Chanhassen Library",
+    "venueKey": "chanhassen-library",
+    "city": "Chanhassen",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://carverlib.libcal.com/event/17662875",
+    "description": "Preschool and school age children. Reading to therapy animals encourages reading confidence. Presented by North Star Therapy Animals. 15-minute sessions on a first come, first served basis. Program dependent on certified animal volunteer team availability. Please confirm dates and locations on ou...",
+    "sources": [
+      {
+        "name": "carver-county-library-chanhassen",
+        "url": "https://carverlib.libcal.com/event/17662875",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   },
@@ -1113,6 +4953,74 @@
         "name": "st-catherine-athletics",
         "url": "https://stkatesathletics.com/calendar.aspx?game_id=5164&sport_id=7",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "d5454d544053",
+    "title": "Tell Your Story: Celebrating Local Authors",
+    "start": "2026-12-05T10:30:00-06:00",
+    "end": "2026-12-05T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Chanhassen Library",
+    "venueKey": "chanhassen-library",
+    "city": "Chanhassen",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://carverlib.libcal.com/event/16818290",
+    "description": "All ages. Enjoy live book readings, meet local authors, and enjoy light refreshments at this community celebration honoring the stories of adults with cognitive and developmental disabilities. Hosted by Cow Tipping Press and Eastern Carver County Schools Magnifying Abilities program. Sponsored by...",
+    "sources": [
+      {
+        "name": "carver-county-library-chanhassen",
+        "url": "https://carverlib.libcal.com/event/16818290",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "17c570b2bb6f",
+    "title": "Stories and a Song at the Shakopee Library",
+    "start": "2026-12-05T11:00:00-06:00",
+    "end": "2026-12-05T11:20:00-06:00",
+    "allDay": false,
+    "venue": "Shakopee Library",
+    "venueKey": "shakopee-library",
+    "city": "Shakopee",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/15781783",
+    "description": "Join us at the Shakopee Library for a short (15-20 minutes) drop-in Storytime on Saturday mornings. We will share two stories and a song or activity together! Get here early and grab a seat in the Children's area!",
+    "sources": [
+      {
+        "name": "scott-county-library-shakopee",
+        "url": "https://scottlib.libcal.com/event/15781783",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "4f8877fd413b",
+    "title": "Storytime",
+    "start": "2026-12-05T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Barnes & Noble Blaine",
+    "venueKey": "barnes-noble-blaine",
+    "city": "Blaine",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://stores.barnesandnoble.com/store/2786?view=calendar",
+    "sources": [
+      {
+        "name": "barnes-noble-blaine",
+        "url": "https://stores.barnesandnoble.com/store/2786?view=calendar",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   },
@@ -1204,6 +5112,50 @@
     ]
   },
   {
+    "id": "baa86163d127",
+    "title": "Read to a Dog Johnsville",
+    "start": "2026-12-05T12:00:00-06:00",
+    "end": "2026-12-05T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Johnsville Library",
+    "venueKey": "johnsville-library",
+    "city": "Blaine",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/17208616",
+    "description": "This program is intended for youth in grades K-4. Read out loud to a quiet and friendly trained therapy dog and their adult volunteer during this fun program that's proven to boost children's reading skills. The patient attention these dogs offer helps beginning, struggling, or reluctant readers...",
+    "sources": [
+      {
+        "name": "anoka-county-library-johnsville",
+        "url": "https://anokacounty.libcal.com/event/17208616",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "12a9d2af7d74",
+    "title": "Winter Book Giveaway",
+    "start": "2026-12-05T13:00:00-06:00",
+    "end": "2026-12-05T14:30:00-06:00",
+    "allDay": false,
+    "venue": "Robert Trail Library",
+    "venueKey": "robert-trail-library",
+    "city": "Rosemount",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/18002518",
+    "description": "Join us for a book giveaway. Everyone gets a free book and additional books are available for purchase. Cash only. Sponsored by the Friends of Robert Trail Library.",
+    "sources": [
+      {
+        "name": "dakota-county-library-robert-trail",
+        "url": "https://dakotacountylibrary.libcal.com/event/18002518",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "3f6c9e61465b",
     "title": "Reds in 4K",
     "start": "2026-12-05T13:00:00-06:00",
@@ -1226,6 +5178,30 @@
     ]
   },
   {
+    "id": "9e64f0ed5ca8",
+    "title": "Dungeons & Dragons Club for Teens",
+    "start": "2026-12-05T13:00:00-06:00",
+    "end": "2026-12-05T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Hardwood Creek Library",
+    "venueKey": "hardwood-creek-library",
+    "city": "Forest Lake",
+    "category": "nightlife-social",
+    "tags": [
+      "board-games"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17241127",
+    "description": "Teens who are interested in Dungeons & Dragons (D&D) are invited to play with a friendly group at Hardwood Creek Library in Forest Lake. All experience levels are welcome. Dice and character sheets are provided. This program is for teens ages 12–18 years old. Players are encouraged to attend each...",
+    "sources": [
+      {
+        "name": "washington-county-library-hardwood-creek",
+        "url": "https://washcolib.libcal.com/event/17241127",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "a0809307e8f0",
     "title": "Women's Basketball vs Maranatha Baptist University",
     "start": "2026-12-05T13:00:00-06:00",
@@ -1244,6 +5220,28 @@
         "name": "northwestern-st-paul-athletics",
         "url": "https://unweagles.com/calendar.aspx?game_id=15792&sport_id=10",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "aaac816a0824",
+    "title": "Drop-In 1:1 Tech Help",
+    "start": "2026-12-05T13:00:00-06:00",
+    "end": "2026-12-05T15:00:00-06:00",
+    "allDay": false,
+    "venue": "R.H. Stafford Library",
+    "venueKey": "r-h-stafford-library",
+    "city": "Woodbury",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/18031915",
+    "description": "Do you need help with a tech issue or have a tech question? Meet one-on-one with a library volunteer at R.H. Stafford Library in Woodbury for up to one hour of personalized assistance. We can help you with a range of topics, including: Searching the Internet. Setting up an email account. Using Li...",
+    "sources": [
+      {
+        "name": "washington-county-library-r-h-stafford",
+        "url": "https://washcolib.libcal.com/event/18031915",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   },
@@ -1292,6 +5290,28 @@
     ]
   },
   {
+    "id": "d32e7ed3e109",
+    "title": "Student Artist Reception for East Lake Elementary",
+    "start": "2026-12-05T13:00:00-06:00",
+    "end": "2026-12-05T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Robert Trail Library",
+    "venueKey": "robert-trail-library",
+    "city": "Rosemount",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/18002488",
+    "description": "Join The Friends of the Robert Trail Library and library staff as they host a gathering to honor students whose artwork is displayed in the library. Light refreshments will be provided. Artwork will be on display November 23–December 19.",
+    "sources": [
+      {
+        "name": "dakota-county-library-robert-trail",
+        "url": "https://dakotacountylibrary.libcal.com/event/18002488",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "e1ecbb195fc0",
     "title": "The University of St. Thomas Women's Swimming & Diving at Minnesota Diving Invite",
     "start": "2026-12-05T13:00:00-06:00",
@@ -1315,6 +5335,76 @@
     ]
   },
   {
+    "id": "4c7ca6911c17",
+    "title": "Teen Creative Writing Club",
+    "start": "2026-12-05T13:30:00-06:00",
+    "end": "2026-12-05T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Wentworth Library",
+    "venueKey": "wentworth-library",
+    "city": "West St. Paul",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/17491893",
+    "description": "Join fellow writers for prompts, activities, feedback, and creative inspiration. Try out poetry, fanfiction, short stories, think pieces, or even start a novel. This club is a space for exploration and self-expression. For youth ages 12–18.",
+    "sources": [
+      {
+        "name": "dakota-county-library-wentworth",
+        "url": "https://dakotacountylibrary.libcal.com/event/17491893",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "5b601a743d12",
+    "title": "Chemists in the Library",
+    "start": "2026-12-05T13:30:00-06:00",
+    "end": "2026-12-05T15:30:00-06:00",
+    "allDay": false,
+    "venue": "Wentworth Library",
+    "venueKey": "wentworth-library",
+    "city": "West St. Paul",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/16659516",
+    "description": "Drop-in for hands-on chemistry activities lead by volunteers from the MN American Chemical Society. Participants will have an opportunity to experiment with a variety of activities. For youth ages 6 and older.",
+    "sources": [
+      {
+        "name": "dakota-county-library-wentworth",
+        "url": "https://dakotacountylibrary.libcal.com/event/16659516",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "125af8635a05",
+    "title": "Interactive Sand Art Storytime",
+    "start": "2026-12-05T14:00:00-06:00",
+    "end": "2026-12-05T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Oakdale Library",
+    "venueKey": "oakdale-library",
+    "city": "Oakdale",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/18046050",
+    "description": "Join sand artist, author, and creator Coua Lee for a unique storytelling experience at Oakdale Library! Coua will share her sand art stop motion film and children's book, Grayson Finds a Home, a heartwarming tale about a cat learning what it means to belong. This experience includes time for hand...",
+    "sources": [
+      {
+        "name": "washington-county-library-oakdale",
+        "url": "https://washcolib.libcal.com/event/18046050",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "256a366ac47d",
     "title": "Concordia University St. Paul Men's Basketball vs #17 St. Cloud State",
     "start": "2026-12-05T14:00:00-06:00",
@@ -1333,6 +5423,28 @@
         "name": "concordia-st-paul-athletics",
         "url": "https://cspbears.com/calendar.aspx?game_id=15338&sport_id=4",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "4b5ac279c90a",
+    "title": "Ask a Sewing Mentor",
+    "start": "2026-12-05T14:00:00-06:00",
+    "end": "2026-12-05T14:30:00-06:00",
+    "allDay": false,
+    "venue": "Pleasant Hill Library",
+    "venueKey": "pleasant-hill-library",
+    "city": "Hastings",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/18061849",
+    "description": "Bring your sewing questions and get one-on-one time with a mentor who will help you learn how to use a sewing machine or serger for your own needs or projects. Led by a volunteer iLAB mentor. Registration required. For adults and teens.",
+    "sources": [
+      {
+        "name": "dakota-county-library-pleasant-hill",
+        "url": "https://dakotacountylibrary.libcal.com/event/18061849",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   },
@@ -1745,6 +5857,29 @@
     ]
   },
   {
+    "id": "e3edb9b2b4e0",
+    "title": "Christmas Bazaar 2026",
+    "start": "2026-12-06T09:00:00-06:00",
+    "end": "2026-12-06T14:00:00-06:00",
+    "allDay": false,
+    "venue": "St. Lawrence Church",
+    "venueKey": "st-lawrence-church",
+    "city": "Minneapolis",
+    "category": "holiday-seasonal",
+    "tags": [
+      "holiday-market"
+    ],
+    "size": "M",
+    "url": "https://www.eastbankmpls.org/calendar/xmas-bazaar-2",
+    "sources": [
+      {
+        "name": "east-bank-neighborhoods",
+        "url": "https://www.eastbankmpls.org/calendar/xmas-bazaar-2",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "2bc9cc14ef0b",
     "title": "48th Annual Holiday Bazaar",
     "start": "2026-12-06T10:00:00-06:00",
@@ -2029,6 +6164,28 @@
     ]
   },
   {
+    "id": "472ec7d8bb3b",
+    "title": "Old Fashioned Holiday at Holz Farm",
+    "start": "2026-12-06T12:00:00-06:00",
+    "end": "2026-12-06T15:00:00-06:00",
+    "allDay": false,
+    "venue": "4665 Manor Drive",
+    "venueKey": "4665-manor-drive",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/holzfarm",
+    "description": "Old Fashioned Holiday Sunday, December 6 12-3 p.m. at Historic Holz Farm (4665 Mannor Drive) Enjoy an outdoor holiday celebration at Historic Holz Farm. Experience the grounds in a winter wonderland with a self-guided tour and a hayride. Visit with Santa and his reindeer and warm up with a s’more...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/holzfarm",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "8d42fadcf8ca",
     "title": "Beer & Clay: Cutout Ornaments",
     "start": "2026-12-06T12:00:00-06:00",
@@ -2101,6 +6258,28 @@
     ]
   },
   {
+    "id": "acb672b3fd1d",
+    "title": "Shakopee Public Computer Aide",
+    "start": "2026-12-06T12:05:00-06:00",
+    "end": "2026-12-06T15:45:00-06:00",
+    "allDay": false,
+    "venue": "Shakopee Library",
+    "venueKey": "shakopee-library",
+    "city": "Shakopee",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/16323475",
+    "description": "Volunteers work on a one-to-one basis with customers in the library. They will assist customers who want help with basic computer skills, the use of the Internet, or with applications provided by the library system.",
+    "sources": [
+      {
+        "name": "scott-county-library-shakopee",
+        "url": "https://scottlib.libcal.com/event/16323475",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "e4f256af4f8e",
     "title": "Puppies & Portraits Adoption Event",
     "start": "2026-12-06T12:30:00-06:00",
@@ -2120,6 +6299,28 @@
         "name": "arbeiter-brewing",
         "url": "https://www.arbeiterbrewing.com/events/puppies-portraits-adoption-event",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "24b1235cd524",
+    "title": "Ask an iLAB Mentor: 3D Modeling and Slicing Techniques",
+    "start": "2026-12-06T13:00:00-06:00",
+    "end": "2026-12-06T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Galaxie Library",
+    "venueKey": "galaxie-library",
+    "city": "Apple Valley",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/18080118",
+    "description": "Register for an appointment to get help designing your own 3D model and selecting settings in slicing software that will compliment your 3D design during the printing process. Led by a volunteer iLab mentor. Registration is required. For adults and youth ages 16 and older.",
+    "sources": [
+      {
+        "name": "dakota-county-library-galaxie",
+        "url": "https://dakotacountylibrary.libcal.com/event/18080118",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   },
@@ -2186,6 +6387,30 @@
         "name": "minnesota-museum-of-american-art",
         "url": "https://mmaa.org/mevent/here-now-art-in-architecture/",
         "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "89f9b50bcce7",
+    "title": "Dog Gone Reading",
+    "start": "2026-12-06T14:00:00-06:00",
+    "end": "2026-12-06T15:00:00-06:00",
+    "allDay": false,
+    "venue": "R.H. Stafford Library",
+    "venueKey": "r-h-stafford-library",
+    "city": "Woodbury",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17459342",
+    "description": "Children in grades K-7 can practice their reading skills by reading with a certified therapy dog and its trainer at R. H. Stafford Library in Woodbury. An appointment is required. Please sign up for one 15-minute appointment for each child. Appointments open four weeks before the event. Click her...",
+    "sources": [
+      {
+        "name": "washington-county-library-r-h-stafford",
+        "url": "https://washcolib.libcal.com/event/17459342",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   },
@@ -2501,6 +6726,74 @@
       {
         "name": "meetup-the-first-draft",
         "url": "https://www.meetup.com/the-first-draft/events/315881221/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "3545ef4e7f87",
+    "title": "Developmental Hockey Ice",
+    "start": "2026-12-07T06:00:00-06:00",
+    "end": "2026-12-07T07:00:00-06:00",
+    "allDay": false,
+    "venue": "Burnsville Ice Center",
+    "venueKey": "burnsville-ice-center",
+    "city": "Burnsville",
+    "category": "sports",
+    "tags": [
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22557",
+    "description": "These 1-hour sessions offer hockey skaters the opportunity to work on their skating skills either individually or through private lessons with an instructor depending on the age of the skater. On ice supervision is required for all skaters ages 17 & under, & the instructor needs to wear skates. A...",
+    "sources": [
+      {
+        "name": "city-of-burnsville",
+        "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22557",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "46d81f949f1b",
+    "title": "Cardio, Strength, and Balance",
+    "start": "2026-12-07T09:15:00-06:00",
+    "end": "2026-12-07T10:00:00-06:00",
+    "allDay": false,
+    "venue": "Club Prior",
+    "venueKey": "club-prior",
+    "city": "Prior Lake",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.priorlakemn.gov/Calendar.aspx?EID=1134",
+    "description": "9:15 - 10am",
+    "sources": [
+      {
+        "name": "city-of-prior-lake",
+        "url": "https://www.priorlakemn.gov/Calendar.aspx?EID=1134",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "7f11834e8eb0",
+    "title": "Music Together | Free Demo",
+    "start": "2026-12-07T09:30:00-06:00",
+    "end": "2026-12-07T10:15:00-06:00",
+    "allDay": false,
+    "venue": "Antlers Park",
+    "venueKey": "antlers-park",
+    "city": "Lakeville",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.lakevillemn.gov/Calendar.aspx?EID=14220",
+    "description": "Dec. 7, Mon. 9:30 a.m.-10:15 a.m. One demo class per family.",
+    "sources": [
+      {
+        "name": "city-of-lakeville",
+        "url": "https://www.lakevillemn.gov/Calendar.aspx?EID=14220",
         "fetchedAt": "2026-12-06T16:33:14Z"
       }
     ]

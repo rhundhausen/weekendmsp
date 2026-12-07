@@ -1,0 +1,28 @@
+[
+  {
+    "id": "8e6184a79ee8",
+    "title": "New Year's Eve NOON Dance Party",
+    "start": "2023-12-31T09:30:00-06:00",
+    "end": "2023-12-31T12:00:00-06:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "holiday-seasonal",
+    "tags": [
+      "dj-night",
+      "kids",
+      "new-years"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/things-to-do/new-years-eve-noon-dance-party-2",
+    "description": "Looking to ring in the new year with the whole family? The ECC is having a New Year’s Eve Dance Party on December 31st from 9:30 a.m. – Noon. A DJ from Kid’s Dance will be here to ring in the new year with a ball drop, games, prizes, snacks, and tons of fun! We’ll even have a real countdown to 12...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/new-years-eve-noon-dance-party-2",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  }
+]

@@ -3,6 +3,14 @@
     "from": "placeholder",
     "checked": "2026-12-06"
   },
+  "12900-technology-dr": {
+    "from": "placeholder",
+    "checked": "2026-12-07"
+  },
+  "1629-murphy-parkway": {
+    "from": "placeholder",
+    "checked": "2026-12-07"
+  },
   "21st-century-bank-event-center": {
     "lat": 45.185757999322,
     "lon": -93.552479058077,
@@ -28,8 +36,16 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "4391-lexington-avenue": {
+    "from": "placeholder",
+    "checked": "2026-12-07"
+  },
   "56-brewing": {
     "from": "none",
+    "checked": "2026-12-07"
+  },
+  "6812-west-lake-street": {
+    "from": "placeholder",
     "checked": "2026-12-07"
   },
   "8418-tamarack-village": {
@@ -45,6 +61,10 @@
     "address": "75 5th St. W., Suite 222, Saint Paul, MN 55104",
     "from": "address",
     "checked": "2026-12-06"
+  },
+  "afton-alps-ski-area": {
+    "from": "placeholder",
+    "checked": "2026-12-07"
   },
   "afton-state-park-visitor-center": {
     "address": "Afton State Park Trail, Hastings, MN 55033, USA, Hastings, MN, Hastings, MN",
@@ -609,6 +629,13 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "fulton-tap-room": {
+    "lat": 44.9951062,
+    "lon": -93.2585978,
+    "address": "414 6th Avenue NE, Minneapolis, MN 55413",
+    "from": "feed",
+    "checked": "2026-12-07"
+  },
   "galaxy-games": {
     "lat": 44.804681590702,
     "lon": -93.144421445964,
@@ -701,6 +728,10 @@
     "address": "3600 Hennepin Avenue, Minneapolis, MN 55408",
     "from": "page",
     "checked": "2026-12-06"
+  },
+  "holiday-inn-blmgtn-arpt-south-mall-area": {
+    "from": "placeholder",
+    "checked": "2026-12-07"
   },
   "hopkins-high-school": {
     "lat": 44.9577893,
@@ -907,6 +938,13 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "luminary-arts-center": {
+    "lat": 44.9895997,
+    "lon": -93.2743392,
+    "address": "700 N 1st Street, Minneapolis, MN 55401",
+    "from": "feed",
+    "checked": "2026-12-07"
+  },
   "lyndale-lot-mn-river-bottoms": {
     "lat": 44.8085533,
     "lon": -93.2887857,
@@ -1098,6 +1136,13 @@
     "address": "7411 85th Ave N, Brooklyn Park, MN 55445",
     "from": "page",
     "checked": "2026-12-06"
+  },
+  "north-loop-green": {
+    "lat": 44.9827795,
+    "lon": -93.2763318,
+    "address": "350 N. 5th St., Minneapolis, MN 55401",
+    "from": "feed",
+    "checked": "2026-12-07"
   },
   "northtown-library": {
     "lat": 45.1595797,
@@ -1470,12 +1515,23 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "theo-wirth-park": {
+    "lat": 44.9953388,
+    "lon": -93.3111208,
+    "address": "1301 Theodore Wirth Pkwy, Golden Valley, MN 55422",
+    "from": "feed",
+    "checked": "2026-12-07"
+  },
   "theodore-wirth-park": {
     "lat": 44.9609095,
     "lon": -93.3246285,
     "address": "Theodore Wirth Parkway, Golden Valley, MN 55422",
     "from": "feed",
     "checked": "2026-12-06"
+  },
+  "theodore-wirth-park-wirth-beach-area": {
+    "from": "placeholder",
+    "checked": "2026-12-07"
   },
   "theodore-wirth-regional-park": {
     "from": "none",

@@ -1,0 +1,289 @@
+[
+  {
+    "id": "be2203c0a6ce",
+    "title": "Bow Wow-a-Rama",
+    "start": "2025-08-02T10:00:00-05:00",
+    "end": "2025-08-02T12:00:00-05:00",
+    "allDay": false,
+    "venue": "3220 Borchert Lane",
+    "venueKey": "3220-borchert-lane",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [
+      "free-admission"
+    ],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://cityofeagan.com/bow-wow-a-rama",
+    "description": "Let’s celebrate our canine friends! Meet up with other dog lovers for a fun evening at Thresher Fields Dog Park. Learn about the Off Leash Dog Area and participate in pup friendly activities. This is a free event!",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/bow-wow-a-rama",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "f7ca05ecd561",
+    "title": "Eagan Market Fest",
+    "start": "2025-08-06T16:00:00-05:00",
+    "end": "2025-08-06T20:00:00-05:00",
+    "allDay": false,
+    "venue": "1507 Central Pkwy",
+    "venueKey": "1507-central-pkwy",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "kids"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "is your one-stop shop for locally made products. Produce, honey, popcorn, cheese and so much more is available each week. There is still plenty of time to enjoy all the things that Eagan Market Fest has to offer. Stay up to date with the latest Eagan Market Fest happenings. Stop by the Informatio...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "258a6e92b76d",
+    "title": "Eagan Market Fest",
+    "start": "2025-08-13T16:00:00-05:00",
+    "end": "2025-08-13T20:00:00-05:00",
+    "allDay": false,
+    "venue": "1507 Central Pkwy",
+    "venueKey": "1507-central-pkwy",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "kids"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "is your one-stop shop for locally made products. Produce, honey, popcorn, cheese and so much more is available each week. There is still plenty of time to enjoy all the things that Eagan Market Fest has to offer. Stay up to date with the latest Eagan Market Fest happenings. Stop by the Informatio...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "2ceadc226fcd",
+    "title": "The Rise and Fall of the Clash Redux",
+    "start": "2025-08-13T19:00:00-05:00",
+    "end": "2025-08-13T21:00:00-05:00",
+    "allDay": false,
+    "venue": "Trylon Cinema",
+    "venueKey": "trylon-cinema",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.soundunseen.com/events/the-rise-fall-of-the-clash-redux",
+    "sources": [
+      {
+        "name": "sound-unseen",
+        "url": "https://www.soundunseen.com/events/the-rise-fall-of-the-clash-redux",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "1488369cdc0d",
+    "title": "Music in the Park",
+    "start": "2025-08-14T18:30:00-05:00",
+    "end": "2025-08-14T20:00:00-05:00",
+    "allDay": false,
+    "venue": "1507 Central Pkwy",
+    "venueKey": "1507-central-pkwy",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/music-in-the-park-4",
+    "description": "Thursday, August 14 from 6:30 - 8 p.m. at the Eagan Rotary Bandshell at the Eagan Community Center (1501 Central Parkway) - FREE The last Music in the Park of the season will feature the rockin blues band Alligations. They will deliver blues from the 50’s to today with a groove that will move you...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/music-in-the-park-4",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "320943460972",
+    "title": "Lakefest August",
+    "start": "2025-08-15T16:00:00-05:00",
+    "end": "2025-08-15T19:00:00-05:00",
+    "allDay": false,
+    "venue": "841 Wilderness Run Road",
+    "venueKey": "841-wilderness-run-road",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [
+      "family-friendly",
+      "free-admission"
+    ],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://cityofeagan.com/cityofeagan.com/lakefest",
+    "description": "Join us to learn fishing basics from shore, learn about aquatic life, play games, and build water-themed craft projects. Free snacks while supplies last. This is a free event; no registration required, no fishing license required for anyone during this event (fishing is catch and release only). W...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/lakefest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "5682c9bd4e06",
+    "title": "Thrift Exchange - Back to School - Event For Teens, by Teens!",
+    "start": "2025-08-17T13:00:00-05:00",
+    "end": "2025-08-17T16:00:00-05:00",
+    "allDay": false,
+    "venue": "4391 Lexington Avenue",
+    "venueKey": "4391-lexington-avenue",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/teen",
+    "description": "THRIFT EXCHANGE | BACK-TO-SCHOOL Sunday, August 17 from 1 - 4 p.m. - Free Goat Hill Park Shelter (4391 Lexington Ave) Ages 14-18 - For Teens, By Teens Are you ready for school? The Teen Planning Committee is hosting a thrift exchange where you’ll be able to bring your gently used clothes, shoes,...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/teen",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "b9fc71573a13",
+    "title": "Visiting at the Farm: Cookies and Quilts with Otto and Ella",
+    "start": "2025-08-17T14:00:00-05:00",
+    "end": "2025-08-17T16:00:00-05:00",
+    "allDay": false,
+    "venue": "4665 Manor Drive",
+    "venueKey": "4665-manor-drive",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [
+      "free-admission"
+    ],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://cityofeagan.com/holzfarm",
+    "description": "As was tradition in the 1940’s families would go ‘visiting’ on Sunday afternoons. Visit with us at Holz Farm and enjoy special cookies in the farmhouse and beautiful quilts on display. This is a free event, no registration required.",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/holzfarm",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "56f3ecdf1b44",
+    "title": "Design a Book Haul Bag at Wescott Library",
+    "start": "2025-08-19T19:00:00-05:00",
+    "end": "2025-08-19T19:30:00-05:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/design-book-haul-bag",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/design-book-haul-bag",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "502e74eafbbb",
+    "title": "Eagan Market Fest",
+    "start": "2025-08-20T16:00:00-05:00",
+    "end": "2025-08-20T20:00:00-05:00",
+    "allDay": false,
+    "venue": "1507 Central Pkwy",
+    "venueKey": "1507-central-pkwy",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "kids"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "Join us for Community Night at Eagan Market Fest! Visit with over 20 local businesses and organizations plus the regular market vendors! Learn about volunteer opportunities, upcoming events and much more! Stop by the Information Tent to learn more about: · Kids Power of Produce (POP) Club · SNAP/...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "5193cc8d61ff",
+    "title": "Eagan Market Fest",
+    "start": "2025-08-27T16:00:00-05:00",
+    "end": "2025-08-27T20:00:00-05:00",
+    "allDay": false,
+    "venue": "1507 Central Pkwy",
+    "venueKey": "1507-central-pkwy",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "kids"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "is your one-stop shop for locally made products. Produce, honey, popcorn, cheese and so much more is available each week. There is still plenty of time to enjoy all the things that Eagan Market Fest has to offer. Stay up to date with the latest Eagan Market Fest happenings. Stop by the Informatio...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "c26dd53931d9",
+    "title": "Hmong Weaving at the Minnesota State Fair",
+    "start": "2025-08-30T11:00:00-05:00",
+    "end": "2025-08-30T17:00:00-05:00",
+    "allDay": false,
+    "venue": "Hmong Museum",
+    "venueKey": "hmong-museum",
+    "city": "Saint Paul",
+    "category": "festivals",
+    "tags": [
+      "fair"
+    ],
+    "size": "XL",
+    "url": "https://www.hmongmuseummn.org/calendar/event-one-c3xka",
+    "sources": [
+      {
+        "name": "hmong-museum",
+        "url": "https://www.hmongmuseummn.org/calendar/event-one-c3xka",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  }
+]

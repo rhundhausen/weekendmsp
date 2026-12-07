@@ -1,0 +1,697 @@
+[
+  {
+    "id": "cb7f572c4ce5",
+    "title": "Eagan Market Fest",
+    "start": "2025-09-03T16:00:00-05:00",
+    "end": "2025-09-03T19:00:00-05:00",
+    "allDay": false,
+    "venue": "4391 Lexington Avenue",
+    "venueKey": "4391-lexington-avenue",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "kids"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "is Growing! Wednesdays | September 3, 10, 17, 24, October 1, 8 4:00 – 7:00 p.m. | Goat Hill Park (4391 Lexington Ave S) www.cityofeagan.com/marketfest Eagan Market Fest is moving to Goat Hill Park (4391 Lexington Ave) for the fall! There is still plenty of great produce and local goods to shop fo...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "dd5d05fd8fed",
+    "title": "Eagan Market Fest",
+    "start": "2025-09-10T16:00:00-05:00",
+    "end": "2025-09-10T19:00:00-05:00",
+    "allDay": false,
+    "venue": "4391 Lexington Avenue",
+    "venueKey": "4391-lexington-avenue",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "kids"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "is Growing! Wednesdays | September 3, 10, 17, 24, October 1, 8 4:00 – 7:00 p.m. | Goat Hill Park (4391 Lexington Ave S) www.cityofeagan.com/marketfest Eagan Market Fest is moving to Goat Hill Park (4391 Lexington Ave) for the fall! There is still plenty of great produce and local goods to shop fo...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "e8b24a2cc752",
+    "title": "ALMOST FAMOUS (25th Anniversary)",
+    "start": "2025-09-10T19:00:00-05:00",
+    "end": "2025-09-10T21:00:00-05:00",
+    "allDay": false,
+    "venue": "Trylon Cinema",
+    "venueKey": "trylon-cinema",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.soundunseen.com/events/almost-famous-25th-anniversary",
+    "sources": [
+      {
+        "name": "sound-unseen",
+        "url": "https://www.soundunseen.com/events/almost-famous-25th-anniversary",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "8337008f4426",
+    "title": "Qigong Tai Chi Workshop at Caponi Park",
+    "start": "2025-09-13T09:00:00-05:00",
+    "end": "2025-09-13T11:00:00-05:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "learning-business",
+    "tags": [
+      "workshop"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/tai-chi-1",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/tai-chi-1",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "202cb729d7d5",
+    "title": "Grand Opening Celebration at Eagan Art House",
+    "start": "2025-09-13T12:00:00-05:00",
+    "end": "2025-09-13T16:00:00-05:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [
+      "public-meeting"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/art-house-grand-opening",
+    "description": "Activities include: \"Art on Fire\": Raku Firing Eagan High School Choirs Entertainment Food Trucks",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/art-house-grand-opening",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "ab39e116efd4",
+    "title": "Retratos de Mascotas at Westcott Library",
+    "start": "2025-09-13T13:30:00-05:00",
+    "end": "2025-09-13T16:00:00-05:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/retratos-de-mascotas",
+    "description": "(Presentada en Español/Presented in Spanish)",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/retratos-de-mascotas",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "a7fbe16a23cd",
+    "title": "Mosaic Making Workshop at Caponi Art Park",
+    "start": "2025-09-14T13:00:00-05:00",
+    "end": "2025-09-14T15:00:00-05:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "learning-business",
+    "tags": [
+      "workshop"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/mosaic-making-workshop-sept-14",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/mosaic-making-workshop-sept-14",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "4d621dedda09",
+    "title": "Guided Tours at Caponi Art Park",
+    "start": "2025-09-14T15:00:00-05:00",
+    "end": "2025-09-14T16:00:00-05:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "outdoors-recreation",
+    "tags": [
+      "tour"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/guided-tours-at-caponi-art-park-sept-14",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/guided-tours-at-caponi-art-park-sept-14",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "f5000ed57a2b",
+    "title": "Qigong Tai Chi Workshop at Caponi Park",
+    "start": "2025-09-15T18:00:00-05:00",
+    "end": "2025-09-15T19:00:00-05:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "learning-business",
+    "tags": [
+      "workshop"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/tai-chi-20",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/tai-chi-20",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "f92570613ea8",
+    "title": "Design a Book Haul Bag at Westcott Library",
+    "start": "2025-09-16T18:00:00-05:00",
+    "end": "2025-09-16T19:30:00-05:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/design-a-bag",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/design-a-bag",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "315b235c7b69",
+    "title": "Eagan Market Fest",
+    "start": "2025-09-17T16:00:00-05:00",
+    "end": "2025-09-17T19:00:00-05:00",
+    "allDay": false,
+    "venue": "4391 Lexington Avenue",
+    "venueKey": "4391-lexington-avenue",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "kids"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "is Growing! Wednesdays | September 3, 10, 17, 24, October 1, 8 4:00 – 7:00 p.m. | Goat Hill Park (4391 Lexington Ave S) www.cityofeagan.com/marketfest Eagan Market Fest is moving to Goat Hill Park (4391 Lexington Ave) for the fall! There is still plenty of great produce and local goods to shop fo...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "e091f5364451",
+    "title": "Qigong Tai Chi Workshop at Caponi Park",
+    "start": "2025-09-17T18:00:00-05:00",
+    "end": "2025-09-17T19:00:00-05:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "learning-business",
+    "tags": [
+      "workshop"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/tai-chi-21",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/tai-chi-21",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "81e5d8faf95b",
+    "title": "Qigong Tai Chi Workshop at Caponi Park",
+    "start": "2025-09-19T18:00:00-05:00",
+    "end": "2025-09-19T19:00:00-05:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "learning-business",
+    "tags": [
+      "workshop"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/tai-chi-22",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/tai-chi-22",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "a61857ed9f2b",
+    "title": "Outdoor Movie Night",
+    "start": "2025-09-19T19:15:00-05:00",
+    "end": "2025-09-19T21:15:00-05:00",
+    "allDay": false,
+    "venue": "4425 Sandstone Drive",
+    "venueKey": "4425-sandstone-drive",
+    "city": "Eagan",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/outdoor-movie-night-2",
+    "description": "September 19, 2025 Rahn Elementary School | 4424 Sandstone Drive, Eagan, MN 55122 Join us for a night under the stars at Outdoor Movie Night! Presented in partnership with Rahn Elementary School, Eagan Parks & Recreation will be screening the movie, \"The Wild Robot.\" Bring your blankets and lawn...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/outdoor-movie-night-2",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "6bf3b2edf2da",
+    "title": "Forest Bathing, Caponi Art Park",
+    "start": "2025-09-20T09:00:00-05:00",
+    "end": "2025-09-20T11:00:00-05:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/forest-bathing",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/forest-bathing",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "9bd1a8a0aa95",
+    "title": "Tie Dye Event, Advent UMC with Dakota Center for the Arts",
+    "start": "2025-09-20T10:00:00-05:00",
+    "end": "2025-09-20T13:00:00-05:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/tie-dye-with-dakota-center-for-the-arts",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/tie-dye-with-dakota-center-for-the-arts",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "121b5361324f",
+    "title": "Harvest Festival",
+    "start": "2025-09-20T11:00:00-05:00",
+    "end": "2025-09-20T15:00:00-05:00",
+    "allDay": false,
+    "venue": "4665 Manor Drive",
+    "venueKey": "4665-manor-drive",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "pumpkin-patch"
+    ],
+    "size": "L",
+    "costTier": "$",
+    "url": "https://cityofeagan.com/discovereagan.com",
+    "description": "Saturday, September 20, 2025 11:00 a.m. – 3:00 p.m. Visit Historic Holz Farm for hayrides, live music, animals, demonstrations and more. A special fiddling contest will take place at 1:00 p.m. Tickets required for all individuals 12 months and older and are available at discovereagan.com or onsite.",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/discovereagan.com",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "364e93e85415",
+    "title": "Mosaic Making Workshop, Caponi Art Park",
+    "start": "2025-09-20T13:00:00-05:00",
+    "end": "2025-09-20T15:00:00-05:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "learning-business",
+    "tags": [
+      "workshop"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/mosaic-making-workshop-sept-20",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/mosaic-making-workshop-sept-20",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "6e7234601c18",
+    "title": "Guided Tours at Caponi Art Park",
+    "start": "2025-09-20T15:00:00-05:00",
+    "end": "2025-09-20T16:00:00-05:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "outdoors-recreation",
+    "tags": [
+      "tour"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/guided-tours-at-caponi-art-park-sept-20",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/guided-tours-at-caponi-art-park-sept-20",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "8a6662bdcb0c",
+    "title": "\"Beethoven, Brahms, and Broadway!\" at Saints Martha & Mary Episcopal Church",
+    "start": "2025-09-20T19:30:00-05:00",
+    "end": "2025-09-20T20:30:00-05:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "performing-arts",
+    "tags": [
+      "musical"
+    ],
+    "size": "M",
+    "url": "https://cityofeagan.com/things-to-do/beethoven-brahms-and-broadway-at-saints-martha-mary-episcopal-church",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/beethoven-brahms-and-broadway-at-saints-martha-mary-episcopal-church",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "3187b463a973",
+    "title": "Free Sound Bath",
+    "start": "2025-09-21T19:00:00-05:00",
+    "end": "2025-09-21T20:00:00-05:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/free-sound-bath",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/free-sound-bath",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "85c7f60a8ac1",
+    "title": "Qigong Tai Chi Workshop at Caponi Park",
+    "start": "2025-09-22T18:00:00-05:00",
+    "end": "2025-09-22T19:00:00-05:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "learning-business",
+    "tags": [
+      "workshop"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/tai-chi-23",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/tai-chi-23",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "c724b7db812c",
+    "title": "Eagan Market Fest",
+    "start": "2025-09-24T16:00:00-05:00",
+    "end": "2025-09-24T19:00:00-05:00",
+    "allDay": false,
+    "venue": "4391 Lexington Avenue",
+    "venueKey": "4391-lexington-avenue",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "kids"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "is Growing! Wednesdays | September 3, 10, 17, 24, October 1, 8 4:00 – 7:00 p.m. | Goat Hill Park (4391 Lexington Ave S) www.cityofeagan.com/marketfest Eagan Market Fest is moving to Goat Hill Park (4391 Lexington Ave) for the fall! There is still plenty of great produce and local goods to shop fo...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "778cfbecb328",
+    "title": "Art Extravaganza at Westcott Library",
+    "start": "2025-09-24T17:00:00-05:00",
+    "end": "2025-09-24T19:30:00-05:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/art-extravaganza",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/art-extravaganza",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "dd1f239df202",
+    "title": "Qigong Tai Chi Workshop at Caponi Park",
+    "start": "2025-09-24T18:00:00-05:00",
+    "end": "2025-09-24T19:00:00-05:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "learning-business",
+    "tags": [
+      "workshop"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/tai-chi-24",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/tai-chi-24",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "d9da2d8a3a12",
+    "title": "Qigong Tai Chi Workshop at Caponi Park",
+    "start": "2025-09-26T18:00:00-05:00",
+    "end": "2025-09-26T19:00:00-05:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "learning-business",
+    "tags": [
+      "workshop"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/tai-chi-25",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/tai-chi-25",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "a89fec3013f3",
+    "title": "Qigong Tai Chi Workshop at Caponi Park",
+    "start": "2025-09-27T09:00:00-05:00",
+    "end": "2025-09-27T11:00:00-05:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "learning-business",
+    "tags": [
+      "workshop"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/tai-chi-26",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/tai-chi-26",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "e6c331f475a0",
+    "title": "Eagan Film Festival at Emagine Theater Eagan",
+    "start": "2025-09-27T10:00:00-05:00",
+    "end": "2025-09-27T22:00:00-05:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "film"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/things-to-do/eagan-film-festival-at-emagine-theater-eagan",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/eagan-film-festival-at-emagine-theater-eagan",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "0fc66df56730",
+    "title": "Mosaic Unveiling & Celebration at Caponi Art Park",
+    "start": "2025-09-27T13:00:00-05:00",
+    "end": "2025-09-27T15:00:00-05:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/mosaic-unveiling-celebration",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/mosaic-unveiling-celebration",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "ea29ad3d962e",
+    "title": "Pet Portraits at Westcott Library",
+    "start": "2025-09-27T13:00:00-05:00",
+    "end": "2025-09-27T15:30:00-05:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/pet-portraits-at-westcott-library",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/pet-portraits-at-westcott-library",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "id": "e695a1bbf222",
+    "title": "First Friday Fun at the Eagan Art House",
+    "start": "2026-03-06T17:30:00-06:00",
+    "end": "2026-03-06T19:00:00-06:00",
+    "allDay": false,
+    "venue": "3981 Lexington Avenue South",
+    "venueKey": "3981-lexington-avenue-south",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/eaganarthouse.org",
+    "description": "Join the Eagan Art House team for some creative fun! Drop in anytime between 5:30 - 7 pm. No registration required, all supplies provided. This month's activity will be Playing with Pattern = Shibori Inspired Bandanans! The Eagan Art House is located at 3981 Lexington Ave S and encourages everyon...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/eaganarthouse.org",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "45d216d817ac",
+    "title": "Indoor Market",
+    "start": "2026-03-11T16:00:00-05:00",
+    "end": "2026-03-11T19:00:00-05:00",
+    "allDay": false,
+    "venue": "1501  Central Parkway",
+    "venueKey": "1501-central-parkway",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "Wednesday, March 11 4:00-7:00 p.m. Eagan Community Center Stock your pantry with your favorite local goods or try something new from Eagan’s Indoor Market! You will find, cheese, frozen pork and strudel, baked goods, sauces, canned goods, coffee and more! The vendor list will be posted the week o...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "6ddaee7e6367",
+    "title": "Old Joy (20th Anniversary)",
+    "start": "2026-03-11T19:00:00-05:00",
+    "end": "2026-03-11T21:00:00-05:00",
+    "allDay": false,
+    "venue": "Trylon Cinema",
+    "venueKey": "trylon-cinema",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.soundunseen.com/events/old-joy-20th-anniversary",
+    "sources": [
+      {
+        "name": "sound-unseen",
+        "url": "https://www.soundunseen.com/events/old-joy-20th-anniversary",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "238bb712b73e",
+    "title": "Teen Late Skate | Ages 14+",
+    "start": "2026-03-13T19:00:00-05:00",
+    "end": "2026-03-13T20:30:00-05:00",
+    "allDay": false,
+    "venue": "3870 Pilot Knob Road",
+    "venueKey": "3870-pilot-knob-road",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://cityofeagan.com/things-to-do/teen-late-skate-ages-14",
+    "description": "Teen Late Skate | Ages 14+ Friday, March 13 | 7-8:30 p.m. Bring your friends, enjoy the music, and light up the ice with glow accessories. It’s the perfect way to kick off the weekend. No registration is required.",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/teen-late-skate-ages-14",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "0548d1721ec0",
+    "title": "Sustainable Eagan Academy",
+    "start": "2026-03-19T18:30:00-05:00",
+    "end": "2026-03-19T20:00:00-05:00",
+    "allDay": false,
+    "venue": "1501  Central Parkway",
+    "venueKey": "1501-central-parkway",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/cityofeagan.com/sustainableeaganacademy",
+    "description": "Riding Green: eBikes & eCargo Bikes Learn from an e-bike expert and local bike shop owner as they share insights on e-bikes and essential accessory equipment. Bring your questions and get answers on local regulations, best practices, and tips for riding and maintaining your e-bike in the city. Re...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/sustainableeaganacademy",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  }
+]

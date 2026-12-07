@@ -1,0 +1,71 @@
+[
+  {
+    "id": "12665925200a",
+    "title": "Ice Fishing Fest",
+    "start": "2025-02-01T13:00:00-06:00",
+    "end": "2025-02-01T15:00:00-06:00",
+    "allDay": false,
+    "venue": "4665 Manor Drive",
+    "venueKey": "4665-manor-drive",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "fishing"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/things-to-do/ice-fishing-fest-2",
+    "description": "FREE! No experience necessary Rods & bait provided (while supplies last!) No fishing license required during the event You should bring:> Snacks> Warm clothing> Sturdy footwear> A bucket or chair to sit on In case of inclement weather, the event will be delayed 1 week. Call the Weather Hotline at...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/ice-fishing-fest-2",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "109d5b316035",
+    "title": "Eagan's Indoor Market",
+    "start": "2025-02-12T16:00:00-06:00",
+    "end": "2025-02-12T19:00:00-06:00",
+    "allDay": false,
+    "venue": "1501  Central Parkway",
+    "venueKey": "1501-central-parkway",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "Get your favorite local goods on select Wednesday’s in the Oaks Banquet Rooms at the Eagan Community Center. You will find bread, baked goods, sauces, cheese, body products, artisan items and more! Stay up to date by subscribing to the Market Fest email list at cityofeagan.com/marketfest.",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "141d99bf59f2",
+    "title": "Sustainable Eagan Academy",
+    "start": "2025-02-27T19:00:00-06:00",
+    "end": "2025-02-27T20:30:00-06:00",
+    "allDay": false,
+    "venue": "3830 Pilot Knob Road",
+    "venueKey": "3830-pilot-knob-road",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/sustainableeaganacademy",
+    "description": "Join us for this month's session on electric vehicles (EVs) to learn how they can reduce your carbon emissions while saving money on fuel and maintenance. For more information about upcoming sessions, visit cityofeagan.com/sustainableeaganacademy",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/sustainableeaganacademy",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  }
+]

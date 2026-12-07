@@ -1,0 +1,388 @@
+[
+  {
+    "id": "6fb18ad74bae",
+    "title": "Coffee on the Front Porch",
+    "start": "2025-06-04T09:00:00-05:00",
+    "end": "2025-06-04T10:30:00-05:00",
+    "allDay": false,
+    "venue": "4665 Manor Drive",
+    "venueKey": "4665-manor-drive",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [
+      "free-admission"
+    ],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://cityofeagan.com/holzfarm",
+    "description": "Enjoy a relaxing morning sipping coffee and having conversation on the pristine grounds of Holz Farm. This is a free event, no registration required.",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/holzfarm",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "a60c9d1f5e85",
+    "title": "Eagan Market Fest",
+    "start": "2025-06-04T16:00:00-05:00",
+    "end": "2025-06-04T20:00:00-05:00",
+    "allDay": false,
+    "venue": "1507 Central Pkwy",
+    "venueKey": "1507-central-pkwy",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "kids"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "While we wait for the arrival of fresh produce, don’t forget about the other great products that Eagan Market Fest has to offer. Sauces, baked goods, body products, frozen pork and so much more! Purchase dinner from one of the locally owned concession vendors and enjoy the concert at the bandshel...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "599c468face0",
+    "title": "Lakefest",
+    "start": "2025-06-10T16:00:00-05:00",
+    "end": "2025-06-10T19:00:00-05:00",
+    "allDay": false,
+    "venue": "1629 Murphy Parkway",
+    "venueKey": "1629-murphy-parkway",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [
+      "family-friendly",
+      "free-admission"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/lakefest-2",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/lakefest-2",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ],
+    "description": "Join us to learn fishing basics from shore, learn about aquatic life, play games, and build water-themed craft projects. Free snacks while supplies last. This is a free event; no registration required, no fishing license required for anyone during this event (fishing is catch and release only). W...",
+    "costTier": "free"
+  },
+  {
+    "id": "45db5a9f8811",
+    "title": "Eagan Market Fest",
+    "start": "2025-06-11T16:00:00-05:00",
+    "end": "2025-06-11T20:00:00-05:00",
+    "allDay": false,
+    "venue": "1507 Central Pkwy",
+    "venueKey": "1507-central-pkwy",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "kids"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "While we wait for the arrival of fresh produce, don’t forget about the other great products that Eagan Market Fest has to offer. Sauces, baked goods, body products, frozen pork and so much more! Purchase dinner from one of the locally owned concession vendors and enjoy the concert at the bandshel...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "6791476b5f0d",
+    "title": "MYSTERIOUS SKIN (20th Anniversary)",
+    "start": "2025-06-11T19:00:00-05:00",
+    "end": "2025-06-11T21:00:00-05:00",
+    "allDay": false,
+    "venue": "Trylon Cinema",
+    "venueKey": "trylon-cinema",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.soundunseen.com/events/mysterious-skin-20th-anniversary",
+    "sources": [
+      {
+        "name": "sound-unseen",
+        "url": "https://www.soundunseen.com/events/mysterious-skin-20th-anniversary",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "5145248394b4",
+    "title": "Holz Farm Old Fashioned Picnic",
+    "start": "2025-06-17T17:30:00-05:00",
+    "end": "2025-06-17T19:30:00-05:00",
+    "allDay": false,
+    "venue": "4665 Manor Drive",
+    "venueKey": "4665-manor-drive",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [
+      "free-admission"
+    ],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://cityofeagan.com/holzfarm",
+    "description": "Bring your picnic dinner and explore the grounds of Holz Farm. Learn about the Holz family and the property from Friends of the Farm members. This is a free event, no registration required.",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/holzfarm",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "2acc8f26a810",
+    "title": "Series All Play",
+    "start": "2025-06-17T18:00:00-05:00",
+    "end": "2025-06-17T19:30:00-05:00",
+    "allDay": false,
+    "venue": "1950 Gold Trail",
+    "venueKey": "1950-gold-trail",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [
+      "free-admission"
+    ],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://cityofeagan.com/all-play",
+    "description": "Join us weekly for some fun at Series All Play! We welcome and encourage people of all abilities to participate in our programs to try new activities. This series is free and open to the public. No registration required. In the event of rain, program will be cancelled. View specific dates for vis...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/all-play",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "66aa33da33ad",
+    "title": "Eagan Market Fest",
+    "start": "2025-06-18T16:00:00-05:00",
+    "end": "2025-06-18T20:00:00-05:00",
+    "allDay": false,
+    "venue": "1507 Central Pkwy",
+    "venueKey": "1507-central-pkwy",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "kids"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "Join us for Community Night at Eagan Market Fest! Visit with over 20 local businesses and organizations plus the regular market vendors! Learn about volunteer opportunities, upcoming events and much more! Stop by the Information Tent to learn more about: · Kids Power of Produce (POP) Club · SNAP/...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "3863f25ce2e0",
+    "title": "Spark! Puppet Show at Eagan Market Fest",
+    "start": "2025-06-18T17:00:00-05:00",
+    "end": "2025-06-18T19:00:00-05:00",
+    "allDay": false,
+    "venue": "1501  Central Parkway",
+    "venueKey": "1501-central-parkway",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "kids"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/eah-spark-puppets",
+    "description": "The Spark! Mobile brings daily puppet performances for kids and the young at heart to a park near you. Tonight we are bringing two performances to Eagan Market Fest! The Spark! Team presents original stories with your favorite puppet friends in neighborhood parks all summer long. Free puppet show...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/eah-spark-puppets",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "66e2a95f216c",
+    "title": "Crafternoon Fun - Event for Teens, by Teens!",
+    "start": "2025-06-21T13:00:00-05:00",
+    "end": "2025-06-21T15:00:00-05:00",
+    "allDay": false,
+    "venue": "3981 Lexington Avenue South",
+    "venueKey": "3981-lexington-avenue-south",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/teen",
+    "description": "Saturday, June 21 from 1 - 3 p.m. - Free Eagan Art House (3981 Lexington Ave South) Ages 14-18, For Teens, By Teens Got a craft project you’re stuck on or just need a place to get creative? Bring it to Crafternoon Fun and get to crafting! Whether you’re starting something new or finishing an ongo...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/teen",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "c004f02cdd20",
+    "title": "Juneteenth Celebration",
+    "start": "2025-06-22T15:00:00-05:00",
+    "end": "2025-06-22T19:00:00-05:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [
+      "family-friendly"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/juneteenth-2025",
+    "description": "Join the community at Viking Lakes on June 22nd for Eagan’s Juneteenth Celebration, a vibrant event honoring Black history, culture, and freedom! Enjoy live music, cultural performances, delicious food, local Black-owned businesses, family-friendly activities, and more. Don’t miss this opportunit...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/juneteenth-2025",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "025147b074d5",
+    "title": "Harmonica Lesson at Music in the Park",
+    "start": "2025-06-24T18:30:00-05:00",
+    "end": "2025-06-24T19:00:00-05:00",
+    "allDay": false,
+    "venue": "1507 Central Pkwy",
+    "venueKey": "1507-central-pkwy",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/harmonica-lesson-at-music-in-the-park",
+    "description": "Eagan Festival Grounds Pavilion at the Eagan Community Center - 1501 Central Parkway Participate in a free harmonica workshop before the Music in the Park performance. Minnesota Blues society instructor Everett Smithson will lead a free 30-minute harmonica workshop for those ages 5 and above. Par...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/harmonica-lesson-at-music-in-the-park",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "4cff71315880",
+    "title": "Music in the Park",
+    "start": "2025-06-24T19:00:00-05:00",
+    "end": "2025-06-24T20:00:00-05:00",
+    "allDay": false,
+    "venue": "1507 Central Pkwy",
+    "venueKey": "1507-central-pkwy",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/music-in-the-park-2",
+    "description": "Eagan Rotary Bandshell at the Eagan Community Center - 1501 Central Parkway The first of the summer Music in the Park series will feature the Everett Smithson Band. They will take you on a musical trip down the Mississippi River with Zydeco, Louisiana Soul, Blues Tex Mex and funky roots music. A...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/music-in-the-park-2",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "e7d6a8a75555",
+    "title": "Eagan Market Fest",
+    "start": "2025-06-25T16:00:00-05:00",
+    "end": "2025-06-25T20:00:00-05:00",
+    "allDay": false,
+    "venue": "1507 Central Pkwy",
+    "venueKey": "1507-central-pkwy",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "kids"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "While we wait for the arrival of fresh produce, don’t forget about the other great products that Eagan Market Fest has to offer. Sauces, baked goods, body products, frozen pork and so much more! Purchase dinner from one of the locally owned concession vendors and enjoy the concert at the bandshel...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "1d94542f2b06",
+    "title": "Series All Play",
+    "start": "2025-06-26T18:00:00-05:00",
+    "end": "2025-06-26T19:30:00-05:00",
+    "allDay": false,
+    "venue": "3340 Coachman Road",
+    "venueKey": "3340-coachman-road",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [
+      "free-admission"
+    ],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://cityofeagan.com/all-play",
+    "description": "Join us weekly for some fun at Series All Play! We welcome and encourage people of all abilities to participate in our programs to try new activities. This series is free and open to the public. No registration required. In the event of rain, program will be cancelled. View specific dates for vis...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/all-play",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "c18c961873ec",
+    "title": "Community Story Trail",
+    "start": "2025-06-29T13:00:00-05:00",
+    "end": "2025-06-29T15:00:00-05:00",
+    "allDay": false,
+    "venue": "3995 Lexington Avenue South",
+    "venueKey": "3995-lexington-avenue-south",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/community-story-trail-4",
+    "description": "COMMUNITY STORY TRAIL Sunday, June 29 from 1 – 3 p.m. Patrick Eagan Park (3995 Lexington Ave S) Bring your sturdy walking shoes to enjoy a self-guided story placed along the natural trail at Patrick Eagan Park, and for an added challenge, look for hidden animals. Will you be able to find them all...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/community-story-trail-4",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  }
+]

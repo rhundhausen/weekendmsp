@@ -1,0 +1,200 @@
+[
+  {
+    "id": "7f74632e1b35",
+    "title": "First Friday Fun at the Eagan Art House",
+    "start": "2026-01-02T17:30:00-06:00",
+    "end": "2026-01-02T19:00:00-06:00",
+    "allDay": false,
+    "venue": "3981 Lexington Avenue South",
+    "venueKey": "3981-lexington-avenue-south",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/eaganarthouse.org",
+    "description": "Join the Eagan Art House team for some creative fun! Drop in anytime between 5:30 - 7 pm. No registration required, all supplies provided. This month's activity will be paper bag luminaries! The Eagan Art House is located at 3981 Lexington Ave S and encourages everyone to live creatively through...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/eaganarthouse.org",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "a296b1ed6e91",
+    "title": "Community Ice Night",
+    "start": "2026-01-09T18:00:00-06:00",
+    "end": "2026-01-09T21:00:00-06:00",
+    "allDay": false,
+    "venue": "4391 Lexington Avenue",
+    "venueKey": "4391-lexington-avenue",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/things-to-do/community-ice-night",
+    "description": "Friday, January 9 6-9p.m. Free | Goat Hill Park Lace up your skates for an evening of open skating, a bonfire, snacks and outdoor winter games! Open skate with no sticks or pucks will be on the covered rink. The north rink will have winter games like ice bowling and hungry hippo with youth pick u...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/community-ice-night",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "6cbeecf2f6b5",
+    "title": "Eagan's Indoor Market",
+    "start": "2026-01-14T16:00:00-06:00",
+    "end": "2026-01-14T19:00:00-06:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "Eagan’s Indoor Market Wednesdays from 4:00 - 7:00 p.m. at the Eagan Community Center (1501 Central Parkway) 2026 Dates: January 14, February 11, March 11, April 8 Get your favorite local goods on select Wednesday’s in the Oaks Banquet Rooms at the Eagan Community Center. You will find bread, bake...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "eeb4e7368db6",
+    "title": "Indoor Market",
+    "start": "2026-01-14T16:00:00-06:00",
+    "end": "2026-01-14T19:00:00-06:00",
+    "allDay": false,
+    "venue": "1501  Central Parkway",
+    "venueKey": "1501-central-parkway",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+    "description": "Wednesday, January 14, 2025 4-7 p.m. Eagan Community Center Make your New Year’s resolution to shop local! Visit the Indoor Market for a variety of locally made items. You will find frozen strudel, frozen pork, cheese, baked goods, honey, body products and more! Visit cityofeagan.com/marketfest f...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/marketfest",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "e2a3045acd6c",
+    "title": "The Gits - 20th Anniversary Edition",
+    "start": "2026-01-14T19:00:00-06:00",
+    "end": "2026-01-14T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Trylon Cinema",
+    "venueKey": "trylon-cinema",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.soundunseen.com/events/the-gits",
+    "sources": [
+      {
+        "name": "sound-unseen",
+        "url": "https://www.soundunseen.com/events/the-gits",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "9612838cdbf5",
+    "title": "AGE OF AUDIO (With director Q&A)",
+    "start": "2026-01-18T16:15:00-06:00",
+    "end": "2026-01-18T18:15:00-06:00",
+    "allDay": false,
+    "venue": "AFS Cinema",
+    "venueKey": "afs-cinema",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.soundunseen.com/events/age-of-audio-with-director-qa",
+    "sources": [
+      {
+        "name": "sound-unseen",
+        "url": "https://www.soundunseen.com/events/age-of-audio-with-director-qa",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "fb54b9288420",
+    "title": "Billy Event",
+    "start": "2026-01-20T13:00:00-06:00",
+    "end": "2026-01-20T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Hmong Museum",
+    "venueKey": "hmong-museum",
+    "city": "Saint Paul",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.hmongmuseummn.org/calendar/hmong",
+    "sources": [
+      {
+        "name": "hmong-museum",
+        "url": "https://www.hmongmuseummn.org/calendar/hmong",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "7ca5eff438be",
+    "title": "Sustainable Eagan Academy",
+    "start": "2026-01-29T18:30:00-06:00",
+    "end": "2026-01-29T20:00:00-06:00",
+    "allDay": false,
+    "venue": "1501  Central Parkway",
+    "venueKey": "1501-central-parkway",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/cityofeagan.com/sustainableeaganacademy",
+    "description": "Reducing Waste & Toxins at Home Discover practical ways to recycle more effectively and make your home safer with sustainable cleaning practices alongside recycling experts. Participants will create their own green cleaning solution to take home, gaining hands-on experience and eco-friendly tips....",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/cityofeagan.com/sustainableeaganacademy",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "244c388109ce",
+    "title": "Frosty Festival and Fishing",
+    "start": "2026-01-31T12:00:00-06:00",
+    "end": "2026-01-31T15:00:00-06:00",
+    "allDay": false,
+    "venue": "1629 Murphy Parkway",
+    "venueKey": "1629-murphy-parkway",
+    "city": "Eagan",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "fishing"
+    ],
+    "size": "L",
+    "url": "https://cityofeagan.com/things-to-do/frosty-festival-and-fishing",
+    "description": "Frosty Festival and Fishing Saturday, January 31, 2025 Noon-3 p.m. | Free Blackhawk Park Bundle up and join us for an afternoon of winter fun! Try your hand at ice fishing, play hungry hippos on the ice, build a snowman in the Snow Sculpture Zone and warm up by the fire with smores and hot cocoa!...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/frosty-festival-and-fishing",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  }
+]
