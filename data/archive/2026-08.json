@@ -1,5 +1,70 @@
 [
   {
+    "id": "916b98f1b44c",
+    "title": "Ripple Effects",
+    "start": "2026-08-01T17:00:00-05:00",
+    "end": "2026-08-01T19:00:00-05:00",
+    "allDay": false,
+    "venue": "Capitol Region Watershed District",
+    "venueKey": "capitol-region-watershed-district",
+    "city": "Saint Paul",
+    "category": "performing-arts",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.ananyadancetheatre.org/events/ripple-effects-1",
+    "sources": [
+      {
+        "name": "ananya-dance-theatre",
+        "url": "https://www.ananyadancetheatre.org/events/ripple-effects-1",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
+    "id": "c49ab42a013a",
+    "title": "Open Rehearsal",
+    "start": "2026-08-02T13:00:00-05:00",
+    "end": "2026-08-02T14:30:00-05:00",
+    "allDay": false,
+    "venue": "Shawngrām Institute for Performance & Social Justice",
+    "venueKey": "shawngram-institute-for-performance-and-social-justice",
+    "city": "Saint Paul",
+    "category": "performing-arts",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.ananyadancetheatre.org/events/open-rehearsal-1",
+    "sources": [
+      {
+        "name": "ananya-dance-theatre",
+        "url": "https://www.ananyadancetheatre.org/events/open-rehearsal-1",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
+    "id": "a604603e66e1",
+    "title": "Kids Hour",
+    "start": "2026-08-02T16:00:00-05:00",
+    "end": "2026-08-02T18:00:00-05:00",
+    "allDay": false,
+    "venue": "Somali Musuem",
+    "venueKey": "somali-musuem",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://www.somalimuseum.org/events/young-makers-hgjah-gtrsj-y9lww-ty6t9-hekbh-ncxf9",
+    "sources": [
+      {
+        "name": "somali-museum-of-minnesota",
+        "url": "https://www.somalimuseum.org/events/young-makers-hgjah-gtrsj-y9lww-ty6t9-hekbh-ncxf9",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
     "id": "becbc3a39deb",
     "title": "National Night Out",
     "start": "2026-08-04T17:00:00-05:00",
@@ -21,6 +86,115 @@
     ]
   },
   {
+    "id": "e340442470a7",
+    "title": "Weaving Class",
+    "start": "2026-08-08T14:00:00-05:00",
+    "end": "2026-08-08T16:00:00-05:00",
+    "allDay": false,
+    "venue": "Somali Museum",
+    "venueKey": "somali-museum",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.somalimuseum.org/events/weaving-class-k53sl",
+    "sources": [
+      {
+        "name": "somali-museum-of-minnesota",
+        "url": "https://www.somalimuseum.org/events/weaving-class-k53sl",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
+    "id": "96937b98e27e",
+    "title": "Kids Hour",
+    "start": "2026-08-09T16:00:00-05:00",
+    "end": "2026-08-09T18:00:00-05:00",
+    "allDay": false,
+    "venue": "Somali Musuem",
+    "venueKey": "somali-musuem",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://www.somalimuseum.org/events/young-makers-hgjah-gtrsj-y9lww-ty6t9-hekbh-ncxf9-wjlcs",
+    "sources": [
+      {
+        "name": "somali-museum-of-minnesota",
+        "url": "https://www.somalimuseum.org/events/young-makers-hgjah-gtrsj-y9lww-ty6t9-hekbh-ncxf9-wjlcs",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
+    "id": "03bb97d1b7d6",
+    "title": "Open Dance: Traditional",
+    "start": "2026-08-14T17:00:00-05:00",
+    "end": "2026-08-14T19:00:00-05:00",
+    "allDay": false,
+    "venue": "Somali Museum of Minnesota",
+    "venueKey": "somali-museum-of-minnesota",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.somalimuseum.org/events/open-dance-5mgtn-t5dzm-4kgd9-3jzl6",
+    "sources": [
+      {
+        "name": "somali-museum-of-minnesota",
+        "url": "https://www.somalimuseum.org/events/open-dance-5mgtn-t5dzm-4kgd9-3jzl6",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
+    "id": "a05938bf829c",
+    "title": "Kids Hour",
+    "start": "2026-08-16T16:00:00-05:00",
+    "end": "2026-08-16T18:00:00-05:00",
+    "allDay": false,
+    "venue": "Somali Musuem",
+    "venueKey": "somali-musuem",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://www.somalimuseum.org/events/young-makers-hgjah-gtrsj-y9lww-ty6t9-hekbh-ncxf9-wjlcs-nxbzr",
+    "sources": [
+      {
+        "name": "somali-museum-of-minnesota",
+        "url": "https://www.somalimuseum.org/events/young-makers-hgjah-gtrsj-y9lww-ty6t9-hekbh-ncxf9-wjlcs-nxbzr",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
+    "id": "009c6ce9205c",
+    "title": "Open Company Training",
+    "start": "2026-08-19T16:30:00-05:00",
+    "end": "2026-08-19T17:45:00-05:00",
+    "allDay": false,
+    "venue": "Shawngrām Institute for Performance & Social Justice",
+    "venueKey": "shawngram-institute-for-performance-and-social-justice",
+    "city": "Saint Paul",
+    "category": "performing-arts",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.ananyadancetheatre.org/events/open-company-training-may28-n88w6-ljg4k-azmjj-hp48p",
+    "sources": [
+      {
+        "name": "ananya-dance-theatre",
+        "url": "https://www.ananyadancetheatre.org/events/open-company-training-may28-n88w6-ljg4k-azmjj-hp48p",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
     "id": "2603514463a7",
     "title": "LNA Community Gardener Salsa Showdown",
     "start": "2026-08-20T17:00:00-05:00",
@@ -38,6 +212,71 @@
         "name": "lyndale-neighborhood-association",
         "url": "https://www.lyndale.org/events/lna-community-gardener-salsa-showdown",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "097e502954cf",
+    "title": "Kids Hour",
+    "start": "2026-08-23T16:00:00-05:00",
+    "end": "2026-08-23T18:00:00-05:00",
+    "allDay": false,
+    "venue": "Somali Musuem",
+    "venueKey": "somali-musuem",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://www.somalimuseum.org/events/young-makers-hgjah-gtrsj-y9lww-ty6t9-hekbh-ncxf9-wjlcs-nxbzr-7bjpp",
+    "sources": [
+      {
+        "name": "somali-museum-of-minnesota",
+        "url": "https://www.somalimuseum.org/events/young-makers-hgjah-gtrsj-y9lww-ty6t9-hekbh-ncxf9-wjlcs-nxbzr-7bjpp",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
+    "id": "c21becd1a315",
+    "title": "Our Storied Love",
+    "start": "2026-08-27T17:00:00-05:00",
+    "end": "2026-08-27T19:30:00-05:00",
+    "allDay": false,
+    "venue": "Barbara Barker Center for Dance",
+    "venueKey": "barbara-barker-center-for-dance",
+    "city": "Saint Paul",
+    "category": "performing-arts",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.ananyadancetheatre.org/events/our-storied-love",
+    "sources": [
+      {
+        "name": "ananya-dance-theatre",
+        "url": "https://www.ananyadancetheatre.org/events/our-storied-love",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
+    "id": "dbaf2693c079",
+    "title": "Open Dance: Buraanbur",
+    "start": "2026-08-28T17:00:00-05:00",
+    "end": "2026-08-28T19:00:00-05:00",
+    "allDay": false,
+    "venue": "Somali Museum of Minnesota",
+    "venueKey": "somali-museum-of-minnesota",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.somalimuseum.org/events/open-dance-5mgtn-t5dzm-4kgd9-3jzl6-z3hek",
+    "sources": [
+      {
+        "name": "somali-museum-of-minnesota",
+        "url": "https://www.somalimuseum.org/events/open-dance-5mgtn-t5dzm-4kgd9-3jzl6-z3hek",
+        "fetchedAt": "2026-12-07T02:44:44Z"
       }
     ]
   }

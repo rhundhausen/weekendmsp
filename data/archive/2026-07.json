@@ -19,5 +19,156 @@
         "fetchedAt": "2026-12-06T21:32:26Z"
       }
     ]
+  },
+  {
+    "id": "b47b23e519bf",
+    "title": "Open Rehearsal",
+    "start": "2026-07-13T19:00:00-05:00",
+    "end": "2026-07-13T20:30:00-05:00",
+    "allDay": false,
+    "venue": "Shawngrām Institute for Performance & Social Justice",
+    "venueKey": "shawngram-institute-for-performance-and-social-justice",
+    "city": "Saint Paul",
+    "category": "performing-arts",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.ananyadancetheatre.org/events/open-rehearsal",
+    "sources": [
+      {
+        "name": "ananya-dance-theatre",
+        "url": "https://www.ananyadancetheatre.org/events/open-rehearsal",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
+    "id": "d7b4b8e02ba4",
+    "title": "Open Dance: Traditional",
+    "start": "2026-07-17T17:00:00-05:00",
+    "end": "2026-07-17T19:00:00-05:00",
+    "allDay": false,
+    "venue": "Somali Museum of Minnesota",
+    "venueKey": "somali-museum-of-minnesota",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.somalimuseum.org/events/open-dance-5mgtn-t5dzm",
+    "sources": [
+      {
+        "name": "somali-museum-of-minnesota",
+        "url": "https://www.somalimuseum.org/events/open-dance-5mgtn-t5dzm",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
+    "id": "3f649a261501",
+    "title": "Kids Hour",
+    "start": "2026-07-19T16:00:00-05:00",
+    "end": "2026-07-19T18:00:00-05:00",
+    "allDay": false,
+    "venue": "Somali Musuem",
+    "venueKey": "somali-musuem",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://www.somalimuseum.org/events/young-makers-hgjah-gtrsj-y9lww-ty6t9",
+    "sources": [
+      {
+        "name": "somali-museum-of-minnesota",
+        "url": "https://www.somalimuseum.org/events/young-makers-hgjah-gtrsj-y9lww-ty6t9",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
+    "id": "ab4e1b6153cb",
+    "title": "Open Company Training",
+    "start": "2026-07-22T16:30:00-05:00",
+    "end": "2026-07-22T17:45:00-05:00",
+    "allDay": false,
+    "venue": "Shawngrām Institute for Performance & Social Justice",
+    "venueKey": "shawngram-institute-for-performance-and-social-justice",
+    "city": "Saint Paul",
+    "category": "performing-arts",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.ananyadancetheatre.org/events/open-company-training-may28-n88w6-ljg4k",
+    "sources": [
+      {
+        "name": "ananya-dance-theatre",
+        "url": "https://www.ananyadancetheatre.org/events/open-company-training-may28-n88w6-ljg4k",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
+    "id": "e26d3c8b31e3",
+    "title": "Ripple Effects",
+    "start": "2026-07-23T17:00:00-05:00",
+    "end": "2026-07-23T19:30:00-05:00",
+    "allDay": false,
+    "venue": "Capitol Region Watershed District",
+    "venueKey": "capitol-region-watershed-district",
+    "city": "Saint Paul",
+    "category": "performing-arts",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.ananyadancetheatre.org/events/ripple-effects",
+    "sources": [
+      {
+        "name": "ananya-dance-theatre",
+        "url": "https://www.ananyadancetheatre.org/events/ripple-effects",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
+    "id": "1e34b34a0587",
+    "title": "Kids Hour",
+    "start": "2026-07-26T16:00:00-05:00",
+    "end": "2026-07-26T18:00:00-05:00",
+    "allDay": false,
+    "venue": "Somali Musuem",
+    "venueKey": "somali-musuem",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://www.somalimuseum.org/events/young-makers-hgjah-gtrsj-y9lww-ty6t9-hekbh",
+    "sources": [
+      {
+        "name": "somali-museum-of-minnesota",
+        "url": "https://www.somalimuseum.org/events/young-makers-hgjah-gtrsj-y9lww-ty6t9-hekbh",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
+    "id": "17b0733bd014",
+    "title": "Open Dance: Buraanbur",
+    "start": "2026-07-31T17:00:00-05:00",
+    "end": "2026-07-31T19:00:00-05:00",
+    "allDay": false,
+    "venue": "Somali Museum of Minnesota",
+    "venueKey": "somali-museum-of-minnesota",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.somalimuseum.org/events/open-dance-5mgtn-t5dzm-4kgd9",
+    "sources": [
+      {
+        "name": "somali-museum-of-minnesota",
+        "url": "https://www.somalimuseum.org/events/open-dance-5mgtn-t5dzm-4kgd9",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
   }
 ]

@@ -88,151 +88,6 @@
     ]
   },
   {
-    "id": "025ef99dc36d",
-    "title": "Holiday Craft Fair",
-    "start": "2026-12-05T10:00:00-06:00",
-    "end": "2026-12-06T16:00:00-06:00",
-    "allDay": false,
-    "venue": "City of Roseville",
-    "venueKey": "city-of-roseville",
-    "city": "Roseville",
-    "category": "markets-shopping",
-    "tags": [
-      "makers-market"
-    ],
-    "size": "M",
-    "url": "https://www.cityofroseville.com/Calendar.aspx?EID=6197",
-    "sources": [
-      {
-        "name": "city-of-roseville",
-        "url": "https://www.cityofroseville.com/Calendar.aspx?EID=6197",
-        "fetchedAt": "2026-12-06T16:33:14Z"
-      }
-    ]
-  },
-  {
-    "id": "2bc9cc14ef0b",
-    "title": "48th Annual Holiday Bazaar",
-    "start": "2026-12-06T10:00:00-06:00",
-    "end": "2026-12-06T17:00:00-06:00",
-    "allDay": false,
-    "venue": "Landmark Center",
-    "venueKey": "landmark-center",
-    "city": "Saint Paul",
-    "category": "holiday-seasonal",
-    "tags": [
-      "holiday-market",
-      "kids"
-    ],
-    "size": "M",
-    "costTier": "$",
-    "url": "https://www.landmarkcenter.org/event/48th-annual-holiday-bazaar-2/",
-    "description": "Friday, December 4: 10am-7pm (Twilight Shopping 4 -7 pm)* Saturday, December 5: 10am-5pm Sunday, December 6: 10am-5pm From December 4-6, discover beautiful, handcrafted gifts created by some of the area’s finest artists and makers at the 48th annual Holiday Bazaar, held in the stunning and histor...",
-    "sources": [
-      {
-        "name": "landmark-center",
-        "url": "https://www.landmarkcenter.org/event/48th-annual-holiday-bazaar-2/",
-        "fetchedAt": "2026-12-06T16:33:14Z"
-      }
-    ]
-  },
-  {
-    "id": "52753049559c",
-    "title": "Holidays On Nicollet",
-    "start": "2026-12-06T10:00:00-06:00",
-    "end": "2026-12-06T17:00:00-06:00",
-    "allDay": false,
-    "venue": "IDS Center",
-    "venueKey": "ids-center",
-    "city": "Minneapolis",
-    "category": "markets-shopping",
-    "tags": [],
-    "size": "M",
-    "url": "https://www.mplscraftmarket.com/marketfeed/hon1206",
-    "sources": [
-      {
-        "name": "minneapolis-craft-market",
-        "url": "https://www.mplscraftmarket.com/marketfeed/hon1206",
-        "fetchedAt": "2026-12-06T21:32:26Z"
-      }
-    ]
-  },
-  {
-    "id": "6c55fc8584d0",
-    "title": "North Pole Express at Union Depot",
-    "start": "2026-12-06T10:00:00-06:00",
-    "end": "2026-12-06T16:30:00-06:00",
-    "allDay": false,
-    "venue": "Union Depot",
-    "venueKey": "union-depot",
-    "city": "Saint Paul",
-    "category": "community-civic",
-    "tags": [
-      "kids"
-    ],
-    "size": "M",
-    "url": "https://www.uniondepot.org/event/north-pole-express-at-union-depot-2/2026-12-06/",
-    "description": "All aboard! The North Pole Express is chugging into Union Depot the first two weekends of December. Take a short train ride to the North Pole, meet Santa and his elves and enjoy meeting some entertaining characters along the way! The North Pole Express runs December 4-6 & 10-13, 2026 Thursdays &...",
-    "sources": [
-      {
-        "name": "union-depot",
-        "url": "https://www.uniondepot.org/event/north-pole-express-at-union-depot-2/2026-12-06/",
-        "fetchedAt": "2026-12-06T16:33:14Z"
-      }
-    ]
-  },
-  {
-    "id": "9f49a29508bc",
-    "title": "Julmarknad – Sunday Market & Festival",
-    "start": "2026-12-06T10:00:00-06:00",
-    "end": "2026-12-06T16:00:00-06:00",
-    "allDay": false,
-    "venue": "American Swedish Institute",
-    "venueKey": "american-swedish-institute",
-    "city": "Minneapolis",
-    "category": "festivals",
-    "tags": [
-      "family-friendly",
-      "festival"
-    ],
-    "size": "M",
-    "costTier": "$$",
-    "url": "https://asimn.org/events-calendar/julmarknad-sunday-market-festival/",
-    "description": "ASI’s Julmarknad is a 3-day Scandinavian marketplace featuring 60 artisans, pop-up musical performances, family crafts, story time, and festival foods. The sights and sounds of a Scandinavian marketplace come to ASI during the first weekend in December at one of the region’s largest handcraft mar...",
-    "sources": [
-      {
-        "name": "american-swedish-institute",
-        "url": "https://asimn.org/events-calendar/julmarknad-sunday-market-festival/",
-        "fetchedAt": "2026-12-06T16:33:14Z"
-      }
-    ]
-  },
-  {
-    "id": "b2d393565c33",
-    "title": "Selections from Creating Art, Thinking Science, a Kid’s Art Contest",
-    "start": "2026-12-06T10:00:00-06:00",
-    "end": "2026-12-06T16:00:00-06:00",
-    "allDay": false,
-    "venue": "Bell Museum",
-    "venueKey": "bell-museum",
-    "city": "Saint Paul",
-    "category": "arts-culture",
-    "tags": [
-      "kids",
-      "museum"
-    ],
-    "size": "S",
-    "url": "https://www.bellmuseum.umn.edu/event/selections-from-creating-art-thinking-science-a-kids-art-contest/2026-12-06/",
-    "description": "View winning art work from a collaborative project between St. Paul 5th graders and the Bell Museum! Students from the St. Paul Public School district learned about Minnesota wildlife food chains and created art pieces based on what they learned. Come see their work in a pop up display in our Ima...",
-    "sources": [
-      {
-        "name": "bell-museum",
-        "url": "https://www.bellmuseum.umn.edu/event/selections-from-creating-art-thinking-science-a-kids-art-contest/2026-12-06/",
-        "fetchedAt": "2026-12-06T16:33:14Z"
-      }
-    ]
-  },
-  {
     "id": "c074e83d9a05",
     "title": "Yoga Flow with Annie Hayes",
     "start": "2026-12-06T10:00:00-06:00",
@@ -256,329 +111,6 @@
     ]
   },
   {
-    "id": "93faf2e2badd",
-    "title": "Vikings vs Panthers Pre-Party & Watch Party",
-    "start": "2026-12-06T11:00:00-06:00",
-    "end": "2026-12-06T19:00:00-06:00",
-    "allDay": false,
-    "venue": "Day Block Brewing Company",
-    "venueKey": "day-block-brewing-company",
-    "city": "Minneapolis",
-    "category": "food-drink",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.dayblockbrewing.com/live-events/vikings-vs-panthers-pre-party-watch-party/",
-    "description": "GET DIRECTIONS SKOL Vikings! Game Day vs. the Panthers Join us before the game or stick around to watch on our massive **150″ screens! We’re opening at 11am and are just blocks from U.S. Bank Stadium. Enjoy our game-day lunch buffet featuring pizza, Mexican pulled pork, and BBQ chicken. We have a...",
-    "sources": [
-      {
-        "name": "day-block-brewing",
-        "url": "https://www.dayblockbrewing.com/live-events/vikings-vs-panthers-pre-party-watch-party/",
-        "fetchedAt": "2026-12-06T19:48:09Z"
-      }
-    ]
-  },
-  {
-    "id": "b9fd6eb4d435",
-    "title": "European Christmas Market",
-    "start": "2026-12-06T11:00:00-06:00",
-    "end": "2026-12-06T18:00:00-06:00",
-    "allDay": false,
-    "venue": "Union Depot",
-    "venueKey": "union-depot",
-    "city": "Saint Paul",
-    "category": "holiday-seasonal",
-    "tags": [
-      "free-admission",
-      "holiday-market"
-    ],
-    "size": "M",
-    "costTier": "free",
-    "url": "https://www.uniondepot.org/event/european-christmas-market-4/2026-12-06/",
-    "description": "The European Christmas Market returns to Union Depot for FIVE festive Holiday weekends this year! Visit the largest authentic Christmas Market in Minnesota running through the advent season. The market opens on Friday, November 20 and runs through Sunday, December 20. Visit stpaulchristmasmarket....",
-    "sources": [
-      {
-        "name": "union-depot",
-        "url": "https://www.uniondepot.org/event/european-christmas-market-4/2026-12-06/",
-        "fetchedAt": "2026-12-06T16:33:14Z"
-      }
-    ]
-  },
-  {
-    "id": "fcd65f10c46b",
-    "title": "Summit Sundays",
-    "start": "2026-12-06T11:00:00-06:00",
-    "end": "2026-12-06T17:00:00-06:00",
-    "allDay": false,
-    "venue": "Summit Brewing",
-    "venueKey": "summit-brewing",
-    "city": "Saint Paul",
-    "category": "learning-business",
-    "tags": [
-      "conference"
-    ],
-    "size": "S",
-    "costTier": "$",
-    "url": "https://www.summitbrewing.com/event/summit-sundays-19/",
-    "sources": [
-      {
-        "name": "summit-brewing",
-        "url": "https://www.summitbrewing.com/event/summit-sundays-19/",
-        "fetchedAt": "2026-12-06T19:48:09Z"
-      }
-    ]
-  },
-  {
-    "id": "34e92bd90a03",
-    "title": "Elderberry Ominous tapping",
-    "start": "2026-12-06T12:00:00-06:00",
-    "end": "2026-12-06T21:00:00-06:00",
-    "allDay": false,
-    "venue": "Bad Weather Brewing",
-    "venueKey": "bad-weather-brewing",
-    "city": "Saint Paul",
-    "category": "food-drink",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.badweatherbrewery.com/events/2026/12/6/elderberry-ominous-tapping",
-    "sources": [
-      {
-        "name": "bad-weather-brewing",
-        "url": "https://www.badweatherbrewery.com/events/2026/12/6/elderberry-ominous-tapping",
-        "fetchedAt": "2026-12-06T21:32:26Z"
-      }
-    ]
-  },
-  {
-    "id": "f8e0d5f9fe90",
-    "title": "Dorit’s Tavern Cinematic Holiday Pop-Up",
-    "start": "2026-12-06T12:00:00-06:00",
-    "end": "2026-12-06T20:00:00-06:00",
-    "allDay": false,
-    "venue": "Surly Brewing",
-    "venueKey": "surly-brewing",
-    "city": "Minneapolis",
-    "category": "food-drink",
-    "tags": [],
-    "size": "S",
-    "url": "https://surlybrewing.com/event/dorits-tavern-cinematic-holiday-pop-up-3/2026-12-06/",
-    "description": "Dorit’s Tavern is back with a new take on our Surly holiday pop-up! This year, we’re giving Dorit’s a cinematic holiday makeover inspired by the holiday movies we know and love. And yes, we believe a certain action-packed Christmas Eve story belongs in the holiday movie lineup, too. From Tuesday,...",
-    "sources": [
-      {
-        "name": "surly-brewing",
-        "url": "https://surlybrewing.com/event/dorits-tavern-cinematic-holiday-pop-up-3/2026-12-06/",
-        "fetchedAt": "2026-12-06T19:48:09Z"
-      }
-    ]
-  },
-  {
-    "id": "9794b0f5b5e3",
-    "title": "Dog Adoption Event",
-    "start": "2026-12-06T14:00:00-06:00",
-    "end": "2026-12-06T17:00:00-06:00",
-    "allDay": false,
-    "venue": "Bad Weather Brewing",
-    "venueKey": "bad-weather-brewing",
-    "city": "Saint Paul",
-    "category": "nightlife-social",
-    "tags": [
-      "pet-adoption"
-    ],
-    "size": "S",
-    "url": "https://www.badweatherbrewery.com/events/2026/12/6/dog-adoption-event",
-    "sources": [
-      {
-        "name": "bad-weather-brewing",
-        "url": "https://www.badweatherbrewery.com/events/2026/12/6/dog-adoption-event",
-        "fetchedAt": "2026-12-06T21:32:26Z"
-      }
-    ]
-  },
-  {
-    "id": "f0483bbac0ff",
-    "title": "Sunday Afternoon Hike and Brew! Meet at Minnesota River Bottoms!",
-    "start": "2026-12-06T14:00:00-06:00",
-    "end": "2026-12-06T17:00:00-06:00",
-    "allDay": false,
-    "venue": "Lyndale Lot - MN River Bottoms",
-    "venueKey": "lyndale-lot-mn-river-bottoms",
-    "city": "Bloomington",
-    "category": "outdoors-recreation",
-    "tags": [
-      "hike",
-      "kids"
-    ],
-    "size": "S",
-    "url": "https://www.meetup.com/twin-cities-hikers/events/316547137/",
-    "description": "Please join us on Sunday, December 6, 2026, in Bloomington for a fun hike along and near the Minnesota River. We'll head west along the river to the rope ferry, cross over to Nine Mile Creek and return to Lyndale Avenue. See how many eagles you can spot along the river! Please arrive by 1:50 pm....",
-    "sources": [
-      {
-        "name": "meetup-twin-cities-hikers",
-        "url": "https://www.meetup.com/twin-cities-hikers/events/316547137/",
-        "fetchedAt": "2026-12-06T21:32:26Z"
-      }
-    ]
-  },
-  {
-    "id": "5e93ecb5a44d",
-    "title": "Monroe Crossing: A Bluegrass Christmas",
-    "start": "2026-12-06T15:00:00-06:00",
-    "end": "2026-12-06T17:00:00-06:00",
-    "allDay": false,
-    "venue": "Lakeville Area Arts Center",
-    "venueKey": "lakeville-area-arts-center",
-    "city": "Lakeville",
-    "category": "community-civic",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.lakevillemn.gov/Calendar.aspx?EID=16613",
-    "sources": [
-      {
-        "name": "city-of-lakeville",
-        "url": "https://www.lakevillemn.gov/Calendar.aspx?EID=16613",
-        "fetchedAt": "2026-12-06T16:33:14Z"
-      }
-    ]
-  },
-  {
-    "id": "c44a56493a62",
-    "title": "Music in the Chapel: Lux String Quartet",
-    "start": "2026-12-06T15:00:00-06:00",
-    "end": "2026-12-06T16:00:00-06:00",
-    "allDay": false,
-    "venue": "Lakewood Cemetery",
-    "venueKey": "lakewood-cemetery",
-    "city": "Minneapolis",
-    "category": "arts-culture",
-    "tags": [],
-    "size": "S",
-    "costTier": "$$",
-    "url": "https://www.lakewoodcemetery.org/event/music-in-the-chapel-lux-string-quartet/",
-    "description": "[vc_row][vc_column][vc_column_text css=””] Music in the Chapel The Music in the Chapel series showcases an eclectic range of performers and local musicians. Immerse yourself in the acoustic and visual charms of Lakewood’s historic Memorial Chapel as we welcome Lux String Quartet for this special...",
-    "sources": [
-      {
-        "name": "lakewood-cemetery",
-        "url": "https://www.lakewoodcemetery.org/event/music-in-the-chapel-lux-string-quartet/",
-        "fetchedAt": "2026-12-06T18:43:18Z"
-      }
-    ]
-  },
-  {
-    "id": "6af2c78975de",
-    "title": "GameNight! at Tamarack Tap Room - Boardgames on Sundays starting at 3:15pm",
-    "start": "2026-12-06T15:15:00-06:00",
-    "end": "2026-12-06T20:00:00-06:00",
-    "allDay": false,
-    "venue": "8418 Tamarack Village",
-    "venueKey": "8418-tamarack-village",
-    "city": "Woodbury",
-    "category": "nightlife-social",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.meetup.com/twincitiesboardgames/events/317460418/",
-    "description": "GameNight! at Tamarack Tap Room FUN Board/Card Games every Sunday from 3:15pm to 8pm After 10 years, and more locations than I can remember, let's try going to another good location that is boardgame friendly, located in the twin cities, has good beer, assorted food options, and good parking! All...",
-    "sources": [
-      {
-        "name": "meetup-twincitiesboardgames",
-        "url": "https://www.meetup.com/twincitiesboardgames/events/317460418/",
-        "fetchedAt": "2026-12-06T16:33:14Z"
-      }
-    ]
-  },
-  {
-    "id": "f646315444dd",
-    "title": "Bookish brew launch with Tropes & Trifles!",
-    "start": "2026-12-06T16:00:00-06:00",
-    "end": "2026-12-06T17:30:00-06:00",
-    "allDay": false,
-    "venue": "Modist Brewing Company",
-    "venueKey": "modist-brewing-company",
-    "city": "Minneapolis",
-    "category": "food-drink",
-    "tags": [],
-    "size": "S",
-    "costTier": "$",
-    "url": "https://modistbrewing.com/events/bookish-brew-launch-with-tropes-trifles/",
-    "description": "“Sometimes I saw her: She would come out of her room with a basin, or a plate, or a tray in her hand, go down to the kitchen and shortly return, generally (oh romantic reader, forgive me for telling the plain truth!) bearing a pot of porter.” — Jane Eyre Join us for a bookish beer launch, celebra...",
-    "sources": [
-      {
-        "name": "modist-brewing",
-        "url": "https://modistbrewing.com/events/bookish-brew-launch-with-tropes-trifles/",
-        "fetchedAt": "2026-12-06T19:48:09Z"
-      }
-    ]
-  },
-  {
-    "id": "6d7f63c2c3d7",
-    "title": "Choral Evensong",
-    "start": "2026-12-06T17:00:00-06:00",
-    "end": "2026-12-06T18:00:00-06:00",
-    "allDay": false,
-    "venue": "Saint Mark's Episcopal Cathedral",
-    "venueKey": "saint-marks-episcopal-cathedral",
-    "city": "Minneapolis",
-    "category": "music",
-    "tags": [
-      "choral",
-      "concert"
-    ],
-    "size": "M",
-    "url": "https://ourcathedral.org/event/choral-evensong/2026-12-06/",
-    "description": "Choral evensong with members of the Cathedral Choir or, on selected Sundays, a visiting choir. It is a beautifully structured liturgy rooted in the Book of Common Prayer , blending scripture, prayer, and music into a contemplative evening service.",
-    "sources": [
-      {
-        "name": "saint-marks-cathedral",
-        "url": "https://ourcathedral.org/event/choral-evensong/2026-12-06/",
-        "fetchedAt": "2026-12-06T19:48:09Z"
-      }
-    ]
-  },
-  {
-    "id": "3ec1e8d9e38b",
-    "title": "Downtown Get-Down: Holiday Edition",
-    "start": "2026-12-06T18:00:00-06:00",
-    "end": "2026-12-06T20:30:00-06:00",
-    "allDay": false,
-    "venue": "Nicollet Island Pavilion",
-    "venueKey": "nicollet-island-pavilion",
-    "city": "Minneapolis",
-    "category": "outdoors-recreation",
-    "tags": [
-      "free-admission"
-    ],
-    "size": "S",
-    "costTier": "free",
-    "url": "https://www.minneapolisparks.org/event-calendar/downtown-get-down-holiday-edition/",
-    "description": "Line Dancing with Billie Sunday, December 6 Nicollet Island Pavilion Lessons: 6-7 pm Open Dance: 7-8:30 pm We’re back for year two! Join Billie for an evening of line dancing, holiday cheer, and a little silliness at Nicollet Island Pavilion. Dress in your holiday best—whether that’s the Grinch,...",
-    "sources": [
-      {
-        "name": "minneapolis-parks",
-        "url": "https://www.minneapolisparks.org/event-calendar/downtown-get-down-holiday-edition/",
-        "fetchedAt": "2026-12-06T16:33:14Z"
-      }
-    ]
-  },
-  {
-    "id": "f15482064812",
-    "title": "Minnesota Timberwolves vs Los Angeles Clippers",
-    "start": "2026-12-06T18:00:00-06:00",
-    "allDay": false,
-    "venue": "Target Center",
-    "venueKey": "target-center",
-    "city": "Minneapolis",
-    "category": "sports",
-    "tags": [],
-    "size": "XL",
-    "url": "https://www.targetcenter.com/events/detail/minnesota-timberwolves-los-angeles-clippers-december-6",
-    "description": "Please visit the Timberwolves' Know Before You Go page for details on gate times, ticket delivery and more.",
-    "sources": [
-      {
-        "name": "target-center",
-        "url": "https://www.targetcenter.com/events/detail/minnesota-timberwolves-los-angeles-clippers-december-6",
-        "fetchedAt": "2026-12-06T18:43:18Z"
-      }
-    ]
-  },
-  {
     "id": "3ce4445a2354",
     "title": "The Solomon Sessions 2.0: Grooves and Moods",
     "start": "2026-12-06T19:00:00-06:00",
@@ -596,51 +128,6 @@
         "name": "berlin",
         "url": "https://www.berlinmpls.com/calendar/solomon-parham-residency-week-1",
         "fetchedAt": "2026-12-06T21:32:26Z"
-      }
-    ]
-  },
-  {
-    "id": "5559b7285060",
-    "title": "Candlelight Memorial - 2026",
-    "start": "2026-12-06T19:00:00-06:00",
-    "end": "2026-12-06T20:00:00-06:00",
-    "allDay": false,
-    "venue": "Maple Grove Arboretum",
-    "venueKey": "maple-grove-arboretum",
-    "city": "Maple Grove",
-    "category": "community-civic",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.maplegrovemn.gov/Calendar.aspx?EID=1500",
-    "sources": [
-      {
-        "name": "city-of-maple-grove",
-        "url": "https://www.maplegrovemn.gov/Calendar.aspx?EID=1500",
-        "fetchedAt": "2026-12-06T16:33:14Z"
-      }
-    ]
-  },
-  {
-    "id": "b7d03d02aeb6",
-    "title": "The First Draft MPLS | Spoken Word Open Mic",
-    "start": "2026-12-06T19:00:00-06:00",
-    "end": "2026-12-06T21:00:00-06:00",
-    "allDay": false,
-    "venue": "Troubador Wine Bar",
-    "venueKey": "troubador-wine-bar",
-    "city": "Minneapolis",
-    "category": "music",
-    "tags": [
-      "open-mic"
-    ],
-    "size": "M",
-    "url": "https://www.meetup.com/the-first-draft/events/315881221/",
-    "description": "# The First Draft: Minneapolis' Most Immersive Spoken Word Open Mic [Follow Us on Social Media](https://www.instagram.com/thefirstdraftmpls/) This is not just an event, this is a place to build community. The First Draft is a thoughtfully curated spoken word open mic where honesty matters more th...",
-    "sources": [
-      {
-        "name": "meetup-the-first-draft",
-        "url": "https://www.meetup.com/the-first-draft/events/315881221/",
-        "fetchedAt": "2026-12-06T16:33:14Z"
       }
     ]
   },
@@ -1020,6 +507,27 @@
     ]
   },
   {
+    "id": "4fe46f14fb33",
+    "title": "Munich Helles Tapping",
+    "start": "2026-12-07T15:00:00-06:00",
+    "end": "2026-12-07T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Bad Weather Brewing",
+    "venueKey": "bad-weather-brewing",
+    "city": "Saint Paul",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.badweatherbrewery.com/events/2026/12/7/munich-helles-tapping",
+    "sources": [
+      {
+        "name": "bad-weather-brewing",
+        "url": "https://www.badweatherbrewery.com/events/2026/12/7/munich-helles-tapping",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
     "id": "5a167c7f31c9",
     "title": "Dragon Inn in 4K",
     "start": "2026-12-07T15:15:00-06:00",
@@ -1169,7 +677,7 @@
     ],
     "size": "S",
     "url": "https://www.meetup.com/msp-pathfinders/events/317638601/",
-    "description": "SF2 1-04 The Great Absalom Relay (1-2) Table 1: Main Room SF2 1-04 The Great Absalom Relay (1-2) Description: [https://store.paizo.com/starfinder-society-scenario-1-04-the-great-absalom-relay/](https://store.paizo.com/starfinder-society-scenario-1-04-the-great-absalom-relay/) GM: Matt Players (FU...",
+    "description": "SF2 1-04 The Great Absalom Relay (1-2) Table 1: Main Room SF2 1-04 The Great Absalom Relay (1-2) Description: [https://store.paizo.com/starfinder-society-scenario-1-04-the-great-absalom-relay/](https://store.paizo.com/starfinder-society-scenario-1-04-the-great-absalom-relay/) GM: Matt Players (1...",
     "sources": [
       {
         "name": "meetup-msp-pathfinders",
@@ -1292,6 +800,27 @@
         "name": "meetup-minneapolis-salsa-meetup-group",
         "url": "https://www.meetup.com/minneapolis-salsa-meetup-group/events/317476201/",
         "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "1e1763873e6b",
+    "title": "SOLD OUT: John C. Reilly is Mister Romantic",
+    "start": "2026-12-07T19:30:00-06:00",
+    "end": "2026-12-07T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/mister-romantic",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/mister-romantic",
+        "fetchedAt": "2026-12-07T02:44:44Z"
       }
     ]
   },
@@ -2378,6 +1907,27 @@
     ]
   },
   {
+    "id": "0db9fe32f5f6",
+    "title": "SOLD OUT: John C. Reilly is Mister Romantic",
+    "start": "2026-12-08T19:30:00-06:00",
+    "end": "2026-12-08T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/john-c-reilly",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/john-c-reilly",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
     "id": "20a3224651bc",
     "title": "Garbage and Recycling Zone A",
     "start": "2026-12-09",
@@ -3354,6 +2904,27 @@
         "name": "berlin",
         "url": "https://www.berlinmpls.com/calendar/ethan-ostrow-and-the-outside-in-december-2026",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "e108bfb29fbd",
+    "title": "SOLD OUT: The Blue Ox Jazz Trio performs A Charlie Brown Christmas",
+    "start": "2026-12-09T19:30:00-06:00",
+    "end": "2026-12-09T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/blue-ox-trio",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/blue-ox-trio",
+        "fetchedAt": "2026-12-07T02:44:44Z"
       }
     ]
   },
@@ -4674,6 +4245,27 @@
     ]
   },
   {
+    "id": "57cdfb763815",
+    "title": "Scrooged (1988)",
+    "start": "2026-12-10T19:30:00-06:00",
+    "end": "2026-12-10T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/scrooged-26",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/scrooged-26",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
     "id": "aa552427c448",
     "title": "Concert - SistaStrings",
     "start": "2026-12-10T20:00:00-06:00",
@@ -5783,6 +5375,27 @@
     "end": "2026-12-11T21:30:00-06:00"
   },
   {
+    "id": "a9039009f0be",
+    "title": "Jacqueline Novak",
+    "start": "2026-12-11T20:00:00-06:00",
+    "end": "2026-12-11T21:30:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/jacqueline-26",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/jacqueline-26",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
     "id": "f5fd2b7ec040",
     "title": "Garth Brooks",
     "start": "2026-12-11T20:00:00-06:00",
@@ -6725,6 +6338,29 @@
     ]
   },
   {
+    "id": "b47ce34d98fe",
+    "title": "The Santa Clause (1994)",
+    "start": "2026-12-12T13:00:00-06:00",
+    "end": "2026-12-12T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "holiday-seasonal",
+    "tags": [
+      "santa"
+    ],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/santa-clause-26",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/santa-clause-26",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
     "id": "c20e61c7c026",
     "title": "Gingerbread House Party",
     "start": "2026-12-12T13:00:00-06:00",
@@ -7626,6 +7262,30 @@
     ]
   },
   {
+    "id": "1f4c5f8996f8",
+    "title": "Bi-Weekly Open Gaming @Dreamer's Vault - Minneapolis",
+    "start": "2026-12-13T12:00:00-06:00",
+    "end": "2026-12-13T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Dreamer's Vault Games",
+    "venueKey": "dreamers-vault-games",
+    "city": "Minneapolis",
+    "category": "nightlife-social",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/twincitiesboardgames/events/317554911/",
+    "description": "Hey Gang! Open Gaming at Dreamer's Vault! Bring your favorites & let's play! Teens to adults are welcome. Children under 13 are fine as long they are well-behaved, & don't distract other players. Same goes for those over 13!",
+    "sources": [
+      {
+        "name": "meetup-twincitiesboardgames",
+        "url": "https://www.meetup.com/twincitiesboardgames/events/317554911/",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
     "id": "3fb7394b8d39",
     "title": "(SOLD OUT) Intergenerational Nordic Handcraft Workshop: Carve a Jultomte with Matt Bruch",
     "start": "2026-12-13T12:00:00-06:00",
@@ -7965,6 +7625,30 @@
     ]
   },
   {
+    "id": "7146263f2a6d",
+    "title": "Easy Hike - Sunday Afternoon; Cedar Nicols Trailhead",
+    "start": "2026-12-13T13:00:00-06:00",
+    "end": "2026-12-13T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Cedar Nichols Trailhead",
+    "venueKey": "cedar-nichols-trailhead",
+    "city": "Burnsville",
+    "category": "outdoors-recreation",
+    "tags": [
+      "hike"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/twin-cities-hikers/events/317729229/",
+    "description": "This is an easy hike on a flat asphalt trail starting at the Cedar Nichols Trailhead, We will hike 4.0-4.5 miles at an 18 minutes per mile pace on an out-and-back route. There are 2 alternating routes, both on the Minnesota River Greenway Trail. One is to go north on the recently completed trail...",
+    "sources": [
+      {
+        "name": "meetup-twin-cities-hikers",
+        "url": "https://www.meetup.com/twin-cities-hikers/events/317729229/",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
     "id": "8d83bdb779a5",
     "title": "Sundays at Landmark: Santa’s Workshop",
     "start": "2026-12-13T13:00:00-06:00",
@@ -8286,6 +7970,27 @@
         "name": "gtcys",
         "url": "https://gtcys.org/event/concert-orchestra-community-concert",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "33d6ab04a0c7",
+    "title": "SOLD OUT: 23rd Annual Christmastide Tour // SimpleGifts featuring Billy McLaughlin",
+    "start": "2026-12-13T19:00:00-06:00",
+    "end": "2026-12-13T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/christmastide-2026",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/christmastide-2026",
+        "fetchedAt": "2026-12-07T02:44:44Z"
       }
     ]
   },
@@ -9574,6 +9279,27 @@
     ]
   },
   {
+    "id": "ab3d60727d6d",
+    "title": "Cyril Neville // The Uptown Ruler w. Omari Neville & The Fuel and special guest Nicholas David",
+    "start": "2026-12-15T19:30:00-06:00",
+    "end": "2026-12-15T21:30:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/cyril-neville",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/cyril-neville",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
     "id": "250515f20d1d",
     "title": "Garbage and Recycling Zone B",
     "start": "2026-12-16",
@@ -10428,6 +10154,27 @@
         "name": "landmark-center",
         "url": "https://www.landmarkcenter.org/event/star-of-the-north-concert-band-holiday-concert-2/",
         "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "d7969092a5c6",
+    "title": "The Moth StorySLAM // SECOND CHANCES 2026",
+    "start": "2026-12-16T19:30:00-06:00",
+    "end": "2026-12-16T21:30:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/moth-storyslam-2ndchances",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/moth-storyslam-2ndchances",
+        "fetchedAt": "2026-12-07T02:44:44Z"
       }
     ]
   },
@@ -11686,6 +11433,27 @@
     ]
   },
   {
+    "id": "7bacbd553b53",
+    "title": "National Lampoon’s Christmas Vacation (1989)",
+    "start": "2026-12-17T19:30:00-06:00",
+    "end": "2026-12-17T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/christmas-vacation-26",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/christmas-vacation-26",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
     "id": "e65f158b0f5f",
     "title": "Concordia University St. Paul Women's Basketball vs Wayne State (Neb.)",
     "start": "2026-12-17T19:30:00-06:00",
@@ -12584,6 +12352,27 @@
     ]
   },
   {
+    "id": "fcb746db9ed6",
+    "title": "The Honeydogs with special guest Scott Allen & The List",
+    "start": "2026-12-18T20:00:00-06:00",
+    "end": "2026-12-18T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/honeydogs-2026",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/honeydogs-2026",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
     "id": "56b1e75e3256",
     "title": "Friday Night Open Mic",
     "start": "2026-12-18T22:00:00-06:00",
@@ -13333,6 +13122,27 @@
     ]
   },
   {
+    "id": "2a0f1a68da5c",
+    "title": "Elf (2003)",
+    "start": "2026-12-19T13:00:00-06:00",
+    "end": "2026-12-19T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/elf-26",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/elf-26",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
     "id": "60340824bb00",
     "title": "Holiday Bingo",
     "start": "2026-12-19T13:00:00-06:00",
@@ -13896,6 +13706,27 @@
         "name": "comedy-corner-underground",
         "url": "https://ccu.stageti.me/e/ahmed-khalaf",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "eacc671b2cae",
+    "title": "Dan Rodriguez presents All I Want For Christmas Is Whiskey",
+    "start": "2026-12-19T20:00:00-06:00",
+    "end": "2026-12-19T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/rodriguez-xmas-26",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/rodriguez-xmas-26",
+        "fetchedAt": "2026-12-07T02:44:44Z"
       }
     ]
   },
@@ -14589,6 +14420,27 @@
         "name": "saint-marks-cathedral",
         "url": "https://ourcathedral.org/event/choral-evensong/2026-12-20/",
         "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "2ba485ecaca1",
+    "title": "Anthony Shore's 14th Annual Christmas With The King",
+    "start": "2026-12-20T19:00:00-06:00",
+    "end": "2026-12-20T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/elvis-christmas-2026",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/elvis-christmas-2026",
+        "fetchedAt": "2026-12-07T02:44:44Z"
       }
     ]
   },
@@ -16555,6 +16407,27 @@
     ]
   },
   {
+    "id": "f8d56abe8691",
+    "title": "SOLD OUT: Die Hard (1988)",
+    "start": "2026-12-23T19:30:00-06:00",
+    "end": "2026-12-23T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/die-hard-26",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/die-hard-26",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
     "id": "eed2c582e0c8",
     "title": "The Cherry Pit Open Jam",
     "start": "2026-12-23T22:00:00-06:00",
@@ -17105,6 +16978,27 @@
     ]
   },
   {
+    "id": "50a6019a75fe",
+    "title": "Home Alone (1990)",
+    "start": "2026-12-26T13:00:00-06:00",
+    "end": "2026-12-26T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/home-alone-26",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/home-alone-26",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
     "id": "fd144fd4ceaf",
     "title": "Bonnie and Clyde in 35mm",
     "start": "2026-12-26T15:15:00-06:00",
@@ -17189,6 +17083,27 @@
     ]
   },
   {
+    "id": "567cd4dedb41",
+    "title": "SOLD OUT: The Blue Ox Jazz Trio performs A Charlie Brown Christmas",
+    "start": "2026-12-26T19:30:00-06:00",
+    "end": "2026-12-26T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/vince-guaraldi-jazz",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/vince-guaraldi-jazz",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
     "id": "5960ccbe24b4",
     "title": "Northstar All-stars Comedy Show",
     "start": "2026-12-26T20:00:00-06:00",
@@ -17237,6 +17152,27 @@
     ],
     "description": "Funny Bachelors is where real singles go on actual blind dates LIVE on stage, while a panel of comedians roasts, riffs, and lovingly sabotages the whole thing using every nuance of a first date as target practice. It’s part comedy show, part reality dating experiment, and fully chaotic fun. We ha...",
     "end": "2026-12-26T23:30:00-06:00"
+  },
+  {
+    "id": "79f10a88f91a",
+    "title": "The Rocky Horror Picture Show (1975)",
+    "start": "2026-12-26T23:30:00-06:00",
+    "end": "2026-12-27T02:00:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/rocky-horror-transvestite-soup-dec-2026",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/rocky-horror-transvestite-soup-dec-2026",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
   },
   {
     "id": "a81e2f5ac9bd",
@@ -17559,6 +17495,27 @@
         "name": "saint-marks-cathedral",
         "url": "https://ourcathedral.org/event/choral-evensong/2026-12-27/",
         "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "48ad3e7c0696",
+    "title": "SOLD OUT: Chloe Radcliffe",
+    "start": "2026-12-27T19:00:00-06:00",
+    "end": "2026-12-27T20:30:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/chloe-radcliffe",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/chloe-radcliffe",
+        "fetchedAt": "2026-12-07T02:44:44Z"
       }
     ]
   },
@@ -18647,6 +18604,29 @@
     ]
   },
   {
+    "id": "b94f79f34407",
+    "title": "Love Actually (2003) w/ pre-movie music by Colin Bracewell",
+    "start": "2026-12-29T19:00:00-06:00",
+    "end": "2026-12-29T22:30:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/love-actually-26",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/love-actually-26",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
     "id": "c52960069037",
     "title": "6:30PM Woodcarving Group",
     "start": "2026-12-29T19:00:00-06:00",
@@ -19200,6 +19180,27 @@
         "name": "berlin",
         "url": "https://www.berlinmpls.com/calendar/carpel-hurtado-kaviraj-december-2026",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "4cb98f8e22e1",
+    "title": "Flocked Around and Found Out // Lizz Winstead’s 2026 Year in Review",
+    "start": "2026-12-30T19:30:00-06:00",
+    "end": "2026-12-31T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/flocked-and-found",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/flocked-and-found",
+        "fetchedAt": "2026-12-07T02:44:44Z"
       }
     ]
   },
@@ -20933,6 +20934,29 @@
     ]
   },
   {
+    "id": "1efc196de207",
+    "title": "Larry McDonough Quintet Jazz Music + Movie Series presents Casablanca Jazz",
+    "start": "2027-01-03T19:00:00-06:00",
+    "end": "2027-01-03T21:30:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/casablanca-jazz-2027",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/casablanca-jazz-2027",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
     "id": "3a480696b61c",
     "title": "BRAINGIVER: Life Is A Blessing That Ends (EP Release)",
     "start": "2027-01-03T19:00:00-06:00",
@@ -21578,6 +21602,29 @@
     ]
   },
   {
+    "id": "ab175ea2a260",
+    "title": "SOLD OUT: A Month In Minnesota // Special Hometown Screening",
+    "start": "2027-01-06T19:30:00-06:00",
+    "end": "2027-01-06T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/month-in-mn",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/month-in-mn",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
     "id": "d7069fbecda3",
     "title": "FREE Courtroom Concert: featuring the Artaria String Quartet",
     "start": "2027-01-07T12:00:00-06:00",
@@ -22199,6 +22246,27 @@
     ]
   },
   {
+    "id": "b706989dcb2f",
+    "title": "Celebrating David Bowie’s 80th Birthday with Cracked Actor",
+    "start": "2027-01-08T20:00:00-06:00",
+    "end": "2027-01-08T22:30:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/cracked-actor",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/cracked-actor",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
     "id": "fc0b41935100",
     "title": "Claire Sundbye with Joslyne Debonis",
     "start": "2027-01-08T20:00:00-06:00",
@@ -22289,6 +22357,29 @@
         "name": "tommie-athletics",
         "url": "https://admin.tommiesports.com/calendar.aspx?game_id=10253&sport_id=18",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "fbd74e4db823",
+    "title": "Winter Market",
+    "start": "2027-01-09T10:00:00-06:00",
+    "end": "2027-01-09T13:00:00-06:00",
+    "allDay": false,
+    "venue": "Bachman's",
+    "venueKey": "bachmans",
+    "city": "Minneapolis",
+    "category": "markets-shopping",
+    "tags": [
+      "farmers-market"
+    ],
+    "size": "M",
+    "url": "https://www.neighborhoodrootsmn.org/calendar-entries/k9gyhelrrnfmer68xc5a4ybk6kpm3l-gynmm",
+    "sources": [
+      {
+        "name": "neighborhood-roots",
+        "url": "https://www.neighborhoodrootsmn.org/calendar-entries/k9gyhelrrnfmer68xc5a4ybk6kpm3l-gynmm",
+        "fetchedAt": "2026-12-07T02:44:44Z"
       }
     ]
   },
@@ -22682,6 +22773,48 @@
         "name": "augsburg-athletics",
         "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21327&sport_id=7",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "b4eef1c48881",
+    "title": "Lissie // 4th Annual Winter Residency",
+    "start": "2027-01-09T19:30:00-06:00",
+    "end": "2027-01-30T21:30:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/lissie-2027",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/lissie-2027",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
+    "id": "b8b82778d4e4",
+    "title": "Lissie: 4th Annual Winter Residency // Full band + special guest Jeni Grouws",
+    "start": "2027-01-09T19:30:00-06:00",
+    "end": "2027-01-09T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/lissie-2027-1",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/lissie-2027-1",
+        "fetchedAt": "2026-12-07T02:44:44Z"
       }
     ]
   },
@@ -24026,6 +24159,27 @@
     "end": "2027-01-15T21:30:00-06:00"
   },
   {
+    "id": "ce72bf75a489",
+    "title": "Dan Donohue",
+    "start": "2027-01-15T20:00:00-06:00",
+    "end": "2027-01-15T21:30:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/dan-donohue",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/dan-donohue",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
     "id": "5cd9f1601be8",
     "title": "Sensory Friendly Saturday",
     "start": "2027-01-16T08:00:00-06:00",
@@ -24688,6 +24842,27 @@
     ]
   },
   {
+    "id": "f4473a55bcf8",
+    "title": "Lissie: 4th Annual Winter Residency // Solo + special guest Sounding Arrow",
+    "start": "2027-01-16T19:30:00-06:00",
+    "end": "2027-01-16T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/lissie-2027-2",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/lissie-2027-2",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
     "id": "bbeaa59b08b7",
     "title": "Antje Duvekot & David Berkeley",
     "start": "2027-01-16T20:00:00-06:00",
@@ -24867,6 +25042,27 @@
         "name": "schubert-club",
         "url": "https://schubert.org/event/junction-trio-stefan-jackiw-conrad-tao-and-jay-campbell/",
         "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "db101a9b2406",
+    "title": "Jeff Allen // Love & Laughter",
+    "start": "2027-01-17T17:00:00-06:00",
+    "end": "2027-01-17T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/jeff-allen-2026",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/jeff-allen-2026",
+        "fetchedAt": "2026-12-07T02:44:44Z"
       }
     ]
   },
@@ -25234,6 +25430,29 @@
         "name": "northwestern-st-paul-athletics",
         "url": "https://unweagles.com/calendar.aspx?game_id=15679&sport_id=9",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "25ec49a3794a",
+    "title": "Maggie Faris: Pure Joy / A Live Comedy Special Taping!",
+    "start": "2027-01-20T19:00:00-06:00",
+    "end": "2027-01-20T20:30:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "performing-arts",
+    "tags": [
+      "comedy"
+    ],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/maggie-faris-pure-joy",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/maggie-faris-pure-joy",
+        "fetchedAt": "2026-12-07T02:44:44Z"
       }
     ]
   },
@@ -25966,6 +26185,27 @@
     ]
   },
   {
+    "id": "9072133e7330",
+    "title": "Kung Fu Hippies present An Evening of The Grateful Dead with special guest Jason Dixon Line",
+    "start": "2027-01-22T19:30:00-06:00",
+    "end": "2027-01-22T22:30:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/kung-fu-hippies-2027",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/kung-fu-hippies-2027",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
     "id": "39b5108760b9",
     "title": "Mike Stanley",
     "start": "2027-01-22T20:00:00-06:00",
@@ -26642,6 +26882,27 @@
         "name": "augsburg-athletics",
         "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21331&sport_id=7",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "a59644da0f7e",
+    "title": "Lissie: 4th Annual Winter Residency // Full band + special guest Hannah Connolly",
+    "start": "2027-01-23T19:30:00-06:00",
+    "end": "2027-01-23T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/lissie-2027-3",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/lissie-2027-3",
+        "fetchedAt": "2026-12-07T02:44:44Z"
       }
     ]
   },
@@ -27335,6 +27596,27 @@
         "name": "utepils-brewing",
         "url": "https://utepilsbrewing.com/events/trivia-mafia-3/2027-01-27/",
         "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "c16aa0b96c3c",
+    "title": "Skerryvore // Beautiful Mistakes Album Tour",
+    "start": "2027-01-27T19:30:00-06:00",
+    "end": "2027-01-27T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/skerryvore-2027",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/skerryvore-2027",
+        "fetchedAt": "2026-12-07T02:44:44Z"
       }
     ]
   },
@@ -30064,6 +30346,29 @@
         "name": "union-depot",
         "url": "https://www.uniondepot.org/event/saturday-morning-yoga-3-2/2027-02-06/",
         "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "13184c48e837",
+    "title": "Winter Market",
+    "start": "2027-02-06T10:00:00-06:00",
+    "end": "2027-02-06T13:00:00-06:00",
+    "allDay": false,
+    "venue": "Bachman's",
+    "venueKey": "bachmans",
+    "city": "Minneapolis",
+    "category": "markets-shopping",
+    "tags": [
+      "farmers-market"
+    ],
+    "size": "M",
+    "url": "https://www.neighborhoodrootsmn.org/calendar-entries/k9gyhelrrnfmer68xc5a4ybk6kpm3l-gynmm-tpa86",
+    "sources": [
+      {
+        "name": "neighborhood-roots",
+        "url": "https://www.neighborhoodrootsmn.org/calendar-entries/k9gyhelrrnfmer68xc5a4ybk6kpm3l-gynmm-tpa86",
+        "fetchedAt": "2026-12-07T02:44:44Z"
       }
     ]
   },
@@ -36325,6 +36630,29 @@
         "name": "landmark-center",
         "url": "https://www.landmarkcenter.org/event/st-patricks-day-celebration-4/",
         "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "45a7ad069de8",
+    "title": "Winter Market",
+    "start": "2027-03-13T10:00:00-06:00",
+    "end": "2027-03-13T13:00:00-06:00",
+    "allDay": false,
+    "venue": "Bachman's",
+    "venueKey": "bachmans",
+    "city": "Minneapolis",
+    "category": "markets-shopping",
+    "tags": [
+      "farmers-market"
+    ],
+    "size": "M",
+    "url": "https://www.neighborhoodrootsmn.org/calendar-entries/k9gyhelrrnfmer68xc5a4ybk6kpm3l-gynmm-tpa86-gwg4g",
+    "sources": [
+      {
+        "name": "neighborhood-roots",
+        "url": "https://www.neighborhoodrootsmn.org/calendar-entries/k9gyhelrrnfmer68xc5a4ybk6kpm3l-gynmm-tpa86-gwg4g",
+        "fetchedAt": "2026-12-07T02:44:44Z"
       }
     ]
   },
@@ -50173,6 +50501,30 @@
     ]
   },
   {
+    "id": "81ec0046950f",
+    "title": "The First Draft MPLS | Spoken Word Open Mic",
+    "start": "2027-10-17T19:00:00-05:00",
+    "end": "2027-10-17T21:00:00-05:00",
+    "allDay": false,
+    "venue": "Troubador Wine Bar",
+    "venueKey": "troubador-wine-bar",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [
+      "open-mic"
+    ],
+    "size": "M",
+    "url": "https://www.meetup.com/the-first-draft/events/317337789/",
+    "description": "# The First Draft: Minneapolis' Most Immersive Spoken Word Open Mic [Follow Us on Social Media](https://www.instagram.com/thefirstdraftmpls/) This is not just an event, this is a place to build community. The First Draft is a thoughtfully curated spoken word open mic where honesty matters more th...",
+    "sources": [
+      {
+        "name": "meetup-the-first-draft",
+        "url": "https://www.meetup.com/the-first-draft/events/317337789/",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
     "id": "02d71a097713",
     "title": "Free Monday Yoga",
     "start": "2027-10-18T17:30:00-05:00",
@@ -51528,6 +51880,55 @@
         "name": "union-depot",
         "url": "https://www.uniondepot.org/event/saturday-morning-yoga-3-2/2027-12-04/",
         "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "ebe0b2c7d4d5",
+    "title": "Free Monday Yoga",
+    "start": "2027-12-06T17:30:00-06:00",
+    "end": "2027-12-06T18:30:00-06:00",
+    "allDay": false,
+    "venue": "Union Depot",
+    "venueKey": "union-depot",
+    "city": "Saint Paul",
+    "category": "community-civic",
+    "tags": [
+      "free-admission"
+    ],
+    "size": "M",
+    "costTier": "free",
+    "url": "https://www.uniondepot.org/event/free-yoga-sculpt-2-2-2/2027-12-06/",
+    "description": "Description: Monday evening classes focus on yoga sculpt—a total-body, no-weights workout designed to tone and strengthen every major muscle group. This energizing session boosts heart rate with an easy-to-follow format and complements your regular yoga practice by building overall strength. What...",
+    "sources": [
+      {
+        "name": "union-depot",
+        "url": "https://www.uniondepot.org/event/free-yoga-sculpt-2-2-2/2027-12-06/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "154955878b28",
+    "title": "Analog Game Night",
+    "start": "2027-12-06T18:00:00-06:00",
+    "end": "2027-12-06T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Utepils",
+    "venueKey": "utepils",
+    "city": "Minneapolis",
+    "category": "nightlife-social",
+    "tags": [
+      "board-games"
+    ],
+    "size": "S",
+    "url": "https://utepilsbrewing.com/events/analog-game-night/2027-12-06/",
+    "description": "Mondays just got more FUN! Calling all hobbyists, gamers, and casual players alike! Join us every Monday night for Analog Game Night — a weekly gathering of game enthusiasts ready to roll dice, shuffle decks, and sip great brews. Bring your favorite game and find a spot in our cozy taproom! Wheth...",
+    "sources": [
+      {
+        "name": "utepils-brewing",
+        "url": "https://utepilsbrewing.com/events/analog-game-night/2027-12-06/",
+        "fetchedAt": "2026-12-06T19:48:09Z"
       }
     ]
   }
