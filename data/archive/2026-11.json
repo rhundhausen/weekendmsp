@@ -1796,6 +1796,27 @@
     ]
   },
   {
+    "id": "68f437728be6",
+    "title": "Theatre Performance: Sweeney Todd",
+    "start": "2026-11-08T14:00:00-06:00",
+    "end": "2026-11-08T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Century College",
+    "venueKey": "century-college",
+    "city": "White Bear Lake",
+    "category": "performing-arts",
+    "tags": [],
+    "size": "M",
+    "url": "https://calendar.century.edu/community/event/10287-theatre-performance-sweeney-todd",
+    "sources": [
+      {
+        "name": "century-college",
+        "url": "https://calendar.century.edu/community/event/10287-theatre-performance-sweeney-todd",
+        "fetchedAt": "2026-12-09T06:07:12Z"
+      }
+    ]
+  },
+  {
     "id": "afdeca5c3ef0",
     "title": "Storytime for Babies",
     "start": "2026-11-09T09:30:00-06:00",
@@ -2805,6 +2826,30 @@
         "name": "dakota-county-library-kaposia",
         "url": "https://dakotacountylibrary.libcal.com/event/16815305",
         "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "f6a005f87c74",
+    "title": "Free Movie Screening - How to Rob a Bank",
+    "start": "2026-11-09T19:00:00-06:00",
+    "end": "2026-11-09T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Century College",
+    "venueKey": "century-college",
+    "city": "White Bear Lake",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "url": "https://calendar.century.edu/employee/event/10302-free-movie-screening-how-to-rob-a-bank",
+    "description": "GET PASSES (https://mgmscreenings.com/movie_landing/QkFOS2NlbnR1cnk%253D)",
+    "sources": [
+      {
+        "name": "century-college",
+        "url": "https://calendar.century.edu/employee/event/10302-free-movie-screening-how-to-rob-a-bank",
+        "fetchedAt": "2026-12-09T06:07:12Z"
       }
     ]
   },
@@ -5521,6 +5566,27 @@
     ]
   },
   {
+    "id": "53a03a057bf2",
+    "title": "Theatre Performance: Sweeney Todd",
+    "start": "2026-11-12T19:00:00-06:00",
+    "end": "2026-11-12T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Century College",
+    "venueKey": "century-college",
+    "city": "White Bear Lake",
+    "category": "performing-arts",
+    "tags": [],
+    "size": "M",
+    "url": "https://calendar.century.edu/community/event/10286-theatre-performance-sweeney-todd",
+    "sources": [
+      {
+        "name": "century-college",
+        "url": "https://calendar.century.edu/community/event/10286-theatre-performance-sweeney-todd",
+        "fetchedAt": "2026-12-09T06:07:12Z"
+      }
+    ]
+  },
+  {
     "id": "7e2ffedc75ca",
     "title": "The University of St. Thomas Volleyball vs Oral Roberts - Family Night",
     "start": "2026-11-12T19:00:00-06:00",
@@ -7643,6 +7709,27 @@
         "name": "washington-county-library-r-h-stafford",
         "url": "https://washcolib.libcal.com/event/17461476",
         "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "fdc15094c03e",
+    "title": "Theatre Performance: Sweeney Todd",
+    "start": "2026-11-15T14:00:00-06:00",
+    "end": "2026-11-15T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Century College",
+    "venueKey": "century-college",
+    "city": "White Bear Lake",
+    "category": "performing-arts",
+    "tags": [],
+    "size": "M",
+    "url": "https://calendar.century.edu/community/event/10288-theatre-performance-sweeney-todd",
+    "sources": [
+      {
+        "name": "century-college",
+        "url": "https://calendar.century.edu/community/event/10288-theatre-performance-sweeney-todd",
+        "fetchedAt": "2026-12-09T06:07:12Z"
       }
     ]
   },
@@ -13147,6 +13234,29 @@
     ]
   },
   {
+    "id": "f638ab0f3e79",
+    "title": "Winter Concert Band Performance",
+    "start": "2026-11-20T19:30:00-06:00",
+    "end": "2026-11-20T21:30:00-06:00",
+    "allDay": false,
+    "venue": "Century College",
+    "venueKey": "century-college",
+    "city": "White Bear Lake",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://calendar.century.edu/community/event/10039-winter-concert-band-performance",
+    "sources": [
+      {
+        "name": "century-college",
+        "url": "https://calendar.century.edu/community/event/10039-winter-concert-band-performance",
+        "fetchedAt": "2026-12-09T06:07:12Z"
+      }
+    ]
+  },
+  {
     "id": "f52129b10eb7",
     "title": "Festive Beats of Afrika",
     "start": "2026-11-20T20:00:00-06:00",
@@ -13188,6 +13298,27 @@
         "name": "augsburg-athletics",
         "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21381&sport_id=19",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "b229601c4185",
+    "title": "Train Show",
+    "start": "2026-11-21T09:00:00-06:00",
+    "end": "2026-11-21T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Century College",
+    "venueKey": "century-college",
+    "city": "White Bear Lake",
+    "category": "performing-arts",
+    "tags": [],
+    "size": "M",
+    "url": "https://calendar.century.edu/community/event/10069-train-show",
+    "sources": [
+      {
+        "name": "century-college",
+        "url": "https://calendar.century.edu/community/event/10069-train-show",
+        "fetchedAt": "2026-12-09T06:07:12Z"
       }
     ]
   },
@@ -13765,6 +13896,30 @@
         "name": "concordia-st-paul-athletics",
         "url": "https://cspbears.com/calendar.aspx?game_id=15290&sport_id=9",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "9b3d4fd59649",
+    "title": "Fall Chamber Orchestra Concert",
+    "start": "2026-11-21T14:00:00-06:00",
+    "end": "2026-11-21T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Century College",
+    "venueKey": "century-college",
+    "city": "White Bear Lake",
+    "category": "music",
+    "tags": [
+      "concert",
+      "symphony"
+    ],
+    "size": "M",
+    "url": "https://calendar.century.edu/community/event/10066-fall-chamber-orchestra-concert",
+    "sources": [
+      {
+        "name": "century-college",
+        "url": "https://calendar.century.edu/community/event/10066-fall-chamber-orchestra-concert",
+        "fetchedAt": "2026-12-09T06:07:12Z"
       }
     ]
   },

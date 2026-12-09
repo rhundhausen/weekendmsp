@@ -571,6 +571,18 @@
       "checkedAt": "2026-12-07T16:33:22Z",
       "failures": 0
     },
+    "https://anokacounty.libcal.com/event/17060317": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://anokacounty.libcal.com/event/17094981": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://anokacounty.libcal.com/event/17164249": {
       "verdict": "ok",
       "status": 200,
@@ -643,6 +655,12 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://anokacounty.libcal.com/event/17258699": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://anokacounty.libcal.com/event/17259091": {
       "verdict": "ok",
       "status": 200,
@@ -653,6 +671,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://anokacounty.libcal.com/event/17259093": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://anokacounty.libcal.com/event/17307733": {
@@ -709,6 +733,18 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://anokacounty.libcal.com/event/17910017": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://anokacounty.libcal.com/event/17910018": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://anokacounty.libcal.com/event/17910035": {
       "verdict": "ok",
       "status": 200,
@@ -719,6 +755,18 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://anokacounty.libcal.com/event/17910037": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://anokacounty.libcal.com/event/17910038": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://anokacounty.libcal.com/event/17910076": {
@@ -737,6 +785,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-07T16:33:22Z",
+      "failures": 0
+    },
+    "https://anokacounty.libcal.com/event/17937512": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://athletics.augsburg.edu/calendar.aspx?game_id=21252&sport_id=4": {
@@ -1207,6 +1261,12 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://carverlib.libcal.com/event/15312950": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://carverlib.libcal.com/event/16920723": {
       "verdict": "ok",
       "status": 200,
@@ -1261,10 +1321,22 @@
       "checkedAt": "2026-12-07T16:33:22Z",
       "failures": 0
     },
+    "https://carverlib.libcal.com/event/16940440": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://carverlib.libcal.com/event/16959501": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-07T16:33:22Z",
+      "failures": 0
+    },
+    "https://carverlib.libcal.com/event/16960059": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://carverlib.libcal.com/event/16962026": {
@@ -1303,6 +1375,12 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://carverlib.libcal.com/event/16966364": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://carverlib.libcal.com/event/16966997": {
       "verdict": "ok",
       "status": 200,
@@ -1313,6 +1391,30 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://carverlib.libcal.com/event/16967343": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://carverlib.libcal.com/event/16967344": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://carverlib.libcal.com/event/16967354": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://carverlib.libcal.com/event/16967907": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://carverlib.libcal.com/event/16971438": {
@@ -1327,6 +1429,18 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://carverlib.libcal.com/event/16971440": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://carverlib.libcal.com/event/16971441": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://carverlib.libcal.com/event/16978490": {
       "verdict": "ok",
       "status": 200,
@@ -1339,6 +1453,12 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://carverlib.libcal.com/event/16984186": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://carverlib.libcal.com/event/16991868": {
       "verdict": "ok",
       "status": 200,
@@ -1349,6 +1469,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://carverlib.libcal.com/event/17002348": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://carverlib.libcal.com/event/17005123": {
@@ -1381,6 +1507,12 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://carverlib.libcal.com/event/17007118": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://carverlib.libcal.com/event/17010672": {
       "verdict": "ok",
       "status": 200,
@@ -1391,6 +1523,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://carverlib.libcal.com/event/17012835": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://carverlib.libcal.com/event/17014678": {
@@ -1409,6 +1547,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://carverlib.libcal.com/event/17699144": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://carverlib.libcal.com/event/18086060": {
@@ -1511,6 +1655,24 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-06T18:54:01Z",
+      "failures": 0
+    },
+    "https://cities971.iheart.com/calendar/content/2026-12-26-soul-asylum-first-avenue": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://cityofeagan.com/things-to-do/community-skate": {
+      "verdict": "skipped",
+      "status": 0,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://cityofeagan.com/things-to-do/new-years-eve-noon-dance-party-4": {
+      "verdict": "skipped",
+      "status": 0,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://cityoflesueur.com/Calendar.aspx?EID=1395": {
@@ -1705,6 +1867,18 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://dakotacountylibrary.libcal.com/event/15308333": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://dakotacountylibrary.libcal.com/event/15308334": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://dakotacountylibrary.libcal.com/event/15649668": {
       "verdict": "ok",
       "status": 200,
@@ -1741,10 +1915,22 @@
       "checkedAt": "2026-12-07T16:33:22Z",
       "failures": 0
     },
+    "https://dakotacountylibrary.libcal.com/event/16498112": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://dakotacountylibrary.libcal.com/event/16589092": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://dakotacountylibrary.libcal.com/event/16596900": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://dakotacountylibrary.libcal.com/event/16597125": {
@@ -1765,10 +1951,28 @@
       "checkedAt": "2026-12-07T16:33:22Z",
       "failures": 0
     },
+    "https://dakotacountylibrary.libcal.com/event/16597802": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://dakotacountylibrary.libcal.com/event/16601703": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://dakotacountylibrary.libcal.com/event/16601792": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://dakotacountylibrary.libcal.com/event/16683063": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://dakotacountylibrary.libcal.com/event/16739943": {
@@ -1781,6 +1985,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://dakotacountylibrary.libcal.com/event/16739977": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://dakotacountylibrary.libcal.com/event/16740285": {
@@ -1807,6 +2017,12 @@
       "checkedAt": "2026-12-07T16:33:22Z",
       "failures": 0
     },
+    "https://dakotacountylibrary.libcal.com/event/16764576": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://dakotacountylibrary.libcal.com/event/16766795": {
       "verdict": "ok",
       "status": 200,
@@ -1817,6 +2033,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-07T16:33:22Z",
+      "failures": 0
+    },
+    "https://dakotacountylibrary.libcal.com/event/16806940": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://dakotacountylibrary.libcal.com/event/16807212": {
@@ -1843,6 +2065,12 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://dakotacountylibrary.libcal.com/event/16810928": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://dakotacountylibrary.libcal.com/event/16815307": {
       "verdict": "ok",
       "status": 200,
@@ -1855,10 +2083,52 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://dakotacountylibrary.libcal.com/event/16857746": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://dakotacountylibrary.libcal.com/event/16865707": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-07T16:33:22Z",
+      "failures": 0
+    },
+    "https://dakotacountylibrary.libcal.com/event/16867682": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://dakotacountylibrary.libcal.com/event/16904353": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://dakotacountylibrary.libcal.com/event/16904604": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://dakotacountylibrary.libcal.com/event/17023345": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://dakotacountylibrary.libcal.com/event/17023346": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://dakotacountylibrary.libcal.com/event/17023423": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://dakotacountylibrary.libcal.com/event/17029620": {
@@ -1909,16 +2179,64 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://dakotacountylibrary.libcal.com/event/17029629": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://dakotacountylibrary.libcal.com/event/17029630": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://dakotacountylibrary.libcal.com/event/17029631": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://dakotacountylibrary.libcal.com/event/17060941": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://dakotacountylibrary.libcal.com/event/17066732": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-07T16:33:22Z",
       "failures": 0
     },
+    "https://dakotacountylibrary.libcal.com/event/17067076": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://dakotacountylibrary.libcal.com/event/17150153": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://dakotacountylibrary.libcal.com/event/17300333": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://dakotacountylibrary.libcal.com/event/17302453": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://dakotacountylibrary.libcal.com/event/17304557": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://dakotacountylibrary.libcal.com/event/17304694": {
@@ -1933,6 +2251,12 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://dakotacountylibrary.libcal.com/event/17304803": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://dakotacountylibrary.libcal.com/event/17328540": {
       "verdict": "ok",
       "status": 200,
@@ -1943,6 +2267,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://dakotacountylibrary.libcal.com/event/17491894": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://dakotacountylibrary.libcal.com/event/17492028": {
@@ -1957,10 +2287,22 @@
       "checkedAt": "2026-12-07T16:33:22Z",
       "failures": 0
     },
+    "https://dakotacountylibrary.libcal.com/event/17555097": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://dakotacountylibrary.libcal.com/event/17555704": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://dakotacountylibrary.libcal.com/event/17564713": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://dakotacountylibrary.libcal.com/event/17618199": {
@@ -1973,6 +2315,18 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-07T16:33:22Z",
+      "failures": 0
+    },
+    "https://dakotacountylibrary.libcal.com/event/17637192": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://dakotacountylibrary.libcal.com/event/17726355": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://dakotacountylibrary.libcal.com/event/17769937": {
@@ -1999,6 +2353,12 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://dakotacountylibrary.libcal.com/event/17912950": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://dakotacountylibrary.libcal.com/event/17963756": {
       "verdict": "ok",
       "status": 200,
@@ -2011,10 +2371,34 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://dakotacountylibrary.libcal.com/event/17963907": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://dakotacountylibrary.libcal.com/event/17975568": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://dakotacountylibrary.libcal.com/event/18026896": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://dakotacountylibrary.libcal.com/event/18027010": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://dakotacountylibrary.libcal.com/event/18032391": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://dakotacountylibrary.libcal.com/event/18033998": {
@@ -2041,16 +2425,40 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://dakotacountylibrary.libcal.com/event/18061851": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://dakotacountylibrary.libcal.com/event/18080015": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://dakotacountylibrary.libcal.com/event/18080119": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://dakotacountylibrary.libcal.com/event/18118367": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://dakotacountylibrary.libcal.com/event/18163392": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://dakotacountylibrary.libcal.com/event/18177021": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://dunwoody.edu/event/dunwoody-colleges-december-2026-open-house/": {
@@ -2159,6 +2567,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-07T16:33:22Z",
+      "failures": 0
+    },
+    "https://events.tc.umn.edu/northrop/event/29134-a-minnesota-nutcracker-relaxed-performance": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://gtcys.org/event/concert-orchestra-community-concert": {
@@ -2647,10 +3061,40 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://k102.iheart.com/calendar/content/2026-12-18-home-free-treasure-island-resort-casino-2026": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://kfan.iheart.com/calendar/content/2026-12-10-vikings-watch-party-buffalo-wild-wings-lakeville": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-07T16:33:22Z",
+      "failures": 0
+    },
+    "https://kfan.iheart.com/calendar/content/2026-12-18-friday-football-feast-at-savage": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://kfan.iheart.com/calendar/content/2026-12-24-friday-football-feast-at-plymouth": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://kfan.iheart.com/calendar/content/2026-12-31-friday-football-feast-at-roseville": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://kool108.iheart.com/calendar/content/2026-12-18-viva-knievel-sleigh-ball-a-holiday-spectacular": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://loppet.org/event/supertour/": {
@@ -2675,6 +3119,18 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://mary.org/event/christmas-extravaganza/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://mary.org/event/luminous-night-of-the-soul/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://mary.org/event/rediscovering-vatican-ii-basilica-speaker-series-fr-jan-michael-joncas/2026-12-13/": {
@@ -2737,6 +3193,12 @@
       "checkedAt": "2026-12-06T20:03:26Z",
       "failures": 0
     },
+    "https://northloop.org/event/card-academy-series/2026-12-30/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://northloop.org/event/joyful-fall-social-walk-ride-2/": {
       "verdict": "ok",
       "status": 200,
@@ -2749,16 +3211,88 @@
       "checkedAt": "2026-12-07T16:33:22Z",
       "failures": 0
     },
+    "https://northloop.org/event/minneapolis-christkindl-market-6/2026-12-18/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://northloop.org/event/minneapolis-christkindl-market-7/2026-12-12/": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://northloop.org/event/minneapolis-christkindl-market-7/2026-12-19/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://northloop.org/event/minneapolis-christkindl-market-8/2026-12-13/": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://northloop.org/event/minneapolis-christkindl-market-8/2026-12-20/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://northloop.org/event/triple-espresso-comedy-show/2026-12-22/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://northloop.org/event/triple-espresso-comedy-show/2026-12-23/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://northloop.org/event/triple-espresso-comedy-show/2026-12-26/1/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://northloop.org/event/triple-espresso-comedy-show/2026-12-27/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://northloop.org/event/triple-espresso-comedy-show/2026-12-29/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://northloop.org/event/triple-espresso-comedy-show/2026-12-30/1/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://northloop.org/event/triple-espresso-comedy-show/2027-01-01/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://northloop.org/event/triple-espresso-comedy-show/2027-01-02/1/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://northloop.org/event/triple-espresso-comedy-show/2027-01-03/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://ourcathedral.org/event/a-festival-of-nine-lessons-and-carols-2/": {
@@ -3055,10 +3589,28 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://scottlib.libcal.com/event/15781785": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://scottlib.libcal.com/event/15781786": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://scottlib.libcal.com/event/15809709": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-07T16:33:22Z",
+      "failures": 0
+    },
+    "https://scottlib.libcal.com/event/15893687": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://scottlib.libcal.com/event/16034318": {
@@ -3085,6 +3637,12 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://scottlib.libcal.com/event/16130509": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://scottlib.libcal.com/event/16131043": {
       "verdict": "ok",
       "status": 200,
@@ -3097,10 +3655,28 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://scottlib.libcal.com/event/16131045": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://scottlib.libcal.com/event/16131046": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://scottlib.libcal.com/event/16131337": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-07T16:33:22Z",
+      "failures": 0
+    },
+    "https://scottlib.libcal.com/event/16131338": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://scottlib.libcal.com/event/16323476": {
@@ -3109,10 +3685,28 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://scottlib.libcal.com/event/16323477": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://scottlib.libcal.com/event/16323478": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://scottlib.libcal.com/event/16323582": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://scottlib.libcal.com/event/16323583": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://scottlib.libcal.com/event/16729994": {
@@ -3121,10 +3715,22 @@
       "checkedAt": "2026-12-07T16:33:22Z",
       "failures": 0
     },
+    "https://scottlib.libcal.com/event/16791283": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://scottlib.libcal.com/event/16886291": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://scottlib.libcal.com/event/16886293": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://scottlib.libcal.com/event/16891976": {
@@ -3139,6 +3745,12 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://scottlib.libcal.com/event/16891978": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://scottlib.libcal.com/event/16971366": {
       "verdict": "ok",
       "status": 200,
@@ -3149,6 +3761,18 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://scottlib.libcal.com/event/16971368": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://scottlib.libcal.com/event/16971369": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://scottlib.libcal.com/event/17210657": {
@@ -3197,6 +3821,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-07T16:33:22Z",
+      "failures": 0
+    },
+    "https://scottlib.libcal.com/event/17214664": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://scottlib.libcal.com/event/17214836": {
@@ -3269,6 +3899,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://scottlib.libcal.com/event/17307785": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://scottlib.libcal.com/event/17307820": {
@@ -3355,6 +3991,12 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://scottlib.libcal.com/event/17369981": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://scottlib.libcal.com/event/17420038": {
       "verdict": "ok",
       "status": 200,
@@ -3385,6 +4027,12 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://scottlib.libcal.com/event/17594930": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://scottlib.libcal.com/event/17630765": {
       "verdict": "ok",
       "status": 200,
@@ -3395,6 +4043,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://scottlib.libcal.com/event/17884211": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://scottlib.libcal.com/event/17927242": {
@@ -3409,6 +4063,18 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://scottlib.libcal.com/event/17927244": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://scottlib.libcal.com/event/17938130": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://scottlib.libcal.com/event/17956780": {
       "verdict": "ok",
       "status": 200,
@@ -3421,6 +4087,24 @@
       "checkedAt": "2026-12-07T16:33:22Z",
       "failures": 0
     },
+    "https://scottlib.libcal.com/event/18075380": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://scottlib.libcal.com/event/18076023": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://scottlib.libcal.com/event/18095549": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://scottlib.libcal.com/event/18107501": {
       "verdict": "ok",
       "status": 200,
@@ -3431,6 +4115,36 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://scottlib.libcal.com/event/18107503": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://scottlib.libcal.com/event/18107504": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://scottlib.libcal.com/event/18138190": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://scottlib.libcal.com/event/18139809": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://scottlib.libcal.com/event/18157656": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://smm.org/event/body-of-work-opening-day/": {
@@ -3763,6 +4477,12 @@
       "checkedAt": "2026-12-07T16:33:22Z",
       "failures": 0
     },
+    "https://stores.barnesandnoble.com/store/3317?view=calendar": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://surlybrewing.com/event/2026-with-quizmaster-trivia/": {
       "verdict": "ok",
       "status": 200,
@@ -3919,6 +4639,12 @@
       "checkedAt": "2026-12-06T20:03:26Z",
       "failures": 0
     },
+    "https://surlybrewing.com/event/gingerbread-house-decorating/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://surlybrewing.com/event/mahjong-beginner-class/": {
       "verdict": "ok",
       "status": 200,
@@ -3959,6 +4685,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-06T20:03:26Z",
+      "failures": 0
+    },
+    "https://surlybrewing.com/event/new-years-eve-at-surly/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://surlybrewing.com/event/santa-is-coming-to-dorits-tavern/2026-12-12/": {
@@ -4405,6 +5137,12 @@
       "checkedAt": "2026-12-06T18:54:01Z",
       "failures": 0
     },
+    "https://washcolib.libcal.com/calendar/events/Lamp": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://washcolib.libcal.com/calendar/events/sing-and-play-baby-storytime": {
       "verdict": "ok",
       "status": 200,
@@ -4423,6 +5161,12 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://washcolib.libcal.com/event/12216333": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://washcolib.libcal.com/event/13076200": {
       "verdict": "ok",
       "status": 200,
@@ -4439,6 +5183,24 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/13908637": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/13908638": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/13908639": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://washcolib.libcal.com/event/14743975": {
@@ -4465,6 +5227,12 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://washcolib.libcal.com/event/14744179": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://washcolib.libcal.com/event/15150171": {
       "verdict": "ok",
       "status": 200,
@@ -4477,10 +5245,40 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://washcolib.libcal.com/event/15150175": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://washcolib.libcal.com/event/15364158": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/15377743": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/15377744": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/15377745": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/15377746": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://washcolib.libcal.com/event/15377872": {
@@ -4501,6 +5299,12 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://washcolib.libcal.com/event/15514584": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://washcolib.libcal.com/event/15558046": {
       "verdict": "ok",
       "status": 200,
@@ -4517,6 +5321,18 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/15560586": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/15560587": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://washcolib.libcal.com/event/15560662": {
@@ -4555,6 +5371,18 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://washcolib.libcal.com/event/15715453": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/15715454": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://washcolib.libcal.com/event/15715493": {
       "verdict": "ok",
       "status": 200,
@@ -4585,6 +5413,18 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://washcolib.libcal.com/event/15934514": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/15934515": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://washcolib.libcal.com/event/15934568": {
       "verdict": "ok",
       "status": 200,
@@ -4597,16 +5437,40 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://washcolib.libcal.com/event/15934570": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/15934571": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://washcolib.libcal.com/event/15946650": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-07T16:33:22Z",
       "failures": 0
     },
+    "https://washcolib.libcal.com/event/15946670": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://washcolib.libcal.com/event/16022946": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-07T16:33:22Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/16022947": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://washcolib.libcal.com/event/16092838": {
@@ -4621,10 +5485,28 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://washcolib.libcal.com/event/16092840": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/16092841": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://washcolib.libcal.com/event/16092915": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/16092928": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://washcolib.libcal.com/event/16102334": {
@@ -4637,6 +5519,18 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/16102336": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/16102337": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://washcolib.libcal.com/event/16176945": {
@@ -4777,6 +5671,18 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://washcolib.libcal.com/event/16989457": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/16989458": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://washcolib.libcal.com/event/17008903": {
       "verdict": "ok",
       "status": 200,
@@ -4817,6 +5723,18 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/17080491": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/17080492": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://washcolib.libcal.com/event/17096900": {
@@ -4885,6 +5803,12 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://washcolib.libcal.com/event/17179982": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://washcolib.libcal.com/event/17194469": {
       "verdict": "ok",
       "status": 200,
@@ -4909,6 +5833,18 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://washcolib.libcal.com/event/17206318": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/17206319": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://washcolib.libcal.com/event/17206359": {
       "verdict": "ok",
       "status": 200,
@@ -4921,16 +5857,52 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://washcolib.libcal.com/event/17206361": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/17206362": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://washcolib.libcal.com/event/17241128": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://washcolib.libcal.com/event/17241129": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/17241130": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/17241131": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://washcolib.libcal.com/event/17257636": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-07T16:33:22Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/17257637": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://washcolib.libcal.com/event/17257649": {
@@ -4943,6 +5915,18 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/17257652": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/17257655": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://washcolib.libcal.com/event/17259195": {
@@ -4967,6 +5951,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/17359239": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://washcolib.libcal.com/event/17360693": {
@@ -5011,6 +6001,18 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://washcolib.libcal.com/event/17507578": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/17528019": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://washcolib.libcal.com/event/17553091": {
       "verdict": "ok",
       "status": 200,
@@ -5033,6 +6035,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-07T16:33:22Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/17632859": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://washcolib.libcal.com/event/17635061": {
@@ -5071,10 +6079,52 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://washcolib.libcal.com/event/17909668": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/17934396": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/17942725": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/18003268": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/18003269": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/18003270": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://washcolib.libcal.com/event/18031916": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/18031917": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://washcolib.libcal.com/event/18045390": {
@@ -5089,10 +6139,34 @@
       "checkedAt": "2026-12-07T16:33:22Z",
       "failures": 0
     },
+    "https://washcolib.libcal.com/event/18086647": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/18111120": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/18116910": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://washcolib.libcal.com/event/18164671": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://washcolib.libcal.com/event/18187435": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://whitesquirrelbar.com/event/a-tom-waits-tribute-night/": {
@@ -5101,16 +6175,106 @@
       "checkedAt": "2026-12-07T16:33:22Z",
       "failures": 0
     },
+    "https://whitesquirrelbar.com/event/alec-collins/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://whitesquirrelbar.com/event/alex-sandberg/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://whitesquirrelbar.com/event/ambivalent-chaos-w-down-infierno/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://whitesquirrelbar.com/event/arbor-moon-city-folk/": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://whitesquirrelbar.com/event/ausgang-city-w-canadian-girlfriend/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://whitesquirrelbar.com/event/big-trouble-4/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://whitesquirrelbar.com/event/bingo-with-pete-4/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://whitesquirrelbar.com/event/capn-al-w-chickaboom-troglodyte-the-knolls/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://whitesquirrelbar.com/event/chris-parrishs-40th-birthday-celebration/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://whitesquirrelbar.com/event/circle-circle/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://whitesquirrelbar.com/event/closed/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://whitesquirrelbar.com/event/courtney-yasmineh/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://whitesquirrelbar.com/event/ditty-wish/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://whitesquirrelbar.com/event/dj-buster-baxter-2/": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-07T16:33:22Z",
+      "failures": 0
+    },
+    "https://whitesquirrelbar.com/event/dl4/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://whitesquirrelbar.com/event/east-lake-jazz-mas/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://whitesquirrelbar.com/event/fever-pitch/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://whitesquirrelbar.com/event/fuzzy-math-2/": {
@@ -5131,6 +6295,30 @@
       "checkedAt": "2026-12-07T16:33:22Z",
       "failures": 0
     },
+    "https://whitesquirrelbar.com/event/jesse-edward-and-the-drowners/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://whitesquirrelbar.com/event/john-magnuson-trio/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://whitesquirrelbar.com/event/karaoke-with-ally-4/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://whitesquirrelbar.com/event/le-cirque-rouge-2/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://whitesquirrelbar.com/event/lords-of-the-universe-w-dog-gamn-girdle-of-judith/": {
       "verdict": "ok",
       "status": 200,
@@ -5143,16 +6331,46 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://whitesquirrelbar.com/event/max-johnk-allweather/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://whitesquirrelbar.com/event/meghan-kreidler-friends-2/": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://whitesquirrelbar.com/event/meghan-kreidler-friends-3/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://whitesquirrelbar.com/event/merry-clash-mas/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://whitesquirrelbar.com/event/metal-mondays-6/": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-07T16:33:22Z",
+      "failures": 0
+    },
+    "https://whitesquirrelbar.com/event/mind-out-of-time-a-bob-dylan-tribute/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://whitesquirrelbar.com/event/miners-gardeners/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://whitesquirrelbar.com/event/molly-maher-3/": {
@@ -5185,6 +6403,18 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://whitesquirrelbar.com/event/poetryboy/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://whitesquirrelbar.com/event/raw-flow-collective/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://whitesquirrelbar.com/event/robyn-jamner-w-ducksmithson-tru-bador/": {
       "verdict": "ok",
       "status": 200,
@@ -5197,10 +6427,34 @@
       "checkedAt": "2026-12-07T16:33:22Z",
       "failures": 0
     },
+    "https://whitesquirrelbar.com/event/small-circles/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://whitesquirrelbar.com/event/songwriter-rounds-w-dan-rumsey/": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://whitesquirrelbar.com/event/st-rangers-w-the-donelan-boys/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://whitesquirrelbar.com/event/sugarcoat/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://whitesquirrelbar.com/event/tailspin/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://whitesquirrelbar.com/event/th3/": {
@@ -5221,16 +6475,58 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://whitesquirrelbar.com/event/the-mary-cutrufello-band-4/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://whitesquirrelbar.com/event/the-midnight-movers-2/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://whitesquirrelbar.com/event/the-new-havoline-supremes-5/": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://whitesquirrelbar.com/event/the-new-havoline-supremes-6/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://whitesquirrelbar.com/event/thomas-sticha-5/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://whitesquirrelbar.com/event/through-the-kitchen-hole/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://whitesquirrelbar.com/event/tumbling-daisies-w-jeffrey-roberty-larson-duo/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://whitesquirrelbar.com/event/whiskey-wednesday/": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://winterskolstice.com/event/bingo-night-10/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://winterskolstice.com/event/bingo-night-7/": {
@@ -5245,10 +6541,28 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://winterskolstice.com/event/bingo-night-9/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://winterskolstice.com/event/family-movie-night/": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-07T16:33:22Z",
+      "failures": 0
+    },
+    "https://winterskolstice.com/event/holiday-cheer-weekend/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://winterskolstice.com/event/initials-game/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://winterskolstice.com/event/live-music-4/": {
@@ -5257,16 +6571,58 @@
       "checkedAt": "2026-12-07T16:33:22Z",
       "failures": 0
     },
+    "https://winterskolstice.com/event/live-music-5/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://winterskolstice.com/event/live-music-7/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://winterskolstice.com/event/live-music/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://winterskolstice.com/event/meat-raffle-3/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://winterskolstice.com/event/meet-your-heroes-weekend/": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://winterskolstice.com/event/noon-years-eve/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://winterskolstice.com/event/northern-artisans/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://winterskolstice.com/event/royal-winter-princess-brunch/": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://winterskolstice.com/event/skolmmelier-2/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://www.anokacountymn.gov/Calendar.aspx?EID=8038": {
@@ -5321,6 +6677,18 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.anokacountymn.gov/Calendar.aspx?EID=8476": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.anokacountymn.gov/Calendar.aspx?EID=8477": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://www.anokacountymn.gov/Calendar.aspx?view=list": {
@@ -5789,6 +7157,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-06T21:56:34Z",
+      "failures": 0
+    },
+    "https://www.berlinmpls.com/calendar/early-evening-jazz-patrick-adkins-charlie-bruber-ben-ehrlich-jan-2027": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://www.berlinmpls.com/calendar/ella-grace-mntet-dec-2026": {
@@ -6619,6 +7993,12 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://www.cityvadnaisheights.com/Calendar.aspx?EID=1889": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://www.coonrapidsmn.gov/Calendar.aspx?EID=5337": {
       "verdict": "ok",
       "status": 200,
@@ -7388,11 +8768,10 @@
       "failures": 0
     },
     "https://www.landmarkcenter.org/event/aaw-woodturning-demonstration-10/": {
-      "verdict": "transient",
-      "status": 0,
-      "error": "timeout",
-      "checkedAt": "2026-12-06T18:54:01Z",
-      "failures": 1
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
     },
     "https://www.landmarkcenter.org/event/ballet-tuesdays-where-the-wild-things-are/": {
       "verdict": "ok",
@@ -7419,11 +8798,10 @@
       "failures": 0
     },
     "https://www.landmarkcenter.org/event/public-building-tour-105/": {
-      "verdict": "transient",
-      "status": 0,
-      "error": "timeout",
-      "checkedAt": "2026-12-06T18:54:01Z",
-      "failures": 1
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
     },
     "https://www.landmarkcenter.org/event/public-building-tour-106/": {
       "verdict": "ok",
@@ -7477,6 +8855,18 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-06T16:42:43Z",
+      "failures": 0
+    },
+    "https://www.lnena.org/event/celebrate-the-season-at-lnenas-annual-holiday-party-on-december-21/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.lnena.org/event/lnena-winners-cribbage-tournament-at-dangerous-man-brewing-on-december-28-at-6-p-m/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://www.lyndale.org/events/lyndale-cookie-exchange-2026": {
@@ -7623,10 +9013,28 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://www.meetup.com/dodgeballmn/events/317550976/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/dodgeballmn/events/317550978/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://www.meetup.com/dodgeballmn/events/317550988/": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-07T16:33:22Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/dodgeballmn/events/317550991/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://www.meetup.com/drunk-philosophy/events/317024226/": {
@@ -7635,10 +9043,40 @@
       "checkedAt": "2026-12-07T16:33:22Z",
       "failures": 0
     },
+    "https://www.meetup.com/drunk-philosophy/events/317024227/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/drunk-philosophy/events/317024228/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/drunk-philosophy/events/317024229/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://www.meetup.com/drunk-philosophy/events/317545094/": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/drunk-philosophy/events/317652658/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/drunk-philosophy/events/bsktbvykccbdb/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://www.meetup.com/edina-community-meetup/events/317727567/": {
@@ -7659,6 +9097,18 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://www.meetup.com/gotta-dance-soul-line-dancing-meetup/events/317680347/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/gotta-dance-soul-line-dancing-meetup/events/cmxnbtyjcqbmc/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://www.meetup.com/great-northern-union-chorus/events/317155717/": {
       "verdict": "ok",
       "status": 200,
@@ -7671,6 +9121,24 @@
       "checkedAt": "2026-12-07T16:33:22Z",
       "failures": 0
     },
+    "https://www.meetup.com/great-northern-union-chorus/events/317613170/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/great-northern-union-chorus/events/317709547/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/great-northern-union-chorus/events/lrvccvyjcqbpc/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://www.meetup.com/humanism-166/events/315973501/": {
       "verdict": "ok",
       "status": 200,
@@ -7681,6 +9149,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/humanism-166/events/317206624/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://www.meetup.com/humanism-166/events/317369165/": {
@@ -7707,6 +9181,12 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://www.meetup.com/humanism-166/events/317561226/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://www.meetup.com/humanism-166/events/317581986/": {
       "verdict": "ok",
       "status": 200,
@@ -7725,6 +9205,12 @@
       "checkedAt": "2026-12-07T16:33:22Z",
       "failures": 0
     },
+    "https://www.meetup.com/humanism-166/events/317625575/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://www.meetup.com/javascriptmn/events/317315884/": {
       "verdict": "ok",
       "status": 200,
@@ -7737,10 +9223,28 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://www.meetup.com/lesbians-50ish/events/317543779/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://www.meetup.com/let-s-talk-recording/events/316529939/": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/make-new-friends-break-the-bubble-msp/events/317350273/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/make-new-friends-break-the-bubble-msp/events/317354645/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://www.meetup.com/make-new-friends-break-the-bubble-msp/events/317433156/": {
@@ -7749,10 +9253,28 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://www.meetup.com/make-new-friends-break-the-bubble-msp/events/317558684/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://www.meetup.com/men-who-read/events/315811034/": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/metro-jammers/events/315547349/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/metro-jammers/events/317137273/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://www.meetup.com/minneapolis-ai-engineer-meetup/events/317618936/": {
@@ -7777,6 +9299,24 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/minneapolis-barbershop-chorus-meetup-group/events/317681199/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/minneapolis-barbershop-chorus-meetup-group/events/trnrltyjcqbmc/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/minneapolis-film-society/events/317407529/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://www.meetup.com/minneapolis-outdoor-lovers-meetup-group/events/316218363/": {
@@ -7845,6 +9385,24 @@
       "checkedAt": "2026-12-06T20:03:26Z",
       "failures": 0
     },
+    "https://www.meetup.com/minneapolis-salsa-meetup-group/events/317665960/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/minneapolis-salsa-meetup-group/events/317666731/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/minneapolis-salsa-meetup-group/events/317679473/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://www.meetup.com/minneapolis-sci-fi-sometimes-fantasy-book-club-meetup/events/317375218/": {
       "verdict": "ok",
       "status": 200,
@@ -7873,6 +9431,36 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/minneapolis-table-tennis/events/317613185/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/minneapolis-table-tennis/events/317665048/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/minneapolis-table-tennis/events/317755317/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/minnesota-board-and-card-games/events/316669539/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/minnesota-board-and-card-games/events/316669541/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://www.meetup.com/minnesota-board-and-card-games/events/316669542/": {
@@ -7905,16 +9493,76 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://www.meetup.com/minnesota-board-and-card-games/events/317340377/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/minnesota-board-and-card-games/events/317340378/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/minnesota-board-and-card-games/events/317340379/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/minnesota-board-and-card-games/events/317340380/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/minnesota-board-and-card-games/events/317340385/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://www.meetup.com/minnesota-board-game-get-together/events/317557620/": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://www.meetup.com/minnesota-board-game-get-together/events/317650153/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/minnesota-board-game-get-together/events/317741134/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/minnesota-board-game-get-together/events/jzslbvykccbcb/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/minnesota-board-game-get-together/events/lrkwbvykccbfb/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://www.meetup.com/minnesotaatheists/events/316074668/": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/minnesotaatheists/events/317364647/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://www.meetup.com/minnesotaatheists/events/317475861/": {
@@ -7933,6 +9581,30 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/minnesotaatheists/events/317651816/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/minnesotaatheists/events/317713662/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/minnesotaatheists/events/317742335/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/minnesotaatheists/events/bqrhgtykccbfb/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://www.meetup.com/minnesotadodgeball/events/316443188/": {
@@ -7989,10 +9661,28 @@
       "checkedAt": "2026-12-06T21:56:34Z",
       "failures": 0
     },
+    "https://www.meetup.com/mnd-dandrpg/events/317738691/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://www.meetup.com/mnd-dandrpg/events/317741335/": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/mnd-dandrpg/events/317741344/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/mnd-dandrpg/events/317741350/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://www.meetup.com/mnd-dandrpg/events/frqzvtyjcqbpc/": {
@@ -8043,6 +9733,24 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://www.meetup.com/mnprism/events/317625577/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/mnprism/events/317739589/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/mnprism/events/hgnmjtykccbfb/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://www.meetup.com/morning-star-bni/events/315613006/": {
       "verdict": "ok",
       "status": 200,
@@ -8053,6 +9761,18 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/morning-star-bni/events/317088136/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/morning-star-bni/events/317701878/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://www.meetup.com/msp-mens-meetup/events/317585732/": {
@@ -8095,6 +9815,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-06T20:03:26Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/msp-pathfinders/events/317531551/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://www.meetup.com/msp-pathfinders/events/317542910/": {
@@ -8259,10 +9985,22 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://www.meetup.com/shutupandwriteminneapolis/events/316272699/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://www.meetup.com/shutupandwriteminneapolis/events/317386893/": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-07T16:33:22Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/shutupandwriteminneapolis/events/317513873/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://www.meetup.com/shutupandwriteminneapolis/events/317520994/": {
@@ -8275,6 +10013,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/shutupandwriteminneapolis/events/317612713/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://www.meetup.com/singles-single-parents-christian-fellowship/events/316379180/": {
@@ -8301,10 +10045,34 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317608154/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317608165/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317608187/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317608204/": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317608216/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://www.meetup.com/songwriters-circle-twincities/events/317506637/": {
@@ -8317,6 +10085,18 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/songwriters-circle-twincities/events/317694962/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/songwriters-circle-twincities/events/jmhwwtyjcqbnc/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://www.meetup.com/south-suburbs/events/317560142/": {
@@ -8391,10 +10171,46 @@
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317566685/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317581055/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317584162/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://www.meetup.com/the-board-walks-twin-cities/events/316943186/": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/the-board-walks-twin-cities/events/316943189/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/the-board-walks-twin-cities/events/316943190/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/the-board-walks-twin-cities/events/316943191/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://www.meetup.com/the-first-draft/events/315881221/": {
@@ -8415,16 +10231,58 @@
       "checkedAt": "2026-12-07T06:33:39Z",
       "failures": 0
     },
+    "https://www.meetup.com/the-no-friends-club/events/317533101/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://www.meetup.com/the-no-friends-club/events/317674291/": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
       "failures": 0
     },
+    "https://www.meetup.com/the-original-kings-ranch-connection/events/317089539/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/the-original-kings-ranch-connection/events/317385940/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/the-original-kings-ranch-connection/events/317608347/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/tribeofonelove/events/317598322/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://www.meetup.com/tribeofonelove/events/317711289/": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/tribeofonelove/events/317711311/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/tribeofonelove/events/317711459/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://www.meetup.com/twin-cities-arcaders/events/317348656/": {
@@ -8461,6 +10319,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/twin-cities-asian-american-community/events/317444076/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://www.meetup.com/twin-cities-hikers/events/314510000/": {
@@ -8541,10 +10405,22 @@
       "checkedAt": "2026-12-07T03:12:07Z",
       "failures": 0
     },
+    "https://www.meetup.com/twin-cities-hikers/events/317751520/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://www.meetup.com/twin-cities-rhug/events/317314257/": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-07T16:33:22Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/twin-cities-rock-climbing-meetup-group/events/317185920/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://www.meetup.com/twin-cities-rock-climbing-meetup-group/events/317411675/": {
@@ -8559,6 +10435,12 @@
       "checkedAt": "2026-12-07T16:33:22Z",
       "failures": 0
     },
+    "https://www.meetup.com/twin-cities-rock-climbing-meetup-group/events/317645052/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://www.meetup.com/twin-cities-rock-climbing-meetup-group/events/317714810/": {
       "verdict": "ok",
       "status": 200,
@@ -8571,6 +10453,18 @@
       "checkedAt": "2026-12-07T16:33:22Z",
       "failures": 0
     },
+    "https://www.meetup.com/twin-cities-rock-climbing-meetup-group/events/nksxbvykccbfb/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/twin-cities-social/events/245817946/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://www.meetup.com/twin-cities-social/events/317474824/": {
       "verdict": "ok",
       "status": 200,
@@ -8581,6 +10475,24 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/twin-cities-social/events/317664445/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/twin-cities-social/events/317705374/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/twin-cities-women/events/317333872/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://www.meetup.com/twincitiesboardgames/events/317460418/": {
@@ -8637,16 +10549,46 @@
       "checkedAt": "2026-12-07T03:12:07Z",
       "failures": 0
     },
+    "https://www.meetup.com/twincitiesboardgames/events/317586285/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/twincitiesboardgames/events/bprhcvyjcqbtb/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/315342128/": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-07T16:33:22Z",
       "failures": 0
     },
+    "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/315342130/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/315342132/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/317710051/": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T06:42:42Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/walk-around-the-world-book-club/events/317443068/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://www.meetup.com/wellness50-twincities/events/317013764/": {
@@ -8659,6 +10601,18 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-07T16:33:22Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/western-suburbs-womens-group/events/317750534/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/wild-ai/events/316059021/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://www.meetup.com/young-adults-meditation-group/events/317106558/": {
@@ -9073,6 +11027,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-06T20:03:26Z",
+      "failures": 0
+    },
+    "https://www.minneapolisparks.org/event-calendar/winter-early-birders-at-the-beach/2027-01-02/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://www.minneapolisparks.org/event-calendar/winter-joy-gingerbread-houses/": {
@@ -10071,6 +12031,12 @@
       "checkedAt": "2026-12-06T20:03:26Z",
       "failures": 0
     },
+    "https://www.summitbrewing.com/event/dark-infusion-returns/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
+      "failures": 0
+    },
     "https://www.summitbrewing.com/event/holiday-carol-karaoke/": {
       "verdict": "ok",
       "status": 200,
@@ -10141,6 +12107,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-07T16:33:22Z",
+      "failures": 0
+    },
+    "https://www.summitbrewing.com/event/visiting-food-truck-gerhards-brats-23/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-09T06:46:30Z",
       "failures": 0
     },
     "https://www.summitbrewing.com/event/visiting-food-truck-young-man-7/": {
