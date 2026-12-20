@@ -32239,6 +32239,28 @@
     ]
   },
   {
+    "id": "334464d149b1",
+    "title": "Slap Shot in 35mm",
+    "start": "2026-12-18T15:15:00-06:00",
+    "end": "2026-12-18T16:15:00-06:00",
+    "allDay": false,
+    "venue": "Trylon Cinema",
+    "venueKey": "trylon-cinema",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.trylon.org/?post_type=film&p=213789",
+    "description": "Friday, December 18–Sunday, December 20",
+    "sources": [
+      {
+        "name": "trylon-cinema",
+        "url": "https://www.trylon.org/?post_type=film&p=213789",
+        "fetchedAt": "2026-12-20T06:05:01Z"
+      }
+    ]
+  },
+  {
     "id": "5d878a9e796d",
     "title": "Music Department Presents: 26/27 Sound Works II",
     "start": "2026-12-18T15:45:00-06:00",
@@ -33165,6 +33187,2739 @@
       {
         "name": "berlin",
         "url": "https://www.berlinmpls.com/calendar/late-night-lounge-allen-hz-dec-2026",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "0dcf16d731ff",
+    "title": "Visiting Food Truck: Gerhard’s Brats",
+    "start": "2026-12-19",
+    "allDay": true,
+    "venue": "Summit Brewing",
+    "venueKey": "summit-brewing",
+    "city": "Saint Paul",
+    "category": "food-drink",
+    "tags": [
+      "conference",
+      "food-truck"
+    ],
+    "size": "S",
+    "url": "https://www.summitbrewing.com/event/visiting-food-truck-gerhards-brats-23/",
+    "description": "Food Truck operating hours on site will vary.",
+    "sources": [
+      {
+        "name": "summit-brewing",
+        "url": "https://www.summitbrewing.com/event/visiting-food-truck-gerhards-brats-23/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "22192230a02a",
+    "title": "College Football Playoff First Round Game: No. 12 Boise State vs. No. 5 Texas 2:30PM",
+    "start": "2026-12-19",
+    "allDay": true,
+    "venue": "Surly Brewing",
+    "venueKey": "surly-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://surlybrewing.com/event/college-football-playoff-first-round-game-no-12-boise-state-vs-no-5-texas-230pm/",
+    "sources": [
+      {
+        "name": "surly-brewing",
+        "url": "https://surlybrewing.com/event/college-football-playoff-first-round-game-no-12-boise-state-vs-no-5-texas-230pm/",
+        "fetchedAt": "2026-12-15T06:06:57Z"
+      }
+    ]
+  },
+  {
+    "id": "1634b906c032",
+    "title": "Reindeer Run",
+    "start": "2026-12-19T07:30:00-06:00",
+    "allDay": false,
+    "venue": "Lake Harriet",
+    "venueKey": "lake-harriet",
+    "city": "Minneapolis",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.minneapolisparks.org/event-calendar/reindeer-run/",
+    "sources": [
+      {
+        "name": "minneapolis-parks",
+        "url": "https://www.minneapolisparks.org/event-calendar/reindeer-run/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "697bb9cf3a62",
+    "title": "8AM-Noon - Recycling Saturdays",
+    "start": "2026-12-19T08:00:00-06:00",
+    "end": "2026-12-19T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Recycling Technologies (Green Lights Recycling)",
+    "venueKey": "recycling-technologies-green-lights-recycling",
+    "city": "Blaine",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.blainemn.gov/Calendar.aspx?EID=10478",
+    "sources": [
+      {
+        "name": "city-of-blaine",
+        "url": "https://www.blainemn.gov/Calendar.aspx?EID=10478",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "6e7fb825362e",
+    "title": "Sensory Friendly Saturday",
+    "start": "2026-12-19T08:00:00-06:00",
+    "end": "2026-12-19T10:00:00-06:00",
+    "allDay": false,
+    "venue": "Bell Museum",
+    "venueKey": "bell-museum",
+    "city": "Saint Paul",
+    "category": "arts-culture",
+    "tags": [
+      "kids",
+      "museum"
+    ],
+    "size": "S",
+    "url": "https://www.bellmuseum.umn.edu/event/sensory-friendly-saturday-12-19-26/",
+    "description": "This monthly series provides a welcoming and accessible environment for individuals, families, and children who have sensory sensitivities. Experience our Minnesota Journeys gallery, temporary exhibits, the Touch & See Lab, and a brief planetarium show at 8:45 am—all with lowered lighting, quiete...",
+    "sources": [
+      {
+        "name": "bell-museum",
+        "url": "https://www.bellmuseum.umn.edu/event/sensory-friendly-saturday-12-19-26/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "bc31b625fa8e",
+    "title": "Assisted Long Run",
+    "start": "2026-12-19T08:00:00-06:00",
+    "allDay": false,
+    "venue": "Mill City Running Northeast",
+    "venueKey": "mill-city-running-northeast",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.millcityrunning.com/pages/calendar#?event-id=95756",
+    "sources": [
+      {
+        "name": "mill-city-running",
+        "url": "https://www.millcityrunning.com/pages/calendar#?event-id=95756",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "24eec5576cb2",
+    "title": "Blaine Panera Board Games",
+    "start": "2026-12-19T08:30:00-06:00",
+    "end": "2026-12-19T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Panera Bread",
+    "venueKey": "panera-bread",
+    "city": "Blaine",
+    "category": "nightlife-social",
+    "tags": [
+      "board-games"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/twincitiesboardgames/events/317827846/",
+    "description": "My wife and I are going to be at the Blaine Panera Saturday morning to play board games and drink coffee. Feel free to join us.",
+    "sources": [
+      {
+        "name": "meetup-twincitiesboardgames",
+        "url": "https://www.meetup.com/twincitiesboardgames/events/317827846/",
+        "fetchedAt": "2026-12-15T06:06:57Z"
+      }
+    ]
+  },
+  {
+    "id": "0ac6e8b37de7",
+    "title": "Community Grief Ritual with the Twin Cities Grief Collective (12/19)",
+    "start": "2026-12-19T09:00:00-06:00",
+    "end": "2026-12-19T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Lakewood Cemetery",
+    "venueKey": "lakewood-cemetery",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://www.lakewoodcemetery.org/event/community-grief-ritual-with-the-twin-cities-grief-collective-12-19/",
+    "description": "[vc_row][vc_column][vc_column_text css=””]Join the Twin Cities Grief Collective for our monthly Community Grief Ritual at Lakewood Cemetery. Together we create a sacred space where grief in all its forms can be honored and held in community. A Community Grief Ritual is a practice of gathering wit...",
+    "sources": [
+      {
+        "name": "lakewood-cemetery",
+        "url": "https://www.lakewoodcemetery.org/event/community-grief-ritual-with-the-twin-cities-grief-collective-12-19/",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "42c2c9a52ec3",
+    "title": "Vadnais Heights Food Shelf / Holiday Food & Toy Drive",
+    "start": "2026-12-19T09:00:00-06:00",
+    "end": "2026-12-19T11:30:00-06:00",
+    "allDay": false,
+    "venue": "Vadnais Heights Commons",
+    "venueKey": "vadnais-heights-commons",
+    "city": "Vadnais Heights",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.cityvadnaisheights.com/Calendar.aspx?EID=1889",
+    "description": "9 - 11 a.m. @ Vadnais Heights Commons",
+    "sources": [
+      {
+        "name": "city-of-vadnais-heights",
+        "url": "https://www.cityvadnaisheights.com/Calendar.aspx?EID=1889",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "44b5bf096dcb",
+    "title": "Breakfast with Santa",
+    "start": "2026-12-19T09:00:00-06:00",
+    "end": "2026-12-19T12:00:00-06:00",
+    "allDay": false,
+    "venue": "City of Blaine",
+    "venueKey": "city-of-blaine",
+    "city": "Blaine",
+    "category": "holiday-seasonal",
+    "tags": [
+      "santa"
+    ],
+    "size": "M",
+    "url": "https://www.blainemn.gov/Calendar.aspx?EID=13170",
+    "description": "Blaine City Hall Atrium 9AM, 10AM, 11AM, or NOON",
+    "sources": [
+      {
+        "name": "city-of-blaine",
+        "url": "https://www.blainemn.gov/Calendar.aspx?EID=13170",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "5ca1bede8834",
+    "title": "SOLD OUT Kids at the Castle: Terrific Tomtar",
+    "start": "2026-12-19T09:00:00-06:00",
+    "end": "2026-12-19T10:00:00-06:00",
+    "allDay": false,
+    "venue": "American Swedish Institute",
+    "venueKey": "american-swedish-institute",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [
+      "kids"
+    ],
+    "size": "M",
+    "url": "https://asimn.org/events-calendar/kids-at-the-castle-terrific-tomtar-3/",
+    "description": "This program is sold out. To be added to the waitlist, please call 612-871-4907. Don’t miss ASI’s monthly Kids at the Castle program, a chance for kids ages 2-5 to play in the Twin Cities’ only castle. It’s a morning playdate at the Castle! This action-packed mornings filled with storytelling, cr...",
+    "sources": [
+      {
+        "name": "american-swedish-institute",
+        "url": "https://asimn.org/events-calendar/kids-at-the-castle-terrific-tomtar-3/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "7749959ddb03",
+    "title": "Free Saturday Yoga",
+    "start": "2026-12-19T09:00:00-06:00",
+    "end": "2026-12-19T10:00:00-06:00",
+    "allDay": false,
+    "venue": "Union Depot",
+    "venueKey": "union-depot",
+    "city": "Saint Paul",
+    "category": "community-civic",
+    "tags": [
+      "free-admission"
+    ],
+    "size": "M",
+    "costTier": "free",
+    "url": "https://www.uniondepot.org/event/saturday-morning-yoga-3-2/2026-12-19/",
+    "description": "Description: Start your weekend with Morning Yoga—open to all levels, with the first Saturday of each month tailored specifically for beginners. This grounding and energizing practice helps set the tone for the day ahead. What to Bring: Yoga mat, water, and towel (if needed) Instructor: Hosted by...",
+    "sources": [
+      {
+        "name": "union-depot",
+        "url": "https://www.uniondepot.org/event/saturday-morning-yoga-3-2/2026-12-19/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "9357f569ad29",
+    "title": "Winter Wonderland",
+    "start": "2026-12-19T09:00:00-06:00",
+    "end": "2026-12-19T13:00:00-06:00",
+    "allDay": false,
+    "venue": "Discovery Center",
+    "venueKey": "discovery-center",
+    "city": "Oakdale",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.oakdalemn.gov/Calendar.aspx?EID=3615",
+    "sources": [
+      {
+        "name": "city-of-oakdale",
+        "url": "https://www.oakdalemn.gov/Calendar.aspx?EID=3615",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "fd0443ff58bb",
+    "title": "Free Winter Gear Distribution & Santa Photos",
+    "start": "2026-12-19T09:00:00-06:00",
+    "end": "2026-12-19T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Robbinsdale Police Department",
+    "venueKey": "robbinsdale-police-department",
+    "city": "Robbinsdale",
+    "category": "holiday-seasonal",
+    "tags": [
+      "santa"
+    ],
+    "size": "M",
+    "url": "https://www.robbinsdalemn.gov/Calendar.aspx?EID=1113",
+    "sources": [
+      {
+        "name": "city-of-robbinsdale",
+        "url": "https://www.robbinsdalemn.gov/Calendar.aspx?EID=1113",
+        "fetchedAt": "2026-12-10T06:07:40Z"
+      }
+    ]
+  },
+  {
+    "id": "11e5dc38c2c1",
+    "title": "Saturday AM Hike - Lebanon Hills Holland Lake Trailhead + Lunch",
+    "start": "2026-12-19T09:15:00-06:00",
+    "end": "2026-12-19T11:15:00-06:00",
+    "allDay": false,
+    "venue": "1100 Cliff Rd",
+    "venueKey": "1100-cliff-rd",
+    "city": "Eagan",
+    "category": "outdoors-recreation",
+    "tags": [
+      "hike",
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/twin-cities-hikers/events/317454863/",
+    "description": "Please join us for a moderate-paced hike on wooded trails, around the beautiful and picturesque ponds and lakes of Lebanon Hills Regional Park in Eagan. We will choose a route from several options, ranging from approximately 4.5 to 5.4 miles in length. Let's meet up outside the Holland Lake Trail...",
+    "sources": [
+      {
+        "name": "meetup-twin-cities-hikers",
+        "url": "https://www.meetup.com/twin-cities-hikers/events/317454863/",
+        "fetchedAt": "2026-12-10T06:07:40Z"
+      }
+    ]
+  },
+  {
+    "id": "132acdc214ad",
+    "title": "Shakopee Public Computer Aide",
+    "start": "2026-12-19T09:15:00-06:00",
+    "end": "2026-12-19T13:45:00-06:00",
+    "allDay": false,
+    "venue": "Shakopee Library",
+    "venueKey": "shakopee-library",
+    "city": "Shakopee",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/16323583",
+    "description": "Volunteers work on a one-to-one basis with customers in the library. They will assist customers who want help with basic computer skills, the use of the Internet, or with applications provided by the library system.",
+    "sources": [
+      {
+        "name": "scott-county-library-shakopee",
+        "url": "https://scottlib.libcal.com/event/16323583",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "58d5acc12de6",
+    "title": "Prior Lake Waggin' Tales Reading Time with Luna",
+    "start": "2026-12-19T09:30:00-06:00",
+    "end": "2026-12-19T11:30:00-06:00",
+    "allDay": false,
+    "venue": "Prior Lake Library",
+    "venueKey": "prior-lake-library",
+    "city": "Prior Lake",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/17938130",
+    "description": "Read to certified therapy dog, Luna! Call 952-447-3375 to check dates and times. Kids or adults can spend time practicing reading to a trained therapy dog with a good ear for stories. Bring your own books, or pick one of ours. All ages are welcome! Best for beginning readers or children and adult...",
+    "sources": [
+      {
+        "name": "scott-county-library-prior-lake",
+        "url": "https://scottlib.libcal.com/event/17938130",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "669e90cb07a1",
+    "title": "A Vulnerability Experiment | Deepening Self-Companionship",
+    "start": "2026-12-19T09:30:00-06:00",
+    "end": "2026-12-19T11:45:00-06:00",
+    "allDay": false,
+    "venue": "North Regional Library - Hennepin County Library",
+    "venueKey": "north-regional-library-hennepin-county-library",
+    "city": "Minneapolis",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/tribeofonelove/events/317711311/",
+    "description": "What becomes possible when we stop turning away from our own vulnerability and begin to offer ourselves the companionship we so often seek from others? Throughout our lives, we develop different ways of responding to our own vulnerability. During this session, we'll continue exploring the practic...",
+    "sources": [
+      {
+        "name": "meetup-tribeofonelove",
+        "url": "https://www.meetup.com/tribeofonelove/events/317711311/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "bde3bab33469",
+    "title": "Natural Resources Volunteer Event",
+    "start": "2026-12-19T09:30:00-06:00",
+    "end": "2026-12-19T11:30:00-06:00",
+    "allDay": false,
+    "venue": "City of Roseville",
+    "venueKey": "city-of-roseville",
+    "city": "Roseville",
+    "category": "community-civic",
+    "tags": [
+      "volunteer"
+    ],
+    "size": "S",
+    "url": "https://www.cityofroseville.com/Calendar.aspx?EID=6204",
+    "sources": [
+      {
+        "name": "city-of-roseville",
+        "url": "https://www.cityofroseville.com/Calendar.aspx?EID=6204",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "c6560d91b8eb",
+    "title": "Walk & Talk About Life's Big Questions",
+    "start": "2026-12-19T09:30:00-06:00",
+    "end": "2026-12-19T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Bde Maka Ska Pavilion",
+    "venueKey": "bde-maka-ska-pavilion",
+    "city": "Minneapolis",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/the-board-walks-twin-cities/events/316943191/",
+    "description": "[The Board Walks](http://www.theboardwalks.com/) are for curious people who love deep conversations. If that sounds like you, bring a thoughtful topic and join us for a 5-mile walk (10,000+ steps!). HOW IT WORKS Step 1: Bring a topic Before you arrive, think of one topic you want to explore. A qu...",
+    "sources": [
+      {
+        "name": "meetup-the-board-walks-twin-cities",
+        "url": "https://www.meetup.com/the-board-walks-twin-cities/events/316943191/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "059c3d8027b0",
+    "title": "Coloring With Friends",
+    "start": "2026-12-19T10:00:00-06:00",
+    "end": "2026-12-19T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Anoka County",
+    "venueKey": "anoka-county",
+    "city": "Fridley",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.anokacountymn.gov/Calendar.aspx?EID=8303",
+    "description": "Join us for a welcoming, relaxed coloring group for people with disabilities and their parents. This creative time offers a calm, supportive space to enjoy coloring together, to connect with others, and to take time for creative expression. Participants can explore a variety of coloring pages and...",
+    "sources": [
+      {
+        "name": "anoka-county",
+        "url": "https://www.anokacountymn.gov/Calendar.aspx?EID=8303",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "23898e1bd505",
+    "title": "Winter Waltz",
+    "start": "2026-12-19T10:00:00-06:00",
+    "end": "2026-12-19T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Bell Museum",
+    "venueKey": "bell-museum",
+    "city": "Saint Paul",
+    "category": "arts-culture",
+    "tags": [
+      "museum"
+    ],
+    "size": "S",
+    "url": "https://www.bellmuseum.umn.edu/event/winter-waltz/2026-12-19/",
+    "description": "Recommended for all ages Join us to revel in winter! We’re celebrating the release of the Bell Museum’s latest original planetarium production, A Dance of Seasons with special experiences focused on the seasons. See a planetarium show! Follow the seasons through Minnesota’s distinct ecosystems in...",
+    "sources": [
+      {
+        "name": "bell-museum",
+        "url": "https://www.bellmuseum.umn.edu/event/winter-waltz/2026-12-19/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "30f6032d5404",
+    "title": "Winter Bird Count",
+    "start": "2026-12-19T10:00:00-06:00",
+    "end": "2026-12-19T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Bell Museum",
+    "venueKey": "bell-museum",
+    "city": "Saint Paul",
+    "category": "arts-culture",
+    "tags": [
+      "museum"
+    ],
+    "size": "S",
+    "url": "https://www.bellmuseum.umn.edu/event/christmas-bird-count-2026/",
+    "description": "The Christmas Bird Count (CBC) was founded in 1900 as a way to promote conservation by counting, rather than hunting, birds on Christmas Day. The CBC uses a specific method to count birds. Each count takes place on a single day between December 14 to January 5 in an established 15-mile diameter c...",
+    "sources": [
+      {
+        "name": "bell-museum",
+        "url": "https://www.bellmuseum.umn.edu/event/christmas-bird-count-2026/",
+        "fetchedAt": "2026-12-12T06:05:59Z"
+      }
+    ]
+  },
+  {
+    "id": "3cadd9763b63",
+    "title": "Storytime at Minneapolis Barnes \\u0026 Noble!",
+    "start": "2026-12-19T10:00:00-06:00",
+    "allDay": false,
+    "venue": "Barnes & Noble Greenway Lakes Commons",
+    "venueKey": "barnes-noble-greenway-lakes",
+    "city": "Minneapolis",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://stores.barnesandnoble.com/store/2516?view=calendar",
+    "sources": [
+      {
+        "name": "barnes-noble-greenway-lakes",
+        "url": "https://stores.barnesandnoble.com/store/2516?view=calendar",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "484801359161",
+    "title": "Holidays On Nicollet",
+    "start": "2026-12-19T10:00:00-06:00",
+    "end": "2026-12-19T17:00:00-06:00",
+    "allDay": false,
+    "venue": "IDS Center",
+    "venueKey": "ids-center",
+    "city": "Minneapolis",
+    "category": "markets-shopping",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.mplscraftmarket.com/marketfeed/hon1219",
+    "sources": [
+      {
+        "name": "minneapolis-craft-market",
+        "url": "https://www.mplscraftmarket.com/marketfeed/hon1219",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "48c8436cca60",
+    "title": "Children's Storytime",
+    "start": "2026-12-19T10:00:00-06:00",
+    "allDay": false,
+    "venue": "Barnes & Noble City Place (Woodbury)",
+    "venueKey": "barnes-noble-woodbury",
+    "city": "Woodbury",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://stores.barnesandnoble.com/store/3317?view=calendar",
+    "sources": [
+      {
+        "name": "barnes-noble-woodbury",
+        "url": "https://stores.barnesandnoble.com/store/3317?view=calendar",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "65e7d0c333ab",
+    "title": "LEGO®, DUPLO® & Mega Bloks",
+    "start": "2026-12-19T10:00:00-06:00",
+    "end": "2026-12-19T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Galaxie Library",
+    "venueKey": "galaxie-library",
+    "city": "Apple Valley",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/18286394",
+    "description": "Drop in anytime and get your imagination working by exploring the many things you can create with LEGO®, DUPLO® bricks and Mega Bloks. For youth ages 2–12.",
+    "sources": [
+      {
+        "name": "dakota-county-library-galaxie",
+        "url": "https://dakotacountylibrary.libcal.com/event/18286394",
+        "fetchedAt": "2026-12-18T06:05:19Z"
+      }
+    ]
+  },
+  {
+    "id": "668044d647b0",
+    "title": "Lamp Repair Workshop",
+    "start": "2026-12-19T10:00:00-06:00",
+    "end": "2026-12-19T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Wildwood Library",
+    "venueKey": "wildwood-library",
+    "city": "Mahtomedi",
+    "category": "learning-business",
+    "tags": [
+      "workshop"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/calendar/events/Lamp",
+    "description": "Give an old lamp new life at this hands-on workshop at Wildwood Library in Mahtomedi. The winter solstice marks the longest night of the year, making it a fitting time to learn how to repair a lamp and brighten your home through the winter. Join Washington County staff and Fix-It Clinic volunteer...",
+    "sources": [
+      {
+        "name": "washington-county-library-wildwood",
+        "url": "https://washcolib.libcal.com/calendar/events/Lamp",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "8edc79350be4",
+    "title": "TRILINGUA CINEMA presents: Moomins and the Winter Wonderland",
+    "start": "2026-12-19T10:00:00-06:00",
+    "end": "2026-12-19T11:20:00-06:00",
+    "allDay": false,
+    "venue": "East Side Freedom Library",
+    "venueKey": "east-side-freedom-library",
+    "city": "Saint Paul",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "url": "https://eastsidefreedomlibrary.org/event/trilingua-cinema-presents-moomins-and-the-winter-wonderland/",
+    "description": "Join us for a free screening of this wonderful children’s film + a reading from the original book Moominland Midwinter by beloved Finnish Author Tove Jansson. We’ll have free snacks and coffee for the grownups. Synopsis This winter is extraordinary; Moomintroll decides to stay awake to explore th...",
+    "sources": [
+      {
+        "name": "east-side-freedom-library",
+        "url": "https://eastsidefreedomlibrary.org/event/trilingua-cinema-presents-moomins-and-the-winter-wonderland/",
+        "fetchedAt": "2026-12-10T06:07:40Z"
+      }
+    ]
+  },
+  {
+    "id": "9d2589e53927",
+    "title": "Saturday Barnehage with Kari Stern",
+    "start": "2026-12-19T10:00:00-06:00",
+    "end": "2026-12-19T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Norway House",
+    "venueKey": "norway-house",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.norwayhouse.org/event-calendar/saturday-barnehage-with-kari-stern-familien-min-78kry-6j46c-6b343-83538-tp59f",
+    "sources": [
+      {
+        "name": "norway-house",
+        "url": "https://www.norwayhouse.org/event-calendar/saturday-barnehage-with-kari-stern-familien-min-78kry-6j46c-6b343-83538-tp59f",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "9f15b2545200",
+    "title": "Gingerbread House Decorating",
+    "start": "2026-12-19T10:00:00-06:00",
+    "end": "2026-12-19T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Fuller Park",
+    "venueKey": "fuller-park",
+    "city": "Minneapolis",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.minneapolisparks.org/event-calendar/gingerbread-house-decorating-fuller-park/",
+    "description": "Decorate your own gingerbread house made with frosting and a variety of candies. Bring your creativity, sweet tooth and holiday cheer for this annual family tradition. Pre-registration is required !",
+    "sources": [
+      {
+        "name": "minneapolis-parks",
+        "url": "https://www.minneapolisparks.org/event-calendar/gingerbread-house-decorating-fuller-park/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "a0bd3885ffb8",
+    "title": "Selections from Creating Art, Thinking Science, a Kid’s Art Contest",
+    "start": "2026-12-19T10:00:00-06:00",
+    "end": "2026-12-19T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Bell Museum",
+    "venueKey": "bell-museum",
+    "city": "Saint Paul",
+    "category": "arts-culture",
+    "tags": [
+      "kids",
+      "museum"
+    ],
+    "size": "S",
+    "url": "https://www.bellmuseum.umn.edu/event/selections-from-creating-art-thinking-science-a-kids-art-contest/2026-12-19/",
+    "description": "View winning art work from a collaborative project between St. Paul 5th graders and the Bell Museum! Students from the St. Paul Public School district learned about Minnesota wildlife food chains and created art pieces based on what they learned. Come see their work in a pop up display in our Ima...",
+    "sources": [
+      {
+        "name": "bell-museum",
+        "url": "https://www.bellmuseum.umn.edu/event/selections-from-creating-art-thinking-science-a-kids-art-contest/2026-12-19/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "a1d593d3a476",
+    "title": "Children's Story Time",
+    "start": "2026-12-19T10:00:00-06:00",
+    "allDay": false,
+    "venue": "Barnes & Noble Burnsville",
+    "venueKey": "barnes-noble-burnsville",
+    "city": "Burnsville",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://stores.barnesandnoble.com/store/2096?view=calendar",
+    "sources": [
+      {
+        "name": "barnes-noble-burnsville",
+        "url": "https://stores.barnesandnoble.com/store/2096?view=calendar",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "c29a642c8e36",
+    "title": "CHANchats: Coffee with Communities of Belonging",
+    "start": "2026-12-19T10:00:00-06:00",
+    "end": "2026-12-19T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Chanhassen Library",
+    "venueKey": "chanhassen-library",
+    "city": "Chanhassen",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://carverlib.libcal.com/event/16967343",
+    "description": "Adults. Drop by weekly in the library lobby to possibly meet someone new and learn about this community building initiative. BYOC (Bring Your Own Coffee). On the second Saturday of each month, the group instead gathers inside the library's large meeting room for a CHANforum special topic or activ...",
+    "sources": [
+      {
+        "name": "carver-county-library-chanhassen",
+        "url": "https://carverlib.libcal.com/event/16967343",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "c87a2710363b",
+    "title": "Storytime",
+    "start": "2026-12-19T10:00:00-06:00",
+    "end": "2026-12-19T10:30:00-06:00",
+    "allDay": false,
+    "venue": "Hardwood Creek Library",
+    "venueKey": "hardwood-creek-library",
+    "city": "Forest Lake",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/14744179",
+    "description": "Couldn't make it to storytime during the week? Love storytime so much you want to come again? Join us on select Saturday mornings for storytime at Hardwood Creek Library! This inclusive, welcoming program will use stories, songs, movement and more to help toddlers and preschoolers develop early l...",
+    "sources": [
+      {
+        "name": "washington-county-library-hardwood-creek",
+        "url": "https://washcolib.libcal.com/event/14744179",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "ccb740b63691",
+    "title": "SOLD OUT: Nordic Handcraft Workshop: Carve a Heart with Maeve Gathje",
+    "start": "2026-12-19T10:00:00-06:00",
+    "end": "2026-12-19T12:30:00-06:00",
+    "allDay": false,
+    "venue": "American Swedish Institute",
+    "venueKey": "american-swedish-institute",
+    "city": "Minneapolis",
+    "category": "learning-business",
+    "tags": [
+      "workshop"
+    ],
+    "size": "S",
+    "costTier": "$$$",
+    "url": "https://asimn.org/events-calendar/carve-a-heart-with-maeve-gathje-2/",
+    "description": "This program is sold out. To be added to the waitlist, please call 612-871-4907. Join carving instructor Maeve Gathje in a half-day flat plane carving workshop to create a wooden heart decoration. Try your hand at carving by making a sweet wooden heart decoration with carving instructor Maeve. Th...",
+    "sources": [
+      {
+        "name": "american-swedish-institute",
+        "url": "https://asimn.org/events-calendar/carve-a-heart-with-maeve-gathje-2/",
+        "fetchedAt": "2026-12-16T06:05:10Z"
+      }
+    ]
+  },
+  {
+    "id": "d67dfca2e6a3",
+    "title": "Waggin' Tales",
+    "start": "2026-12-19T10:00:00-06:00",
+    "end": "2026-12-19T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Inver Glen Library",
+    "venueKey": "inver-glen-library",
+    "city": "Inver Grove Heights",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/16683063",
+    "description": "Read to trained therapy dogs in a supportive environment to help build literacy skills and confidence in reading out loud. Event will be held in the Children's Area. For youth ages 5–10.",
+    "sources": [
+      {
+        "name": "dakota-county-library-inver-glen",
+        "url": "https://dakotacountylibrary.libcal.com/event/16683063",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "ef4b5daedfd8",
+    "title": "Calling All Writers",
+    "start": "2026-12-19T10:00:00-06:00",
+    "end": "2026-12-19T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Chanhassen Library",
+    "venueKey": "chanhassen-library",
+    "city": "Chanhassen",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://carverlib.libcal.com/event/15312950",
+    "description": "Adults. Join us for Writing Conversations and Connections, a friendly gathering where writers of all experience levels can write together. Let’s build up our written and spoken word community. All are welcome.",
+    "sources": [
+      {
+        "name": "carver-county-library-chanhassen",
+        "url": "https://carverlib.libcal.com/event/15312950",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "f3d6b10162bb",
+    "title": "Field & Festival Holiday Market 2026",
+    "start": "2026-12-19T10:00:00-06:00",
+    "end": "2026-12-19T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Wagners Garden Center",
+    "venueKey": "wagners-garden-center",
+    "city": "Minneapolis",
+    "category": "holiday-seasonal",
+    "tags": [
+      "festival",
+      "holiday-market"
+    ],
+    "size": "L",
+    "url": "https://www.mplscraftmarket.com/marketfeed/field-amp-festival-holiday-market-2024-mnldg-c86je-7lbxc-5f3wl-amb72-sf9gf-hbde9-ky2ak-xsk8m-rc7r7-l4lws-etyrj-jw8n4",
+    "sources": [
+      {
+        "name": "minneapolis-craft-market",
+        "url": "https://www.mplscraftmarket.com/marketfeed/field-amp-festival-holiday-market-2024-mnldg-c86je-7lbxc-5f3wl-amb72-sf9gf-hbde9-ky2ak-xsk8m-rc7r7-l4lws-etyrj-jw8n4",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "fb9ed03a888b",
+    "title": "Building Together",
+    "start": "2026-12-19T10:00:00-06:00",
+    "end": "2026-12-19T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Victoria Library",
+    "venueKey": "victoria-library",
+    "city": "Victoria",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://carverlib.libcal.com/event/16967907",
+    "description": "Ages 5 and up. We’ve got the supplies you bring your imagination to this self-guided building time with LEGOs, building bricks or Picasso tiles.",
+    "sources": [
+      {
+        "name": "carver-county-library-victoria",
+        "url": "https://carverlib.libcal.com/event/16967907",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "3c8f8af0f219",
+    "title": "500 Cards",
+    "start": "2026-12-19T10:30:00-06:00",
+    "end": "2026-12-19T13:00:00-06:00",
+    "allDay": false,
+    "venue": "Lake Elmo Library",
+    "venueKey": "lake-elmo-library",
+    "city": "Lake Elmo",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/13908637",
+    "description": "Join us for a weekly card game in Meeting Room A B at the Lake Elmo Library. This program is intended for adults. Registration is not required.",
+    "sources": [
+      {
+        "name": "washington-county-library-lake-elmo",
+        "url": "https://washcolib.libcal.com/event/13908637",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "5955bdb69458",
+    "title": "Lefse with Heidi Eger",
+    "start": "2026-12-19T10:30:00-06:00",
+    "end": "2026-12-19T12:30:00-06:00",
+    "allDay": false,
+    "venue": "Norway House",
+    "venueKey": "norway-house",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.norwayhouse.org/event-calendar/2f8rmbc3achbbkw8h864pf65bb542d-cyj5k",
+    "sources": [
+      {
+        "name": "norway-house",
+        "url": "https://www.norwayhouse.org/event-calendar/2f8rmbc3achbbkw8h864pf65bb542d-cyj5k",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "75caf262a522",
+    "title": "Storytime with Barnes \\u0026 Noble",
+    "start": "2026-12-19T10:30:00-06:00",
+    "allDay": false,
+    "venue": "Barnes & Noble Eagan",
+    "venueKey": "barnes-noble-eagan",
+    "city": "Eagan",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://stores.barnesandnoble.com/store/2820?view=calendar",
+    "sources": [
+      {
+        "name": "barnes-noble-eagan",
+        "url": "https://stores.barnesandnoble.com/store/2820?view=calendar",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "8104e7b0d33b",
+    "title": "Gift Making Workshop",
+    "start": "2026-12-19T10:30:00-06:00",
+    "end": "2026-12-19T12:30:00-06:00",
+    "allDay": false,
+    "venue": "Waconia Library",
+    "venueKey": "waconia-library",
+    "city": "Waconia",
+    "category": "learning-business",
+    "tags": [
+      "workshop"
+    ],
+    "size": "S",
+    "url": "https://carverlib.libcal.com/event/17012835",
+    "description": "Ages 8-18. Make your own holiday gifts this year. We'll have several project ideas for you to choose from.",
+    "sources": [
+      {
+        "name": "carver-county-library-waconia",
+        "url": "https://carverlib.libcal.com/event/17012835",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "9e0922dbfd60",
+    "title": "Music and Movement Storytime",
+    "start": "2026-12-19T10:30:00-06:00",
+    "end": "2026-12-19T11:00:00-06:00",
+    "allDay": false,
+    "venue": "R.H. Stafford Library",
+    "venueKey": "r-h-stafford-library",
+    "city": "Woodbury",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17179982",
+    "description": "Join us in the children's area at R.H. Stafford Library for a special Saturday storytime featuring music and creative movement! This storytime is great for practicing gross motor skills, listening skills, and social skills. Stay after storytime for a process art project. Music and Movement Storyt...",
+    "sources": [
+      {
+        "name": "washington-county-library-r-h-stafford",
+        "url": "https://washcolib.libcal.com/event/17179982",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "c19ebabbf189",
+    "title": "Kids Yoga and Movement & Music Class",
+    "start": "2026-12-19T10:30:00-06:00",
+    "end": "2026-12-19T11:45:00-06:00",
+    "allDay": false,
+    "venue": "Midtown Global Market",
+    "venueKey": "midtown-global-market",
+    "city": "Minneapolis",
+    "category": "community-civic",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://www.midtownglobalmarket.org/new-events/2026/12/19/kids-yoga-and-movement-amp-music-class",
+    "sources": [
+      {
+        "name": "midtown-global-market",
+        "url": "https://www.midtownglobalmarket.org/new-events/2026/12/19/kids-yoga-and-movement-amp-music-class",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "011c943dbe88",
+    "title": "Storytime",
+    "start": "2026-12-19T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Barnes & Noble Blaine",
+    "venueKey": "barnes-noble-blaine",
+    "city": "Blaine",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://stores.barnesandnoble.com/store/2786?view=calendar",
+    "sources": [
+      {
+        "name": "barnes-noble-blaine",
+        "url": "https://stores.barnesandnoble.com/store/2786?view=calendar",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "17d1bab24d93",
+    "title": "UGs Saturday Brunch at Hola Arepa",
+    "start": "2026-12-19T11:00:00-06:00",
+    "end": "2026-12-19T13:00:00-06:00",
+    "allDay": false,
+    "venue": "Uptown",
+    "venueKey": "uptown",
+    "city": "Minneapolis",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/315342130/",
+    "description": "I won't be able to join you as I'll be flying to visit my mom's, but I hope you have a great time. I've made Melissa the designated hostess but I don't think you need a hostess, you guys know this by heart! https://www.holaarepa.com/menus",
+    "sources": [
+      {
+        "name": "meetup-uptown-girls-minneapolis-meetup",
+        "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/315342130/",
+        "fetchedAt": "2026-12-15T06:06:57Z"
+      }
+    ]
+  },
+  {
+    "id": "2477050bbb31",
+    "title": "European Christmas Market",
+    "start": "2026-12-19T11:00:00-06:00",
+    "end": "2026-12-19T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Union Depot",
+    "venueKey": "union-depot",
+    "city": "Saint Paul",
+    "category": "holiday-seasonal",
+    "tags": [
+      "free-admission",
+      "holiday-market"
+    ],
+    "size": "M",
+    "costTier": "free",
+    "url": "https://www.uniondepot.org/event/european-christmas-market-4/2026-12-19/",
+    "description": "The European Christmas Market returns to Union Depot for FIVE festive Holiday weekends this year! Visit the largest authentic Christmas Market in Minnesota running through the advent season. The market opens on Friday, November 20 and runs through Sunday, December 20. Visit stpaulchristmasmarket....",
+    "sources": [
+      {
+        "name": "union-depot",
+        "url": "https://www.uniondepot.org/event/european-christmas-market-4/2026-12-19/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "41ac89d232ff",
+    "title": "Stories and a Song at the Shakopee Library",
+    "start": "2026-12-19T11:00:00-06:00",
+    "end": "2026-12-19T11:20:00-06:00",
+    "allDay": false,
+    "venue": "Shakopee Library",
+    "venueKey": "shakopee-library",
+    "city": "Shakopee",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/15781785",
+    "description": "Join us at the Shakopee Library for a short (15-20 minutes) drop-in Storytime on Saturday mornings. We will share two stories and a song or activity together! Get here early and grab a seat in the Children's area!",
+    "sources": [
+      {
+        "name": "scott-county-library-shakopee",
+        "url": "https://scottlib.libcal.com/event/15781785",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "6efb788535cc",
+    "title": "Minneapolis Christkindl Market",
+    "start": "2026-12-19T11:00:00-06:00",
+    "end": "2026-12-19T18:00:00-06:00",
+    "allDay": false,
+    "venue": "North Loop Green",
+    "venueKey": "north-loop-green",
+    "city": "Minneapolis",
+    "category": "community-civic",
+    "tags": [
+      "family-friendly"
+    ],
+    "size": "S",
+    "url": "https://northloop.org/event/minneapolis-christkindl-market-7/2026-12-19/",
+    "description": "November 20 – December 20, 2026 | North Loop Green Step into the magic of the holidays at the second annual Minneapolis Christkindl Market — an authentic German-style Christmas market in the heart of Minneapolis! Stroll through a sparkling outdoor wonderland of twinkling lights, alpine-style wood...",
+    "sources": [
+      {
+        "name": "north-loop-neighborhood-association",
+        "url": "https://northloop.org/event/minneapolis-christkindl-market-7/2026-12-19/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "8115e1045e1e",
+    "title": "Franklin Library Reading & Crafts with Christina Smith",
+    "start": "2026-12-19T11:00:00-06:00",
+    "end": "2026-12-19T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Norway House",
+    "venueKey": "norway-house",
+    "city": "Minneapolis",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://www.norwayhouse.org/event-calendar/troll-stories-in-the-saga-center-2xal3-lcjkh-pgywf-23t88",
+    "sources": [
+      {
+        "name": "norway-house",
+        "url": "https://www.norwayhouse.org/event-calendar/troll-stories-in-the-saga-center-2xal3-lcjkh-pgywf-23t88",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "a439301d6607",
+    "title": "Santa Reg will make his way to Midtown Global Market!",
+    "start": "2026-12-19T11:00:00-06:00",
+    "end": "2026-12-19T13:00:00-06:00",
+    "allDay": false,
+    "venue": "Midtown Global Market",
+    "venueKey": "midtown-global-market",
+    "city": "Minneapolis",
+    "category": "holiday-seasonal",
+    "tags": [
+      "santa"
+    ],
+    "size": "M",
+    "url": "https://www.midtownglobalmarket.org/new-events/2026/12/19/santa-reg-will-make-his-way-to-midtown-global-market",
+    "sources": [
+      {
+        "name": "midtown-global-market",
+        "url": "https://www.midtownglobalmarket.org/new-events/2026/12/19/santa-reg-will-make-his-way-to-midtown-global-market",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "b83f93a8a842",
+    "title": "PF2e Galaxy Games - EAGAN 11:30am (December 19th, 2026)",
+    "start": "2026-12-19T11:30:00-06:00",
+    "end": "2026-12-19T15:30:00-06:00",
+    "allDay": false,
+    "venue": "Galaxy Games",
+    "venueKey": "galaxy-games",
+    "city": "Eagan",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.meetup.com/msp-pathfinders/events/317531353/",
+    "description": "SF2 #1-14: The Beasts of Bo: Part One (3-4) PF2 #5-15: Cleansing the Flame (5-6) SF2 #1-14: The Beasts of Bo: Part One (3-4) GM: Grant Tags: None Available Spots (2 left): Scott, Tristan, Chris G., Chris C. Chronicle sign-ups: Coming soon *WAITLIST: PF2 #5-15: Cleansing the Flame (5-8) GM: Matthe...",
+    "sources": [
+      {
+        "name": "meetup-msp-pathfinders",
+        "url": "https://www.meetup.com/msp-pathfinders/events/317531353/",
+        "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "1bd9e97c829d",
+    "title": "Santa is coming to Dorit’s Tavern",
+    "start": "2026-12-19T12:00:00-06:00",
+    "end": "2026-12-19T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Surly Brewing",
+    "venueKey": "surly-brewing",
+    "city": "Minneapolis",
+    "category": "holiday-seasonal",
+    "tags": [
+      "santa"
+    ],
+    "size": "M",
+    "url": "https://surlybrewing.com/event/santa-is-coming-to-dorits-tavern/2026-12-19/",
+    "description": "And guess what? SANTAAAAAA! OMG! Santa’s coming! I know him! I know him! You heard that right. Santa will be at Dorit’s Tavern every Saturday from 12 PM to 4 PM for photos and holiday greetings! Must have a reservation at Dorit’s! Make your Dorit’s Reservations!",
+    "sources": [
+      {
+        "name": "surly-brewing",
+        "url": "https://surlybrewing.com/event/santa-is-coming-to-dorits-tavern/2026-12-19/",
+        "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "384836e294fa",
+    "title": "A Handmade Holiday Market 2026",
+    "start": "2026-12-19T12:00:00-06:00",
+    "end": "2026-12-19T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Bruhaven Craft Co.",
+    "venueKey": "bruhaven-craft-co",
+    "city": "Minneapolis",
+    "category": "holiday-seasonal",
+    "tags": [
+      "holiday-market"
+    ],
+    "size": "M",
+    "url": "https://www.mplscraftmarket.com/marketfeed/a-handmade-holiday-market-2024-2mbwp-gmhpb-jn8ep-9yss7-hmzgj-r2mpk-86a8d-e8tjz-m8ngm",
+    "sources": [
+      {
+        "name": "minneapolis-craft-market",
+        "url": "https://www.mplscraftmarket.com/marketfeed/a-handmade-holiday-market-2024-2mbwp-gmhpb-jn8ep-9yss7-hmzgj-r2mpk-86a8d-e8tjz-m8ngm",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "5dce6187ddc3",
+    "title": "Dorit’s Tavern Cinematic Holiday Pop-Up",
+    "start": "2026-12-19T12:00:00-06:00",
+    "end": "2026-12-19T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Surly Brewing",
+    "venueKey": "surly-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://surlybrewing.com/event/dorits-tavern-cinematic-holiday-pop-up-2/2026-12-19/",
+    "description": "Dorit’s Tavern is back with a new take on our Surly holiday pop-up! This year, we’re giving Dorit’s a cinematic holiday makeover inspired by the holiday movies we know and love. And yes, we believe a certain action-packed Christmas Eve story belongs in the holiday movie lineup, too. From Tuesday,...",
+    "sources": [
+      {
+        "name": "surly-brewing",
+        "url": "https://surlybrewing.com/event/dorits-tavern-cinematic-holiday-pop-up-2/2026-12-19/",
+        "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "9106226d4dd2",
+    "title": "Talent by Tommie Taylor SHOPPING SPREE",
+    "start": "2026-12-19T12:00:00-06:00",
+    "end": "2026-12-19T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Midtown Global Market",
+    "venueKey": "midtown-global-market",
+    "city": "Minneapolis",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.midtownglobalmarket.org/new-events/2026/12/19/talent-by-tommie-taylor-shopping-spree",
+    "sources": [
+      {
+        "name": "midtown-global-market",
+        "url": "https://www.midtownglobalmarket.org/new-events/2026/12/19/talent-by-tommie-taylor-shopping-spree",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "91156ca8c6b1",
+    "title": "Dark Infusion Returns",
+    "start": "2026-12-19T12:00:00-06:00",
+    "end": "2026-12-19T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Summit Brewing",
+    "venueKey": "summit-brewing",
+    "city": "Saint Paul",
+    "category": "learning-business",
+    "tags": [
+      "conference"
+    ],
+    "size": "S",
+    "url": "https://www.summitbrewing.com/event/dark-infusion-returns/",
+    "description": "As we approach the DARKEST day of the year… CELEBRATE THE WINTER SOLSTICE with DARK INFUSION •Tapped at NOON • 2 – 6 PM HAND POURED CANDLES will be available from THE EMPRESS LLC • 2 – 4 PM FREE One Card Tarot readings with Chaos & Quirk • 4 – 5:30 PM Enjoy music from BRIAN BORU PIPE BAND",
+    "sources": [
+      {
+        "name": "summit-brewing",
+        "url": "https://www.summitbrewing.com/event/dark-infusion-returns/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "c3d2157d526b",
+    "title": "Gingerbread House Decorating",
+    "start": "2026-12-19T12:00:00-06:00",
+    "end": "2026-12-19T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Surly Brewing",
+    "venueKey": "surly-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$",
+    "url": "https://surlybrewing.com/event/gingerbread-house-decorating/",
+    "description": "“I thought maybe we could make gingerbread houses, and eat cookie dough, and go ice skating, and… and maybe even hold hands.” ㅤ Well, we won’t be ice skating or holding hands, but we will have a Surly Home Alone Sundae waiting for you upstairs at Dorit’s. Most importantly, we’re bringing you Ging...",
+    "sources": [
+      {
+        "name": "surly-brewing",
+        "url": "https://surlybrewing.com/event/gingerbread-house-decorating/",
+        "fetchedAt": "2026-12-09T06:07:12Z"
+      }
+    ]
+  },
+  {
+    "id": "39b084f245f9",
+    "title": "Dune: Part Three",
+    "start": "2026-12-19T12:30:00-06:00",
+    "end": "2026-12-19T21:45:00-06:00",
+    "allDay": false,
+    "venue": "Science Museum of Minnesota",
+    "venueKey": "science-museum-of-minnesota",
+    "city": "Saint Paul",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "M",
+    "url": "https://smm.org/event/dune-part-three-12-19/",
+    "description": "| The journey to Arrakis ends in the iconic Omnitheater, bringing Denis Villeneuve’s epic trilogy to a breathtaking conclusion. Dune: Part Three is set nearly two decades after Paul Atreides seized control of the Imperium. Now a ruthless Emperor, Paul must face the consequences of his reign as ol...",
+    "sources": [
+      {
+        "name": "science-museum-of-minnesota",
+        "url": "https://smm.org/event/dune-part-three-12-19/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "007aedd8a549",
+    "title": "TRILINGUA CINEMA presents: Tutu",
+    "start": "2026-12-19T13:00:00-06:00",
+    "end": "2026-12-19T14:40:00-06:00",
+    "allDay": false,
+    "venue": "East Side Freedom Library",
+    "venueKey": "east-side-freedom-library",
+    "city": "Saint Paul",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "url": "https://eastsidefreedomlibrary.org/event/trilingua-cinema-presents-tutu-2/",
+    "description": "Through never-before-seen archival footage and first-hand accounts of those who knew him best, the film traces Archbishop Desmond Tutu’s rise as the voice of the oppressed, guided by faith, hope and an understanding of the power of forgiveness. Director: Sam Pollard Run Time: 101 min. Release Yea...",
+    "sources": [
+      {
+        "name": "east-side-freedom-library",
+        "url": "https://eastsidefreedomlibrary.org/event/trilingua-cinema-presents-tutu-2/",
+        "fetchedAt": "2026-12-10T06:07:40Z"
+      }
+    ]
+  },
+  {
+    "id": "0c647b56de01",
+    "title": "Local Author Showcase",
+    "start": "2026-12-19T13:00:00-06:00",
+    "end": "2026-12-19T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Pleasant Hill Library",
+    "venueKey": "pleasant-hill-library",
+    "city": "Hastings",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/18032391",
+    "description": "Join us for a local author showcase featuring authors from Hastings and surrounding areas. Connect with local authors and learn about their writing. Books range from children to adult interests. Books will be available for purchase and signing.",
+    "sources": [
+      {
+        "name": "dakota-county-library-pleasant-hill",
+        "url": "https://dakotacountylibrary.libcal.com/event/18032391",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "11e4389e1f6e",
+    "title": "SMART Recovery Support Group",
+    "start": "2026-12-19T13:00:00-06:00",
+    "end": "2026-12-19T14:30:00-06:00",
+    "allDay": false,
+    "venue": "First Unitarian Society of Minneapolis",
+    "venueKey": "first-unitarian-society-of-minneapolis",
+    "city": "Minneapolis",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/humanism-166/events/317625575/",
+    "description": "Looking to beat an addiction? SMART Recovery is a stigma-free and self-empowering secular program serving those with an addictive behavior. This post is for promotional purposes only and no rsvp is required to respect the confidentiality of attendees. Anyone seeking a secular recovery program is...",
+    "sources": [
+      {
+        "name": "meetup-humanism-166",
+        "url": "https://www.meetup.com/humanism-166/events/317625575/",
+        "fetchedAt": "2026-12-09T06:07:12Z"
+      }
+    ]
+  },
+  {
+    "id": "1e258b13afbc",
+    "title": "Holiday Game Days",
+    "start": "2026-12-19T13:00:00-06:00",
+    "end": "2026-12-19T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Historic Courthouse",
+    "venueKey": "historic-courthouse",
+    "city": "Stillwater",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.washingtoncountymn.gov/Calendar.aspx?EID=7512",
+    "sources": [
+      {
+        "name": "washington-county",
+        "url": "https://www.washingtoncountymn.gov/Calendar.aspx?EID=7512",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "2a0f1a68da5c",
+    "title": "Elf (2003)",
+    "start": "2026-12-19T13:00:00-06:00",
+    "end": "2026-12-19T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/elf-26",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/elf-26",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
+    "id": "39e3148d3e85",
+    "title": "Saturday Mah Jongg @New Brighton",
+    "start": "2026-12-19T13:00:00-06:00",
+    "end": "2026-12-19T15:30:00-06:00",
+    "allDay": false,
+    "venue": "New Brighton Community Center",
+    "venueKey": "new-brighton-community-center",
+    "city": "New Brighton",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317632521/",
+    "description": "Every Saturday! Room 222 American Mah Jongg and Riichi meet in the same room!!! American Mah Jongg bring the current NMJL card. Best kept secret ;-)",
+    "sources": [
+      {
+        "name": "meetup-tc-metro-suburban-mah-jongg-club",
+        "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317632521/",
+        "fetchedAt": "2026-12-14T06:08:55Z"
+      }
+    ]
+  },
+  {
+    "id": "427d005c55bd",
+    "title": "Drop-In 1:1 Tech Help",
+    "start": "2026-12-19T13:00:00-06:00",
+    "end": "2026-12-19T15:00:00-06:00",
+    "allDay": false,
+    "venue": "R.H. Stafford Library",
+    "venueKey": "r-h-stafford-library",
+    "city": "Woodbury",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/18031917",
+    "description": "Do you need help with a tech issue or have a tech question? Meet one-on-one with a library volunteer at R.H. Stafford Library in Woodbury for up to one hour of personalized assistance. We can help you with a range of topics, including: Searching the Internet. Setting up an email account. Using Li...",
+    "sources": [
+      {
+        "name": "washington-county-library-r-h-stafford",
+        "url": "https://washcolib.libcal.com/event/18031917",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "60340824bb00",
+    "title": "Holiday Bingo",
+    "start": "2026-12-19T13:00:00-06:00",
+    "end": "2026-12-19T14:30:00-06:00",
+    "allDay": false,
+    "venue": "Keewaydin Park",
+    "venueKey": "keewaydin-park",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [
+      "bingo"
+    ],
+    "size": "S",
+    "url": "https://www.minneapolisparks.org/event-calendar/holiday-bingo-keewaydin-park/",
+    "description": "Come and win some prizes playing holiday bingo…for all ages! Enjoy hot chocolate and cookies while you play.",
+    "sources": [
+      {
+        "name": "minneapolis-parks",
+        "url": "https://www.minneapolisparks.org/event-calendar/holiday-bingo-keewaydin-park/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "ac5b23958282",
+    "title": "Holiday Cookie Decorating",
+    "start": "2026-12-19T13:00:00-06:00",
+    "end": "2026-12-19T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Bottineau Park",
+    "venueKey": "bottineau-park",
+    "city": "Minneapolis",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.minneapolisparks.org/event-calendar/holiday-cookie-decorating/",
+    "description": "We will provide all the materials to decorate holiday cookies! Kits will include 4 sugar cookies, colored frosting and sprinkles! We will also still be collecting food donations and personal hygiene donations for the local food pantry. If you bring some donations, participants will receive hot co...",
+    "sources": [
+      {
+        "name": "minneapolis-parks",
+        "url": "https://www.minneapolisparks.org/event-calendar/holiday-cookie-decorating/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "b2602fc63adb",
+    "title": "Helen Lindsay",
+    "start": "2026-12-19T13:00:00-06:00",
+    "end": "2026-12-19T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Eat My Words Books",
+    "venueKey": "eat-my-words-books",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.eatmywordsbooks.com/events-1/2026/12/19/helen-lindsay",
+    "sources": [
+      {
+        "name": "eat-my-words",
+        "url": "https://www.eatmywordsbooks.com/events-1/2026/12/19/helen-lindsay",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "b337e3a24812",
+    "title": "Dungeons & Dragons Club for Teens",
+    "start": "2026-12-19T13:00:00-06:00",
+    "end": "2026-12-19T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Hardwood Creek Library",
+    "venueKey": "hardwood-creek-library",
+    "city": "Forest Lake",
+    "category": "nightlife-social",
+    "tags": [
+      "board-games"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17241129",
+    "description": "Teens who are interested in Dungeons & Dragons (D&D) are invited to play with a friendly group at Hardwood Creek Library in Forest Lake. All experience levels are welcome. Dice and character sheets are provided. This program is for teens ages 12–18 years old. Players are encouraged to attend each...",
+    "sources": [
+      {
+        "name": "washington-county-library-hardwood-creek",
+        "url": "https://washcolib.libcal.com/event/17241129",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "b7441c6b7899",
+    "title": "Small Circles MSP w. Muun Bato, Gen Geeze",
+    "start": "2026-12-19T13:00:00-06:00",
+    "end": "2026-12-19T16:00:00-06:00",
+    "allDay": false,
+    "venue": "The White Squirrel Bar",
+    "venueKey": "white-squirrel-bar",
+    "city": "Saint Paul",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://whitesquirrelbar.com/event/small-circles/",
+    "description": "MUUN BATO is a 5 piece Indie Psychedelic rock band from Minneapolis featuring, Joe Werner guitar & vocals, Tim Ritter: base, synthesiser and electronics. Patrick Lawrence: guitar, keyboards. Craig Grossman: Drums. Bill Bruss: keyboards and rhythm guitar. SMALL CIRCLES MSP is a 4 piece guitar driv...",
+    "sources": [
+      {
+        "name": "white-squirrel-bar",
+        "url": "https://whitesquirrelbar.com/event/small-circles/",
+        "fetchedAt": "2026-12-12T06:05:59Z"
+      }
+    ]
+  },
+  {
+    "id": "bc659e1c00da",
+    "title": "Gingerbread House Making",
+    "start": "2026-12-19T13:00:00-06:00",
+    "end": "2026-12-19T14:30:00-06:00",
+    "allDay": false,
+    "venue": "Bryant Square Park",
+    "venueKey": "bryant-square-park",
+    "city": "Minneapolis",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.minneapolisparks.org/event-calendar/gingerbread-house-making/",
+    "description": "We provide the supplies; you build the Gingerbread House! Enroll now!",
+    "sources": [
+      {
+        "name": "minneapolis-parks",
+        "url": "https://www.minneapolisparks.org/event-calendar/gingerbread-house-making/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "cde3b1f5f9ab",
+    "title": "Mahjong Variant-Japanese (Riichi)",
+    "start": "2026-12-19T13:00:00-06:00",
+    "end": "2026-12-19T16:00:00-06:00",
+    "allDay": false,
+    "venue": "New Brighton Community Center,",
+    "venueKey": "new-brighton-community-center",
+    "city": "New Brighton",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317632392/",
+    "description": "Mahjong Variant-Japanese (Riichi) Join the Discord! [https://discord.gg/44EdqkKFRX](https://discord.gg/44EdqkKFRX \"https://discord.gg/44edqkkfrx\")",
+    "sources": [
+      {
+        "name": "meetup-tc-metro-suburban-mah-jongg-club",
+        "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317632392/",
+        "fetchedAt": "2026-12-13T06:06:41Z"
+      }
+    ]
+  },
+  {
+    "id": "e79dd249a562",
+    "title": "Augsburg University Women's Basketball vs University of Wisconsin-River Falls",
+    "start": "2026-12-19T13:00:00-06:00",
+    "end": "2026-12-19T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Augsburg University",
+    "venueKey": "augsburg-university",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21286&sport_id=11",
+    "description": "L 39-73 Streaming Video: https://miacsportsnetwork.com/augsburg/?B=4663713 Tickets: https://athletics.augsburg.edu/sports/2022/9/26/tickets.aspx",
+    "sources": [
+      {
+        "name": "augsburg-athletics",
+        "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21286&sport_id=11",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "6b14e9f3adf4",
+    "title": "Teen Creative Writing Club",
+    "start": "2026-12-19T13:30:00-06:00",
+    "end": "2026-12-19T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Wentworth Library",
+    "venueKey": "wentworth-library",
+    "city": "West St. Paul",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/17491894",
+    "description": "Join fellow writers for prompts, activities, feedback, and creative inspiration. Try out poetry, fanfiction, short stories, think pieces, or even start a novel. This club is a space for exploration and self-expression. For youth ages 12–18.",
+    "sources": [
+      {
+        "name": "dakota-county-library-wentworth",
+        "url": "https://dakotacountylibrary.libcal.com/event/17491894",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "51fa05c86958",
+    "title": "Concordia University St. Paul Men's Basketball vs Augustana (S.D.)",
+    "start": "2026-12-19T14:00:00-06:00",
+    "end": "2026-12-19T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Concordia University, St. Paul",
+    "venueKey": "concordia-university-st-paul",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://cspbears.com/calendar.aspx?game_id=15342&sport_id=4",
+    "description": "W 101-82 Streaming Video: https://midcosportsplus.com/?school=concordia-university-st-paul",
+    "sources": [
+      {
+        "name": "concordia-st-paul-athletics",
+        "url": "https://cspbears.com/calendar.aspx?game_id=15342&sport_id=4",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "5f53332f5288",
+    "title": "Nordic Handcraft Workshop: Flat Plane Carved Ornaments with Maeve Gathje",
+    "start": "2026-12-19T14:00:00-06:00",
+    "end": "2026-12-19T16:30:00-06:00",
+    "allDay": false,
+    "venue": "American Swedish Institute",
+    "venueKey": "american-swedish-institute",
+    "city": "Minneapolis",
+    "category": "learning-business",
+    "tags": [
+      "workshop"
+    ],
+    "size": "S",
+    "costTier": "$$$",
+    "url": "https://asimn.org/events-calendar/flat-plane-carved-ornaments-with-maeve-gathje/",
+    "description": "Join carving instructor Maeve Gathje in a afternoon-long workshop carving Christmas tree ornaments. Try your hand at carving while creating unique wooden ornaments to spruce up your holiday tree. This beginner-level carving course with Maeve Gathje will introduce students to the tradition of Scan...",
+    "sources": [
+      {
+        "name": "american-swedish-institute",
+        "url": "https://asimn.org/events-calendar/flat-plane-carved-ornaments-with-maeve-gathje/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "88a89fc0cfcd",
+    "title": "A Very Good Christmas Carol",
+    "start": "2026-12-19T14:00:00-06:00",
+    "end": "2026-12-19T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Paradise Center for the Arts",
+    "venueKey": "paradise-center-for-the-arts",
+    "city": "Outer MN",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://visitfaribault.com/event/a-very-good-christmas-carol/",
+    "description": "@ A Very Good Christmas Carol Written and Performed by: Jeffrey Nolan & Hawken Paul Saturday, December 19th at 2:00 PM Join scrappy Dickensian orphans Edmund and Martin as they present their own version of A Christmas Carol! They may be the only two actors onstage, but with a trunk full of props,...",
+    "sources": [
+      {
+        "name": "visit-faribault",
+        "url": "https://visitfaribault.com/event/a-very-good-christmas-carol/",
+        "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "c1ecc18cc968",
+    "title": "PF2 Dreamer's Vault - Champlin 2:00 pm (Dec 19, 2026)",
+    "start": "2026-12-19T14:00:00-06:00",
+    "end": "2026-12-19T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Dreamers Vault Champlin",
+    "venueKey": "dreamers-vault-champlin",
+    "city": "Champlin",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.meetup.com/msp-pathfinders/events/317788603/",
+    "description": "PF2 #7-17: Perch of Liberty (Tier 3-4) Description from Paizo: [Paizo Store 7-17](https://store.paizo.com/pathfinder-society-scenario-7-17-perch-of-liberty/) GM: James Tags: Hellfire Crisis Available Spots (6): Chronicle sign-ups: [RPG Chronicles](https://www.rpgchronicles.net/session/9629fd49-70...",
+    "sources": [
+      {
+        "name": "meetup-msp-pathfinders",
+        "url": "https://www.meetup.com/msp-pathfinders/events/317788603/",
+        "fetchedAt": "2026-12-15T06:06:57Z"
+      }
+    ]
+  },
+  {
+    "id": "e47d0bb01d0b",
+    "title": "Holiday Cheer Weekend",
+    "start": "2026-12-19T14:00:00-06:00",
+    "end": "2026-12-19T18:00:00-06:00",
+    "allDay": false,
+    "venue": "Xfinity Warming Haus",
+    "venueKey": "xfinity-warming-haus",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [
+      "family-friendly",
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://winterskolstice.com/event/holiday-cheer-weekend/",
+    "description": "🎅🎄 BRING ON THE HOLIDAY CHEER AT WINTER SKOLSTICE! ❄️✨ The most wonderful time of the year is getting even more magical at Viking Lakes! Join us on Saturday, December 19, for Holiday Cheer Weekend at Winter SKOLstice, an afternoon and evening filled with festive fun, holiday treats, and special...",
+    "sources": [
+      {
+        "name": "winter-skolstice",
+        "url": "https://winterskolstice.com/event/holiday-cheer-weekend/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "e2f3ab75afdd",
+    "title": "Hamline University Men's Ice Hockey vs Concordia University (Wis.) - Alumni Day",
+    "start": "2026-12-19T14:07:00-06:00",
+    "end": "2026-12-19T17:07:00-06:00",
+    "allDay": false,
+    "venue": "Hamline University",
+    "venueKey": "hamline-university",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://hamlineathletics.com/calendar.aspx?game_id=9923&sport_id=6",
+    "description": "L 6-7 OT Streaming Video: https://miacsportsnetwork.com/hamline/",
+    "sources": [
+      {
+        "name": "hamline-athletics",
+        "url": "https://hamlineathletics.com/calendar.aspx?game_id=9923&sport_id=6",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "22aaa067a94b",
+    "title": "Men's Basketball vs University of Wisconsin - River Falls",
+    "start": "2026-12-19T15:00:00-06:00",
+    "end": "2026-12-19T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Bethel University",
+    "venueKey": "bethel-university",
+    "city": "Arden Hills",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://athletics.bethel.edu/calendar.aspx?game_id=19445&sport_id=3",
+    "description": "W 80-69 Streaming Video: https://miacsportsnetwork.com/bethelmn/",
+    "sources": [
+      {
+        "name": "bethel-athletics",
+        "url": "https://athletics.bethel.edu/calendar.aspx?game_id=19445&sport_id=3",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "7b3865d4e607",
+    "title": "Winter Solstice Celebration- Volunteer Event Support",
+    "start": "2026-12-19T15:00:00-06:00",
+    "end": "2026-12-19T21:45:00-06:00",
+    "allDay": false,
+    "venue": "Carl W. Kroening Nature Center",
+    "venueKey": "carl-w-kroening-nature-center",
+    "city": "Minneapolis",
+    "category": "community-civic",
+    "tags": [
+      "volunteer"
+    ],
+    "size": "S",
+    "url": "https://www.minneapolisparks.org/event-calendar/winter-solstice-celebration-volunteer-event-support/",
+    "description": "Our annual Winter Solstice Celebration is happening Saturday, December 19 from 6-9 pm, and we are looking for enthusiastic volunteers to help support this special event! Join us for a set-up, event support, or clean up volunteer shift, and stay to participate in the festivities if you’d like! Sig...",
+    "sources": [
+      {
+        "name": "minneapolis-parks",
+        "url": "https://www.minneapolisparks.org/event-calendar/winter-solstice-celebration-volunteer-event-support/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "c08629f96934",
+    "title": "Game Table and Pop Culture Hang @ Humanists Gather",
+    "start": "2026-12-19T15:00:00-06:00",
+    "end": "2026-12-19T17:00:00-06:00",
+    "allDay": false,
+    "venue": "First Unitarian Society of Minneapolis",
+    "venueKey": "first-unitarian-society-of-minneapolis",
+    "city": "Minneapolis",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/humanism-166/events/317206624/",
+    "description": "Looking for a fun, relaxed spot to hang out, play board games, and geek out over pop culture with other humanist-minded or humanist-curious folks? Come join the game table for our Game & Pop Culture get-together! Join us to: * Play board games (bring your favorites or try something new!) * Bring...",
+    "sources": [
+      {
+        "name": "meetup-humanism-166",
+        "url": "https://www.meetup.com/humanism-166/events/317206624/",
+        "fetchedAt": "2026-12-09T06:07:12Z"
+      }
+    ]
+  },
+  {
+    "id": "8ccd8e2e0061",
+    "title": "Mike's Murder in 35mm",
+    "start": "2026-12-19T15:15:00-06:00",
+    "end": "2026-12-19T16:15:00-06:00",
+    "allDay": false,
+    "venue": "Trylon Cinema",
+    "venueKey": "trylon-cinema",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.trylon.org/?post_type=film&p=213786",
+    "description": "Friday, December 18–Sunday, December 20",
+    "sources": [
+      {
+        "name": "trylon-cinema",
+        "url": "https://www.trylon.org/?post_type=film&p=213786",
+        "fetchedAt": "2026-12-20T06:05:01Z"
+      }
+    ]
+  },
+  {
+    "id": "4d2c099e40e2",
+    "title": "Concordia University St. Paul Women's Basketball vs Augustana (S.D.)",
+    "start": "2026-12-19T16:00:00-06:00",
+    "end": "2026-12-19T18:00:00-06:00",
+    "allDay": false,
+    "venue": "Concordia University, St. Paul",
+    "venueKey": "concordia-university-st-paul",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://cspbears.com/calendar.aspx?game_id=15299&sport_id=9",
+    "description": "W 65-59 Streaming Video: https://midcosportsplus.com/?school=concordia-university-st-paul Tickets: https://concordia-university-st-paul-vq3d.vivenushop.com/section/basketball-r2py",
+    "sources": [
+      {
+        "name": "concordia-st-paul-athletics",
+        "url": "https://cspbears.com/calendar.aspx?game_id=15299&sport_id=9",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "6f62d5f10cdf",
+    "title": "Buraanbur Class",
+    "start": "2026-12-19T16:00:00-06:00",
+    "end": "2026-12-19T17:30:00-06:00",
+    "allDay": false,
+    "venue": "Somali Museum",
+    "venueKey": "somali-museum",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.somalimuseum.org/events/buraanbur-class",
+    "sources": [
+      {
+        "name": "somali-museum-of-minnesota",
+        "url": "https://www.somalimuseum.org/events/buraanbur-class",
+        "fetchedAt": "2026-12-14T06:08:55Z"
+      }
+    ]
+  },
+  {
+    "id": "5598070f771f",
+    "title": "TRILINGUA CINEMA presents: Universal Language",
+    "start": "2026-12-19T16:15:00-06:00",
+    "end": "2026-12-19T17:45:00-06:00",
+    "allDay": false,
+    "venue": "East Side Freedom Library",
+    "venueKey": "east-side-freedom-library",
+    "city": "Saint Paul",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "url": "https://eastsidefreedomlibrary.org/event/trilingua-cinema-presents-universal-language/",
+    "description": "“The best movie at Cannes this year. A Magnificent film.” – New York Magazine “The best of Iranian Cinema in absurdist Canadian comedy.” – Variety Universal Language (2024) stands out for turning Winnipeg into a surreal alternate reality where Farsi is a main language and Iranian New Wave cinema...",
+    "sources": [
+      {
+        "name": "east-side-freedom-library",
+        "url": "https://eastsidefreedomlibrary.org/event/trilingua-cinema-presents-universal-language/",
+        "fetchedAt": "2026-12-10T06:07:40Z"
+      }
+    ]
+  },
+  {
+    "id": "a6649277c2e4",
+    "title": "Early Evening Jazz: Ella Grace",
+    "start": "2026-12-19T16:15:00-06:00",
+    "end": "2026-12-19T18:00:00-06:00",
+    "allDay": false,
+    "venue": "Berlin",
+    "venueKey": "berlin",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.berlinmpls.com/calendar/early-evening-jazz-ella-grace-dec-2026",
+    "sources": [
+      {
+        "name": "berlin",
+        "url": "https://www.berlinmpls.com/calendar/early-evening-jazz-ella-grace-dec-2026",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "f989b017285f",
+    "title": "Solstice Walk around Lake of the Isles",
+    "start": "2026-12-19T16:15:00-06:00",
+    "end": "2026-12-19T17:45:00-06:00",
+    "allDay": false,
+    "venue": "2701 Lake of the Isles Pkwy E",
+    "venueKey": "2701-lake-of-the-isles-pkwy-e",
+    "city": "Minneapolis",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/lesbians-50ish/events/317543779/",
+    "description": "“Winter solstice is the still point of the turning world… And yet, from this stillness, from this darkness, comes the promise of new light, new life, new growth.” - J.M. Redmann Let’s honor the winter solstice (Dec 21), the darkest day of the year, and celebrate the beginning of the coming of the...",
+    "sources": [
+      {
+        "name": "meetup-lesbians-50ish",
+        "url": "https://www.meetup.com/lesbians-50ish/events/317543779/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "1789c720b0aa",
+    "title": "Dinner and fellowship",
+    "start": "2026-12-19T17:00:00-06:00",
+    "end": "2026-12-19T19:00:00-06:00",
+    "allDay": false,
+    "venue": "China Garden Restaurant",
+    "venueKey": "china-garden-restaurant",
+    "city": "Richfield",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317608216/",
+    "description": "Join us for dinner and fellowship - following which we will move down the road to Redemption Lutheran for volleyball, games, pickleball and devotions.",
+    "sources": [
+      {
+        "name": "meetup-singles-single-parents-christian-fellowship",
+        "url": "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317608216/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "255b0c4901b1",
+    "title": "Game Night at GameZenter!",
+    "start": "2026-12-19T17:00:00-06:00",
+    "end": "2026-12-19T19:00:00-06:00",
+    "allDay": false,
+    "venue": "Gamezenter",
+    "venueKey": "gamezenter",
+    "city": "Roseville",
+    "category": "nightlife-social",
+    "tags": [
+      "board-games"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/the-no-friends-club/events/317533101/",
+    "description": "Get ready for an evening of friendly competition, questionable strategies, big laughs, and maybe a little betrayal (depending on the game)! Whether you're a seasoned board/card game pro or just here for the vibes, come hang out, play some games, and make some new friends! Feel free to bring some...",
+    "sources": [
+      {
+        "name": "meetup-the-no-friends-club",
+        "url": "https://www.meetup.com/the-no-friends-club/events/317533101/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "f457035c885e",
+    "title": "***Holiday Dinner at *** Mancini's Charhouse***",
+    "start": "2026-12-19T17:00:00-06:00",
+    "end": "2026-12-19T19:00:00-06:00",
+    "allDay": false,
+    "venue": "Mancini’s Char House",
+    "venueKey": "mancinis-char-house",
+    "city": "Saint Paul",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/2022-twincities-fun/events/313004427/",
+    "description": "I'm excited about our 5th Annual dinner at Mancini's We'll enjoy this dinner on a Holiday weekend Of course very strict RSVP's will apply as I do make a commitment to the restaurant. They'll (probably) have a band for those that want to stick around afterwards.... Here's there website: https://ma...",
+    "sources": [
+      {
+        "name": "meetup-2022-twincities-fun",
+        "url": "https://www.meetup.com/2022-twincities-fun/events/313004427/",
+        "fetchedAt": "2026-12-12T06:05:59Z"
+      }
+    ]
+  },
+  {
+    "id": "0ebea4d9331b",
+    "title": "Traditional Dance Class",
+    "start": "2026-12-19T17:30:00-06:00",
+    "end": "2026-12-19T19:30:00-06:00",
+    "allDay": false,
+    "venue": "Somali Museum of Minnesota",
+    "venueKey": "somali-museum-of-minnesota",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.somalimuseum.org/events/traditional-dance-class",
+    "sources": [
+      {
+        "name": "somali-museum-of-minnesota",
+        "url": "https://www.somalimuseum.org/events/traditional-dance-class",
+        "fetchedAt": "2026-12-14T06:08:55Z"
+      }
+    ]
+  },
+  {
+    "id": "b83ad61cb2d0",
+    "title": "Kids Dance Camp",
+    "start": "2026-12-19T17:30:00-06:00",
+    "end": "2026-12-19T19:30:00-06:00",
+    "allDay": false,
+    "venue": "Somali Museum",
+    "venueKey": "somali-museum",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://www.somalimuseum.org/events/kids-dance-camp",
+    "sources": [
+      {
+        "name": "somali-museum-of-minnesota",
+        "url": "https://www.somalimuseum.org/events/kids-dance-camp",
+        "fetchedAt": "2026-12-14T06:08:55Z"
+      }
+    ]
+  },
+  {
+    "id": "0cf97690e4f5",
+    "title": "\"A Minnesota Nutcracker\" (Relaxed Performance)",
+    "start": "2026-12-19T18:00:00-06:00",
+    "end": "2026-12-19T19:00:00-06:00",
+    "allDay": false,
+    "venue": "Northrop",
+    "venueKey": "northrop",
+    "city": "Minneapolis",
+    "category": "holiday-seasonal",
+    "tags": [
+      "nutcracker"
+    ],
+    "size": "L",
+    "url": "https://events.tc.umn.edu/northrop/event/29134-a-minnesota-nutcracker-relaxed-performance",
+    "description": "TCB's \"A Minnesota Nutcracker\" maintains the essential traditions, story and music beloved by so many — but adds Minnesota flair, brought to life by the powerful athleticism and artistry of Twin Cities Ballet dancers. Deemed \"one of the 12 essential holiday events\" by Minnesota Public Radio, \"A M...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/northrop/event/29134-a-minnesota-nutcracker-relaxed-performance",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "1945cf015e2f",
+    "title": "Minnesota Wild vs. Montreal",
+    "start": "2026-12-19T18:00:00-06:00",
+    "allDay": false,
+    "venue": "Grand Casino Arena",
+    "venueKey": "grand-casino-arena",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [],
+    "size": "XL",
+    "url": "https://www.grandcasinoarena.com/events/detail/minnesota-wild-vs-montreal-9",
+    "sources": [
+      {
+        "name": "grand-casino-arena",
+        "url": "https://www.grandcasinoarena.com/events/detail/minnesota-wild-vs-montreal-9",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "1e982340e4bd",
+    "title": "Farewell | Banana Grenade | Spinkick",
+    "start": "2026-12-19T18:00:00-06:00",
+    "end": "2026-12-19T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Day Block Brewing Company",
+    "venueKey": "day-block-brewing-company",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "costTier": "$",
+    "url": "https://www.dayblockbrewing.com/live-events/farewell-banana-grenade-spinkick/",
+    "description": "Farewell Three Piece Indie/Alt Rock band from Stillwater, MN. Farewell uses their various influences and unique energy to move the crowd through unforgettable experiences. Banana Grenade Banana grenade is a Three piece pop punk/ alt rock band based in the twin cities. We aim to influence people t...",
+    "sources": [
+      {
+        "name": "day-block-brewing",
+        "url": "https://www.dayblockbrewing.com/live-events/farewell-banana-grenade-spinkick/",
+        "fetchedAt": "2026-12-11T06:07:22Z"
+      }
+    ]
+  },
+  {
+    "id": "62dfb035af8c",
+    "title": "Meghan Kreidler & Friends",
+    "start": "2026-12-19T18:00:00-06:00",
+    "end": "2026-12-19T20:00:00-06:00",
+    "allDay": false,
+    "venue": "The White Squirrel Bar",
+    "venueKey": "white-squirrel-bar",
+    "city": "Saint Paul",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://whitesquirrelbar.com/event/meghan-kreidler-friends-3/",
+    "sources": [
+      {
+        "name": "white-squirrel-bar",
+        "url": "https://whitesquirrelbar.com/event/meghan-kreidler-friends-3/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "668acf763dde",
+    "title": "Winter Solstice Celebration – Kroening Nature Center",
+    "start": "2026-12-19T18:00:00-06:00",
+    "end": "2026-12-19T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Carl W. Kroening Nature Center",
+    "venueKey": "carl-w-kroening-nature-center",
+    "city": "Minneapolis",
+    "category": "outdoors-recreation",
+    "tags": [
+      "nature-program"
+    ],
+    "size": "S",
+    "url": "https://www.minneapolisparks.org/event-calendar/winter-solstice-celebration-kroening-nature-center/",
+    "description": "Rejoice the coming of longer days with an evening of celestial fun. Take a nature walk along a glowing luminary trail, then make your own luminary to bring home. Play winter themed games and enjoy the warmth of a bonfire.",
+    "sources": [
+      {
+        "name": "minneapolis-parks",
+        "url": "https://www.minneapolisparks.org/event-calendar/winter-solstice-celebration-kroening-nature-center/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "7166263f20c9",
+    "title": "AEW Worlds End",
+    "start": "2026-12-19T18:00:00-06:00",
+    "allDay": false,
+    "venue": "Target Center",
+    "venueKey": "target-center",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [
+      "family-friendly"
+    ],
+    "size": "XL",
+    "url": "https://www.targetcenter.com/events/detail/allelitewrestling",
+    "description": "All Elite Wrestling is bringing Worlds End to the Twin Cities for the first time ever at Target Center on Saturday, December 19th, 2026.",
+    "sources": [
+      {
+        "name": "target-center",
+        "url": "https://www.targetcenter.com/events/detail/allelitewrestling",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "a53728cebb94",
+    "title": "Live Music: Josh Clutter",
+    "start": "2026-12-19T18:00:00-06:00",
+    "end": "2026-12-19T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Elm Creek Brewing",
+    "venueKey": "elm-creek-brewing",
+    "city": "Champlin",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.elmcreekbrewing.com/events/live-music-josh-clutter",
+    "sources": [
+      {
+        "name": "elm-creek-brewing",
+        "url": "https://www.elmcreekbrewing.com/events/live-music-josh-clutter",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "cb21edbdccb5",
+    "title": "SOLD OUT Saturday Julbord Dinner",
+    "start": "2026-12-19T18:00:00-06:00",
+    "end": "2026-12-19T20:00:00-06:00",
+    "allDay": false,
+    "venue": "American Swedish Institute",
+    "venueKey": "american-swedish-institute",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "M",
+    "costTier": "$$$",
+    "url": "https://asimn.org/events-calendar/julbord-dinner-saturday/",
+    "description": "This program is sold out. To be added to the waitlist, please call 612-871-4907. Enjoy a Julbord dinner, a Scandinavian feast during the Christmas season, on December 19. Skip cooking at home and find tastes that will please everyone at one of the region’s best holiday smörgåsbords. Don’t miss th...",
+    "sources": [
+      {
+        "name": "american-swedish-institute",
+        "url": "https://asimn.org/events-calendar/julbord-dinner-saturday/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "25e93480eee6",
+    "title": "Live Music: Grunge-mas w/ Grunge Unplugged",
+    "start": "2026-12-19T18:30:00-06:00",
+    "end": "2026-12-19T21:30:00-06:00",
+    "allDay": false,
+    "venue": "56 Brewing",
+    "venueKey": "56-brewing",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [
+      "brewery",
+      "concert"
+    ],
+    "size": "M",
+    "costTier": "$",
+    "url": "https://56brewing.com/event/live-music-grunge-mas-w-grunge-unplugged/",
+    "description": "Grunge Unplugged is back at 56 Brewing to celebrate Grungemas with a night of 90s Grunge tunes! Come out to hear your favorite hits and deep cuts from Pearl Jam, Nirvana, STP, Smashing Pumpkins, and more!",
+    "sources": [
+      {
+        "name": "56-brewing",
+        "url": "https://56brewing.com/event/live-music-grunge-mas-w-grunge-unplugged/",
+        "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "9190820dfdca",
+    "title": "Trivia Mafia Theme Night: HOME ALONE",
+    "start": "2026-12-19T18:30:00-06:00",
+    "end": "2026-12-19T20:30:00-06:00",
+    "allDay": false,
+    "venue": "Summit Brewing",
+    "venueKey": "summit-brewing",
+    "city": "Saint Paul",
+    "category": "food-drink",
+    "tags": [
+      "conference",
+      "trivia"
+    ],
+    "size": "S",
+    "url": "https://www.summitbrewing.com/event/trivia-mafia-theme-night-home-alone/",
+    "description": "KEEP THE CHANGE, YOU FILTHY ANIMALS We all know that family can make things stressful around the holiday season. Trivia Mafia might not be able to make your family disappear, but we can do the next best thing: put them in Kevin McCallister’s shoes while you can play “Home Alone” trivia at select...",
+    "sources": [
+      {
+        "name": "summit-brewing",
+        "url": "https://www.summitbrewing.com/event/trivia-mafia-theme-night-home-alone/",
+        "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "9fe7271ca588",
+    "title": "Celebrate the Winter Solstice with Fellow Humanists!",
+    "start": "2026-12-19T18:30:00-06:00",
+    "end": "2026-12-19T21:30:00-06:00",
+    "allDay": false,
+    "venue": "First Unitarian Society of Minneapolis",
+    "venueKey": "first-unitarian-society-of-minneapolis",
+    "city": "Minneapolis",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/humanism-166/events/317561268/",
+    "description": "Tickets for the 5pm festive dinner are now Sold Out, but you can still attend the 6:30pm Midwinter Revels at no cost. Celebrate the winter solstice in humanist style on Saturday, Dec. 19! First Unitarian Society, a humanist congregation, offers an intergenerational humanist and earth-centered cel...",
+    "sources": [
+      {
+        "name": "meetup-humanism-166",
+        "url": "https://www.meetup.com/humanism-166/events/317561268/",
+        "fetchedAt": "2026-12-11T06:07:22Z"
+      }
+    ]
+  },
+  {
+    "id": "0c1b684fd8b5",
+    "title": "HEYARLO Holidays",
+    "start": "2026-12-19T19:00:00-06:00",
+    "end": "2026-12-19T22:15:00-06:00",
+    "allDay": false,
+    "venue": "Berlin",
+    "venueKey": "berlin",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.berlinmpls.com/calendar/heyarlo-holiday-christmas-concert-dec-19-2026",
+    "sources": [
+      {
+        "name": "berlin",
+        "url": "https://www.berlinmpls.com/calendar/heyarlo-holiday-christmas-concert-dec-19-2026",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "0e02e9857f55",
+    "title": "Jonah and the Whales @ Everett McClay VFW **unhosted**",
+    "start": "2026-12-19T19:00:00-06:00",
+    "end": "2026-12-19T23:59:00-06:00",
+    "allDay": false,
+    "venue": "Everette McClay VFW Post 1296",
+    "venueKey": "everette-mcclay-vfw-post-1296",
+    "city": "Bloomington",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/2022-twincities-fun/events/317818380/",
+    "description": "Enjoy the music of Jonah and the Whales for free. However, please show your appreciation for the 0 cover charge by ordering a couple of drinks and maybe enjoy a bite as well. Do not bring in outside food or beverages.",
+    "sources": [
+      {
+        "name": "meetup-2022-twincities-fun",
+        "url": "https://www.meetup.com/2022-twincities-fun/events/317818380/",
+        "fetchedAt": "2026-12-14T06:08:55Z"
+      }
+    ]
+  },
+  {
+    "id": "12d3c67699cb",
+    "title": "Ultimate Touchdown Tour",
+    "start": "2026-12-19T19:00:00-06:00",
+    "allDay": false,
+    "venue": "U.S. Bank Stadium",
+    "venueKey": "u-s-bank-stadium",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [],
+    "size": "XL",
+    "url": "https://www.usbankstadium.com/events/detail/ultimate-touchdown-tour-1",
+    "description": "This is the ultimate experience to explore U.S. Bank Stadium as it prepares for game day! Offered on select dates just prior to Vikings home games, this tour will feature views of the Vikings Locker Room being set for game day, broadcast spaces being prepared for media operations, and never-befor...",
+    "sources": [
+      {
+        "name": "u-s-bank-stadium",
+        "url": "https://www.usbankstadium.com/events/detail/ultimate-touchdown-tour-1",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "15473b8bf330",
+    "title": "Drunken Philosophy - Southside ... at Nine Mile Brewery Company",
+    "start": "2026-12-19T19:00:00-06:00",
+    "end": "2026-12-19T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Nine Mile Brewery Company",
+    "venueKey": "nine-mile-brewery-company",
+    "city": "Bloomington",
+    "category": "food-drink",
+    "tags": [
+      "brewery"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/drunk-philosophy/events/317024228/",
+    "description": "Come prepared to listen, to learn and to figure out what you really think. We like to focus on topics that are interesting and somewhat controversial. Topics run the rhetorical gauntlet from silly to consequential. People are respectful, curious and smart. Ideas are vulnerable. You are assured to...",
+    "sources": [
+      {
+        "name": "meetup-drunk-philosophy",
+        "url": "https://www.meetup.com/drunk-philosophy/events/317024228/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "1fb6495bd2d9",
+    "title": "Volleyball, Pickleball and/or Games",
+    "start": "2026-12-19T19:00:00-06:00",
+    "end": "2026-12-19T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Redemption Lutheran Church",
+    "venueKey": "redemption-lutheran-church",
+    "city": "Bloomington",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317608187/",
+    "description": "Join us this Saturday inside for fun, fellowship, devotions, prayers, volleyball, pickleball, or games. If you are hungry beforehand, for we meet for a meal at rotating at locations (see 5PM event).",
+    "sources": [
+      {
+        "name": "meetup-singles-single-parents-christian-fellowship",
+        "url": "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317608187/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "7f176d87bf48",
+    "title": "🌲ALL-RANCH CHRISTMAS PARTY🌲 SWING & LINE DANCING, KARAOKE & GAMES! All Ages!",
+    "start": "2026-12-19T19:00:00-06:00",
+    "end": "2026-12-20T00:30:00-06:00",
+    "allDay": false,
+    "venue": "The King's Ranch - Ramsey",
+    "venueKey": "the-kings-ranch-ramsey",
+    "city": "Ramsey",
+    "category": "food-drink",
+    "tags": [
+      "karaoke"
+    ],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://www.meetup.com/the-original-kings-ranch-connection/events/317385940/",
+    "description": "WE KEEP IT A FUN AND SAFE PLACE FOR EVERYONE BY BEING AN ALCOHOL AND DRUG FREE ENVIRONMENT. THIS JUST IN IT'S AN ALL-RANCH CHRISTMAS PARTY! 😃 🎄 7:00 PM DOORS OPEN SOCIALIZING AND FELLOWSHIP 7:30 PM OPENING PRAYER & CHRISTMAS STORY BY DENNIS WEINAND. FOLLOWED BY WORSHIP MUSIC! 8:00 PM NATE'S WEL...",
+    "sources": [
+      {
+        "name": "meetup-the-original-kings-ranch-connection",
+        "url": "https://www.meetup.com/the-original-kings-ranch-connection/events/317385940/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "8ae2aa2fa48b",
+    "title": "Luminous Night of the Soul",
+    "start": "2026-12-19T19:00:00-06:00",
+    "end": "2026-12-19T20:00:00-06:00",
+    "allDay": false,
+    "venue": "The Basilica of Saint Mary",
+    "venueKey": "basilica-of-saint-mary",
+    "city": "Minneapolis",
+    "category": "performing-arts",
+    "tags": [],
+    "size": "M",
+    "costTier": "free",
+    "url": "https://mary.org/event/luminous-night-of-the-soul/",
+    "description": "The Basilica Cathedral Choir, directed by Patrick Schneider, joins UST music faculty Jacob Benda in presenting music inspired by the seasons of Advent and Winter. Featuring Dark Night of the Soul, Luminous Night of the Soul, and Serenity by Ola Gjeilo and more. Free of charge. All are welcome. Ch...",
+    "sources": [
+      {
+        "name": "basilica-of-saint-mary",
+        "url": "https://mary.org/event/luminous-night-of-the-soul/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "5900931c367e",
+    "title": "Contra Dancing",
+    "start": "2026-12-19T19:30:00-06:00",
+    "end": "2026-12-19T21:30:00-06:00",
+    "allDay": false,
+    "venue": "Tapestry Folkdance Center",
+    "venueKey": "tapestry-folkdance-center",
+    "city": "Minneapolis",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$",
+    "url": "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317608165/",
+    "description": "Similar to square dancing only in long lines. No partner necessary. Live music. Hosted by Joan H. 612-791-1960 for more information.",
+    "sources": [
+      {
+        "name": "meetup-singles-single-parents-christian-fellowship",
+        "url": "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317608165/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "1675a516ef80",
+    "title": "Ahmed Khalaf",
+    "start": "2026-12-19T20:00:00-06:00",
+    "end": "2026-12-19T21:30:00-06:00",
+    "allDay": false,
+    "venue": "Comedy Corner Underground",
+    "venueKey": "comedy-corner-underground",
+    "city": "Minneapolis",
+    "category": "performing-arts",
+    "tags": [],
+    "size": "M",
+    "costTier": "$$",
+    "url": "https://ccu.stageti.me/e/ahmed-khalaf",
+    "description": "Ahmed Khalaf left community college with 2 credits to go and a dream, to be the best darn comic in the world, or to get paid more than minimum wage. Neither of those things happened but Ahmed Khalaf uses his dark sense of humor to justify his shortcomings. Is that healthy? Not even a little bit b...",
+    "sources": [
+      {
+        "name": "comedy-corner-underground",
+        "url": "https://ccu.stageti.me/e/ahmed-khalaf",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "eacc671b2cae",
+    "title": "Dan Rodriguez presents All I Want For Christmas Is Whiskey",
+    "start": "2026-12-19T20:00:00-06:00",
+    "end": "2026-12-19T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/rodriguez-xmas-26",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/rodriguez-xmas-26",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
+    "id": "090d42e7f7df",
+    "title": "Le Cirque Rouge",
+    "start": "2026-12-19T21:00:00-06:00",
+    "end": "2026-12-20T00:00:00-06:00",
+    "allDay": false,
+    "venue": "The White Squirrel Bar",
+    "venueKey": "white-squirrel-bar",
+    "city": "Saint Paul",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://whitesquirrelbar.com/event/le-cirque-rouge-2/",
+    "sources": [
+      {
+        "name": "white-squirrel-bar",
+        "url": "https://whitesquirrelbar.com/event/le-cirque-rouge-2/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "bfbd85089cf5",
+    "title": "Late Night Lounge: Kwey",
+    "start": "2026-12-19T22:30:00-06:00",
+    "end": "2026-12-20T00:30:00-06:00",
+    "allDay": false,
+    "venue": "Berlin",
+    "venueKey": "berlin",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.berlinmpls.com/calendar/late-night-lounge-kwey-december-2026",
+    "sources": [
+      {
+        "name": "berlin",
+        "url": "https://www.berlinmpls.com/calendar/late-night-lounge-kwey-december-2026",
         "fetchedAt": "2026-12-06T21:32:26Z"
       }
     ]
