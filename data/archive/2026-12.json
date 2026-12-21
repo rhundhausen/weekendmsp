@@ -18199,6 +18199,30 @@
     ]
   },
   {
+    "id": "49c0458367c3",
+    "title": "Loyce Houlton’s Nutcracker Fantasy",
+    "start": "2026-12-12",
+    "end": "2026-12-20",
+    "allDay": true,
+    "venue": "State Theatre",
+    "venueKey": "state-theatre",
+    "city": "Minneapolis",
+    "category": "holiday-seasonal",
+    "tags": [
+      "nutcracker"
+    ],
+    "size": "L",
+    "url": "https://hennepinarts.org/events/loyce-houltons-nutcracker-fantasy-2026",
+    "description": "**Loyce Houlton's Nutcracker Fantasy** returns with imaginative choreography, Tchaikovsky’s iconic score, and a spectacular cast of local student, professional dancers, special guest artists and a 44-piece live orchestra.",
+    "sources": [
+      {
+        "name": "state-theatre",
+        "url": "https://hennepinarts.org/events/loyce-houltons-nutcracker-fantasy-2026",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
     "id": "cce86d4240c3",
     "title": "A Christmas Carol Radio Play",
     "start": "2026-12-12",
@@ -31416,6 +31440,27 @@
     ]
   },
   {
+    "id": "23f913002195",
+    "title": "A Christmas Carol & Hall of Trees",
+    "start": "2026-12-18",
+    "end": "2026-12-20",
+    "allDay": true,
+    "venue": "Lakeville Area Arts Center",
+    "venueKey": "lakeville-area-arts-center",
+    "city": "Lakeville",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.lakevillemn.gov/Calendar.aspx?EID=16617",
+    "sources": [
+      {
+        "name": "city-of-lakeville",
+        "url": "https://www.lakevillemn.gov/Calendar.aspx?EID=16617",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
     "id": "25262f01dd1c",
     "title": "Garbage and Recycling Zone B",
     "start": "2026-12-18",
@@ -35222,6 +35267,27 @@
     ]
   },
   {
+    "id": "fd09b0e17d45",
+    "title": "Backyard Boombox: Ugly Sweater 5",
+    "start": "2026-12-19T16:00:00-06:00",
+    "end": "2026-12-20T01:00:00-06:00",
+    "allDay": false,
+    "venue": "Bauhaus Brew Labs",
+    "venueKey": "bauhaus-brew-labs",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.bauhausbrewlabs.com/events/backyard-boombox-ugly-sweater-5",
+    "sources": [
+      {
+        "name": "bauhaus-brew-labs",
+        "url": "https://www.bauhausbrewlabs.com/events/backyard-boombox-ugly-sweater-5",
+        "fetchedAt": "2026-12-17T06:05:20Z"
+      }
+    ]
+  },
+  {
     "id": "5598070f771f",
     "title": "TRILINGUA CINEMA presents: Universal Language",
     "start": "2026-12-19T16:15:00-06:00",
@@ -35921,6 +35987,1369 @@
         "name": "berlin",
         "url": "https://www.berlinmpls.com/calendar/late-night-lounge-kwey-december-2026",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "3805cd98091d",
+    "title": "Sounds of Blackness: The Night Before Christmas Concert",
+    "start": "2026-12-20",
+    "allDay": true,
+    "venue": "Pantages Theatre",
+    "venueKey": "pantages-theatre",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [
+      "concert",
+      "family-friendly"
+    ],
+    "size": "M",
+    "url": "https://hennepinarts.org/events/sounds-of-blackness-the-night-before-christmas-concert-2026",
+    "description": "The 3X Grammy Award-Winning Sounds of Blackness Proudly Presents: **The Night Before Christmas Concert!** Experience the Roof-raising songs and the beloved characters from the play in Concert, accompanied by Sounds of Blackness amazing 10-piece orchestra! Don't miss this Family-friendly, joyous,...",
+    "sources": [
+      {
+        "name": "pantages-theatre",
+        "url": "https://hennepinarts.org/events/sounds-of-blackness-the-night-before-christmas-concert-2026",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "8cdfee62091d",
+    "title": "Adult Open Hockey (18 & older only)",
+    "start": "2026-12-20T09:00:00-06:00",
+    "end": "2026-12-20T10:30:00-06:00",
+    "allDay": false,
+    "venue": "Burnsville Ice Center",
+    "venueKey": "burnsville-ice-center",
+    "city": "Burnsville",
+    "category": "sports",
+    "tags": [
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22493",
+    "description": "Adult Open Hockey is for skaters 18 and older only. We accept the first 30 skaters and 3 goalies on a first come first served in person basis. Helmets are required, and all other gear is recommended.",
+    "sources": [
+      {
+        "name": "city-of-burnsville",
+        "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22493",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "0b95325f4f73",
+    "title": "Winter Waltz",
+    "start": "2026-12-20T10:00:00-06:00",
+    "end": "2026-12-20T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Bell Museum",
+    "venueKey": "bell-museum",
+    "city": "Saint Paul",
+    "category": "arts-culture",
+    "tags": [
+      "museum"
+    ],
+    "size": "S",
+    "url": "https://www.bellmuseum.umn.edu/event/winter-waltz/2026-12-20/",
+    "description": "Recommended for all ages Join us to revel in winter! We’re celebrating the release of the Bell Museum’s latest original planetarium production, A Dance of Seasons with special experiences focused on the seasons. See a planetarium show! Follow the seasons through Minnesota’s distinct ecosystems in...",
+    "sources": [
+      {
+        "name": "bell-museum",
+        "url": "https://www.bellmuseum.umn.edu/event/winter-waltz/2026-12-20/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "551dd584c6a3",
+    "title": "Sunday Early Bird Climb",
+    "start": "2026-12-20T10:00:00-06:00",
+    "end": "2026-12-20T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Vertical Endeavors Indoor Rock Climbing Facility",
+    "venueKey": "vertical-endeavors-indoor-rock-climbing-facility",
+    "city": "Minneapolis",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/twin-cities-rock-climbing-meetup-group/events/317645052/",
+    "description": "Welcome to Sunday early bird climbing at VE Minneapolis held every other week. All ability levels welcome! If you haven't been to this gym before you will be required to do a short orientation. Rental equipment is available if you don't own shoes or a harness. Refer to www.verticalendeavors.com f...",
+    "sources": [
+      {
+        "name": "meetup-twin-cities-rock-climbing-meetup-group",
+        "url": "https://www.meetup.com/twin-cities-rock-climbing-meetup-group/events/317645052/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "7280b18eee45",
+    "title": "Field & Festival Holiday Market 2026",
+    "start": "2026-12-20T10:00:00-06:00",
+    "end": "2026-12-20T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Wagners Garden Center",
+    "venueKey": "wagners-garden-center",
+    "city": "Minneapolis",
+    "category": "holiday-seasonal",
+    "tags": [
+      "festival",
+      "holiday-market"
+    ],
+    "size": "L",
+    "url": "https://www.mplscraftmarket.com/marketfeed/field-amp-festival-holiday-market-2024-mnldg-c86je-7lbxc-5f3wl-amb72-sf9gf-hbde9-ky2ak-xsk8m-rc7r7-l4lws-etyrj-jw8n4-98sra",
+    "sources": [
+      {
+        "name": "minneapolis-craft-market",
+        "url": "https://www.mplscraftmarket.com/marketfeed/field-amp-festival-holiday-market-2024-mnldg-c86je-7lbxc-5f3wl-amb72-sf9gf-hbde9-ky2ak-xsk8m-rc7r7-l4lws-etyrj-jw8n4-98sra",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "887fedfc734f",
+    "title": "SOLD OUT: Nordic Handcraft Workshop: Felted Globe Luminaries with Judy McDowell",
+    "start": "2026-12-20T10:00:00-06:00",
+    "end": "2026-12-20T15:00:00-06:00",
+    "allDay": false,
+    "venue": "American Swedish Institute",
+    "venueKey": "american-swedish-institute",
+    "city": "Minneapolis",
+    "category": "learning-business",
+    "tags": [
+      "workshop"
+    ],
+    "size": "S",
+    "costTier": "$$$",
+    "url": "https://asimn.org/events-calendar/felted-globe-luminaries-with-judy-mcdowell/",
+    "description": "This program is sold out. To be added to the waitlist, please call 612-871-4907. Learn from felting instructor Judy McDowell to create felted wool luminaries in this hands-on 5-hour workshop. Celebrate the return of light after the Winter Solstice by creating felted wool luminaries, which bring a...",
+    "sources": [
+      {
+        "name": "american-swedish-institute",
+        "url": "https://asimn.org/events-calendar/felted-globe-luminaries-with-judy-mcdowell/",
+        "fetchedAt": "2026-12-18T06:05:19Z"
+      }
+    ]
+  },
+  {
+    "id": "91b5f5c793ab",
+    "title": "Selections from Creating Art, Thinking Science, a Kid’s Art Contest",
+    "start": "2026-12-20T10:00:00-06:00",
+    "end": "2026-12-20T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Bell Museum",
+    "venueKey": "bell-museum",
+    "city": "Saint Paul",
+    "category": "arts-culture",
+    "tags": [
+      "kids",
+      "museum"
+    ],
+    "size": "S",
+    "url": "https://www.bellmuseum.umn.edu/event/selections-from-creating-art-thinking-science-a-kids-art-contest/2026-12-20/",
+    "description": "View winning art work from a collaborative project between St. Paul 5th graders and the Bell Museum! Students from the St. Paul Public School district learned about Minnesota wildlife food chains and created art pieces based on what they learned. Come see their work in a pop up display in our Ima...",
+    "sources": [
+      {
+        "name": "bell-museum",
+        "url": "https://www.bellmuseum.umn.edu/event/selections-from-creating-art-thinking-science-a-kids-art-contest/2026-12-20/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "d6234961f0e4",
+    "title": "Holidays On Nicollet",
+    "start": "2026-12-20T10:00:00-06:00",
+    "end": "2026-12-20T17:00:00-06:00",
+    "allDay": false,
+    "venue": "IDS Center",
+    "venueKey": "ids-center",
+    "city": "Minneapolis",
+    "category": "markets-shopping",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.mplscraftmarket.com/marketfeed/hon1220",
+    "sources": [
+      {
+        "name": "minneapolis-craft-market",
+        "url": "https://www.mplscraftmarket.com/marketfeed/hon1220",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "fbb2a9f9fe8d",
+    "title": "Yoga Flow with Annie Hayes",
+    "start": "2026-12-20T10:00:00-06:00",
+    "end": "2026-12-20T23:00:00-06:00",
+    "allDay": false,
+    "venue": "Utepils",
+    "venueKey": "utepils",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$",
+    "url": "https://utepilsbrewing.com/events/yoga-flow-with-annie-hayes/2026-12-20/",
+    "description": "A relaxed, all-levels yoga class held inside Utepils Brewing—flow, stretch, and unwind, then stick around to enjoy a fresh craft beer with the community. ????‍♀️???? Join us for The Original Yoga + Beer , a laid-back flow designed to wake up your body, lighten your mood, and ease you into the day...",
+    "sources": [
+      {
+        "name": "utepils-brewing",
+        "url": "https://utepilsbrewing.com/events/yoga-flow-with-annie-hayes/2026-12-20/",
+        "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "0d543551e18b",
+    "title": "European Christmas Market",
+    "start": "2026-12-20T11:00:00-06:00",
+    "end": "2026-12-20T18:00:00-06:00",
+    "allDay": false,
+    "venue": "Union Depot",
+    "venueKey": "union-depot",
+    "city": "Saint Paul",
+    "category": "holiday-seasonal",
+    "tags": [
+      "free-admission",
+      "holiday-market"
+    ],
+    "size": "M",
+    "costTier": "free",
+    "url": "https://www.uniondepot.org/event/european-christmas-market-4/2026-12-20/",
+    "description": "The European Christmas Market returns to Union Depot for FIVE festive Holiday weekends this year! Visit the largest authentic Christmas Market in Minnesota running through the advent season. The market opens on Friday, November 20 and runs through Sunday, December 20. Visit stpaulchristmasmarket....",
+    "sources": [
+      {
+        "name": "union-depot",
+        "url": "https://www.uniondepot.org/event/european-christmas-market-4/2026-12-20/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "576ec8292aa2",
+    "title": "Christmas Extravaganza",
+    "start": "2026-12-20T11:00:00-06:00",
+    "end": "2026-12-20T11:30:00-06:00",
+    "allDay": false,
+    "venue": "The Basilica of Saint Mary",
+    "venueKey": "basilica-of-saint-mary",
+    "city": "Minneapolis",
+    "category": "performing-arts",
+    "tags": [
+      "kids"
+    ],
+    "size": "M",
+    "url": "https://mary.org/event/christmas-extravaganza/",
+    "description": "Christmas Extravaganza Sunday, December 20, 11:00am, Great Hall, Basilica School You’re invited to this year’s Christmas Extravaganza! Faith Formation students in preschool through fifth grade will come together to sing following the 9:30am Mass.",
+    "sources": [
+      {
+        "name": "basilica-of-saint-mary",
+        "url": "https://mary.org/event/christmas-extravaganza/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "8e9be6898000",
+    "title": "Minneapolis Christkindl Market",
+    "start": "2026-12-20T11:00:00-06:00",
+    "end": "2026-12-20T18:00:00-06:00",
+    "allDay": false,
+    "venue": "North Loop Green",
+    "venueKey": "north-loop-green",
+    "city": "Minneapolis",
+    "category": "community-civic",
+    "tags": [
+      "family-friendly"
+    ],
+    "size": "S",
+    "url": "https://northloop.org/event/minneapolis-christkindl-market-8/2026-12-20/",
+    "description": "November 20 – December 20, 2026 | North Loop Green Step into the magic of the holidays at the second annual Minneapolis Christkindl Market — an authentic German-style Christmas market in the heart of Minneapolis! Stroll through a sparkling outdoor wonderland of twinkling lights, alpine-style wood...",
+    "sources": [
+      {
+        "name": "north-loop-neighborhood-association",
+        "url": "https://northloop.org/event/minneapolis-christkindl-market-8/2026-12-20/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "9413ada71ae6",
+    "title": "Summit Sundays",
+    "start": "2026-12-20T11:00:00-06:00",
+    "end": "2026-12-20T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Summit Brewing",
+    "venueKey": "summit-brewing",
+    "city": "Saint Paul",
+    "category": "learning-business",
+    "tags": [
+      "conference"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.summitbrewing.com/event/summit-sundays-21/",
+    "sources": [
+      {
+        "name": "summit-brewing",
+        "url": "https://www.summitbrewing.com/event/summit-sundays-21/",
+        "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "b762a95a96f1",
+    "title": "SOLD OUT Starting with Slöjd: Straw Craft",
+    "start": "2026-12-20T11:00:00-06:00",
+    "end": "2026-12-20T12:15:00-06:00",
+    "allDay": false,
+    "venue": "American Swedish Institute",
+    "venueKey": "american-swedish-institute",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [
+      "kids"
+    ],
+    "size": "M",
+    "costTier": "$$",
+    "url": "https://asimn.org/events-calendar/starting-with-slsjd-straw-craft/",
+    "description": "This program is sold out. To be added to the waitlist, please call 612-871-4907. Students in grades K-2 are invited to explore Nordic handcraft in the monthly Starting with Slöjd program. This month’s focus is making Swedish holiday decorations with straw. Starting with Slöjd is a monthly program...",
+    "sources": [
+      {
+        "name": "american-swedish-institute",
+        "url": "https://asimn.org/events-calendar/starting-with-slsjd-straw-craft/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "6d7c63f8a53a",
+    "title": "Lunch Bunch",
+    "start": "2026-12-20T11:30:00-06:00",
+    "end": "2026-12-20T13:30:00-06:00",
+    "allDay": false,
+    "venue": "VFW Post 5555",
+    "venueKey": "vfw-post-5555",
+    "city": "Richfield",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317608116/",
+    "description": "Join us after church for lunch, fellowship, prayers and getting to know each other.",
+    "sources": [
+      {
+        "name": "meetup-singles-single-parents-christian-fellowship",
+        "url": "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317608116/",
+        "fetchedAt": "2026-12-12T06:05:59Z"
+      }
+    ]
+  },
+  {
+    "id": "168021f45a6e",
+    "title": "Public Skating",
+    "start": "2026-12-20T12:00:00-06:00",
+    "end": "2026-12-20T13:30:00-06:00",
+    "allDay": false,
+    "venue": "Burnsville Ice Center",
+    "venueKey": "burnsville-ice-center",
+    "city": "Burnsville",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22499",
+    "sources": [
+      {
+        "name": "city-of-burnsville",
+        "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22499",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "478a097bffc3",
+    "title": "A Handmade Holiday Market 2026",
+    "start": "2026-12-20T12:00:00-06:00",
+    "end": "2026-12-20T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Bruhaven Craft Co.",
+    "venueKey": "bruhaven-craft-co",
+    "city": "Minneapolis",
+    "category": "holiday-seasonal",
+    "tags": [
+      "holiday-market"
+    ],
+    "size": "M",
+    "url": "https://www.mplscraftmarket.com/marketfeed/a-handmade-holiday-market-2024-2mbwp-gmhpb-jn8ep-9yss7-hmzgj-r2mpk-86a8d-e8tjz-m8ngm-sgnfj",
+    "sources": [
+      {
+        "name": "minneapolis-craft-market",
+        "url": "https://www.mplscraftmarket.com/marketfeed/a-handmade-holiday-market-2024-2mbwp-gmhpb-jn8ep-9yss7-hmzgj-r2mpk-86a8d-e8tjz-m8ngm-sgnfj",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "52045eb84f63",
+    "title": "Mystic Market",
+    "start": "2026-12-20T12:00:00-06:00",
+    "end": "2026-12-20T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Bad Weather Brewing",
+    "venueKey": "bad-weather-brewing",
+    "city": "Saint Paul",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.badweatherbrewery.com/events/2026/12/20/mystic-market",
+    "sources": [
+      {
+        "name": "bad-weather-brewing",
+        "url": "https://www.badweatherbrewery.com/events/2026/12/20/mystic-market",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "57207d3b693c",
+    "title": "SF1 at GameZenter (Dec 20, 2026 Noon)",
+    "start": "2026-12-20T12:00:00-06:00",
+    "end": "2026-12-20T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Gamezenter",
+    "venueKey": "gamezenter",
+    "city": "Roseville",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/msp-pathfinders/events/304262963/",
+    "description": "Scenario: Reclaiming the Time-Lost Tear [Level 5-8] GM: James Event: 8,922,126 Scenario Tags: None Players (6 seats): With most of the Starfinder Society’s agents trapped behind an impenetrable force field, it’s up to a new generation of heroes to step forward and uncover the mystery of this inte...",
+    "sources": [
+      {
+        "name": "meetup-msp-pathfinders",
+        "url": "https://www.meetup.com/msp-pathfinders/events/304262963/",
+        "fetchedAt": "2026-12-16T06:05:10Z"
+      }
+    ]
+  },
+  {
+    "id": "c89f60d3faa8",
+    "title": "Sunday Mahj @Byerly's in Roseville",
+    "start": "2026-12-20T12:00:00-06:00",
+    "end": "2026-12-20T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Lunds and Byerlys",
+    "venueKey": "lunds-and-byerlys",
+    "city": "Roseville",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317647604/",
+    "description": "Drop-in Style Mah Jongg! Join us when you can. We average 3 Tables [https://www.facebook.com/groups/760102576818036/?ref=share&mibextid=NSMWBT](https://www.facebook.com/groups/760102576818036/?ref=share&mibextid=NSMWBT) American Style Mah Jongg Bring a current NMJL Card and set if you have one. W...",
+    "sources": [
+      {
+        "name": "meetup-tc-metro-suburban-mah-jongg-club",
+        "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317647604/",
+        "fetchedAt": "2026-12-15T06:06:57Z"
+      }
+    ]
+  },
+  {
+    "id": "ff6e54c8c387",
+    "title": "Dorit’s Tavern Cinematic Holiday Pop-Up",
+    "start": "2026-12-20T12:00:00-06:00",
+    "end": "2026-12-20T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Surly Brewing",
+    "venueKey": "surly-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://surlybrewing.com/event/dorits-tavern-cinematic-holiday-pop-up-3/2026-12-20/",
+    "description": "Dorit’s Tavern is back with a new take on our Surly holiday pop-up! This year, we’re giving Dorit’s a cinematic holiday makeover inspired by the holiday movies we know and love. And yes, we believe a certain action-packed Christmas Eve story belongs in the holiday movie lineup, too. From Tuesday,...",
+    "sources": [
+      {
+        "name": "surly-brewing",
+        "url": "https://surlybrewing.com/event/dorits-tavern-cinematic-holiday-pop-up-3/2026-12-20/",
+        "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "498becdbb0ca",
+    "title": "Shakopee Public Computer Aide",
+    "start": "2026-12-20T12:05:00-06:00",
+    "end": "2026-12-20T15:45:00-06:00",
+    "allDay": false,
+    "venue": "Shakopee Library",
+    "venueKey": "shakopee-library",
+    "city": "Shakopee",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/16323477",
+    "description": "Volunteers work on a one-to-one basis with customers in the library. They will assist customers who want help with basic computer skills, the use of the Internet, or with applications provided by the library system.",
+    "sources": [
+      {
+        "name": "scott-county-library-shakopee",
+        "url": "https://scottlib.libcal.com/event/16323477",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "ac6eceb05627",
+    "title": "Public Building Tour",
+    "start": "2026-12-20T12:30:00-06:00",
+    "end": "2026-12-20T13:15:00-06:00",
+    "allDay": false,
+    "venue": "Landmark Center",
+    "venueKey": "landmark-center",
+    "city": "Saint Paul",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "M",
+    "costTier": "free",
+    "url": "https://www.landmarkcenter.org/event/public-building-tour-105/",
+    "description": "Join a Landmark Center volunteer tour guide for a free building tour. Learn about the building’s history, gangster connections, and restoration. Tours are held every Sunday, walk-ins are welcome and no reservation is needed. Tours begin at the Information Desk at 12:30 pm and are 45 minutes in le...",
+    "sources": [
+      {
+        "name": "landmark-center",
+        "url": "https://www.landmarkcenter.org/event/public-building-tour-105/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "aebb93a9391b",
+    "title": "Dune: Part Three",
+    "start": "2026-12-20T12:30:00-06:00",
+    "end": "2026-12-20T21:45:00-06:00",
+    "allDay": false,
+    "venue": "Science Museum of Minnesota",
+    "venueKey": "science-museum-of-minnesota",
+    "city": "Saint Paul",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "M",
+    "url": "https://smm.org/event/dune-part-three-12-20/",
+    "description": "| The journey to Arrakis ends in the iconic Omnitheater, bringing Denis Villeneuve’s epic trilogy to a breathtaking conclusion. Dune: Part Three is set nearly two decades after Paul Atreides seized control of the Imperium. Now a ruthless Emperor, Paul must face the consequences of his reign as ol...",
+    "sources": [
+      {
+        "name": "science-museum-of-minnesota",
+        "url": "https://smm.org/event/dune-part-three-12-20/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "023da9cb5d2b",
+    "title": "Game Day at Dreamers Vault Games in Roseville",
+    "start": "2026-12-20T13:00:00-06:00",
+    "end": "2026-12-20T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Dreamers Vault Games Roseville",
+    "venueKey": "dreamers-vault-games-roseville",
+    "city": "Roseville",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/mnprism/events/317625577/",
+    "description": "This is an open game day for longer, more table-top like games, art, and socializing. Bring what games you have or play what others bring. Common games that are played are • Ticket to Ride • Betrayal at House on the Hill • Dice Forge • Wingspan • Radical Queer Witches • Exploding Kittens There is...",
+    "sources": [
+      {
+        "name": "meetup-mnprism",
+        "url": "https://www.meetup.com/mnprism/events/317625577/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "046bb6c400c8",
+    "title": "AAW: Woodturning Demonstration",
+    "start": "2026-12-20T13:00:00-06:00",
+    "end": "2026-12-20T16:00:00-06:00",
+    "allDay": false,
+    "venue": "AAW Gallery of Wood Art – Landmark Center",
+    "venueKey": "aaw-gallery-of-wood-art-landmark-center",
+    "city": "Saint Paul",
+    "category": "arts-culture",
+    "tags": [
+      "family-friendly"
+    ],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://www.landmarkcenter.org/event/aaw-woodturning-demonstration-10/",
+    "description": "Experience the magic of woodturning with the American Association of Woodturners’ (AAW) free demonstrations held every third Sunday, 1–4 pm, at the Gallery of Wood Art. Watch as expert turners from the American Association of Woodturners’ transform blocks of wood into spinning tops and other crea...",
+    "sources": [
+      {
+        "name": "landmark-center",
+        "url": "https://www.landmarkcenter.org/event/aaw-woodturning-demonstration-10/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "074126d73542",
+    "title": "Minnesota Frost vs. Montreal",
+    "start": "2026-12-20T13:00:00-06:00",
+    "allDay": false,
+    "venue": "Grand Casino Arena",
+    "venueKey": "grand-casino-arena",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [],
+    "size": "XL",
+    "url": "https://www.grandcasinoarena.com/events/detail/minnesota-frost-vs-montreal-6",
+    "sources": [
+      {
+        "name": "grand-casino-arena",
+        "url": "https://www.grandcasinoarena.com/events/detail/minnesota-frost-vs-montreal-6",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "0789ce7a9184",
+    "title": "Board and Card Games @ Inbound Brewing (Mpls North Loop)",
+    "start": "2026-12-20T13:00:00-06:00",
+    "end": "2026-12-20T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Inbound Brewco",
+    "venueKey": "inbound-brewco",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [
+      "brewery"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/minnesota-board-and-card-games/events/317340377/",
+    "description": "Our focus is fun, approachable modern low-to-middle-weight board and card games. Please be mindful when managing your RSVP.",
+    "sources": [
+      {
+        "name": "meetup-downtown-minneapolis-board-and-card-games",
+        "url": "https://www.meetup.com/minnesota-board-and-card-games/events/317340377/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "171098ece345",
+    "title": "Slöjd Studio: Straw Craft",
+    "start": "2026-12-20T13:00:00-06:00",
+    "end": "2026-12-20T15:00:00-06:00",
+    "allDay": false,
+    "venue": "American Swedish Institute",
+    "venueKey": "american-swedish-institute",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [
+      "kids"
+    ],
+    "size": "M",
+    "costTier": "$$",
+    "url": "https://asimn.org/events-calendar/slojd-studio-straw-craft/",
+    "description": "Students in grades 3-5 are invited to learn Nordic handcraft techniques at Slöjd Studio. This month’s focus is working with straw to create holiday decor. Slöjd Studio is a monthly program for older elementary students. Participants explore new tools, techniques, and materials that prepare them f...",
+    "sources": [
+      {
+        "name": "american-swedish-institute",
+        "url": "https://asimn.org/events-calendar/slojd-studio-straw-craft/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "8b23057342ae",
+    "title": "SOLD OUT Sunday Julbord Dinner",
+    "start": "2026-12-20T13:00:00-06:00",
+    "end": "2026-12-20T15:00:00-06:00",
+    "allDay": false,
+    "venue": "American Swedish Institute",
+    "venueKey": "american-swedish-institute",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "M",
+    "costTier": "$$$",
+    "url": "https://asimn.org/events-calendar/julbord-dinner-sunday/",
+    "description": "This program is sold out. To be added to the waitlist, please call 612-871-4907. Enjoy a Julbord lunch, a Scandinavian feast during the Christmas season, on December 20. Skip cooking at home and find tastes that will please everyone at one of the region’s best holiday smörgåsbords. Don’t miss thi...",
+    "sources": [
+      {
+        "name": "american-swedish-institute",
+        "url": "https://asimn.org/events-calendar/julbord-dinner-sunday/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "925832d23d5b",
+    "title": "Minneapolis Ladies' Crafting Hangout",
+    "start": "2026-12-20T13:00:00-06:00",
+    "end": "2026-12-20T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Insight Brewing",
+    "venueKey": "insight-brewing",
+    "city": "Minneapolis",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/twin-cities-women/events/317333872/",
+    "description": "Come join a group of Twin Cities women in a casual setting where you can hang out and work on your crafts or an art project. We will meet at Insight Brewing on Hennepin Avenue in Northeast Minneapolis. Insight has ample free parking in an attached parking lot. It sells mostly beer and hard seltze...",
+    "sources": [
+      {
+        "name": "meetup-twin-cities-women-in-their-20s",
+        "url": "https://www.meetup.com/twin-cities-women/events/317333872/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "9f2be9abab0e",
+    "title": "Board and Card Games @ Minneapolis Cider Company (NE Mpls)",
+    "start": "2026-12-20T13:00:00-06:00",
+    "end": "2026-12-20T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Minneapolis Cider Company",
+    "venueKey": "minneapolis-cider-company",
+    "city": "Minneapolis",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/minnesota-board-and-card-games/events/316669541/",
+    "description": "This is a one-off event since our regular venue is unavailable. Attendance is limited to six total players, Our focus is fun, approachable modern low-to-middle-weight board and card games. Please be mindful when managing your RSVP.",
+    "sources": [
+      {
+        "name": "meetup-downtown-minneapolis-board-and-card-games",
+        "url": "https://www.meetup.com/minnesota-board-and-card-games/events/316669541/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "c216f992faa0",
+    "title": "East Lake Jazz-Mas",
+    "start": "2026-12-20T13:00:00-06:00",
+    "end": "2026-12-20T16:00:00-06:00",
+    "allDay": false,
+    "venue": "The White Squirrel Bar",
+    "venueKey": "white-squirrel-bar",
+    "city": "Saint Paul",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://whitesquirrelbar.com/event/east-lake-jazz-mas/",
+    "description": "East Lake Jazz, featuring Carolyn Young and Ray Bernard, play songs of the season.",
+    "sources": [
+      {
+        "name": "white-squirrel-bar",
+        "url": "https://whitesquirrelbar.com/event/east-lake-jazz-mas/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "cb8a8cec5bc2",
+    "title": "Krumkake with the flavors of Christmas",
+    "start": "2026-12-20T13:00:00-06:00",
+    "end": "2026-12-20T14:30:00-06:00",
+    "allDay": false,
+    "venue": "Norway House",
+    "venueKey": "norway-house",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.norwayhouse.org/event-calendar/krumkake-with-the-flavors-of-christmas-jt7cr-94kba-n8kmp-ksrx6-74a2g",
+    "sources": [
+      {
+        "name": "norway-house",
+        "url": "https://www.norwayhouse.org/event-calendar/krumkake-with-the-flavors-of-christmas-jt7cr-94kba-n8kmp-ksrx6-74a2g",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "dfc70235fee1",
+    "title": "Ask an iLAB Mentor: 3D Modeling and Slicing Techniques",
+    "start": "2026-12-20T13:00:00-06:00",
+    "end": "2026-12-20T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Galaxie Library",
+    "venueKey": "galaxie-library",
+    "city": "Apple Valley",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/18080119",
+    "description": "Register for an appointment to get help designing your own 3D model and selecting settings in slicing software that will compliment your 3D design during the printing process. Led by a volunteer iLab mentor. Registration is required. For adults and youth ages 16 and older.",
+    "sources": [
+      {
+        "name": "dakota-county-library-galaxie",
+        "url": "https://dakotacountylibrary.libcal.com/event/18080119",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "ef80a8f21e6e",
+    "title": "Black Dog Easy Hike - Sunday Afternoon",
+    "start": "2026-12-20T13:00:00-06:00",
+    "end": "2026-12-20T15:00:00-06:00",
+    "allDay": false,
+    "venue": "MN River Greenway - Black Dog Trailhead",
+    "venueKey": "mn-river-greenway-black-dog-trailhead",
+    "city": "Burnsville",
+    "category": "outdoors-recreation",
+    "tags": [
+      "hike"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/twin-cities-hikers/events/317830423/",
+    "description": "This is an easy hike on a flat, asphalt trail along the Minnesota River and Black Dog Lake. The distance is 4-4.5 miles at an 18 minute per mile pace. It will be an \"out and back\" hike. For those whose feet are asphalt adverse, The shoulders of the path are wide and flat. There is a portable toil...",
+    "sources": [
+      {
+        "name": "meetup-twin-cities-hikers",
+        "url": "https://www.meetup.com/twin-cities-hikers/events/317830423/",
+        "fetchedAt": "2026-12-15T06:06:57Z"
+      }
+    ]
+  },
+  {
+    "id": "55966474205e",
+    "title": "Come Drink With Me",
+    "start": "2026-12-20T13:15:00-06:00",
+    "end": "2026-12-20T14:15:00-06:00",
+    "allDay": false,
+    "venue": "Trylon Cinema",
+    "venueKey": "trylon-cinema",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.trylon.org/?post_type=film&p=214001",
+    "description": "Sunday, December 20–Tuesday, December 22",
+    "sources": [
+      {
+        "name": "trylon-cinema",
+        "url": "https://www.trylon.org/?post_type=film&p=214001",
+        "fetchedAt": "2026-12-20T06:05:01Z"
+      }
+    ]
+  },
+  {
+    "id": "454b2bf68e88",
+    "title": "Theo of Golden by Allen Levi",
+    "start": "2026-12-20T14:00:00-06:00",
+    "end": "2026-12-20T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Sisyphus Brewing & Comedy",
+    "venueKey": "sisyphus-brewing-and-comedy",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/walk-around-the-world-book-club/events/317443068/",
+    "description": "From Goodreads: His name is Theo. And he asks a lot more questions than he answers. Theo visits the local coffeehouse, where ninety-two pencil portraits hang on the walls, portraits of the people of Golden done by a local artist. He begins purchasing them, one at a time, and putting them back in...",
+    "sources": [
+      {
+        "name": "meetup-walk-around-the-world-book-club",
+        "url": "https://www.meetup.com/walk-around-the-world-book-club/events/317443068/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "ec8d46e81f97",
+    "title": "Nordic Book Circle",
+    "start": "2026-12-20T14:00:00-06:00",
+    "end": "2026-12-20T16:00:00-06:00",
+    "allDay": false,
+    "venue": "American Swedish Institute",
+    "venueKey": "american-swedish-institute",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "M",
+    "costTier": "$$",
+    "url": "https://asimn.org/events-calendar/nordic-book-circle-7/",
+    "description": "Contemporary Nordic literature is full of diverse literary voices, styles, and genres. This September 2026 through May 2027 the ASI Nordic Book Circle will gather monthly, in-person, to read and discuss a work of Nordic literature in English translation. Our focus this year will be on works of li...",
+    "sources": [
+      {
+        "name": "american-swedish-institute",
+        "url": "https://asimn.org/events-calendar/nordic-book-circle-7/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "3234e4c701c4",
+    "title": "Organ Recital",
+    "start": "2026-12-20T14:30:00-06:00",
+    "end": "2026-12-20T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Saint Mark's Episcopal Cathedral",
+    "venueKey": "saint-marks-episcopal-cathedral",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [
+      "concert",
+      "symphony"
+    ],
+    "size": "M",
+    "url": "https://ourcathedral.org/event/organ-recital/",
+    "description": "Organ Recital, Canon Musician Raymond Johnston performs La Nativité du Seigneur – Olivier Messiaen’s 9 movement cycle of meditations on the Incarnation.",
+    "sources": [
+      {
+        "name": "saint-marks-cathedral",
+        "url": "https://ourcathedral.org/event/organ-recital/",
+        "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "01844ee022ae",
+    "title": "Rosewood Jam",
+    "start": "2026-12-20T15:00:00-06:00",
+    "end": "2026-12-20T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Rosewood Office Plaza",
+    "venueKey": "rosewood-office-plaza",
+    "city": "Roseville",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.meetup.com/metro-jammers/events/317137273/",
+    "description": "Join us for a circle jam in Roseville. This group meets on the 1st and 3rd Sunday of each month. We meet in the first floor conference room of the South section of the Rosewood Office Plaza . There is a pond in the parking lot. Guitar, fiddle, mandolin, banjo, ukulele, harmonica, bass and soft pe...",
+    "sources": [
+      {
+        "name": "meetup-metro-jammers",
+        "url": "https://www.meetup.com/metro-jammers/events/317137273/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "fbd0c2af45ad",
+    "title": "Vikings vs Lions Pre-Party & Watch Party",
+    "start": "2026-12-20T15:00:00-06:00",
+    "end": "2026-12-20T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Day Block Brewing Company",
+    "venueKey": "day-block-brewing-company",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.dayblockbrewing.com/live-events/vikings-vs-lions-pre-party-watch-party/",
+    "description": "GET DIRECTIONS SKOL Vikings! Game Day vs. the Lions Join us before the game or stick around to watch on our massive **150″ screens! We’re opening at 12 PM and are just blocks from U.S. Bank Stadium.Starting around 1 PM, enjoy our game-day lunch buffet featuring pizza, Mexican pulled pork, and BBQ...",
+    "sources": [
+      {
+        "name": "day-block-brewing",
+        "url": "https://www.dayblockbrewing.com/live-events/vikings-vs-lions-pre-party-watch-party/",
+        "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "8caa8ab9736f",
+    "title": "GameNight! at Tamarack Tap Room - Boardgames on Sundays starting at 3:15pm",
+    "start": "2026-12-20T15:15:00-06:00",
+    "end": "2026-12-20T20:00:00-06:00",
+    "allDay": false,
+    "venue": "8418 Tamarack Village",
+    "venueKey": "8418-tamarack-village",
+    "city": "Woodbury",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/minnesota-board-game-get-together/events/317650153/",
+    "description": "GameNight! at Tamarack Tap Room FUN Board/Card Games every Sunday from 3:15pm to 8pm After 10 years, and more locations than I can remember, let's try going to another good location that is boardgame friendly, located in the twin cities, has good beer, assorted food options, and good parking! All...",
+    "sources": [
+      {
+        "name": "meetup-minnesota-board-game-get-together",
+        "url": "https://www.meetup.com/minnesota-board-game-get-together/events/317650153/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      },
+      {
+        "name": "meetup-twincitiesboardgames",
+        "url": "https://www.meetup.com/twincitiesboardgames/events/317625578/",
+        "fetchedAt": "2026-12-13T06:06:41Z"
+      }
+    ]
+  },
+  {
+    "id": "7a59bb7a1f76",
+    "title": "Winter Solstice Sound Bath",
+    "start": "2026-12-20T16:00:00-06:00",
+    "end": "2026-12-20T18:00:00-06:00",
+    "allDay": false,
+    "venue": "Cedar Cultural Center",
+    "venueKey": "cedar-cultural-center",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.thecedar.org/events/winter-solstice-sound-bath",
+    "sources": [
+      {
+        "name": "cedar-cultural-center",
+        "url": "https://www.thecedar.org/events/winter-solstice-sound-bath",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "a3683112d74f",
+    "title": "TRIBE's Annual Holiday Bash",
+    "start": "2026-12-20T16:00:00-06:00",
+    "end": "2026-12-20T20:00:00-06:00",
+    "allDay": false,
+    "venue": "The Market At Malcolm Yards",
+    "venueKey": "the-market-at-malcolm-yards",
+    "city": "Minneapolis",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/tribeofonelove/events/317598322/",
+    "description": "Join Tribe of One Love for our annual holiday celebration at The Market at Malcolm Yards! We're bringing people together for an evening of yummy food, great company, new connections, music, and dancing. Bring your festive spirit, your playful side, and an openness to meeting new people. About Mal...",
+    "sources": [
+      {
+        "name": "meetup-tribeofonelove",
+        "url": "https://www.meetup.com/tribeofonelove/events/317598322/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "1be26d6ae54e",
+    "title": "Choral Evensong",
+    "start": "2026-12-20T17:00:00-06:00",
+    "end": "2026-12-20T18:00:00-06:00",
+    "allDay": false,
+    "venue": "Saint Mark's Episcopal Cathedral",
+    "venueKey": "saint-marks-episcopal-cathedral",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [
+      "choral",
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://ourcathedral.org/event/choral-evensong/2026-12-20/",
+    "description": "Choral evensong with members of the Cathedral Choir or, on selected Sundays, a visiting choir. It is a beautifully structured liturgy rooted in the Book of Common Prayer , blending scripture, prayer, and music into a contemplative evening service.",
+    "sources": [
+      {
+        "name": "saint-marks-cathedral",
+        "url": "https://ourcathedral.org/event/choral-evensong/2026-12-20/",
+        "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "24fecff5ccfd",
+    "title": "Winter Solstice Party hosted by Minnesota Atheists",
+    "start": "2026-12-20T17:00:00-06:00",
+    "end": "2026-12-20T20:30:00-06:00",
+    "allDay": false,
+    "venue": "Gabe's Bar & Kitchen",
+    "venueKey": "gabes-bar-and-kitchen",
+    "city": "Saint Paul",
+    "category": "nightlife-social",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "costTier": "$$$",
+    "url": "https://www.meetup.com/humanism-166/events/317651963/",
+    "description": "Here's another opportunity for humanists and freethinkers to celebrate the winter solstice with this party hosted by Minnesota Atheists! TICKET SALES ARE NOW CLOSED. HAPPY HOLIDAYS! The deadline to purchase tickets is the end of the day Tuesday (Dec 15th) or until it reaches capacity, whichever h...",
+    "sources": [
+      {
+        "name": "meetup-humanism-166",
+        "url": "https://www.meetup.com/humanism-166/events/317651963/",
+        "fetchedAt": "2026-12-12T06:05:59Z"
+      }
+    ]
+  },
+  {
+    "id": "727211c3d854",
+    "title": "Winter Solstice Party",
+    "start": "2026-12-20T17:00:00-06:00",
+    "end": "2026-12-20T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Original Gabes by the Park",
+    "venueKey": "original-gabes-by-the-park",
+    "city": "Saint Paul",
+    "category": "nightlife-social",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "costTier": "$$$",
+    "url": "https://www.meetup.com/minnesotaatheists/events/317364647/",
+    "description": "[2026 WINTER SOLSTICE PARTY !](https://mnatheists.company.site/Winter-Solstice-Dinner-2026-p706276293) Hosted by Minnesota Atheists The deadline to purchase tickets is the end of the day Tuesday (Dec 15th) or until it reaches capacity, whichever happens first! Purchase your ticket at: [https://mn...",
+    "sources": [
+      {
+        "name": "meetup-minnesotaatheists",
+        "url": "https://www.meetup.com/minnesotaatheists/events/317364647/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "747ae9447679",
+    "title": "Twin Cities Iranian Cultural Collective: Yalda Night",
+    "start": "2026-12-20T17:00:00-06:00",
+    "end": "2026-12-20T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Landmark Center",
+    "venueKey": "landmark-center",
+    "city": "Saint Paul",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "M",
+    "costTier": "free",
+    "url": "https://www.landmarkcenter.org/event/twin-cities-iranian-cultural-collective-yalda-night/",
+    "description": "Join the Twin Cities Iranian Cultural Collective for Yalda Night, a celebration of the longest night of the year and the grand opening of our new Iranian Cultural Center and Remembering Persia art gallery. Explore the new space, enjoy music and poetry, and share an evening of Iranian traditions a...",
+    "sources": [
+      {
+        "name": "landmark-center",
+        "url": "https://www.landmarkcenter.org/event/twin-cities-iranian-cultural-collective-yalda-night/",
+        "fetchedAt": "2026-12-11T06:07:22Z"
+      }
+    ]
+  },
+  {
+    "id": "a10be5adce9d",
+    "title": "In-person Trivia night (Sundays @ Venn Brewery)",
+    "start": "2026-12-20T17:30:00-06:00",
+    "end": "2026-12-20T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Venn Brewing",
+    "venueKey": "venn-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [
+      "brewery",
+      "trivia"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/minnesotaatheists/events/317651816/",
+    "description": "Some of our brainiac members are interested in testing their recall of all things trivia - gasp! - with other people present at Venn Brewery in SE Minneapolis. Looks like they have lots of tasty sounding beers there. For food, there is a food truck scheduled but the taproom allows you to bring yo...",
+    "sources": [
+      {
+        "name": "meetup-minnesotaatheists",
+        "url": "https://www.meetup.com/minnesotaatheists/events/317651816/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "4a780728d21f",
+    "title": "Bingo With Pete!",
+    "start": "2026-12-20T18:00:00-06:00",
+    "end": "2026-12-20T20:00:00-06:00",
+    "allDay": false,
+    "venue": "The White Squirrel Bar",
+    "venueKey": "white-squirrel-bar",
+    "city": "Saint Paul",
+    "category": "food-drink",
+    "tags": [
+      "bingo"
+    ],
+    "size": "S",
+    "url": "https://whitesquirrelbar.com/event/bingo-with-pete-4/",
+    "sources": [
+      {
+        "name": "white-squirrel-bar",
+        "url": "https://whitesquirrelbar.com/event/bingo-with-pete-4/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "3be115ae6d5c",
+    "title": "SOLD OUT: Anthony Shore's 14th Annual Christmas With The King",
+    "start": "2026-12-20T19:00:00-06:00",
+    "end": "2026-12-20T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/elvis-christmas-2026",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/elvis-christmas-2026",
+        "fetchedAt": "2026-12-12T06:05:59Z"
+      }
+    ]
+  },
+  {
+    "id": "51f873fe9edf",
+    "title": "Mack OC Osinachi Christmas w/ DJ FÀÁJÌ",
+    "start": "2026-12-20T19:00:00-06:00",
+    "end": "2026-12-20T22:30:00-06:00",
+    "allDay": false,
+    "venue": "Berlin",
+    "venueKey": "berlin",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.berlinmpls.com/calendar/mac-oc-dj-faaji-christmas-2026",
+    "sources": [
+      {
+        "name": "berlin",
+        "url": "https://www.berlinmpls.com/calendar/mac-oc-dj-faaji-christmas-2026",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "5d084850fea9",
+    "title": "The First Draft MPLS | Storytelling Open Mic",
+    "start": "2026-12-20T19:00:00-06:00",
+    "end": "2026-12-20T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Troubador Wine Bar",
+    "venueKey": "troubador-wine-bar",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [
+      "open-mic"
+    ],
+    "size": "M",
+    "url": "https://www.meetup.com/the-first-draft/events/316723486/",
+    "description": "# The First Draft: Minneapolis' Most Immersive Spoken Word Open Mic [Follow Us on Social Media](https://www.instagram.com/thefirstdraftmpls/) This is not just an event, this is a place to build community. The First Draft is a thoughtfully curated spoken word open mic where honesty matters more th...",
+    "sources": [
+      {
+        "name": "meetup-the-first-draft",
+        "url": "https://www.meetup.com/the-first-draft/events/316723486/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "68e487b3c485",
+    "title": "VIKINGS vs DETROIT LIONS",
+    "start": "2026-12-20T19:00:00-06:00",
+    "end": "2026-12-20T23:00:00-06:00",
+    "allDay": false,
+    "venue": "Willy McCoys",
+    "venueKey": "willy-mccoys",
+    "city": "Bloomington",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/2022-twincities-fun/events/317731182/",
+    "description": "Are you ready for some FOOTBALL? Join us on Sunday to cheer on the Vikes! Sunday December 20th, 2026 7:20 pm kick-off! Another night game!! Willy McCoys 10700 France Ave South Bloomington, MN Happy Hour menu available during the game 2 for 1 drinks \\ ~All Beer and Mixed drinks (all day every day!...",
+    "sources": [
+      {
+        "name": "meetup-2022-twincities-fun",
+        "url": "https://www.meetup.com/2022-twincities-fun/events/317731182/",
+        "fetchedAt": "2026-12-13T06:06:41Z"
+      }
+    ]
+  },
+  {
+    "id": "8a1f539359dd",
+    "title": "for KING + COUNTRY",
+    "start": "2026-12-20T19:00:00-06:00",
+    "allDay": false,
+    "venue": "Target Center",
+    "venueKey": "target-center",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "XL",
+    "url": "https://www.targetcenter.com/events/detail/forkingandcountry2026",
+    "description": "for KING + COUNTRY is bringing back its beloved A DRUMMER BOY CHRISTMAS tour this holiday season, returning to Target Center on December 20, 2026. Tickets on sale Friday, July 31 at 10:00 PM CT.",
+    "sources": [
+      {
+        "name": "meetup-the-original-kings-ranch-connection",
+        "url": "https://www.meetup.com/the-original-kings-ranch-connection/events/315862376/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      },
+      {
+        "name": "target-center",
+        "url": "https://www.targetcenter.com/events/detail/forkingandcountry2026",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ],
+    "end": "2026-12-20T21:00:00-06:00"
+  },
+  {
+    "id": "8f5c58766658",
+    "title": "The Vikings Play the Lions! Cowboy Jacks Bloomington!",
+    "start": "2026-12-20T19:00:00-06:00",
+    "end": "2026-12-20T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Cowboy Jacks Bloomington",
+    "venueKey": "cowboy-jacks-bloomington",
+    "city": "Minneapolis",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/mn-ski-hawks/events/317822221/",
+    "description": "The SkiHawks will meet again at Cowboy Jacks Bloomington, so join your fellow SkiHawks and watch the Vikings and Lions game. Cheer them on to victory! Kickoff is 7:20pm. Meetup starts at 7:00pm. Marty will be your host. Please be there early to help reserve some tables. Lots of good food on the m...",
+    "sources": [
+      {
+        "name": "meetup-mn-ski-hawks",
+        "url": "https://www.meetup.com/mn-ski-hawks/events/317822221/",
+        "fetchedAt": "2026-12-15T06:06:57Z"
+      }
+    ]
+  },
+  {
+    "id": "721460d9865c",
+    "title": "Vikings v. Detroit Lions",
+    "start": "2026-12-20T19:20:00-06:00",
+    "allDay": false,
+    "venue": "U.S. Bank Stadium",
+    "venueKey": "u-s-bank-stadium",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [],
+    "size": "XL",
+    "url": "https://www.usbankstadium.com/events/detail/vikings-lions-2026",
+    "description": "The Minnesota Vikings play at home on Sunday, December 20 against the Detroit Lions in Week 15 at 7:20 pm CT.",
+    "sources": [
+      {
+        "name": "u-s-bank-stadium",
+        "url": "https://www.usbankstadium.com/events/detail/vikings-lions-2026",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "4e2d69972516",
+    "title": "Karaoke With Ally!",
+    "start": "2026-12-20T21:00:00-06:00",
+    "end": "2026-12-21T00:00:00-06:00",
+    "allDay": false,
+    "venue": "The White Squirrel Bar",
+    "venueKey": "white-squirrel-bar",
+    "city": "Saint Paul",
+    "category": "food-drink",
+    "tags": [
+      "karaoke"
+    ],
+    "size": "S",
+    "url": "https://whitesquirrelbar.com/event/karaoke-with-ally-4/",
+    "sources": [
+      {
+        "name": "white-squirrel-bar",
+        "url": "https://whitesquirrelbar.com/event/karaoke-with-ally-4/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   }
