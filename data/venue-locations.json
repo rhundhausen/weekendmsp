@@ -50,9 +50,17 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "3517-raleigh-ave": {
+    "from": "placeholder",
+    "checked": "2026-12-22"
+  },
   "3675-arboretum-drive": {
     "from": "placeholder",
     "checked": "2026-12-09"
+  },
+  "3711-nicols-rd": {
+    "from": "placeholder",
+    "checked": "2026-12-22"
   },
   "3950-green-heights-trail-southwest": {
     "lat": 44.710759373756,
@@ -97,6 +105,10 @@
   "4860-e-lake-nokomis-pkwy": {
     "from": "placeholder",
     "checked": "2026-12-21"
+  },
+  "511-groveland-avenue": {
+    "from": "placeholder",
+    "checked": "2026-12-22"
   },
   "56-brewing": {
     "from": "none",
@@ -1654,6 +1666,12 @@
     "from": "page",
     "checked": "2026-12-13"
   },
+  "luxton-recreation-center": {
+    "lat": 44.9682716,
+    "lon": -93.2193098,
+    "from": "feed",
+    "checked": "2026-12-22"
+  },
   "lyndale-lot-mn-river-bottoms": {
     "lat": 44.8085533,
     "lon": -93.2887857,
@@ -1748,6 +1766,13 @@
     "address": "2740 Marshall St NE, Minneapolis, MN 55418",
     "from": "feed",
     "checked": "2026-12-06"
+  },
+  "matthews-recreation-center": {
+    "lat": 44.958293,
+    "lon": -93.231444,
+    "address": "2318 S 29th Ave, Minneapolis, MN 55406",
+    "from": "feed",
+    "checked": "2026-12-22"
   },
   "mcnamara-alumni-center": {
     "from": "none",
