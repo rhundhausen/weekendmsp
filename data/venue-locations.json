@@ -7,6 +7,10 @@
     "from": "placeholder",
     "checked": "2026-12-07"
   },
+  "14214-nicollet-avenue": {
+    "from": "placeholder",
+    "checked": "2026-12-23"
+  },
   "1501-central-parkway": {
     "from": "placeholder",
     "checked": "2026-12-20"
@@ -83,6 +87,13 @@
     "address": "4120 Radio Drive, Woodbury, MN",
     "from": "page",
     "checked": "2026-12-07"
+  },
+  "40th-street-park": {
+    "lat": 44.9310246,
+    "lon": -93.2444576,
+    "address": "1900 E 40th Street, Minneapolis, MN 55407",
+    "from": "feed",
+    "checked": "2026-12-23"
   },
   "4291-queen-ave-s-minneapolis-mn-55410": {
     "lat": 44.9246459,
@@ -206,6 +217,13 @@
     "address": "3038 Minnehaha Avenue, Minneapolis, MN 55406",
     "from": "page",
     "checked": "2026-12-06"
+  },
+  "armatage-park": {
+    "lat": 44.9007399,
+    "lon": -93.3112736,
+    "address": "2500 W 57th St, Minneapolis, MN 55410",
+    "from": "feed",
+    "checked": "2026-12-23"
   },
   "art-classroom": {
     "lat": 44.924426086908,
@@ -796,6 +814,13 @@
     "from": "page",
     "checked": "2026-12-20"
   },
+  "creekview-park": {
+    "lat": 45.0452068,
+    "lon": -93.301536,
+    "address": "5001 Humboldt Ave N, Minneapolis, MN 55430",
+    "from": "feed",
+    "checked": "2026-12-23"
+  },
   "creekview-recreation-center": {
     "lat": 45.0452068,
     "lon": -93.301536,
@@ -1268,6 +1293,13 @@
     "from": "none",
     "checked": "2026-12-20"
   },
+  "harrison-park": {
+    "lat": 44.9827416,
+    "lon": -93.2996079,
+    "address": "503 N Irving Ave, Minneapolis, MN 55405",
+    "from": "feed",
+    "checked": "2026-12-23"
+  },
   "hastings-chamber-of-commerce-and-tourism-bureau": {
     "lat": 44.744416160542,
     "lon": -92.853938817245,
@@ -1278,6 +1310,13 @@
   "heritage-library": {
     "from": "none",
     "checked": "2026-12-20"
+  },
+  "hiawatha-school-park": {
+    "lat": 44.9264488,
+    "lon": -93.2112783,
+    "address": "4305 E 42nd St, Minneapolis, MN 55406",
+    "from": "feed",
+    "checked": "2026-12-23"
   },
   "hiawatha-school-recreation-center": {
     "lat": 44.926961408734,
@@ -1460,6 +1499,13 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "kenny-park": {
+    "lat": 44.8987202,
+    "lon": -93.2974398,
+    "address": "West 58th Street 1328, Minneapolis, MN 55419",
+    "from": "feed",
+    "checked": "2026-12-23"
+  },
   "lab651": {
     "lat": 44.959255450079,
     "lon": -93.19077489723,
@@ -1618,6 +1664,13 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "logan-park": {
+    "lat": 45.0006735,
+    "lon": -93.2568797,
+    "address": "690 13th Ave NE, Minneapolis, MN 55413",
+    "from": "feed",
+    "checked": "2026-12-23"
+  },
   "lone-oak-grill": {
     "lat": 44.8466318,
     "lon": -93.1563582,
@@ -1678,6 +1731,13 @@
     "address": "11115 Lyndale Avenue South, Bloomington, MN",
     "from": "page",
     "checked": "2026-12-06"
+  },
+  "lynnhurst-park": {
+    "lat": 44.9118382,
+    "lon": -93.2986289,
+    "address": "1345 W Minnehaha Parkway, Minneapolis, MN 55419",
+    "from": "feed",
+    "checked": "2026-12-23"
   },
   "macalester-college": {
     "from": "none",
@@ -2301,6 +2361,13 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "phelps-field-park": {
+    "lat": 44.9320116,
+    "lon": -93.2633132,
+    "address": "701 E 39th St, Minneapolis, MN 55407",
+    "from": "feed",
+    "checked": "2026-12-23"
+  },
   "pierre-bottineau-library": {
     "lat": 44.998757967863,
     "lon": -93.26939189131,
@@ -2444,6 +2511,13 @@
     "address": "43 SE Main St, Minneapolis, MN",
     "from": "page",
     "checked": "2026-12-07"
+  },
+  "rev-dr-martin-luther-king-jr-park": {
+    "lat": 44.9292348,
+    "lon": -93.2773221,
+    "address": "4055 Nicollet Ave S, Minneapolis, MN 55409",
+    "from": "feed",
+    "checked": "2026-12-23"
   },
   "richardson-nature-center": {
     "lat": 44.845643395391,
