@@ -6,8 +6,8 @@ name: refine
 
 on:
   # Right after the scheduled midnight ingest (the job below skips manual ingest runs). The core
-  # also skips the run whose ingest job never started (the cron line that isn't midnight in the
-  # city). Nothing starts refine on a push.
+  # also skips the run whose ingest job never started (the cron line that isn't midnight in
+  # Boise). Nothing starts refine on a push.
   workflow_run:
     workflows: [ingest]
     types: [completed]

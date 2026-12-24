@@ -12,7 +12,7 @@ Requests come with this User-Agent:
 
 ## How it behaves
 
-- Runs once a day, at midnight Minneapolis time.
+- Runs once a day, at 1 AM Minneapolis time.
 - Reads only public sources: calendar feeds (ICS, including public Meetup group calendars), WordPress event APIs, official APIs such as Ticketmaster's, and a few public calendar pages.
 - May also open a single event's own page: to find the venue and city when a feed leaves them out, and to check now and then that a listed link still works. Each page is requested once and the result remembered, so repeat requests are rare.
 - Calendar and event pages are checked against robots.txt on every run, including Crawl-delay, and a disallowed page is never requested.
