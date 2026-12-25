@@ -38937,6 +38937,28 @@
     ]
   },
   {
+    "id": "a94518f9720e",
+    "title": "Cirque Dreams Holidaze",
+    "start": "2026-12-22",
+    "end": "2026-12-24",
+    "allDay": true,
+    "venue": "Orpheum Theatre",
+    "venueKey": "orpheum-theatre",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "L",
+    "url": "https://hennepinarts.org/events/cirque-dreams-holidaze-2026",
+    "description": "**CIRQUE DREAMS HOLIDAZE** dazzles with a brilliantly breathtaking holiday spectacular for the entire family. Reimagined for 2026, the show features original music, fresh twists on beloved holiday favorites sung live, new sets, dazzling scenery, and stunning costumes – making it the ultimate holi...",
+    "sources": [
+      {
+        "name": "orpheum-theatre",
+        "url": "https://hennepinarts.org/events/cirque-dreams-holidaze-2026",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
     "id": "211eda5c983b",
     "title": "Developmental Hockey Ice",
     "start": "2026-12-22T06:00:00-06:00",
@@ -41470,6 +41492,370 @@
         "name": "berlin",
         "url": "https://www.berlinmpls.com/calendar/the-cherry-pit-open-jam-minneapolis-dec-23-2026",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "5845367e06f3",
+    "title": "Stillwater Public Library Closed",
+    "start": "2026-12-24",
+    "allDay": true,
+    "venue": "Stillwater Public Library",
+    "venueKey": "stillwater-public-library",
+    "city": "Stillwater",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/15377743",
+    "description": "Stillwater Public Library 2026 Closing Dates: New Year’s Day Thursday, January 1, 2026 Martin Luther King Jr. Day Monday, January 19, 2026 Presidents’ Day Monday, February 16, 2026 Easter Sunday, April 5, 2026 Memorial Day Monday, May 25, 2026 Juneteenth Friday, June 19, 2026 Independence Day Fri...",
+    "sources": [
+      {
+        "name": "stillwater-public-library",
+        "url": "https://washcolib.libcal.com/event/15377743",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "9f5978f82e6f",
+    "title": "Garbage and Recycling Zone A",
+    "start": "2026-12-24",
+    "allDay": true,
+    "venue": "City of Blaine",
+    "venueKey": "city-of-blaine",
+    "city": "Blaine",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.blainemn.gov/Calendar.aspx?EID=13043",
+    "sources": [
+      {
+        "name": "city-of-blaine",
+        "url": "https://www.blainemn.gov/Calendar.aspx?EID=13043",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "0840e8e9795b",
+    "title": "Morning Star Business Networking",
+    "start": "2026-12-24T07:00:00-06:00",
+    "end": "2026-12-24T08:30:00-06:00",
+    "allDay": false,
+    "venue": "Holiday Inn Blmgtn Arpt South- Mall Area",
+    "venueKey": "holiday-inn-blmgtn-arpt-south-mall-area",
+    "city": "Bloomington",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/morning-star-bni/events/317701878/",
+    "description": "Bring at least 25 business cards to pass and be ready to talk for a minute about your business. We meet at the Holiday Inn Bloomington. All are welcome to attend. Please RSVP here in advance.",
+    "sources": [
+      {
+        "name": "meetup-morning-star-bni",
+        "url": "https://www.meetup.com/morning-star-bni/events/317701878/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "7c4e84657e9d",
+    "title": "Friday Football Feast at Plymouth",
+    "start": "2026-12-24T08:00:00-06:00",
+    "end": "2026-12-24T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Buffalo Wild Wings - Plymouth",
+    "venueKey": "buffalo-wild-wings-plymouth",
+    "city": "Plymouth",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://kfan.iheart.com/calendar/content/2026-12-24-friday-football-feast-at-plymouth",
+    "description": "Where: Buffalo Wild Wings Plymouth. When: Thursday, December 24th. Doors open at 8am! Stop by to enjoy great food and drinks, chances to win great prizes, and to watch as Paul Allen, Nordo, Alec Lewis and Chad Greenway get you ready for Vikings vs. Commanders!",
+    "sources": [
+      {
+        "name": "kfan-calendar",
+        "url": "https://kfan.iheart.com/calendar/content/2026-12-24-friday-football-feast-at-plymouth",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "87aa49832168",
+    "title": "Closed",
+    "start": "2026-12-24T08:00:00-06:00",
+    "end": "2026-12-25T00:00:00-06:00",
+    "allDay": false,
+    "venue": "The White Squirrel Bar",
+    "venueKey": "white-squirrel-bar",
+    "city": "Saint Paul",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://whitesquirrelbar.com/event/closed/",
+    "sources": [
+      {
+        "name": "white-squirrel-bar",
+        "url": "https://whitesquirrelbar.com/event/closed/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "7c3edec33ac2",
+    "title": "Prior Lake Public Computer Aide",
+    "start": "2026-12-24T11:00:00-06:00",
+    "end": "2026-12-24T13:00:00-06:00",
+    "allDay": false,
+    "venue": "Prior Lake Library",
+    "venueKey": "prior-lake-library",
+    "city": "Prior Lake",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/18107503",
+    "description": "Volunteers work on a one-to-one basis with customers in the library. They will assist customers who want help with basic computer skills, the use of the Internet, or with applications provided by the library system.",
+    "sources": [
+      {
+        "name": "scott-county-library-prior-lake",
+        "url": "https://scottlib.libcal.com/event/18107503",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "13d7e38ab513",
+    "title": "Thursday Mah Jongg at Venn Brewery",
+    "start": "2026-12-24T14:30:00-06:00",
+    "end": "2026-12-24T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Venn Brewing Company",
+    "venueKey": "venn-brewing-company",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [
+      "brewery"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317023999/",
+    "description": "Updated 2.14.26 American Style Mah Jongg. We average 3 tables of Mah Jongg! Bring the current NMJL card and game of you have one. Please purchase food or drink from this amazing establishment to show our appreciation for allowing us to meet and play Mah Jongg every week!",
+    "sources": [
+      {
+        "name": "meetup-tc-metro-suburban-mah-jongg-club",
+        "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317023999/",
+        "fetchedAt": "2026-12-19T06:05:14Z"
+      }
+    ]
+  },
+  {
+    "id": "d72ccdb8257d",
+    "title": "Teen Art Cart",
+    "start": "2026-12-24T14:30:00-06:00",
+    "end": "2026-12-24T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Hardwood Creek Library",
+    "venueKey": "hardwood-creek-library",
+    "city": "Forest Lake",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17206318",
+    "description": "Drop by Hardwood Creek Library after school for time with the Art Cart in the teen area. The Art Cart brings a self-guided craft to the teen area. These crafts are designed to allow teens room to expand upon their own design through creativity and imagination. For ages 11–18 only. This program is...",
+    "sources": [
+      {
+        "name": "washington-county-library-hardwood-creek",
+        "url": "https://washcolib.libcal.com/event/17206318",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "bd5f26d198df",
+    "title": "A Festival of Nine Lessons and Carols",
+    "start": "2026-12-24T16:00:00-06:00",
+    "end": "2026-12-24T17:30:00-06:00",
+    "allDay": false,
+    "venue": "Saint Mark's Episcopal Cathedral",
+    "venueKey": "saint-marks-episcopal-cathedral",
+    "city": "Minneapolis",
+    "category": "festivals",
+    "tags": [
+      "concert",
+      "festival"
+    ],
+    "size": "L",
+    "url": "https://ourcathedral.org/event/a-festival-of-nine-lessons-and-carols-2/",
+    "sources": [
+      {
+        "name": "saint-marks-cathedral",
+        "url": "https://ourcathedral.org/event/a-festival-of-nine-lessons-and-carols-2/",
+        "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "f5e57c062c21",
+    "title": "Thursday Night Gamers: Open Gaming at Davanni's - Richfield",
+    "start": "2026-12-24T16:30:00-06:00",
+    "end": "2026-12-24T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Davanni's Pizza & Hot Hoagies",
+    "venueKey": "davannis-pizza-and-hot-hoagies",
+    "city": "Richfield",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/twincitiesboardgames/events/317707773/",
+    "description": "It's another Thursday night game meetup! Please bring your favorites, we'll play what we can, majority will decide what gets played. Teenagers to adults are welcome. Hope to see you on Thursday!",
+    "sources": [
+      {
+        "name": "meetup-twincitiesboardgames",
+        "url": "https://www.meetup.com/twincitiesboardgames/events/317707773/",
+        "fetchedAt": "2026-12-18T06:05:19Z"
+      }
+    ]
+  },
+  {
+    "id": "6da6d77a9c7c",
+    "title": "Board Games @ Fox Den Gaming in Burnsville",
+    "start": "2026-12-24T17:00:00-06:00",
+    "end": "2026-12-24T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Fox Den Board Game Cafe",
+    "venueKey": "fox-den-board-game-cafe",
+    "city": "Burnsville",
+    "category": "nightlife-social",
+    "tags": [
+      "board-games"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/twincitiesboardgames/events/317707996/",
+    "description": "Edit This game day is resuming with COVID restrictions. Those who are 2 weeks past their last vaccination dose are not required to wear masks. All others must wear masks while gaming. Signups for this event constitutes agreement of these restrictions. Thank you for keeping everyone safe! Euro/des...",
+    "sources": [
+      {
+        "name": "meetup-twincitiesboardgames",
+        "url": "https://www.meetup.com/twincitiesboardgames/events/317707996/",
+        "fetchedAt": "2026-12-18T06:05:19Z"
+      }
+    ]
+  },
+  {
+    "id": "c5e10c764e88",
+    "title": "Shut Up & Write!® South Minneapolis Coffee Shop",
+    "start": "2026-12-24T18:00:00-06:00",
+    "end": "2026-12-24T19:30:00-06:00",
+    "allDay": false,
+    "venue": "Sisters' Sludge Coffee Cafe and Wine Bar",
+    "venueKey": "sisters-sludge-coffee-cafe-and-wine-bar",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/shutupandwriteminneapolis/events/316272707/",
+    "description": "Join us for an hour (or more) of writing! We’ve discovered that it’s strikingly helpful to write with other writers. See if it’s true for you at 6pm on Thursday Evenings. Be it a book, blog, script, essay, dissertation, resume, melody, poem or just plain work stuff, you are invited to write it wi...",
+    "sources": [
+      {
+        "name": "meetup-shutupandwriteminneapolis",
+        "url": "https://www.meetup.com/shutupandwriteminneapolis/events/316272707/",
+        "fetchedAt": "2026-12-10T06:07:40Z"
+      }
+    ]
+  },
+  {
+    "id": "c8907cec5407",
+    "title": "Dungeons & Dragons 5E- BEGINNER PLAYERS ONLY or PRE 5E players",
+    "start": "2026-12-24T18:00:00-06:00",
+    "end": "2026-12-24T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Dreamers Vault Games - Saint Louis Park",
+    "venueKey": "dreamers-vault-games-saint-louis-park",
+    "city": "St. Louis Park",
+    "category": "nightlife-social",
+    "tags": [
+      "board-games"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/mnd-dandrpg/events/317708503/",
+    "description": "# 🐉 Ready to Roll? Join The version 5E Beginner Group⚔️ *NEW INFO* We have added an extra Session if there is a 5th Thursday of the month. ✨ Brand-New to Dungeons & Dragons? Perfect. ✨ Coming back after missing a few editions? Even better. This table is made for new adventurers and returning her...",
+    "sources": [
+      {
+        "name": "meetup-mnd-dandrpg",
+        "url": "https://www.meetup.com/mnd-dandrpg/events/317708503/",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "2660f5d15a90",
+    "title": "Shut Up & Write!® at Wyldwolf Games in Minneapolis!",
+    "start": "2026-12-24T18:30:00-06:00",
+    "end": "2026-12-24T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Wyldwolf Games | Minneapolis",
+    "venueKey": "wyldwolf-games-minneapolis",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/shutupandwriteminneapolis/events/317709195/",
+    "description": "Join us for an hour of writing! We’ve discovered that it’s helpful to write with other writers. See if it’s true for you at Wyldwolf Games on Thursday evenings! Be it a book, blog, script, essay, dissertation, resume, melody, poem, or just plain work stuff, you are invited to write it with us. Th...",
+    "sources": [
+      {
+        "name": "meetup-shutupandwriteminneapolis",
+        "url": "https://www.meetup.com/shutupandwriteminneapolis/events/317709195/",
+        "fetchedAt": "2026-12-11T06:07:22Z"
+      }
+    ]
+  },
+  {
+    "id": "b93bfeb9c83c",
+    "title": "*6:30* UGs Xmas Movie Night \"White Christmas\"",
+    "start": "2026-12-24T18:30:00-06:00",
+    "end": "2026-12-24T21:30:00-06:00",
+    "allDay": false,
+    "venue": "Uptown",
+    "venueKey": "uptown",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/315342132/",
+    "description": "This one is in my top 3 Christmas movies. Singing, dancing, what fun! We'll nibble goodies and shmooze until 7 or whenever seems appropriate so you can come then if you want. Wear your ugliest or prettiest Christmas sweater/ clothes!",
+    "sources": [
+      {
+        "name": "meetup-uptown-girls-minneapolis-meetup",
+        "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/315342132/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "b5eabb98d204",
+    "title": "Initials Game",
+    "start": "2026-12-24T19:00:00-06:00",
+    "end": "2026-12-24T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Xfinity Warming Haus",
+    "venueKey": "xfinity-warming-haus",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [
+      "family-friendly"
+    ],
+    "size": "S",
+    "url": "https://winterskolstice.com/event/initials-game/",
+    "description": "Think you have what it takes to be crowned the Initials Game champion? 🧠🏆❄️ Get ready for The Initials Game Live with Trivia Mafia at Winter SKOLstice on December 24 from 7–9 PM! This isn’t your ordinary trivia night! Put your quick wit and fast fingers to the test in an individual showdown whe...",
+    "sources": [
+      {
+        "name": "winter-skolstice",
+        "url": "https://winterskolstice.com/event/initials-game/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   }

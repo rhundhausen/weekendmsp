@@ -116,71 +116,6 @@
     ]
   },
   {
-    "id": "a94518f9720e",
-    "title": "Cirque Dreams Holidaze",
-    "start": "2026-12-22",
-    "end": "2026-12-24",
-    "allDay": true,
-    "venue": "Orpheum Theatre",
-    "venueKey": "orpheum-theatre",
-    "city": "Minneapolis",
-    "category": "music",
-    "tags": [],
-    "size": "L",
-    "url": "https://hennepinarts.org/events/cirque-dreams-holidaze-2026",
-    "description": "**CIRQUE DREAMS HOLIDAZE** dazzles with a brilliantly breathtaking holiday spectacular for the entire family. Reimagined for 2026, the show features original music, fresh twists on beloved holiday favorites sung live, new sets, dazzling scenery, and stunning costumes – making it the ultimate holi...",
-    "sources": [
-      {
-        "name": "orpheum-theatre",
-        "url": "https://hennepinarts.org/events/cirque-dreams-holidaze-2026",
-        "fetchedAt": "2026-12-06T21:32:26Z"
-      }
-    ]
-  },
-  {
-    "id": "5845367e06f3",
-    "title": "Stillwater Public Library Closed",
-    "start": "2026-12-24",
-    "allDay": true,
-    "venue": "Stillwater Public Library",
-    "venueKey": "stillwater-public-library",
-    "city": "Stillwater",
-    "category": "learning-business",
-    "tags": [
-      "library-program"
-    ],
-    "size": "S",
-    "url": "https://washcolib.libcal.com/event/15377743",
-    "description": "Stillwater Public Library 2026 Closing Dates: New Year’s Day Thursday, January 1, 2026 Martin Luther King Jr. Day Monday, January 19, 2026 Presidents’ Day Monday, February 16, 2026 Easter Sunday, April 5, 2026 Memorial Day Monday, May 25, 2026 Juneteenth Friday, June 19, 2026 Independence Day Fri...",
-    "sources": [
-      {
-        "name": "stillwater-public-library",
-        "url": "https://washcolib.libcal.com/event/15377743",
-        "fetchedAt": "2026-12-07T15:51:23Z"
-      }
-    ]
-  },
-  {
-    "id": "9f5978f82e6f",
-    "title": "Garbage and Recycling Zone A",
-    "start": "2026-12-24",
-    "allDay": true,
-    "venue": "City of Blaine",
-    "venueKey": "city-of-blaine",
-    "city": "Blaine",
-    "category": "community-civic",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.blainemn.gov/Calendar.aspx?EID=13043",
-    "sources": [
-      {
-        "name": "city-of-blaine",
-        "url": "https://www.blainemn.gov/Calendar.aspx?EID=13043",
-        "fetchedAt": "2026-12-06T16:33:14Z"
-      }
-    ]
-  },
-  {
     "id": "f81f23e21971",
     "title": "Offices Closed – Trails Open",
     "start": "2026-12-24",
@@ -199,348 +134,6 @@
         "name": "dodge-nature-center",
         "url": "https://www.dodgenaturecenter.org/event/offices-closed-trails-open-holidays-2026",
         "fetchedAt": "2026-12-06T16:33:14Z"
-      }
-    ]
-  },
-  {
-    "id": "0840e8e9795b",
-    "title": "Morning Star Business Networking",
-    "start": "2026-12-24T07:00:00-06:00",
-    "end": "2026-12-24T08:30:00-06:00",
-    "allDay": false,
-    "venue": "Holiday Inn Blmgtn Arpt South- Mall Area",
-    "venueKey": "holiday-inn-blmgtn-arpt-south-mall-area",
-    "city": "Bloomington",
-    "category": "learning-business",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.meetup.com/morning-star-bni/events/317701878/",
-    "description": "Bring at least 25 business cards to pass and be ready to talk for a minute about your business. We meet at the Holiday Inn Bloomington. All are welcome to attend. Please RSVP here in advance.",
-    "sources": [
-      {
-        "name": "meetup-morning-star-bni",
-        "url": "https://www.meetup.com/morning-star-bni/events/317701878/",
-        "fetchedAt": "2026-12-07T15:51:23Z"
-      }
-    ]
-  },
-  {
-    "id": "7c4e84657e9d",
-    "title": "Friday Football Feast at Plymouth",
-    "start": "2026-12-24T08:00:00-06:00",
-    "end": "2026-12-24T12:00:00-06:00",
-    "allDay": false,
-    "venue": "Buffalo Wild Wings - Plymouth",
-    "venueKey": "buffalo-wild-wings-plymouth",
-    "city": "Plymouth",
-    "category": "music",
-    "tags": [],
-    "size": "M",
-    "url": "https://kfan.iheart.com/calendar/content/2026-12-24-friday-football-feast-at-plymouth",
-    "description": "Where: Buffalo Wild Wings Plymouth. When: Thursday, December 24th. Doors open at 8am! Stop by to enjoy great food and drinks, chances to win great prizes, and to watch as Paul Allen, Nordo, Alec Lewis and Chad Greenway get you ready for Vikings vs. Commanders!",
-    "sources": [
-      {
-        "name": "kfan-calendar",
-        "url": "https://kfan.iheart.com/calendar/content/2026-12-24-friday-football-feast-at-plymouth",
-        "fetchedAt": "2026-12-07T15:51:23Z"
-      }
-    ]
-  },
-  {
-    "id": "87aa49832168",
-    "title": "Closed",
-    "start": "2026-12-24T08:00:00-06:00",
-    "end": "2026-12-25T00:00:00-06:00",
-    "allDay": false,
-    "venue": "The White Squirrel Bar",
-    "venueKey": "white-squirrel-bar",
-    "city": "Saint Paul",
-    "category": "music",
-    "tags": [],
-    "size": "M",
-    "url": "https://whitesquirrelbar.com/event/closed/",
-    "sources": [
-      {
-        "name": "white-squirrel-bar",
-        "url": "https://whitesquirrelbar.com/event/closed/",
-        "fetchedAt": "2026-12-07T15:51:23Z"
-      }
-    ]
-  },
-  {
-    "id": "7c3edec33ac2",
-    "title": "Prior Lake Public Computer Aide",
-    "start": "2026-12-24T11:00:00-06:00",
-    "end": "2026-12-24T13:00:00-06:00",
-    "allDay": false,
-    "venue": "Prior Lake Library",
-    "venueKey": "prior-lake-library",
-    "city": "Prior Lake",
-    "category": "learning-business",
-    "tags": [],
-    "size": "S",
-    "url": "https://scottlib.libcal.com/event/18107503",
-    "description": "Volunteers work on a one-to-one basis with customers in the library. They will assist customers who want help with basic computer skills, the use of the Internet, or with applications provided by the library system.",
-    "sources": [
-      {
-        "name": "scott-county-library-prior-lake",
-        "url": "https://scottlib.libcal.com/event/18107503",
-        "fetchedAt": "2026-12-07T15:51:23Z"
-      }
-    ]
-  },
-  {
-    "id": "13d7e38ab513",
-    "title": "Thursday Mah Jongg at Venn Brewery",
-    "start": "2026-12-24T14:30:00-06:00",
-    "end": "2026-12-24T17:00:00-06:00",
-    "allDay": false,
-    "venue": "Venn Brewing Company",
-    "venueKey": "venn-brewing-company",
-    "city": "Minneapolis",
-    "category": "food-drink",
-    "tags": [
-      "brewery"
-    ],
-    "size": "S",
-    "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317023999/",
-    "description": "Updated 2.14.26 American Style Mah Jongg. We average 3 tables of Mah Jongg! Bring the current NMJL card and game of you have one. Please purchase food or drink from this amazing establishment to show our appreciation for allowing us to meet and play Mah Jongg every week!",
-    "sources": [
-      {
-        "name": "meetup-tc-metro-suburban-mah-jongg-club",
-        "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317023999/",
-        "fetchedAt": "2026-12-19T06:05:14Z"
-      }
-    ]
-  },
-  {
-    "id": "d72ccdb8257d",
-    "title": "Teen Art Cart",
-    "start": "2026-12-24T14:30:00-06:00",
-    "end": "2026-12-24T16:00:00-06:00",
-    "allDay": false,
-    "venue": "Hardwood Creek Library",
-    "venueKey": "hardwood-creek-library",
-    "city": "Forest Lake",
-    "category": "learning-business",
-    "tags": [
-      "kids"
-    ],
-    "size": "S",
-    "url": "https://washcolib.libcal.com/event/17206318",
-    "description": "Drop by Hardwood Creek Library after school for time with the Art Cart in the teen area. The Art Cart brings a self-guided craft to the teen area. These crafts are designed to allow teens room to expand upon their own design through creativity and imagination. For ages 11–18 only. This program is...",
-    "sources": [
-      {
-        "name": "washington-county-library-hardwood-creek",
-        "url": "https://washcolib.libcal.com/event/17206318",
-        "fetchedAt": "2026-12-07T15:51:23Z"
-      }
-    ]
-  },
-  {
-    "id": "655f1a345085",
-    "title": "Closed for CHRISTMAS",
-    "start": "2026-12-24T16:00:00-06:00",
-    "end": "2026-12-25T17:00:00-06:00",
-    "allDay": false,
-    "venue": "Midtown Global Market",
-    "venueKey": "midtown-global-market",
-    "city": "Minneapolis",
-    "category": "community-civic",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.midtownglobalmarket.org/new-events/2026/12/24/closed-for-christmas",
-    "sources": [
-      {
-        "name": "midtown-global-market",
-        "url": "https://www.midtownglobalmarket.org/new-events/2026/12/24/closed-for-christmas",
-        "fetchedAt": "2026-12-21T06:07:08Z"
-      }
-    ]
-  },
-  {
-    "id": "bd5f26d198df",
-    "title": "A Festival of Nine Lessons and Carols",
-    "start": "2026-12-24T16:00:00-06:00",
-    "end": "2026-12-24T17:30:00-06:00",
-    "allDay": false,
-    "venue": "Saint Mark's Episcopal Cathedral",
-    "venueKey": "saint-marks-episcopal-cathedral",
-    "city": "Minneapolis",
-    "category": "festivals",
-    "tags": [
-      "concert",
-      "festival"
-    ],
-    "size": "L",
-    "url": "https://ourcathedral.org/event/a-festival-of-nine-lessons-and-carols-2/",
-    "sources": [
-      {
-        "name": "saint-marks-cathedral",
-        "url": "https://ourcathedral.org/event/a-festival-of-nine-lessons-and-carols-2/",
-        "fetchedAt": "2026-12-06T19:48:09Z"
-      }
-    ]
-  },
-  {
-    "id": "f5e57c062c21",
-    "title": "Thursday Night Gamers: Open Gaming at Davanni's - Richfield",
-    "start": "2026-12-24T16:30:00-06:00",
-    "end": "2026-12-24T21:00:00-06:00",
-    "allDay": false,
-    "venue": "Davanni's Pizza & Hot Hoagies",
-    "venueKey": "davannis-pizza-and-hot-hoagies",
-    "city": "Richfield",
-    "category": "nightlife-social",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.meetup.com/twincitiesboardgames/events/317707773/",
-    "description": "It's another Thursday night game meetup! Please bring your favorites, we'll play what we can, majority will decide what gets played. Teenagers to adults are welcome. Hope to see you on Thursday!",
-    "sources": [
-      {
-        "name": "meetup-twincitiesboardgames",
-        "url": "https://www.meetup.com/twincitiesboardgames/events/317707773/",
-        "fetchedAt": "2026-12-18T06:05:19Z"
-      }
-    ]
-  },
-  {
-    "id": "6da6d77a9c7c",
-    "title": "Board Games @ Fox Den Gaming in Burnsville",
-    "start": "2026-12-24T17:00:00-06:00",
-    "end": "2026-12-24T22:00:00-06:00",
-    "allDay": false,
-    "venue": "Fox Den Board Game Cafe",
-    "venueKey": "fox-den-board-game-cafe",
-    "city": "Burnsville",
-    "category": "nightlife-social",
-    "tags": [
-      "board-games"
-    ],
-    "size": "S",
-    "url": "https://www.meetup.com/twincitiesboardgames/events/317707996/",
-    "description": "Edit This game day is resuming with COVID restrictions. Those who are 2 weeks past their last vaccination dose are not required to wear masks. All others must wear masks while gaming. Signups for this event constitutes agreement of these restrictions. Thank you for keeping everyone safe! Euro/des...",
-    "sources": [
-      {
-        "name": "meetup-twincitiesboardgames",
-        "url": "https://www.meetup.com/twincitiesboardgames/events/317707996/",
-        "fetchedAt": "2026-12-18T06:05:19Z"
-      }
-    ]
-  },
-  {
-    "id": "c5e10c764e88",
-    "title": "Shut Up & Write!® South Minneapolis Coffee Shop",
-    "start": "2026-12-24T18:00:00-06:00",
-    "end": "2026-12-24T19:30:00-06:00",
-    "allDay": false,
-    "venue": "Sisters' Sludge Coffee Cafe and Wine Bar",
-    "venueKey": "sisters-sludge-coffee-cafe-and-wine-bar",
-    "city": "Minneapolis",
-    "category": "arts-culture",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.meetup.com/shutupandwriteminneapolis/events/316272707/",
-    "description": "Join us for an hour (or more) of writing! We’ve discovered that it’s strikingly helpful to write with other writers. See if it’s true for you at 6pm on Thursday Evenings. Be it a book, blog, script, essay, dissertation, resume, melody, poem or just plain work stuff, you are invited to write it wi...",
-    "sources": [
-      {
-        "name": "meetup-shutupandwriteminneapolis",
-        "url": "https://www.meetup.com/shutupandwriteminneapolis/events/316272707/",
-        "fetchedAt": "2026-12-10T06:07:40Z"
-      }
-    ]
-  },
-  {
-    "id": "c8907cec5407",
-    "title": "Dungeons & Dragons 5E- BEGINNER PLAYERS ONLY or PRE 5E players",
-    "start": "2026-12-24T18:00:00-06:00",
-    "end": "2026-12-24T22:00:00-06:00",
-    "allDay": false,
-    "venue": "Dreamers Vault Games - Saint Louis Park",
-    "venueKey": "dreamers-vault-games-saint-louis-park",
-    "city": "St. Louis Park",
-    "category": "nightlife-social",
-    "tags": [
-      "board-games"
-    ],
-    "size": "S",
-    "url": "https://www.meetup.com/mnd-dandrpg/events/317708503/",
-    "description": "# 🐉 Ready to Roll? Join The version 5E Beginner Group⚔️ *NEW INFO* We have added an extra Session if there is a 5th Thursday of the month. ✨ Brand-New to Dungeons & Dragons? Perfect. ✨ Coming back after missing a few editions? Even better. This table is made for new adventurers and returning her...",
-    "sources": [
-      {
-        "name": "meetup-mnd-dandrpg",
-        "url": "https://www.meetup.com/mnd-dandrpg/events/317708503/",
-        "fetchedAt": "2026-12-06T21:32:26Z"
-      }
-    ]
-  },
-  {
-    "id": "2660f5d15a90",
-    "title": "Shut Up & Write!® at Wyldwolf Games in Minneapolis!",
-    "start": "2026-12-24T18:30:00-06:00",
-    "end": "2026-12-24T20:00:00-06:00",
-    "allDay": false,
-    "venue": "Wyldwolf Games | Minneapolis",
-    "venueKey": "wyldwolf-games-minneapolis",
-    "city": "Minneapolis",
-    "category": "arts-culture",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.meetup.com/shutupandwriteminneapolis/events/317709195/",
-    "description": "Join us for an hour of writing! We’ve discovered that it’s helpful to write with other writers. See if it’s true for you at Wyldwolf Games on Thursday evenings! Be it a book, blog, script, essay, dissertation, resume, melody, poem, or just plain work stuff, you are invited to write it with us. Th...",
-    "sources": [
-      {
-        "name": "meetup-shutupandwriteminneapolis",
-        "url": "https://www.meetup.com/shutupandwriteminneapolis/events/317709195/",
-        "fetchedAt": "2026-12-11T06:07:22Z"
-      }
-    ]
-  },
-  {
-    "id": "b93bfeb9c83c",
-    "title": "*6:30* UGs Xmas Movie Night \"White Christmas\"",
-    "start": "2026-12-24T18:30:00-06:00",
-    "end": "2026-12-24T21:30:00-06:00",
-    "allDay": false,
-    "venue": "Uptown",
-    "venueKey": "uptown",
-    "city": "Minneapolis",
-    "category": "arts-culture",
-    "tags": [
-      "film"
-    ],
-    "size": "S",
-    "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/315342132/",
-    "description": "This one is in my top 3 Christmas movies. Singing, dancing, what fun! We'll nibble goodies and shmooze until 7 or whenever seems appropriate so you can come then if you want. Wear your ugliest or prettiest Christmas sweater/ clothes!",
-    "sources": [
-      {
-        "name": "meetup-uptown-girls-minneapolis-meetup",
-        "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/315342132/",
-        "fetchedAt": "2026-12-07T15:51:23Z"
-      }
-    ]
-  },
-  {
-    "id": "b5eabb98d204",
-    "title": "Initials Game",
-    "start": "2026-12-24T19:00:00-06:00",
-    "end": "2026-12-24T21:00:00-06:00",
-    "allDay": false,
-    "venue": "Xfinity Warming Haus",
-    "venueKey": "xfinity-warming-haus",
-    "city": "Eagan",
-    "category": "community-civic",
-    "tags": [
-      "family-friendly"
-    ],
-    "size": "S",
-    "url": "https://winterskolstice.com/event/initials-game/",
-    "description": "Think you have what it takes to be crowned the Initials Game champion? 🧠🏆❄️ Get ready for The Initials Game Live with Trivia Mafia at Winter SKOLstice on December 24 from 7–9 PM! This isn’t your ordinary trivia night! Put your quick wit and fast fingers to the test in an individual showdown whe...",
-    "sources": [
-      {
-        "name": "winter-skolstice",
-        "url": "https://winterskolstice.com/event/initials-game/",
-        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   },
@@ -1001,28 +594,6 @@
     ]
   },
   {
-    "id": "1291049c9f85",
-    "title": "DIVINE PRESENCE: Explore Possibilities of Prayer",
-    "start": "2026-12-26T09:30:00-06:00",
-    "end": "2026-12-26T11:45:00-06:00",
-    "allDay": false,
-    "venue": "North Regional Library",
-    "venueKey": "north-regional-library",
-    "city": "Minneapolis",
-    "category": "nightlife-social",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.meetup.com/tribeofonelove/events/317711459/",
-    "description": "What is prayer to you? Is it a way of asking for help or guidance, expressing gratitude, sharing what's on your heart, listening, or simply being present with the divine? Throughout history and across cultures, people have practiced prayer in many different ways. Some pray through words, silence,...",
-    "sources": [
-      {
-        "name": "meetup-tribeofonelove",
-        "url": "https://www.meetup.com/tribeofonelove/events/317711459/",
-        "fetchedAt": "2026-12-07T15:51:23Z"
-      }
-    ]
-  },
-  {
     "id": "29607facab68",
     "title": "Walk & Talk About Life's Big Questions",
     "start": "2026-12-26T09:30:00-06:00",
@@ -1065,31 +636,6 @@
         "name": "washington-county-library-wildwood",
         "url": "https://washcolib.libcal.com/event/18003268",
         "fetchedAt": "2026-12-07T15:51:23Z"
-      }
-    ]
-  },
-  {
-    "id": "08a10c521d92",
-    "title": "Sat AM - Hike the Mississippi River Gorge Loop",
-    "start": "2026-12-26T10:00:00-06:00",
-    "end": "2026-12-26T12:00:00-06:00",
-    "allDay": false,
-    "venue": "Mississippi River Gorge Regional Park - Grand Rounds Kiosk",
-    "venueKey": "mississippi-river-gorge-regional-park-grand-rounds-kiosk",
-    "city": "Minneapolis",
-    "category": "outdoors-recreation",
-    "tags": [
-      "hike",
-      "kids"
-    ],
-    "size": "S",
-    "url": "https://www.meetup.com/twin-cities-hikers/events/317660390/",
-    "description": "Let’s meet up for a brisk city outing with a 5.66 mile hike along the Mississippi River Gorge Regional Park trail, looping both side of the river and including a section of the Winchell Trail. Following the hike (optional) join us for food/refreshments at Himalayan Restaurant, 2910 East Lake Stre...",
-    "sources": [
-      {
-        "name": "meetup-twin-cities-hikers",
-        "url": "https://www.meetup.com/twin-cities-hikers/events/317660390/",
-        "fetchedAt": "2026-12-20T06:05:01Z"
       }
     ]
   },
@@ -1157,6 +703,31 @@
         "name": "carver-county-library-chanhassen",
         "url": "https://carverlib.libcal.com/event/16967344",
         "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "8e1e3bd4c617",
+    "title": "Sat AM - Hike the Mississippi River Gorge Loop + Himalayan Restaurant",
+    "start": "2026-12-26T10:00:00-06:00",
+    "end": "2026-12-26T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Mississippi River Gorge Regional Park - Grand Rounds Kiosk",
+    "venueKey": "mississippi-river-gorge-regional-park-grand-rounds-kiosk",
+    "city": "Minneapolis",
+    "category": "outdoors-recreation",
+    "tags": [
+      "hike",
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/twin-cities-hikers/events/317660390/",
+    "description": "Let’s meet up for a brisk city outing with a 5.66 mile hike along the Mississippi River Gorge Regional Park trail, looping both sides of the river and including a section of the Winchell Trail. Following the hike (optional) join us for food/refreshments at Himalayan Restaurant, 2910 East Lake Str...",
+    "sources": [
+      {
+        "name": "meetup-twin-cities-hikers",
+        "url": "https://www.meetup.com/twin-cities-hikers/events/317660390/",
+        "fetchedAt": "2026-12-25T07:00:23Z"
       }
     ]
   },
@@ -1318,28 +889,6 @@
       {
         "name": "barnes-noble-eagan",
         "url": "https://stores.barnesandnoble.com/store/2820?view=calendar",
-        "fetchedAt": "2026-12-07T15:51:23Z"
-      }
-    ]
-  },
-  {
-    "id": "862ba1ce1ece",
-    "title": "500 Cards",
-    "start": "2026-12-26T10:30:00-06:00",
-    "end": "2026-12-26T13:00:00-06:00",
-    "allDay": false,
-    "venue": "Lake Elmo Library",
-    "venueKey": "lake-elmo-library",
-    "city": "Lake Elmo",
-    "category": "learning-business",
-    "tags": [],
-    "size": "S",
-    "url": "https://washcolib.libcal.com/event/13908638",
-    "description": "Join us for a weekly card game in Meeting Room A B at the Lake Elmo Library. This program is intended for adults. Registration is not required.",
-    "sources": [
-      {
-        "name": "washington-county-library-lake-elmo",
-        "url": "https://washcolib.libcal.com/event/13908638",
         "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
@@ -5938,12 +5487,12 @@
     "category": "outdoors-recreation",
     "tags": [],
     "size": "S",
-    "url": "https://www.meetup.com/twin-cities-rock-climbing-meetup-group/events/jqgkcvyjcqbnc/",
+    "url": "https://www.meetup.com/twin-cities-rock-climbing-meetup-group/events/317947357/",
     "description": "All ability levels welcome! If you haven't been to this gym before you will be required to do a short orientation. Rental equipment is available if you don't own shoes or a harness. Refer to [www.verticalendeavors.com](http://www.verticalendeavors.com/) for admission and rental prices We will mee...",
     "sources": [
       {
         "name": "meetup-twin-cities-rock-climbing-meetup-group",
-        "url": "https://www.meetup.com/twin-cities-rock-climbing-meetup-group/events/jqgkcvyjcqbnc/",
+        "url": "https://www.meetup.com/twin-cities-rock-climbing-meetup-group/events/317947357/",
         "fetchedAt": "2026-12-15T06:06:57Z"
       }
     ]
@@ -7910,6 +7459,30 @@
     ]
   },
   {
+    "id": "365e6443e84d",
+    "title": "Thursday Mah Jongg at Venn Brewery",
+    "start": "2026-12-31T14:30:00-06:00",
+    "end": "2026-12-31T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Venn Brewing Company",
+    "venueKey": "venn-brewing-company",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [
+      "brewery"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317793417/",
+    "description": "Updated 2.14.26 American Style Mah Jongg. We average 3 tables of Mah Jongg! Bring the current NMJL card and game of you have one. Please purchase food or drink from this amazing establishment to show our appreciation for allowing us to meet and play Mah Jongg every week!",
+    "sources": [
+      {
+        "name": "meetup-tc-metro-suburban-mah-jongg-club",
+        "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317793417/",
+        "fetchedAt": "2026-12-25T07:00:23Z"
+      }
+    ]
+  },
+  {
     "id": "b420d3e42d4a",
     "title": "Teen Art Cart",
     "start": "2026-12-31T14:30:00-06:00",
@@ -9741,6 +9314,28 @@
     ]
   },
   {
+    "id": "537bd77a88a0",
+    "title": "UGs Sat. Brunch at the Copper Hen",
+    "start": "2027-01-02T11:00:00-06:00",
+    "end": "2027-01-02T13:00:00-06:00",
+    "allDay": false,
+    "venue": "The Copper Hen Cakery & Kitchen",
+    "venueKey": "the-copper-hen-cakery-and-kitchen",
+    "city": "Minneapolis",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/317949829/",
+    "description": "We rarely go here because usually there's a big hassle to get reservations but I was able to get places for eight of us if you guys want to come to the first brunch of the Uptown girls! https://www.copperhenkitchen.com/fall-brunch-menu",
+    "sources": [
+      {
+        "name": "meetup-uptown-girls-minneapolis-meetup",
+        "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/317949829/",
+        "fetchedAt": "2026-12-25T07:00:23Z"
+      }
+    ]
+  },
+  {
     "id": "8ab4577459c0",
     "title": "Storytime",
     "start": "2027-01-02T11:00:00-06:00",
@@ -9804,6 +9399,29 @@
         "name": "scott-county-library-shakopee",
         "url": "https://scottlib.libcal.com/event/18076023",
         "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "713dfce83f10",
+    "title": "PF2e Galaxy Games - EAGAN 11:30am (January 2nd, 2027)",
+    "start": "2027-01-02T11:30:00-06:00",
+    "end": "2027-01-02T16:30:00-06:00",
+    "allDay": false,
+    "venue": "Galaxy Games",
+    "venueKey": "galaxy-games",
+    "city": "Eagan",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.meetup.com/msp-pathfinders/events/317951996/",
+    "description": "PF2 #7-07 Draconic Folly (7-10) PF2 #8-02 The Fey Reclamation (1-2) PF2 #7-07 Draconic Folly (7-10) GM: Katie Tags: None Available Spots (5 left): Bret Chronicle sign-ups: Coming soon *WAITLIST: PF2 #8-02 The Fey Reclamation (1-2) GM: Alex Tags: None Available Spots (4 left): Christine, Scott, Ch...",
+    "sources": [
+      {
+        "name": "meetup-msp-pathfinders",
+        "url": "https://www.meetup.com/msp-pathfinders/events/317951996/",
+        "fetchedAt": "2026-12-25T07:00:23Z"
       }
     ]
   },
@@ -15611,6 +15229,28 @@
     ]
   },
   {
+    "id": "2f3243e0212d",
+    "title": "Shut Up & Write!® South Minneapolis Coffee Shop",
+    "start": "2027-01-07T18:00:00-06:00",
+    "end": "2027-01-07T19:30:00-06:00",
+    "allDay": false,
+    "venue": "Sisters' Sludge Coffee Cafe and Wine Bar",
+    "venueKey": "sisters-sludge-coffee-cafe-and-wine-bar",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/shutupandwriteminneapolis/events/317502684/",
+    "description": "Join us for an hour (or more) of writing! We’ve discovered that it’s strikingly helpful to write with other writers. See if it’s true for you at 6pm on Thursday Evenings. Be it a book, blog, script, essay, dissertation, resume, melody, poem or just plain work stuff, you are invited to write it wi...",
+    "sources": [
+      {
+        "name": "meetup-shutupandwriteminneapolis",
+        "url": "https://www.meetup.com/shutupandwriteminneapolis/events/317502684/",
+        "fetchedAt": "2026-12-25T07:00:23Z"
+      }
+    ]
+  },
+  {
     "id": "9b941c93d706",
     "title": "Dungeons & Dragons 5E- BEGINNER PLAYERS ONLY or PRE 5E players",
     "start": "2027-01-07T18:00:00-06:00",
@@ -15863,6 +15503,28 @@
         "name": "surly-brewing",
         "url": "https://surlybrewing.com/event/2026-with-quizmaster-trivia/",
         "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "f04bfd9d44ff",
+    "title": "Shut Up & Write!® at Wyldwolf Games in Minneapolis!",
+    "start": "2027-01-07T18:30:00-06:00",
+    "end": "2027-01-07T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Wyldwolf Games | Minneapolis",
+    "venueKey": "wyldwolf-games-minneapolis",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/shutupandwriteminneapolis/events/317764158/",
+    "description": "Join us for an hour of writing! We’ve discovered that it’s helpful to write with other writers. See if it’s true for you at Wyldwolf Games on Thursday evenings! Be it a book, blog, script, essay, dissertation, resume, melody, poem, or just plain work stuff, you are invited to write it with us. Th...",
+    "sources": [
+      {
+        "name": "meetup-shutupandwriteminneapolis",
+        "url": "https://www.meetup.com/shutupandwriteminneapolis/events/317764158/",
+        "fetchedAt": "2026-12-25T07:00:23Z"
       }
     ]
   },
@@ -17595,6 +17257,28 @@
     ]
   },
   {
+    "id": "c08630bd25e3",
+    "title": "DIVINE PRESENCE: Explore Possibilities of Prayer **NEW DATE**",
+    "start": "2027-01-09T09:30:00-06:00",
+    "end": "2027-01-09T11:45:00-06:00",
+    "allDay": false,
+    "venue": "North Regional Library",
+    "venueKey": "north-regional-library",
+    "city": "Minneapolis",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/tribeofonelove/events/317711459/",
+    "description": "EVENT UPDATE: RESCHEDULED TO JANUARY 9 Due to illness, this event has been rescheduled from Saturday, December 26 to Saturday, January 9, at Washburn Library in Minneapolis. Thank you for your understanding. Happy Holidays!! What is prayer to you? Is it a way of asking for help or guidance, expre...",
+    "sources": [
+      {
+        "name": "meetup-tribeofonelove",
+        "url": "https://www.meetup.com/tribeofonelove/events/317711459/",
+        "fetchedAt": "2026-12-25T07:00:23Z"
+      }
+    ]
+  },
+  {
     "id": "09279b612e31",
     "title": "Welcome Back to the Crooked Lake Library",
     "start": "2027-01-09T10:00:00-06:00",
@@ -18172,6 +17856,29 @@
         "name": "meetup-minnesotadodgeball",
         "url": "https://www.meetup.com/minnesotadodgeball/events/317769948/",
         "fetchedAt": "2026-12-13T06:06:41Z"
+      }
+    ]
+  },
+  {
+    "id": "08a5904c10d9",
+    "title": "PF2e Galaxy Games - EAGAN 11:30am (January 9th, 2027)",
+    "start": "2027-01-09T11:30:00-06:00",
+    "end": "2027-01-09T16:30:00-06:00",
+    "allDay": false,
+    "venue": "Galaxy Games",
+    "venueKey": "galaxy-games",
+    "city": "Eagan",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.meetup.com/msp-pathfinders/events/317952136/",
+    "description": "PF2 #7-19 The Lost Legacy (7-8) PF2 #2-05: Balancing the Scales (1-4) PF2 #7-19 The Lost Legacy (7-8) GM: Matthew Tags: None Available Spots (5 left): Scott Chronicle sign-ups: Coming soon *WAITLIST: PF2 #2-05: Balancing the Scales (1-4) GM: Christine Tags: None Available Spots (5 left): Brad Chr...",
+    "sources": [
+      {
+        "name": "meetup-msp-pathfinders",
+        "url": "https://www.meetup.com/msp-pathfinders/events/317952136/",
+        "fetchedAt": "2026-12-25T07:00:23Z"
       }
     ]
   },
@@ -22733,12 +22440,12 @@
     "category": "outdoors-recreation",
     "tags": [],
     "size": "S",
-    "url": "https://www.meetup.com/twin-cities-rock-climbing-meetup-group/events/jqgkcvykccbrb/",
+    "url": "https://www.meetup.com/twin-cities-rock-climbing-meetup-group/events/317946609/",
     "description": "All ability levels welcome! If you haven't been to this gym before you will be required to do a short orientation. Rental equipment is available if you don't own shoes or a harness. Refer to [www.verticalendeavors.com](http://www.verticalendeavors.com/) for admission and rental prices We will mee...",
     "sources": [
       {
         "name": "meetup-twin-cities-rock-climbing-meetup-group",
-        "url": "https://www.meetup.com/twin-cities-rock-climbing-meetup-group/events/jqgkcvykccbrb/",
+        "url": "https://www.meetup.com/twin-cities-rock-climbing-meetup-group/events/317946609/",
         "fetchedAt": "2026-12-17T06:05:20Z"
       }
     ]
@@ -23517,12 +23224,12 @@
       "open-mic"
     ],
     "size": "M",
-    "url": "https://www.meetup.com/songwriters-circle-twincities/events/jmhwwtykccbrb/",
+    "url": "https://www.meetup.com/songwriters-circle-twincities/events/317950552/",
     "description": "Weekly Wednesday Acoustic Open Mic at Peoples Organic Cafe Southdale. 6:30-8:30pm Special guest artist every week. Hosted by Don Strong. Great food, beverages and live music! Next dood to Kowolski’s Market. Come on over and play or just listen and enjoy the vibe!",
     "sources": [
       {
         "name": "meetup-songwriters-circle-twincities",
-        "url": "https://www.meetup.com/songwriters-circle-twincities/events/jmhwwtykccbrb/",
+        "url": "https://www.meetup.com/songwriters-circle-twincities/events/317950552/",
         "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
@@ -23738,12 +23445,12 @@
     "category": "outdoors-recreation",
     "tags": [],
     "size": "S",
-    "url": "https://www.meetup.com/twin-cities-rock-climbing-meetup-group/events/dtswztykccbrb/",
+    "url": "https://www.meetup.com/twin-cities-rock-climbing-meetup-group/events/317951717/",
     "description": "Back by popular demand. The Meetup group will be meeting for weekly Wednesday night climbing at VE Bloomington. Let's meet at the benches next to the bathrooms at 7 PM. We will do brief introduction at 7:05 PM. Tell everyone your name, your experience level, and your climbing preference (top rope...",
     "sources": [
       {
         "name": "meetup-twin-cities-rock-climbing-meetup-group",
-        "url": "https://www.meetup.com/twin-cities-rock-climbing-meetup-group/events/dtswztykccbrb/",
+        "url": "https://www.meetup.com/twin-cities-rock-climbing-meetup-group/events/317951717/",
         "fetchedAt": "2026-12-19T06:05:14Z"
       }
     ]
@@ -25199,12 +24906,12 @@
     "category": "music",
     "tags": [],
     "size": "M",
-    "url": "https://www.meetup.com/great-northern-union-chorus/events/gbfjcvykccbsb/",
+    "url": "https://www.meetup.com/great-northern-union-chorus/events/317949930/",
     "description": "Come join our Thursday night rehearsal. Singing a cappella harmony in 4-part style is our hobby. High energy and entertaining stage play make any GNU show a memorable experience. We're looking for men and women who love to sing. We invite you to join us at our weekly meeting to see what it's all...",
     "sources": [
       {
         "name": "meetup-great-northern-union-chorus",
-        "url": "https://www.meetup.com/great-northern-union-chorus/events/gbfjcvykccbsb/",
+        "url": "https://www.meetup.com/great-northern-union-chorus/events/317949930/",
         "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
@@ -26933,6 +26640,28 @@
     ]
   },
   {
+    "id": "4b883dd8da04",
+    "title": "UGs Sat. Brunch at the Copper Hen",
+    "start": "2027-01-16T11:00:00-06:00",
+    "end": "2027-01-16T13:00:00-06:00",
+    "allDay": false,
+    "venue": "The Copper Hen Cakery & Kitchen",
+    "venueKey": "the-copper-hen-cakery-and-kitchen",
+    "city": "Minneapolis",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/317953012/",
+    "description": "We rarely go here because usually there's a big hassle to get reservations but I was able to get places for eight of us if you guys want to come to the first brunch of the Uptown girls! https://www.copperhenkitchen.com/fall-brunch-menu",
+    "sources": [
+      {
+        "name": "meetup-uptown-girls-minneapolis-meetup",
+        "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/317953012/",
+        "fetchedAt": "2026-12-25T07:00:23Z"
+      }
+    ]
+  },
+  {
     "id": "81dd62115bef",
     "title": "Upper Elementary at Jordan Library",
     "start": "2027-01-16T11:00:00-06:00",
@@ -27025,6 +26754,29 @@
         "name": "meetup-western-suburbs-womens-group",
         "url": "https://www.meetup.com/western-suburbs-womens-group/events/317924668/",
         "fetchedAt": "2026-12-23T06:05:20Z"
+      }
+    ]
+  },
+  {
+    "id": "03291cc828d2",
+    "title": "PF2e Galaxy Games - EAGAN 11:30am (January 16th, 2027)",
+    "start": "2027-01-16T11:30:00-06:00",
+    "end": "2027-01-16T16:30:00-06:00",
+    "allDay": false,
+    "venue": "Galaxy Games",
+    "venueKey": "galaxy-games",
+    "city": "Eagan",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.meetup.com/msp-pathfinders/events/317952282/",
+    "description": "PF2 #4-16: Dacilane Academy's First Great Prank War (1-4) PF2 #7-10 Shattered Blades (13-14) PF2 #4-16: Dacilane Academy's First Great Prank War (1-4) GM: Brad Tags: None Available Spots ( 0 left): Christine, Emil, Heather, Patrick, Nick, Phillip Chronicle sign-ups: Coming soon *WAITLIST: PF2 #7-...",
+    "sources": [
+      {
+        "name": "meetup-msp-pathfinders",
+        "url": "https://www.meetup.com/msp-pathfinders/events/317952282/",
+        "fetchedAt": "2026-12-25T07:00:23Z"
       }
     ]
   },
@@ -28999,6 +28751,27 @@
         "name": "comedy-corner-underground",
         "url": "https://ccu.stageti.me/e/comedy-magic-up-close",
         "fetchedAt": "2026-12-23T06:05:20Z"
+      }
+    ]
+  },
+  {
+    "id": "79a76fa68618",
+    "title": "Storm Coffee w. Yuya Mix, A Street Named Joy",
+    "start": "2027-01-18T21:00:00-06:00",
+    "end": "2027-01-19T00:00:00-06:00",
+    "allDay": false,
+    "venue": "The White Squirrel Bar",
+    "venueKey": "white-squirrel-bar",
+    "city": "Saint Paul",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://whitesquirrelbar.com/event/storm-coffee/",
+    "sources": [
+      {
+        "name": "white-squirrel-bar",
+        "url": "https://whitesquirrelbar.com/event/storm-coffee/",
+        "fetchedAt": "2026-12-25T07:00:23Z"
       }
     ]
   },
@@ -32858,28 +32631,6 @@
     ]
   },
   {
-    "id": "aa0b0bf4eeca",
-    "title": "Organized Play Infinite Adventure Writing Group - 1/21/2027",
-    "start": "2027-01-21T18:00:00-06:00",
-    "end": "2027-01-21T21:00:00-06:00",
-    "allDay": false,
-    "venue": "Wescott Library - Dakota County Library",
-    "venueKey": "wescott-library-dakota-county-library",
-    "city": "Eagan",
-    "category": "nightlife-social",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.meetup.com/msp-pathfinders/events/317822977/",
-    "description": "With Pathfinder and Starfinder Society now open to Infinite scenarios, we want to support your writing wants and needs and this includes providing space and support from experienced Pathfinder Society writers including Kate Tremaine (Within the Glacier and A Theft in Riddleport). In this second s...",
-    "sources": [
-      {
-        "name": "meetup-msp-pathfinders",
-        "url": "https://www.meetup.com/msp-pathfinders/events/317822977/",
-        "fetchedAt": "2026-12-17T06:05:20Z"
-      }
-    ]
-  },
-  {
     "id": "b0fa91d5a997",
     "title": "Dungeons & Dragons 5E- BEGINNER PLAYERS ONLY or PRE 5E players",
     "start": "2027-01-21T18:00:00-06:00",
@@ -33147,12 +32898,12 @@
     "category": "music",
     "tags": [],
     "size": "M",
-    "url": "https://www.meetup.com/great-northern-union-chorus/events/gbfjcvykccbcc/",
+    "url": "https://www.meetup.com/great-northern-union-chorus/events/ppfmcvykccbcc/",
     "description": "Come join our Thursday night rehearsal. Singing a cappella harmony in 4-part style is our hobby. High energy and entertaining stage play make any GNU show a memorable experience. We're looking for men and women who love to sing. We invite you to join us at our weekly meeting to see what it's all...",
     "sources": [
       {
         "name": "meetup-great-northern-union-chorus",
-        "url": "https://www.meetup.com/great-northern-union-chorus/events/gbfjcvykccbcc/",
+        "url": "https://www.meetup.com/great-northern-union-chorus/events/ppfmcvykccbcc/",
         "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
@@ -34192,6 +33943,28 @@
     ]
   },
   {
+    "id": "6870027a0d16",
+    "title": "MCCA State Cheerleading Competition",
+    "start": "2027-01-22T18:00:00-06:00",
+    "end": "2027-01-23T07:00:00-06:00",
+    "allDay": false,
+    "venue": "Roy Wilkins Auditorium",
+    "venueKey": "roy-wilkins-auditorium",
+    "city": "Saint Paul",
+    "category": "community-civic",
+    "tags": [],
+    "size": "XL",
+    "url": "https://www.rivercentre.org/events/detail/mcca-state-cheerleading-competition-4",
+    "description": "January 22: MCCA State Banquet 6:00 - 9:00 PM January 23: MCCA State Cheerleading Competition 7:00 AM - 9:00 PM The MCCA State Cheerleading Competition showcases the talents of Minnesota Cheerleaders from across the state. Teams of all ages, Kindergarten through High School, will be competing for...",
+    "sources": [
+      {
+        "name": "saint-paul-rivercentre",
+        "url": "https://www.rivercentre.org/events/detail/mcca-state-cheerleading-competition-4",
+        "fetchedAt": "2026-12-25T07:00:23Z"
+      }
+    ]
+  },
+  {
     "id": "6ae26516f32f",
     "title": "The Mary Cutrufello Band",
     "start": "2027-01-22T18:00:00-06:00",
@@ -34235,28 +34008,6 @@
         "name": "science-museum-of-minnesota",
         "url": "https://smm.org/event/mystery-at-the-museum-2/",
         "fetchedAt": "2026-12-06T16:33:14Z"
-      }
-    ]
-  },
-  {
-    "id": "476b8068d127",
-    "title": "Starfinder 2e - Fox Den BURNSVILLE - 6:30pm (Friday, January 22nd, 2027)",
-    "start": "2027-01-22T18:30:00-06:00",
-    "end": "2027-01-22T21:30:00-06:00",
-    "allDay": false,
-    "venue": "Fox Den Board Game Cafe",
-    "venueKey": "fox-den-board-game-cafe",
-    "city": "Burnsville",
-    "category": "nightlife-social",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.meetup.com/msp-pathfinders/events/317903781/",
-    "description": "SF2e 02-09: [Nyori Nightlife (Levels 1-2)](https://store.paizo.com/starfinder-society-scenario-2-09-nyori-nightlife/) GM: Nathan Chronicle Signups:[ Click here!](https://www.rpgchronicles.net/session/324d030f-3b13-4c6b-b8e7-be982ab0bc57/pregame) This Starfinder 2e session will be held at Fox Den...",
-    "sources": [
-      {
-        "name": "meetup-msp-pathfinders",
-        "url": "https://www.meetup.com/msp-pathfinders/events/317903781/",
-        "fetchedAt": "2026-12-21T06:07:08Z"
       }
     ]
   },
@@ -36238,24 +35989,24 @@
     ]
   },
   {
-    "id": "937d8187b28f",
-    "title": "Sunday at Dreamer's Vault Roseville (01/24/2027)",
+    "id": "9ded785e3e48",
+    "title": "Deadlands: The Weird West (Savage Worlds - Adventure Edition)",
     "start": "2027-01-24T12:00:00-06:00",
     "end": "2027-01-24T16:00:00-06:00",
     "allDay": false,
-    "venue": "Dreamer's Vault",
-    "venueKey": "dreamers-vault",
-    "city": "Roseville",
+    "venue": "Dreamers Vault Games - Saint Louis Park",
+    "venueKey": "dreamers-vault-games-saint-louis-park",
+    "city": "St. Louis Park",
     "category": "nightlife-social",
     "tags": [],
     "size": "S",
-    "url": "https://www.meetup.com/msp-pathfinders/events/317898344/",
-    "description": "Dreamer's Vault has NO policy regarding ICE Come join us for a friendly, and occasionally silly, game of Pathfinder. We are playing every other Sunday at the back corner of the gaming area by the bathrooms. The store opens at noon and we will start playing no later than 12:30pm. All GM's will do...",
+    "url": "https://www.meetup.com/mnd-dandrpg/events/gqdwbvykccbgc/",
+    "description": "New Players Welcome, no experience necessary! Deadlands Savage Worlds Adventure Edition What to bring? - a pencil, a set of standard polyhedral gaming dice, and your imagination! The Weird West of Deadlands is much like the Wild West of our own world, but with a few fantastic differences. The mos...",
     "sources": [
       {
-        "name": "meetup-msp-pathfinders",
-        "url": "https://www.meetup.com/msp-pathfinders/events/317898344/",
-        "fetchedAt": "2026-12-24T07:00:18Z"
+        "name": "meetup-mnd-dandrpg",
+        "url": "https://www.meetup.com/mnd-dandrpg/events/gqdwbvykccbgc/",
+        "fetchedAt": "2026-12-25T07:00:23Z"
       }
     ]
   },
@@ -41235,12 +40986,12 @@
     "category": "music",
     "tags": [],
     "size": "M",
-    "url": "https://www.meetup.com/great-northern-union-chorus/events/gbfjcvykccblc/",
+    "url": "https://www.meetup.com/great-northern-union-chorus/events/ppfmcvykccblc/",
     "description": "Come join our Thursday night rehearsal. Singing a cappella harmony in 4-part style is our hobby. High energy and entertaining stage play make any GNU show a memorable experience. We're looking for men and women who love to sing. We invite you to join us at our weekly meeting to see what it's all...",
     "sources": [
       {
         "name": "meetup-great-northern-union-chorus",
-        "url": "https://www.meetup.com/great-northern-union-chorus/events/gbfjcvykccblc/",
+        "url": "https://www.meetup.com/great-northern-union-chorus/events/ppfmcvykccblc/",
         "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
@@ -43002,6 +42753,28 @@
         "name": "washington-county-library-park-grove",
         "url": "https://washcolib.libcal.com/event/18209904",
         "fetchedAt": "2026-12-21T06:07:08Z"
+      }
+    ]
+  },
+  {
+    "id": "daaf72a3f188",
+    "title": "UGs Sat. Brunch at the Copper Hen",
+    "start": "2027-01-30T11:00:00-06:00",
+    "end": "2027-01-30T13:00:00-06:00",
+    "allDay": false,
+    "venue": "The Copper Hen Cakery & Kitchen",
+    "venueKey": "the-copper-hen-cakery-and-kitchen",
+    "city": "Minneapolis",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/rnfmcvykccbnc/",
+    "description": "We rarely go here because usually there's a big hassle to get reservations but I was able to get places for eight of us if you guys want to come to the first brunch of the Uptown girls! https://www.copperhenkitchen.com/fall-brunch-menu",
+    "sources": [
+      {
+        "name": "meetup-uptown-girls-minneapolis-meetup",
+        "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/rnfmcvykccbnc/",
+        "fetchedAt": "2026-12-25T07:00:23Z"
       }
     ]
   },
@@ -48641,6 +48414,28 @@
     ]
   },
   {
+    "id": "0b132cb8f83a",
+    "title": "Bridge Lessons",
+    "start": "2027-02-04T13:00:00-06:00",
+    "end": "2027-02-04T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Lake Elmo Library",
+    "venueKey": "lake-elmo-library",
+    "city": "Lake Elmo",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/18026221",
+    "description": "Join us at the Lake Elmo Library for Bridge Lessons! Marilyn, a Bridge instructor, will introduce beginners and intermediate players to the card game and help them build their skills. Supplies will be provided. This class is intended for adults. Registration is not required, but space is limited...",
+    "sources": [
+      {
+        "name": "washington-county-library-lake-elmo",
+        "url": "https://washcolib.libcal.com/event/18026221",
+        "fetchedAt": "2026-12-25T07:00:23Z"
+      }
+    ]
+  },
+  {
     "id": "5f4678b0bc87",
     "title": "Shakopee Public Computer Aide",
     "start": "2027-02-04T13:00:00-06:00",
@@ -48659,6 +48454,28 @@
         "name": "scott-county-library-shakopee",
         "url": "https://scottlib.libcal.com/event/18327336",
         "fetchedAt": "2026-12-24T07:00:18Z"
+      }
+    ]
+  },
+  {
+    "id": "6392bc923e40",
+    "title": "Is This a Scam? How to Spot Phishing, Fake Calls, and Online Tricks",
+    "start": "2027-02-04T13:00:00-06:00",
+    "end": "2027-02-04T14:00:00-06:00",
+    "allDay": false,
+    "venue": "R.H. Stafford Library",
+    "venueKey": "r-h-stafford-library",
+    "city": "Woodbury",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/18118384",
+    "description": "Come learn about email threats and phishing, web safety and passwords, physical security and social engineering, and incident response and reporting. By the end of the class, you'll be able to recognize common threats and know what steps to take to stay safe online. This class will be held virtua...",
+    "sources": [
+      {
+        "name": "washington-county-library-r-h-stafford",
+        "url": "https://washcolib.libcal.com/event/18118384",
+        "fetchedAt": "2026-12-25T07:00:23Z"
       }
     ]
   },
@@ -48710,6 +48527,28 @@
     ]
   },
   {
+    "id": "7f1060b5994c",
+    "title": "1:1 Tech Help",
+    "start": "2027-02-04T14:00:00-06:00",
+    "end": "2027-02-04T15:00:00-06:00",
+    "allDay": false,
+    "venue": "R.H. Stafford Library",
+    "venueKey": "r-h-stafford-library",
+    "city": "Woodbury",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/18307306",
+    "description": "Do you need help with technology? Meet one-on-one with a library staff at R.H. Stafford Library for help with your questions and tech issues. We can help you with topics, including: Searching the Internet. Setting up an email account. Using Libby and e-readers. Learning iPhone and Android phone b...",
+    "sources": [
+      {
+        "name": "washington-county-library-r-h-stafford",
+        "url": "https://washcolib.libcal.com/event/18307306",
+        "fetchedAt": "2026-12-25T07:00:23Z"
+      }
+    ]
+  },
+  {
     "id": "dd2dc6453b06",
     "title": "Live Music Lunch",
     "start": "2027-02-04T14:00:00-06:00",
@@ -48753,6 +48592,30 @@
         "name": "dakota-county-library-kaposia",
         "url": "https://dakotacountylibrary.libcal.com/event/17029663",
         "fetchedAt": "2026-12-15T06:06:57Z"
+      }
+    ]
+  },
+  {
+    "id": "61193e0630be",
+    "title": "Teen Art Cart",
+    "start": "2027-02-04T14:30:00-06:00",
+    "end": "2027-02-04T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Hardwood Creek Library",
+    "venueKey": "hardwood-creek-library",
+    "city": "Forest Lake",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17206324",
+    "description": "Drop by Hardwood Creek Library after school for time with the Art Cart in the teen area. The Art Cart brings a self-guided craft to the teen area. These crafts are designed to allow teens room to expand upon their own design through creativity and imagination. For ages 11–18 only. This program is...",
+    "sources": [
+      {
+        "name": "washington-county-library-hardwood-creek",
+        "url": "https://washcolib.libcal.com/event/17206324",
+        "fetchedAt": "2026-12-25T07:00:23Z"
       }
     ]
   },
@@ -48942,6 +48805,28 @@
     ]
   },
   {
+    "id": "5533ef80c894",
+    "title": "Beginner's Guide to Starting Your Novel",
+    "start": "2027-02-04T17:30:00-06:00",
+    "end": "2027-02-04T19:00:00-06:00",
+    "allDay": false,
+    "venue": "Oakdale Library",
+    "venueKey": "oakdale-library",
+    "city": "Oakdale",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17851222",
+    "description": "Do you have a \"novel\" idea but aren't quite sure what to do next? In this practical, no-pressure workshop, learn how to use essential writing elements, such as character, setting, plot and structure, to discover your story, establish a starting point, and get words on the page. Bring a notebook a...",
+    "sources": [
+      {
+        "name": "washington-county-library-oakdale",
+        "url": "https://washcolib.libcal.com/event/17851222",
+        "fetchedAt": "2026-12-25T07:00:23Z"
+      }
+    ]
+  },
+  {
     "id": "aeec2246ddf2",
     "title": "Thurs. Beginning II Swedish – Moody",
     "start": "2027-02-04T17:30:00-06:00",
@@ -49056,6 +48941,28 @@
     ]
   },
   {
+    "id": "57eab1e88088",
+    "title": "Write in Our Midst: Julie Schumacher",
+    "start": "2027-02-04T18:00:00-06:00",
+    "end": "2027-02-04T19:00:00-06:00",
+    "allDay": false,
+    "venue": "R.H. Stafford Library",
+    "venueKey": "r-h-stafford-library",
+    "city": "Woodbury",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/calendar/events/WIOM-Julie-Schumacher",
+    "description": "R.H. Stafford Library in Woodbury welcomes author Julie Schumacher on Thursday, February 4 from 6–7 p.m. as part of Washington County Library's 2027 Write in Our Midst author series. Schumacher will discuss Patient, Female: Stories, a collection of wryly funny stories about ordinary women in all...",
+    "sources": [
+      {
+        "name": "washington-county-library-r-h-stafford",
+        "url": "https://washcolib.libcal.com/calendar/events/WIOM-Julie-Schumacher",
+        "fetchedAt": "2026-12-25T07:00:23Z"
+      }
+    ]
+  },
+  {
     "id": "57fd64af517d",
     "title": "Savage Library Between the Covers Book Group",
     "start": "2027-02-04T18:00:00-06:00",
@@ -49149,6 +49056,28 @@
     ]
   },
   {
+    "id": "be22fb170a01",
+    "title": "Knitting Group",
+    "start": "2027-02-04T18:00:00-06:00",
+    "end": "2027-02-04T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Lake Elmo Library",
+    "venueKey": "lake-elmo-library",
+    "city": "Lake Elmo",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/18026312",
+    "description": "Join our knitting group at Lake Elmo Library! Bring your current project to work on, share your expertise with others, or simply come to get inspired and enjoy good conversation with this growing community group. Please bring your own project supplies. The Knitting Group meets every Thursday from...",
+    "sources": [
+      {
+        "name": "washington-county-library-lake-elmo",
+        "url": "https://washcolib.libcal.com/event/18026312",
+        "fetchedAt": "2026-12-25T07:00:23Z"
+      }
+    ]
+  },
+  {
     "id": "f08f11ed9d9e",
     "title": "Thurs. Intermediate I Swedish – White",
     "start": "2027-02-04T18:15:00-06:00",
@@ -49205,12 +49134,12 @@
     "category": "music",
     "tags": [],
     "size": "M",
-    "url": "https://www.meetup.com/great-northern-union-chorus/events/gbfjcvykcdbgb/",
+    "url": "https://www.meetup.com/great-northern-union-chorus/events/ppfmcvykcdbgb/",
     "description": "Come join our Thursday night rehearsal. Singing a cappella harmony in 4-part style is our hobby. High energy and entertaining stage play make any GNU show a memorable experience. We're looking for men and women who love to sing. We invite you to join us at our weekly meeting to see what it's all...",
     "sources": [
       {
         "name": "meetup-great-northern-union-chorus",
-        "url": "https://www.meetup.com/great-northern-union-chorus/events/gbfjcvykcdbgb/",
+        "url": "https://www.meetup.com/great-northern-union-chorus/events/ppfmcvykcdbgb/",
         "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
@@ -49578,6 +49507,28 @@
     ]
   },
   {
+    "id": "463057ef9bff",
+    "title": "Baby Play Date",
+    "start": "2027-02-05T10:00:00-06:00",
+    "end": "2027-02-05T10:45:00-06:00",
+    "allDay": false,
+    "venue": "Hardwood Creek Library",
+    "venueKey": "hardwood-creek-library",
+    "city": "Forest Lake",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17501048",
+    "description": "Babies (0-24 months) and their caregivers can join us for an inclusive, welcoming community play date at Hardwood Creek Library in our Read Aloud Room every other Friday. We’ll have some brief songs all together, followed by open play where babies and their caregivers will have an opportunity to...",
+    "sources": [
+      {
+        "name": "washington-county-library-hardwood-creek",
+        "url": "https://washcolib.libcal.com/event/17501048",
+        "fetchedAt": "2026-12-25T07:00:23Z"
+      }
+    ]
+  },
+  {
     "id": "4c348ddb10e5",
     "title": "Fri. Swedish Literature – Haaland",
     "start": "2027-02-05T10:00:00-06:00",
@@ -49643,6 +49594,28 @@
         "name": "scott-county-library-belle-plaine",
         "url": "https://scottlib.libcal.com/event/18131203",
         "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "a2cca8977ede",
+    "title": "On Our Quilt Time at Cottage Grove Service Center",
+    "start": "2027-02-05T10:00:00-06:00",
+    "end": "2027-02-05T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Park Grove Library",
+    "venueKey": "park-grove-library",
+    "city": "Cottage Grove",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/18086654",
+    "description": "Are you working on a quilting project? Meet fellow quilters from 10 a.m. to 2 p.m. every Friday at Cottage Grove Service Center, 13000 Ravine Parkway South, Cottage Grove, for camaraderie, inspiration, and ideas. Bring your own project supplies, fabric, and sewing machine! Come and go as needed....",
+    "sources": [
+      {
+        "name": "washington-county-library-park-grove",
+        "url": "https://washcolib.libcal.com/event/18086654",
+        "fetchedAt": "2026-12-25T07:00:23Z"
       }
     ]
   },
@@ -49809,6 +49782,31 @@
         "name": "carver-county-library-waconia",
         "url": "https://carverlib.libcal.com/event/17535292",
         "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "320569055920",
+    "title": "Storytime",
+    "start": "2027-02-05T10:30:00-06:00",
+    "end": "2027-02-05T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Lake Elmo Library",
+    "venueKey": "lake-elmo-library",
+    "city": "Lake Elmo",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17759157",
+    "description": "Enjoy stories, songs, fingerplays, and more to encourage the development of early literacy skills in this storytime at Lake Elmo Library. This storytime is for children of all ages and their caregivers.",
+    "sources": [
+      {
+        "name": "washington-county-library-lake-elmo",
+        "url": "https://washcolib.libcal.com/event/17759157",
+        "fetchedAt": "2026-12-25T07:00:23Z"
       }
     ]
   },
@@ -56075,12 +56073,12 @@
     "category": "music",
     "tags": [],
     "size": "M",
-    "url": "https://www.meetup.com/great-northern-union-chorus/events/gbfjcvykcdbpb/",
+    "url": "https://www.meetup.com/great-northern-union-chorus/events/ppfmcvykcdbpb/",
     "description": "Come join our Thursday night rehearsal. Singing a cappella harmony in 4-part style is our hobby. High energy and entertaining stage play make any GNU show a memorable experience. We're looking for men and women who love to sing. We invite you to join us at our weekly meeting to see what it's all...",
     "sources": [
       {
         "name": "meetup-great-northern-union-chorus",
-        "url": "https://www.meetup.com/great-northern-union-chorus/events/gbfjcvykcdbpb/",
+        "url": "https://www.meetup.com/great-northern-union-chorus/events/ppfmcvykcdbpb/",
         "fetchedAt": "2026-12-11T06:07:22Z"
       }
     ]
@@ -57172,6 +57170,30 @@
     ]
   },
   {
+    "id": "0dfcff867267",
+    "title": "Waggin' Tales",
+    "start": "2027-02-13T10:00:00-06:00",
+    "end": "2027-02-13T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Wescott Library",
+    "venueKey": "wescott-library",
+    "city": "Eagan",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/17066823",
+    "description": "Read to trained therapy dogs in a supportive environment to help build literacy skills and confidence in reading out loud. Event will be held in the Children's Area. For youth ages 5–10.",
+    "sources": [
+      {
+        "name": "dakota-county-library-wescott",
+        "url": "https://dakotacountylibrary.libcal.com/event/17066823",
+        "fetchedAt": "2026-12-25T07:00:23Z"
+      }
+    ]
+  },
+  {
     "id": "494701a5b019",
     "title": "Prior Lake Waggin' Tales Reading Time with Perfect Pitch",
     "start": "2027-02-13T10:00:00-06:00",
@@ -57359,6 +57381,30 @@
     ]
   },
   {
+    "id": "3622ff300531",
+    "title": "Waggin' Tales",
+    "start": "2027-02-13T10:30:00-06:00",
+    "end": "2027-02-13T11:30:00-06:00",
+    "allDay": false,
+    "venue": "Farmington Library",
+    "venueKey": "farmington-library",
+    "city": "Farmington",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/16861624",
+    "description": "Read to trained therapy dogs in a supportive environment to help build literacy skills and confidence in reading out loud. For youth ages 5–10.",
+    "sources": [
+      {
+        "name": "dakota-county-library-farmington",
+        "url": "https://dakotacountylibrary.libcal.com/event/16861624",
+        "fetchedAt": "2026-12-25T07:00:23Z"
+      }
+    ]
+  },
+  {
     "id": "4df857e64954",
     "title": "Chaska Mystery Book Club",
     "start": "2027-02-13T10:30:00-06:00",
@@ -57495,6 +57541,28 @@
         "name": "scott-county-library-jordan",
         "url": "https://scottlib.libcal.com/event/18192711",
         "fetchedAt": "2026-12-11T06:07:22Z"
+      }
+    ]
+  },
+  {
+    "id": "9bea96d8523f",
+    "title": "UGs Sat. Brunch at the Copper Hen",
+    "start": "2027-02-13T11:00:00-06:00",
+    "end": "2027-02-13T13:00:00-06:00",
+    "allDay": false,
+    "venue": "The Copper Hen Cakery & Kitchen",
+    "venueKey": "the-copper-hen-cakery-and-kitchen",
+    "city": "Minneapolis",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/rnfmcvykcdbrb/",
+    "description": "We rarely go here because usually there's a big hassle to get reservations but I was able to get places for eight of us if you guys want to come to the first brunch of the Uptown girls! https://www.copperhenkitchen.com/fall-brunch-menu",
+    "sources": [
+      {
+        "name": "meetup-uptown-girls-minneapolis-meetup",
+        "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/rnfmcvykcdbrb/",
+        "fetchedAt": "2026-12-25T07:00:23Z"
       }
     ]
   },
@@ -57835,6 +57903,28 @@
     ]
   },
   {
+    "id": "b3f64dabea65",
+    "title": "Ask a Sewing Mentor",
+    "start": "2027-02-13T14:00:00-06:00",
+    "end": "2027-02-13T14:30:00-06:00",
+    "allDay": false,
+    "venue": "Pleasant Hill Library",
+    "venueKey": "pleasant-hill-library",
+    "city": "Hastings",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/18061857",
+    "description": "Bring your sewing questions and get one-on-one time with a mentor who will help you learn how to use a sewing machine or serger for your own needs or projects. Led by a volunteer iLAB mentor. Registration required. For adults and teens.",
+    "sources": [
+      {
+        "name": "dakota-county-library-pleasant-hill",
+        "url": "https://dakotacountylibrary.libcal.com/event/18061857",
+        "fetchedAt": "2026-12-25T07:00:23Z"
+      }
+    ]
+  },
+  {
     "id": "fac4c9a77003",
     "title": "Concordia University St. Paul Men's Basketball vs #24 Southwest Minnesota State",
     "start": "2027-02-13T14:00:00-06:00",
@@ -57966,6 +58056,28 @@
     ]
   },
   {
+    "id": "ecb7c0203c28",
+    "title": "Word Canvases",
+    "start": "2027-02-13T15:00:00-06:00",
+    "end": "2027-02-13T16:30:00-06:00",
+    "allDay": false,
+    "venue": "Farmington Library",
+    "venueKey": "farmington-library",
+    "city": "Farmington",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/16904783",
+    "description": "Using paint resist techniques, design a unique canvas art piece around a word or phrase that inspires you. Registration required. For youth ages 7 - 14.",
+    "sources": [
+      {
+        "name": "dakota-county-library-farmington",
+        "url": "https://dakotacountylibrary.libcal.com/event/16904783",
+        "fetchedAt": "2026-12-25T07:00:23Z"
+      }
+    ]
+  },
+  {
     "id": "442bdc8ab62e",
     "title": "Concordia University St. Paul Women's Basketball vs Southwest Minnesota State",
     "start": "2027-02-13T16:00:00-06:00",
@@ -58079,6 +58191,27 @@
     "description": "[et_pb_section fb_built=”1″ fullwidth=”on” module_class=”hero-slider-section” _builder_version=”4.27.0″ _module_preset=”default” global_colors_info=”{}”][et_pb_fullwidth_slider show_arrows=”off” _builder_version=”4.27.8″ _module_preset=”default” header_font=”|–et_global_heading_font_weight|||||||...",
     "costTier": "$$",
     "end": "2027-02-13T22:00:00-06:00"
+  },
+  {
+    "id": "54a2e0f36dce",
+    "title": "JOHNNYSWIM // The One Day Worktapes Tour",
+    "start": "2027-02-13T20:00:00-06:00",
+    "end": "2027-02-13T21:30:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/johnnyswim",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/johnnyswim",
+        "fetchedAt": "2026-12-25T07:00:23Z"
+      }
+    ]
   },
   {
     "id": "8fa8fddb3d27",
@@ -61468,12 +61601,12 @@
     "category": "music",
     "tags": [],
     "size": "M",
-    "url": "https://www.meetup.com/great-northern-union-chorus/events/gbfjcvykcdbxb/",
+    "url": "https://www.meetup.com/great-northern-union-chorus/events/ppfmcvykcdbxb/",
     "description": "Come join our Thursday night rehearsal. Singing a cappella harmony in 4-part style is our hobby. High energy and entertaining stage play make any GNU show a memorable experience. We're looking for men and women who love to sing. We invite you to join us at our weekly meeting to see what it's all...",
     "sources": [
       {
         "name": "meetup-great-northern-union-chorus",
-        "url": "https://www.meetup.com/great-northern-union-chorus/events/gbfjcvykcdbxb/",
+        "url": "https://www.meetup.com/great-northern-union-chorus/events/ppfmcvykcdbxb/",
         "fetchedAt": "2026-12-12T06:05:59Z"
       }
     ]
@@ -63398,6 +63531,55 @@
     ]
   },
   {
+    "id": "db01d0817ca3",
+    "title": "Young at Art at the Jordan Library",
+    "start": "2027-02-22T15:30:00-06:00",
+    "end": "2027-02-22T16:30:00-06:00",
+    "allDay": false,
+    "venue": "Jordan Library",
+    "venueKey": "jordan-library",
+    "city": "Jordan",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/18075477",
+    "description": "Best for ages 6-11; children 5 and under must have an adult with them. Come explore a variety of crafting styles in this drop-in art program. Play with colors, textures and styles while expressing your creativity!",
+    "sources": [
+      {
+        "name": "scott-county-library-jordan",
+        "url": "https://scottlib.libcal.com/event/18075477",
+        "fetchedAt": "2026-12-25T07:00:23Z"
+      }
+    ]
+  },
+  {
+    "id": "1e40e17ff953",
+    "title": "Prior Lake Library Move and Groove",
+    "start": "2027-02-22T16:00:00-06:00",
+    "end": "2027-02-22T16:30:00-06:00",
+    "allDay": false,
+    "venue": "Prior Lake Library",
+    "venueKey": "prior-lake-library",
+    "city": "Prior Lake",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/18220634",
+    "description": "Join Ms. Mo for a musical story book adventure each week. We will read a picture book, then bring it to life with songs, instruments, and creative movement. Recommended for ages 3-5 with their caregiver. No registration required. No class on 2/15.",
+    "sources": [
+      {
+        "name": "scott-county-library-prior-lake",
+        "url": "https://scottlib.libcal.com/event/18220634",
+        "fetchedAt": "2026-12-25T07:00:23Z"
+      }
+    ]
+  },
+  {
     "id": "80af6474b90f",
     "title": "Gloria Chien Piano Master Class",
     "start": "2027-02-22T16:00:00-06:00",
@@ -63420,6 +63602,30 @@
         "name": "schubert-club",
         "url": "https://schubert.org/event/gloria-chien-piano-masterclass/",
         "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "ab434b07632d",
+    "title": "Public Computer Aide at Shakopee Library",
+    "start": "2027-02-22T16:15:00-06:00",
+    "end": "2027-02-22T18:30:00-06:00",
+    "allDay": false,
+    "venue": "Shakopee Library",
+    "venueKey": "shakopee-library",
+    "city": "Shakopee",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/18309434",
+    "description": "Volunteers work on a one-to-one basis with customers in the library. They will assist customers who want help with basic computer skills, the use of the internet, or with applications provided by the library system.",
+    "sources": [
+      {
+        "name": "scott-county-library-shakopee",
+        "url": "https://scottlib.libcal.com/event/18309434",
+        "fetchedAt": "2026-12-25T07:00:23Z"
       }
     ]
   },
@@ -63608,6 +63814,30 @@
     ]
   },
   {
+    "id": "e514cb58596f",
+    "title": "Adult Program - So Many Books, So Little Time: Find Your Next Read at the Jordan Library",
+    "start": "2027-02-22T17:30:00-06:00",
+    "end": "2027-02-22T18:30:00-06:00",
+    "allDay": false,
+    "venue": "Jordan Library",
+    "venueKey": "jordan-library",
+    "city": "Jordan",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/18142896",
+    "description": "Expand your reading horizons with a fun and interactive book tasting! Sample different genres, discover hidden gems, explore new releases, and rediscover old favorites. Step outside your reading comfort zone and leave with a list of exciting books to add to your next chapter.",
+    "sources": [
+      {
+        "name": "scott-county-library-jordan",
+        "url": "https://scottlib.libcal.com/event/18142896",
+        "fetchedAt": "2026-12-25T07:00:23Z"
+      }
+    ]
+  },
+  {
     "id": "7962a08ea95a",
     "title": "Analog Game Night",
     "start": "2027-02-22T18:00:00-06:00",
@@ -63654,6 +63884,30 @@
         "name": "56-brewing",
         "url": "https://56brewing.com/event/slush-social/2027-02-22/",
         "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "a38efda04754",
+    "title": "Minnesota History Book Club at the New Prague Library",
+    "start": "2027-02-22T18:30:00-06:00",
+    "end": "2027-02-22T19:30:00-06:00",
+    "allDay": false,
+    "venue": "New Prague Library",
+    "venueKey": "new-prague-library",
+    "city": "New Prague",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/18016776",
+    "description": "We are sorry, but the Minnesota History Book Club is currently at capacity for members. Please check back often to see if attendence has opened up. Thank you.",
+    "sources": [
+      {
+        "name": "scott-county-library-new-prague",
+        "url": "https://scottlib.libcal.com/event/18016776",
+        "fetchedAt": "2026-12-25T07:00:23Z"
       }
     ]
   },
@@ -63823,6 +64077,56 @@
     ]
   },
   {
+    "id": "08e1682597f4",
+    "title": "Toddler Early Literacy Class at Shakopee Library",
+    "start": "2027-02-23T10:30:00-06:00",
+    "end": "2027-02-23T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Shakopee Library",
+    "venueKey": "shakopee-library",
+    "city": "Shakopee",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/17999240",
+    "description": "Children and their parents/caregivers are welcome to join us for our FREE and FUN story- and play-based early literacy classes that use the five important early literacy practices of \"Talking, Singing, Reading, Writing & Playing\". Best for ages 18-36 months. Siblings are welcome at the toddler an...",
+    "sources": [
+      {
+        "name": "scott-county-library-shakopee",
+        "url": "https://scottlib.libcal.com/event/17999240",
+        "fetchedAt": "2026-12-25T07:00:23Z"
+      }
+    ]
+  },
+  {
+    "id": "2d97a698d698",
+    "title": "Family Early Literacy Class at the Jordan Library",
+    "start": "2027-02-23T10:30:00-06:00",
+    "end": "2027-02-23T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Jordan Library",
+    "venueKey": "jordan-library",
+    "city": "Jordan",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/18075352",
+    "description": "Children of all ages and their parents/caregivers are welcome to join us for our FREE and FUN story- and play-based early literacy class that uses the five important pre-readings practices of \"Talk, Sing, Read, Write, and Play.\" Storytimes led by library staff trained in the Every Child Ready to...",
+    "sources": [
+      {
+        "name": "scott-county-library-jordan",
+        "url": "https://scottlib.libcal.com/event/18075352",
+        "fetchedAt": "2026-12-25T07:00:23Z"
+      }
+    ]
+  },
+  {
     "id": "3db996faeb1a",
     "title": "Family Storytime",
     "start": "2027-02-23T10:30:00-06:00",
@@ -63873,6 +64177,31 @@
     ]
   },
   {
+    "id": "fec0eed5d7ec",
+    "title": "Family Early Literacy Class at the New Prague Library",
+    "start": "2027-02-23T10:30:00-06:00",
+    "end": "2027-02-23T11:00:00-06:00",
+    "allDay": false,
+    "venue": "New Prague Library",
+    "venueKey": "new-prague-library",
+    "city": "New Prague",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/17211165",
+    "description": "Children of all ages and their parents/caregivers are welcome to join us for our FREE and FUN story- and play-based early literacy classes that use the five important pre-readings practices of \"Talk, Sing, Read, Write, and Play.\" Our upcoming themes are: 1/5: Birds 1/12: Goofing Around 1/19: All...",
+    "sources": [
+      {
+        "name": "scott-county-library-new-prague",
+        "url": "https://scottlib.libcal.com/event/17211165",
+        "fetchedAt": "2026-12-25T07:00:23Z"
+      }
+    ]
+  },
+  {
     "id": "20418710487a",
     "title": "Family Storytime",
     "start": "2027-02-23T11:00:00-06:00",
@@ -63894,6 +64223,30 @@
         "name": "anoka-county-library-northtown",
         "url": "https://anokacounty.libcal.com/event/17647118",
         "fetchedAt": "2026-12-13T06:06:41Z"
+      }
+    ]
+  },
+  {
+    "id": "970241e8b8eb",
+    "title": "Public Computer Aide at Shakopee Library",
+    "start": "2027-02-23T11:30:00-06:00",
+    "end": "2027-02-23T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Shakopee Library",
+    "venueKey": "shakopee-library",
+    "city": "Shakopee",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/18309598",
+    "description": "Volunteers work on a one-to-one basis with customers in the library. They will assist customers who want help with basic computer skills, the use of the Internet, or with applications provided by the library system.",
+    "sources": [
+      {
+        "name": "scott-county-library-shakopee",
+        "url": "https://scottlib.libcal.com/event/18309598",
+        "fetchedAt": "2026-12-25T07:00:23Z"
       }
     ]
   },
@@ -65398,12 +65751,12 @@
     "category": "music",
     "tags": [],
     "size": "M",
-    "url": "https://www.meetup.com/great-northern-union-chorus/events/gbfjcvykcdbhc/",
+    "url": "https://www.meetup.com/great-northern-union-chorus/events/ppfmcvykcdbhc/",
     "description": "Come join our Thursday night rehearsal. Singing a cappella harmony in 4-part style is our hobby. High energy and entertaining stage play make any GNU show a memorable experience. We're looking for men and women who love to sing. We invite you to join us at our weekly meeting to see what it's all...",
     "sources": [
       {
         "name": "meetup-great-northern-union-chorus",
-        "url": "https://www.meetup.com/great-northern-union-chorus/events/gbfjcvykcdbhc/",
+        "url": "https://www.meetup.com/great-northern-union-chorus/events/ppfmcvykcdbhc/",
         "fetchedAt": "2026-12-12T06:05:59Z"
       }
     ]
@@ -66272,6 +66625,28 @@
         "name": "gtcys",
         "url": "https://gtcys.org/event/concertino-west-midwinter-concert",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "8de0bcb02523",
+    "title": "UGs Sat. Brunch at the Copper Hen",
+    "start": "2027-02-27T11:00:00-06:00",
+    "end": "2027-02-27T13:00:00-06:00",
+    "allDay": false,
+    "venue": "The Copper Hen Cakery & Kitchen",
+    "venueKey": "the-copper-hen-cakery-and-kitchen",
+    "city": "Minneapolis",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/rnfmcvykcdbkc/",
+    "description": "We rarely go here because usually there's a big hassle to get reservations but I was able to get places for eight of us if you guys want to come to the first brunch of the Uptown girls! https://www.copperhenkitchen.com/fall-brunch-menu",
+    "sources": [
+      {
+        "name": "meetup-uptown-girls-minneapolis-meetup",
+        "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/rnfmcvykcdbkc/",
+        "fetchedAt": "2026-12-25T07:00:23Z"
       }
     ]
   },
@@ -68483,6 +68858,28 @@
     ]
   },
   {
+    "id": "2554040cb853",
+    "title": "Morning Star Business Networking",
+    "start": "2027-03-04T07:00:00-06:00",
+    "end": "2027-03-04T08:30:00-06:00",
+    "allDay": false,
+    "venue": "Holiday Inn Blmgtn Arpt South- Mall Area",
+    "venueKey": "holiday-inn-blmgtn-arpt-south-mall-area",
+    "city": "Bloomington",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/morning-star-bni/events/317860638/",
+    "description": "Bring at least 25 business cards to pass and be ready to talk for a minute about your business. We meet at the Holiday Inn Bloomington. All are welcome to attend. Please RSVP here in advance.",
+    "sources": [
+      {
+        "name": "meetup-morning-star-bni",
+        "url": "https://www.meetup.com/morning-star-bni/events/317860638/",
+        "fetchedAt": "2026-12-25T07:00:23Z"
+      }
+    ]
+  },
+  {
     "id": "2271dbb70ebe",
     "title": "Nature Storytime at The Trailhead",
     "start": "2027-03-04T10:00:00-06:00",
@@ -68723,6 +69120,28 @@
     ]
   },
   {
+    "id": "4d2ce64658d1",
+    "title": "Meet the Social Worker",
+    "start": "2027-03-04T15:30:00-06:00",
+    "end": "2027-03-04T18:30:00-06:00",
+    "allDay": false,
+    "venue": "Crooked Lake Library",
+    "venueKey": "crooked-lake-library",
+    "city": "Coon Rapids",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/17714538",
+    "description": "Coon Rapids Police invite the community to meet with Lori Halbur and Jess Hoppe, licensed social workers embedded within the police department. They are available to provide free assistance in connecting individuals with valuable resources for a range of concerns, including mental health, financi...",
+    "sources": [
+      {
+        "name": "anoka-county-library-crooked-lake",
+        "url": "https://anokacounty.libcal.com/event/17714538",
+        "fetchedAt": "2026-12-25T07:00:23Z"
+      }
+    ]
+  },
+  {
     "id": "b71b03b491a9",
     "title": "Nature Without Borders",
     "start": "2027-03-04T16:00:00-06:00",
@@ -68862,6 +69281,56 @@
     ]
   },
   {
+    "id": "92ab1389f813",
+    "title": "Family Storytime with Craft",
+    "start": "2027-03-04T18:00:00-06:00",
+    "end": "2027-03-04T18:45:00-06:00",
+    "allDay": false,
+    "venue": "Northtown Library",
+    "venueKey": "northtown-library",
+    "city": "Blaine",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/17958895",
+    "description": "Share books, songs, and rhymes with your children at this storytime designed to promote school readiness in 2 to 5 year olds. Librarians, caregivers, and children will sing, talk, read, write, and play together to build early literacy skills. Siblings are also welcome! After storytime, children c...",
+    "sources": [
+      {
+        "name": "anoka-county-library-northtown",
+        "url": "https://anokacounty.libcal.com/event/17958895",
+        "fetchedAt": "2026-12-25T07:00:23Z"
+      }
+    ]
+  },
+  {
+    "id": "e5cbbc6f99a5",
+    "title": "Family Storytime",
+    "start": "2027-03-04T18:00:00-06:00",
+    "end": "2027-03-04T18:30:00-06:00",
+    "allDay": false,
+    "venue": "Mississippi Library",
+    "venueKey": "mississippi-library",
+    "city": "Fridley",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/17642632",
+    "description": "Share books, songs, and rhymes with your children at this storytime designed to promote school readiness in 2 to 5 year olds. Librarians, caregivers, and children will sing, talk, read, write, and play together to build early literacy skills. Siblings are also welcome! Anoka County Library strive...",
+    "sources": [
+      {
+        "name": "anoka-county-library-mississippi",
+        "url": "https://anokacounty.libcal.com/event/17642632",
+        "fetchedAt": "2026-12-25T07:00:23Z"
+      }
+    ]
+  },
+  {
     "id": "e5f37c1028a1",
     "title": "March Open Nordic Jam",
     "start": "2027-03-04T18:00:00-06:00",
@@ -68895,12 +69364,12 @@
     "category": "music",
     "tags": [],
     "size": "M",
-    "url": "https://www.meetup.com/great-northern-union-chorus/events/gbfjcvykcfbgb/",
+    "url": "https://www.meetup.com/great-northern-union-chorus/events/ppfmcvykcfbgb/",
     "description": "Come join our Thursday night rehearsal. Singing a cappella harmony in 4-part style is our hobby. High energy and entertaining stage play make any GNU show a memorable experience. We're looking for men and women who love to sing. We invite you to join us at our weekly meeting to see what it's all...",
     "sources": [
       {
         "name": "meetup-great-northern-union-chorus",
-        "url": "https://www.meetup.com/great-northern-union-chorus/events/gbfjcvykcfbgb/",
+        "url": "https://www.meetup.com/great-northern-union-chorus/events/ppfmcvykcfbgb/",
         "fetchedAt": "2026-12-12T06:05:59Z"
       }
     ]
@@ -71490,12 +71959,12 @@
     "category": "music",
     "tags": [],
     "size": "M",
-    "url": "https://www.meetup.com/great-northern-union-chorus/events/gbfjcvykcfbpb/",
+    "url": "https://www.meetup.com/great-northern-union-chorus/events/ppfmcvykcfbpb/",
     "description": "Come join our Thursday night rehearsal. Singing a cappella harmony in 4-part style is our hobby. High energy and entertaining stage play make any GNU show a memorable experience. We're looking for men and women who love to sing. We invite you to join us at our weekly meeting to see what it's all...",
     "sources": [
       {
         "name": "meetup-great-northern-union-chorus",
-        "url": "https://www.meetup.com/great-northern-union-chorus/events/gbfjcvykcfbpb/",
+        "url": "https://www.meetup.com/great-northern-union-chorus/events/ppfmcvykcfbpb/",
         "fetchedAt": "2026-12-13T06:06:41Z"
       }
     ]
@@ -74082,28 +74551,6 @@
     ]
   },
   {
-    "id": "e9454ffea66f",
-    "title": "UGs Fri. Dinner and/or Happy Hour — location TBD",
-    "start": "2027-03-19T17:30:00-05:00",
-    "end": "2027-03-19T19:30:00-05:00",
-    "allDay": false,
-    "venue": "Uptown",
-    "venueKey": "uptown",
-    "city": "Minneapolis",
-    "category": "nightlife-social",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/315342148/",
-    "description": "I'll pick a place for us a week or so ahead of time. It will either be a happy hour and/or a dinner. This year I'm open to places located not in Uptown proper but not more than a 5 mile radius from it. Feel free to suggest somewhere but message me directly. I'm not notified when comments are left...",
-    "sources": [
-      {
-        "name": "meetup-uptown-girls-minneapolis-meetup",
-        "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/315342148/",
-        "fetchedAt": "2026-12-07T15:51:23Z"
-      }
-    ]
-  },
-  {
     "id": "e9d977dffe2c",
     "title": "Weary Ramblers | David Stoddard",
     "start": "2027-03-19T18:00:00-05:00",
@@ -75667,6 +76114,30 @@
     ]
   },
   {
+    "id": "632aff6d9eb9",
+    "title": "Baby Lapsit Storytime",
+    "start": "2027-03-25T10:30:00-05:00",
+    "end": "2027-03-25T11:00:00-05:00",
+    "allDay": false,
+    "venue": "Waconia Library",
+    "venueKey": "waconia-library",
+    "city": "Waconia",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://carverlib.libcal.com/event/17535278",
+    "description": "Birth to 18 months. Babies and their caregivers share quality time in a 20-minute session designed to encourage language development through sharing board books and movement activities, followed by time for visiting and play.",
+    "sources": [
+      {
+        "name": "carver-county-library-waconia",
+        "url": "https://carverlib.libcal.com/event/17535278",
+        "fetchedAt": "2026-12-25T07:00:23Z"
+      }
+    ]
+  },
+  {
     "id": "68ddc493172d",
     "title": "Baby & Toddler Storytime",
     "start": "2027-03-25T10:30:00-05:00",
@@ -75688,6 +76159,30 @@
         "name": "stillwater-public-library",
         "url": "https://washcolib.libcal.com/event/17766286",
         "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "cd1fece820ac",
+    "title": "Baby Lapsit Storytime",
+    "start": "2027-03-25T10:30:00-05:00",
+    "end": "2027-03-25T11:00:00-05:00",
+    "allDay": false,
+    "venue": "Chanhassen Library",
+    "venueKey": "chanhassen-library",
+    "city": "Chanhassen",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://carverlib.libcal.com/event/16920969",
+    "description": "Birth to 18 months. Babies and their caregivers share quality time in a 20-minute session designed to encourage language development through sharing board books and movement activities, followed by time for visiting and play.",
+    "sources": [
+      {
+        "name": "carver-county-library-chanhassen",
+        "url": "https://carverlib.libcal.com/event/16920969",
+        "fetchedAt": "2026-12-25T07:00:23Z"
       }
     ]
   },
@@ -77106,28 +77601,6 @@
         "name": "gopher-athletics",
         "url": "https://admin.gophersports.com/calendar.aspx?game_id=23434&sport_id=1",
         "fetchedAt": "2026-12-23T06:05:20Z"
-      }
-    ]
-  },
-  {
-    "id": "bb7f0a7f0f34",
-    "title": "UGs Fri. Dinner and/or Happy Hour — location TBD",
-    "start": "2027-04-02T17:30:00-05:00",
-    "end": "2027-04-02T19:30:00-05:00",
-    "allDay": false,
-    "venue": "Uptown",
-    "venueKey": "uptown",
-    "city": "Minneapolis",
-    "category": "nightlife-social",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/315342152/",
-    "description": "I'll pick a place for us a week or so ahead of time. It will either be a happy hour and/or a dinner. This year I'm open to places located not in Uptown proper but not more than a 5 mile radius from it. Feel free to suggest somewhere but message me directly. I'm not notified when comments are left...",
-    "sources": [
-      {
-        "name": "meetup-uptown-girls-minneapolis-meetup",
-        "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/315342152/",
-        "fetchedAt": "2026-12-12T06:05:59Z"
       }
     ]
   },
@@ -80366,28 +80839,6 @@
     ]
   },
   {
-    "id": "1add266a16d9",
-    "title": "UGs Fri. Dinner and/or Happy Hour — location TBD",
-    "start": "2027-04-16T17:30:00-05:00",
-    "end": "2027-04-16T19:30:00-05:00",
-    "allDay": false,
-    "venue": "Uptown",
-    "venueKey": "uptown",
-    "city": "Minneapolis",
-    "category": "nightlife-social",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/315342153/",
-    "description": "I'll pick a place for us a week or so ahead of time. It will either be a happy hour and/or a dinner. This year I'm open to places located not in Uptown proper but not more than a 5 mile radius from it. Feel free to suggest somewhere but message me directly. I'm not notified when comments are left...",
-    "sources": [
-      {
-        "name": "meetup-uptown-girls-minneapolis-meetup",
-        "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/315342153/",
-        "fetchedAt": "2026-12-14T06:08:55Z"
-      }
-    ]
-  },
-  {
     "id": "5492532792c8",
     "title": "Concordia University St. Paul Lacrosse vs Saginaw Valley State (Mich.)",
     "start": "2027-04-16T18:00:00-05:00",
@@ -80552,6 +81003,27 @@
         "name": "pantages-theatre",
         "url": "https://hennepinarts.org/events/edith-marquez-eterna-e-inolvidable-2026",
         "fetchedAt": "2026-12-09T06:07:12Z"
+      }
+    ]
+  },
+  {
+    "id": "79a6e407ea43",
+    "title": "FINAL FANTASY 40th Anniversary Distant Worlds: music from FINAL FANTASY Eternal",
+    "start": "2027-04-17",
+    "allDay": true,
+    "venue": "Orpheum Theatre",
+    "venueKey": "orpheum-theatre",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "L",
+    "url": "https://hennepinarts.org/events/final-fantasy-40th-anniversary-2027",
+    "description": "Were you there forty years ago when the “Prelude” played for the first time? Were you there thirty years ago when “Opening - Bombing Mission” first brought players to Midgar? Whether your adventures started in Cornelia, Eorzea, Valisthea, or elsewhere, we invite you and your fellow warriors of li...",
+    "sources": [
+      {
+        "name": "orpheum-theatre",
+        "url": "https://hennepinarts.org/events/final-fantasy-40th-anniversary-2027",
+        "fetchedAt": "2026-12-25T07:00:23Z"
       }
     ]
   },
@@ -83424,24 +83896,23 @@
     ]
   },
   {
-    "id": "3b701f340973",
-    "title": "UGs Fri. Dinner and/or Happy Hour — location TBD",
-    "start": "2027-04-30T17:30:00-05:00",
-    "end": "2027-04-30T19:30:00-05:00",
+    "id": "2faff546c3b3",
+    "title": "Flips For Tips w. BABA",
+    "start": "2027-04-30T18:00:00-05:00",
+    "end": "2027-04-30T20:00:00-05:00",
     "allDay": false,
-    "venue": "Uptown",
-    "venueKey": "uptown",
-    "city": "Minneapolis",
-    "category": "nightlife-social",
+    "venue": "The White Squirrel Bar",
+    "venueKey": "white-squirrel-bar",
+    "city": "Saint Paul",
+    "category": "music",
     "tags": [],
-    "size": "S",
-    "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/315342155/",
-    "description": "I'll pick a place for us a week or so ahead of time. It will either be a happy hour and/or a dinner. This year I'm open to places located not in Uptown proper but not more than a 5 mile radius from it. Feel free to suggest somewhere but message me directly. I'm not notified when comments are left...",
+    "size": "M",
+    "url": "https://whitesquirrelbar.com/event/flips-for-tips-w-baba/",
     "sources": [
       {
-        "name": "meetup-uptown-girls-minneapolis-meetup",
-        "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/315342155/",
-        "fetchedAt": "2026-12-20T06:05:01Z"
+        "name": "white-squirrel-bar",
+        "url": "https://whitesquirrelbar.com/event/flips-for-tips-w-baba/",
+        "fetchedAt": "2026-12-25T07:00:23Z"
       }
     ]
   },
@@ -90857,8 +91328,8 @@
   {
     "id": "f4077621898b",
     "title": "Czech Out New Prague",
-    "start": "2027-08-05T18:00:00-05:00",
-    "end": "2027-08-05T21:30:00-05:00",
+    "start": "2027-08-05T17:00:00-05:00",
+    "end": "2027-08-05T20:30:00-05:00",
     "allDay": false,
     "venue": "New Prague",
     "venueKey": "new-prague",
@@ -92624,8 +93095,8 @@
   {
     "id": "7e8c75708e2f",
     "title": "Dožínky Zero K",
-    "start": "2027-09-17T18:30:00-05:00",
-    "end": "2027-09-17T18:45:00-05:00",
+    "start": "2027-09-17T17:30:00-05:00",
+    "end": "2027-09-17T17:45:00-05:00",
     "allDay": false,
     "venue": "New Prague",
     "venueKey": "new-prague",
@@ -92646,8 +93117,8 @@
   {
     "id": "bfeb74ef7e92",
     "title": "Car Cruise",
-    "start": "2027-09-17T19:30:00-05:00",
-    "end": "2027-09-17T21:00:00-05:00",
+    "start": "2027-09-17T18:30:00-05:00",
+    "end": "2027-09-17T20:00:00-05:00",
     "allDay": false,
     "venue": "New Prague",
     "venueKey": "new-prague",
@@ -92745,8 +93216,8 @@
   {
     "id": "29ec3ddfe4b0",
     "title": "Dožínky",
-    "start": "2027-09-18T11:00:00-05:00",
-    "end": "2027-09-18T18:00:00-05:00",
+    "start": "2027-09-18T10:00:00-05:00",
+    "end": "2027-09-18T17:00:00-05:00",
     "allDay": false,
     "venue": "New Prague",
     "venueKey": "new-prague",
@@ -92767,8 +93238,8 @@
   {
     "id": "772ee9f4304d",
     "title": "Little Harvest Hustle",
-    "start": "2027-09-18T11:30:00-05:00",
-    "end": "2027-09-18T12:00:00-05:00",
+    "start": "2027-09-18T10:30:00-05:00",
+    "end": "2027-09-18T11:00:00-05:00",
     "allDay": false,
     "venue": "New Prague",
     "venueKey": "new-prague",
@@ -92791,8 +93262,8 @@
   {
     "id": "9a290dc69539",
     "title": "Dožínky Parade of Farm Pride",
-    "start": "2027-09-18T13:00:00-05:00",
-    "end": "2027-09-18T14:30:00-05:00",
+    "start": "2027-09-18T12:00:00-05:00",
+    "end": "2027-09-18T13:30:00-05:00",
     "allDay": false,
     "venue": "New Prague",
     "venueKey": "new-prague",
