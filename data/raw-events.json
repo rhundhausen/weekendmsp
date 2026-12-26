@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-25T07:00:00Z",
+  "asOf": "2026-12-26T07:00:00Z",
   "sources": {
     "318-cafe": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "8e76533e1036",
@@ -51,7 +51,7 @@
       ]
     },
     "56-brewing": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "5bd4ed82ac87",
@@ -2847,7 +2847,7 @@
       ]
     },
     "american-swedish-institute": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "f58d042385f7",
@@ -5770,7 +5770,7 @@
       ]
     },
     "ananya-dance-theatre": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "b47b23e519bf",
@@ -6033,34 +6033,12 @@
       ]
     },
     "anoka-county": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "anoka-county-library-columbia-heights": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
-        {
-          "id": "1e9d8cd0047f",
-          "title": "Conversation Circle for English Language Learners",
-          "start": "2026-11-25T17:30:00-06:00",
-          "end": "2026-11-25T18:30:00-06:00",
-          "allDay": false,
-          "venue": "Columbia Heights Public Library",
-          "venueKey": "columbia-heights-public-library",
-          "city": "Columbia Heights",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://anokacounty.libcal.com/event/17574420",
-          "description": "Conversation Circle is a casual gathering of English-language adult learners who meet at the library to practice their speaking skills in a group setting with help from an English-speaking volunteer. No need to register; just come when you can.",
-          "sources": [
-            {
-              "name": "anoka-county-library-columbia-heights",
-              "url": "https://anokacounty.libcal.com/event/17574420",
-              "fetchedAt": "2026-12-07T15:51:23Z"
-            }
-          ]
-        },
         {
           "id": "976c8551f9ea",
           "title": "Family Storytime",
@@ -6393,12 +6371,12 @@
           "category": "learning-business",
           "tags": [],
           "size": "S",
-          "url": "https://anokacounty.libcal.com/event/15954927",
-          "description": "The Anoka County Law Library Director will be at the Mississippi Library to answer legal reference questions, assist with locating legal forms, and provide referrals where appropriate. Please note that law library staff are not attorneys and cannot provide legal opinions, interpretations, or advi...",
+          "url": "https://anokacounty.libcal.com/event/17910247",
+          "description": "The Anoka County Law Library Director will be at the Columbia Heights Library to answer legal reference questions, assist with locating legal forms, and provide referrals where appropriate. Please note that law library staff are not attorneys and cannot provide legal opinions, interpretations, or...",
           "sources": [
             {
               "name": "anoka-county-library-columbia-heights",
-              "url": "https://anokacounty.libcal.com/event/15954927",
+              "url": "https://anokacounty.libcal.com/event/17910247",
               "fetchedAt": "2026-12-07T15:51:23Z"
             }
           ]
@@ -6415,12 +6393,12 @@
           "category": "learning-business",
           "tags": [],
           "size": "S",
-          "url": "https://anokacounty.libcal.com/event/17910247",
-          "description": "The Anoka County Law Library Director will be at the Columbia Heights Library to answer legal reference questions, assist with locating legal forms, and provide referrals where appropriate. Please note that law library staff are not attorneys and cannot provide legal opinions, interpretations, or...",
+          "url": "https://anokacounty.libcal.com/event/15954927",
+          "description": "The Anoka County Law Library Director will be at the Mississippi Library to answer legal reference questions, assist with locating legal forms, and provide referrals where appropriate. Please note that law library staff are not attorneys and cannot provide legal opinions, interpretations, or advi...",
           "sources": [
             {
               "name": "anoka-county-library-columbia-heights",
-              "url": "https://anokacounty.libcal.com/event/17910247",
+              "url": "https://anokacounty.libcal.com/event/15954927",
               "fetchedAt": "2026-12-07T15:51:23Z"
             }
           ]
@@ -7395,7 +7373,7 @@
       ]
     },
     "anoka-county-library-crooked-lake": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "df8d75fdab09",
@@ -8243,7 +8221,7 @@
       ]
     },
     "anoka-county-library-johnsville": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "bd2a5a4651cd",
@@ -9815,7 +9793,7 @@
       ]
     },
     "anoka-county-library-mississippi": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "c4e6baa30366",
@@ -11016,11 +10994,37 @@
               "fetchedAt": "2026-12-25T07:00:23Z"
             }
           ]
+        },
+        {
+          "id": "aa56bd47aaab",
+          "title": "Family Storytime with Wargo Nature Center",
+          "start": "2027-03-05T10:15:00-06:00",
+          "end": "2027-03-05T10:45:00-06:00",
+          "allDay": false,
+          "venue": "Mississippi Library",
+          "venueKey": "mississippi-library",
+          "city": "Fridley",
+          "category": "outdoors-recreation",
+          "tags": [
+            "kids",
+            "library-program",
+            "nature-program"
+          ],
+          "size": "S",
+          "url": "https://anokacounty.libcal.com/event/17642645",
+          "description": "Learn about wolves in a special collaboration with Wargo Nature Center naturalists. Share books, songs, and rhymes with your children at this storytime designed to promote school readiness in 2 to 5 year olds. Librarians, caregivers, and children will sing, talk, read, write, and play together to...",
+          "sources": [
+            {
+              "name": "anoka-county-library-mississippi",
+              "url": "https://anokacounty.libcal.com/event/17642645",
+              "fetchedAt": "2026-12-26T07:00:28Z"
+            }
+          ]
         }
       ]
     },
     "anoka-county-library-north-central": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "0d41cd7746ee",
@@ -11656,7 +11660,7 @@
       ]
     },
     "anoka-county-library-northtown": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "9408ba2af499",
@@ -14496,7 +14500,7 @@
       ]
     },
     "anoka-county-library-rum-river": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "ef92faf760a2",
@@ -16212,7 +16216,7 @@
       ]
     },
     "arbeiter-brewing": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "4337c071528a",
@@ -17034,7 +17038,7 @@
       ]
     },
     "augsburg-athletics": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "1107f265167d",
@@ -18906,7 +18910,7 @@
       ]
     },
     "bad-weather-brewing": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "fe41299d44e2",
@@ -18932,7 +18936,7 @@
       ]
     },
     "barnes-noble-blaine": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "4f8877fd413b",
@@ -19069,7 +19073,7 @@
       ]
     },
     "barnes-noble-burnsville": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "00fe7e332fdc",
@@ -19206,7 +19210,7 @@
       ]
     },
     "barnes-noble-eagan": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "8d3c5205983a",
@@ -19365,7 +19369,7 @@
       ]
     },
     "barnes-noble-eden-prairie": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "70d136ae49f0",
@@ -19390,11 +19394,11 @@
       ]
     },
     "barnes-noble-edina": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "barnes-noble-greenway-lakes": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "c5ef5e07c1af",
@@ -19551,7 +19555,7 @@
       ]
     },
     "barnes-noble-mall-of-america": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "26abddd3a078",
@@ -19622,7 +19626,7 @@
       ]
     },
     "barnes-noble-maple-grove": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "2ceac609d865",
@@ -19781,11 +19785,11 @@
       ]
     },
     "barnes-noble-maplewood": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "barnes-noble-minnetonka": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "a6a7147fa1db",
@@ -19834,7 +19838,7 @@
       ]
     },
     "barnes-noble-roseville": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "c401373bffbf",
@@ -19859,7 +19863,7 @@
       ]
     },
     "barnes-noble-woodbury": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "4f6483e4683a",
@@ -19930,7 +19934,7 @@
       ]
     },
     "basilica-of-saint-mary": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "59363ebf69e1",
@@ -19985,7 +19989,7 @@
       ]
     },
     "bauhaus-brew-labs": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "666aa45b4169",
@@ -20141,7 +20145,7 @@
       ]
     },
     "bell-museum": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "90451f12ebc6",
@@ -20689,7 +20693,7 @@
       ]
     },
     "berlin": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "a6649277c2e4",
@@ -21962,7 +21966,7 @@
       ]
     },
     "bethel-athletics": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "2c4e8d1cabc2",
@@ -23297,57 +23301,8 @@
       ]
     },
     "carver-county-library-chanhassen": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
-        {
-          "id": "24cdf14c9b9f",
-          "title": "Thankful Storytime",
-          "start": "2026-11-25T10:30:00-06:00",
-          "end": "2026-11-25T11:00:00-06:00",
-          "allDay": false,
-          "venue": "Chanhassen Library",
-          "venueKey": "chanhassen-library",
-          "city": "Chanhassen",
-          "category": "learning-business",
-          "tags": [
-            "kids",
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://carverlib.libcal.com/event/16959384",
-          "description": "All ages with a focus on children age 2 . Children and their caregivers are invited to enjoy books about being thankful.",
-          "sources": [
-            {
-              "name": "carver-county-library-chanhassen",
-              "url": "https://carverlib.libcal.com/event/16959384",
-              "fetchedAt": "2026-12-07T15:51:23Z"
-            }
-          ]
-        },
-        {
-          "id": "5e5b89ae471b",
-          "title": "Yoga at Your Library",
-          "start": "2026-11-25T18:00:00-06:00",
-          "end": "2026-11-25T19:00:00-06:00",
-          "allDay": false,
-          "venue": "Chanhassen Library",
-          "venueKey": "chanhassen-library",
-          "city": "Chanhassen",
-          "category": "learning-business",
-          "tags": [
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://carverlib.libcal.com/event/17010670",
-          "description": "Adults. Registration recommended. Create community while making time for your well-being. Join in free weekly classes where you will learn foundational yoga, breathwork, meditation, and more, adaptable for all body types. You only need to register once for the fall series at Chanhassen Library. N...",
-          "sources": [
-            {
-              "name": "carver-county-library-chanhassen",
-              "url": "https://carverlib.libcal.com/event/17010670",
-              "fetchedAt": "2026-12-07T15:51:23Z"
-            }
-          ]
-        },
         {
           "id": "7f277abb7915",
           "title": "CHANchats: Coffee with Communities of Belonging",
@@ -25663,58 +25618,34 @@
               "fetchedAt": "2026-12-25T07:00:23Z"
             }
           ]
+        },
+        {
+          "id": "bd35579ab656",
+          "title": "CHANchats: Coffee with Communities of Belonging",
+          "start": "2027-03-27T10:00:00-05:00",
+          "end": "2027-03-27T11:00:00-05:00",
+          "allDay": false,
+          "venue": "Chanhassen Library",
+          "venueKey": "chanhassen-library",
+          "city": "Chanhassen",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://carverlib.libcal.com/event/16967366",
+          "description": "Adults. Drop in to meet members of your community and learn about this local initiative at this weekly gathering. Gather at the tables inside next to the Chanhassen Library entrance. BYOC (Bring Your Own Coffee). On the second Saturday of each month, coffee and refreshments are provided in the la...",
+          "sources": [
+            {
+              "name": "carver-county-library-chanhassen",
+              "url": "https://carverlib.libcal.com/event/16967366",
+              "fetchedAt": "2026-12-26T07:00:28Z"
+            }
+          ]
         }
       ]
     },
     "carver-county-library-chaska": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
-        {
-          "id": "d1b812babaa8",
-          "title": "Welcome Wednesday",
-          "start": "2026-11-25",
-          "allDay": true,
-          "venue": "Chaska Library",
-          "venueKey": "chaska-library",
-          "city": "Chaska",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://carverlib.libcal.com/event/16971436",
-          "description": "All ages. Join us for self-directed themed activities – new on Wednesdays but available all week. Ongoing during open hours.",
-          "sources": [
-            {
-              "name": "carver-county-library-chaska",
-              "url": "https://carverlib.libcal.com/event/16971436",
-              "fetchedAt": "2026-12-07T15:51:23Z"
-            }
-          ]
-        },
-        {
-          "id": "90cc0f3b1791",
-          "title": "Thankful Storytime",
-          "start": "2026-11-25T10:30:00-06:00",
-          "end": "2026-11-25T11:00:00-06:00",
-          "allDay": false,
-          "venue": "Chaska Library",
-          "venueKey": "chaska-library",
-          "city": "Chaska",
-          "category": "learning-business",
-          "tags": [
-            "kids",
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://carverlib.libcal.com/event/16962417",
-          "description": "All ages with a focus on children age 2 . Children and their caregivers are invited to enjoy books about being thankful.",
-          "sources": [
-            {
-              "name": "carver-county-library-chaska",
-              "url": "https://carverlib.libcal.com/event/16962417",
-              "fetchedAt": "2026-12-07T15:51:23Z"
-            }
-          ]
-        },
         {
           "id": "d1c18e9d265f",
           "title": "Welcome Wednesday",
@@ -27876,37 +27807,37 @@
               "fetchedAt": "2026-12-24T07:00:18Z"
             }
           ]
-        }
-      ]
-    },
-    "carver-county-library-victoria": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
-      "events": [
+        },
         {
-          "id": "7b5bed0483ca",
-          "title": "Toddler Storytime",
-          "start": "2026-11-25T10:30:00-06:00",
-          "end": "2026-11-25T11:00:00-06:00",
+          "id": "c83194de00c3",
+          "title": "Family Storytime",
+          "start": "2027-03-25T10:30:00-05:00",
+          "end": "2027-03-25T11:00:00-05:00",
           "allDay": false,
-          "venue": "Victoria Library",
-          "venueKey": "victoria-library",
-          "city": "Victoria",
+          "venue": "Chaska Library",
+          "venueKey": "chaska-library",
+          "city": "Chaska",
           "category": "learning-business",
           "tags": [
             "kids",
             "library-program"
           ],
           "size": "S",
-          "url": "https://carverlib.libcal.com/event/16940058",
-          "description": "Recommended for ages 18-36 months. Toddlers and their caregivers are welcome to join us for 20 minutes of action-packed fun with stories, rhymes, fingerplays, and musical movement for this busy age group. Come shake your sillies out with us!",
+          "url": "https://carverlib.libcal.com/event/17604059",
+          "description": "All ages with a focus on children age 2 . Children, parents and their caregivers are invited to come and share 30 minutes of stories, music and movement that encourage the development of early literacy skills.",
           "sources": [
             {
-              "name": "carver-county-library-victoria",
-              "url": "https://carverlib.libcal.com/event/16940058",
-              "fetchedAt": "2026-12-07T15:51:23Z"
+              "name": "carver-county-library-chaska",
+              "url": "https://carverlib.libcal.com/event/17604059",
+              "fetchedAt": "2026-12-26T07:00:28Z"
             }
           ]
-        },
+        }
+      ]
+    },
+    "carver-county-library-victoria": {
+      "fetchedAt": "2026-12-26T07:00:28Z",
+      "events": [
         {
           "id": "f12b5014195c",
           "title": "Family Storytime",
@@ -28696,55 +28627,8 @@
       ]
     },
     "carver-county-library-waconia": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
-        {
-          "id": "222c16d2003a",
-          "title": "Thankful Storytime",
-          "start": "2026-11-25T10:30:00-06:00",
-          "end": "2026-11-25T11:00:00-06:00",
-          "allDay": false,
-          "venue": "Waconia Library",
-          "venueKey": "waconia-library",
-          "city": "Waconia",
-          "category": "learning-business",
-          "tags": [
-            "kids",
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://carverlib.libcal.com/event/16940305",
-          "description": "All ages with a focus on children age 2 . Children and their caregivers are invited to enjoy books about being thankful.",
-          "sources": [
-            {
-              "name": "carver-county-library-waconia",
-              "url": "https://carverlib.libcal.com/event/16940305",
-              "fetchedAt": "2026-12-07T15:51:23Z"
-            }
-          ]
-        },
-        {
-          "id": "1c2b728295ba",
-          "title": "Wednesday Whimsy",
-          "start": "2026-11-25T11:00:00-06:00",
-          "end": "2026-11-25T17:00:00-06:00",
-          "allDay": false,
-          "venue": "Waconia Library",
-          "venueKey": "waconia-library",
-          "city": "Waconia",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://carverlib.libcal.com/event/16940414",
-          "description": "All ages. Join us for self-directed themed activities.",
-          "sources": [
-            {
-              "name": "carver-county-library-waconia",
-              "url": "https://carverlib.libcal.com/event/16940414",
-              "fetchedAt": "2026-12-07T15:51:23Z"
-            }
-          ]
-        },
         {
           "id": "7f76fc145f3c",
           "title": "Tails for Reading",
@@ -31106,11 +30990,60 @@
               "fetchedAt": "2026-12-25T07:00:23Z"
             }
           ]
+        },
+        {
+          "id": "2711ecc55c48",
+          "title": "ECFE on Wheels March Session",
+          "start": "2027-03-25T11:30:00-05:00",
+          "end": "2027-03-25T12:15:00-05:00",
+          "allDay": false,
+          "venue": "Waconia Library",
+          "venueKey": "waconia-library",
+          "city": "Waconia",
+          "category": "learning-business",
+          "tags": [
+            "kids"
+          ],
+          "size": "S",
+          "url": "https://carverlib.libcal.com/event/17705464",
+          "description": "Birth to age 5. Registration for each child per monthly session is required. Parent/guardian needs to stay with children. Parent education staff provides a free ECFE experience for families, caregivers, and children. There will be circle time, songs, an art activity, and a literacy take home proj...",
+          "sources": [
+            {
+              "name": "carver-county-library-waconia",
+              "url": "https://carverlib.libcal.com/event/17705464",
+              "fetchedAt": "2026-12-26T07:00:28Z"
+            }
+          ]
+        },
+        {
+          "id": "db8dccec5528",
+          "title": "Family Storytime",
+          "start": "2027-03-26T10:30:00-05:00",
+          "end": "2027-03-26T11:00:00-05:00",
+          "allDay": false,
+          "venue": "Waconia Library",
+          "venueKey": "waconia-library",
+          "city": "Waconia",
+          "category": "learning-business",
+          "tags": [
+            "kids",
+            "library-program"
+          ],
+          "size": "S",
+          "url": "https://carverlib.libcal.com/event/17535299",
+          "description": "All ages with a focus on children age 2 . Children, parents and their caregivers are invited to come and share 30 minutes of stories, music and movement that encourage the development of early literacy skills.",
+          "sources": [
+            {
+              "name": "carver-county-library-waconia",
+              "url": "https://carverlib.libcal.com/event/17535299",
+              "fetchedAt": "2026-12-26T07:00:28Z"
+            }
+          ]
         }
       ]
     },
     "casket-arts": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "ea0aceafa545",
@@ -31159,7 +31092,7 @@
       ]
     },
     "cedar-cultural-center": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "a5265c0cc323",
@@ -32428,7 +32361,7 @@
       ]
     },
     "central-lutheran-church": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "173bd4f5e312",
@@ -32460,187 +32393,8 @@
       ]
     },
     "century-college": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
-        {
-          "id": "68f437728be6",
-          "title": "Theatre Performance: Sweeney Todd",
-          "start": "2026-11-08T14:00:00-06:00",
-          "end": "2026-11-08T15:00:00-06:00",
-          "allDay": false,
-          "venue": "Century College",
-          "venueKey": "century-college",
-          "city": "White Bear Lake",
-          "category": "performing-arts",
-          "tags": [],
-          "size": "M",
-          "url": "https://calendar.century.edu/community/event/10287-theatre-performance-sweeney-todd",
-          "sources": [
-            {
-              "name": "century-college",
-              "url": "https://calendar.century.edu/community/event/10287-theatre-performance-sweeney-todd",
-              "fetchedAt": "2026-12-24T07:00:18Z"
-            }
-          ]
-        },
-        {
-          "id": "f6a005f87c74",
-          "title": "Free Movie Screening - How to Rob a Bank",
-          "start": "2026-11-09T19:00:00-06:00",
-          "end": "2026-11-09T20:00:00-06:00",
-          "allDay": false,
-          "venue": "Century College",
-          "venueKey": "century-college",
-          "city": "White Bear Lake",
-          "category": "arts-culture",
-          "tags": [
-            "film"
-          ],
-          "size": "S",
-          "url": "https://calendar.century.edu/employee/event/10302-free-movie-screening-how-to-rob-a-bank",
-          "description": "GET PASSES (https://mgmscreenings.com/movie_landing/QkFOS2NlbnR1cnk%253D)",
-          "sources": [
-            {
-              "name": "century-college",
-              "url": "https://calendar.century.edu/employee/event/10302-free-movie-screening-how-to-rob-a-bank",
-              "fetchedAt": "2026-12-24T07:00:18Z"
-            }
-          ]
-        },
-        {
-          "id": "f6a005f87c74",
-          "title": "Free Movie Screening - How to Rob a Bank",
-          "start": "2026-11-09T19:00:00-06:00",
-          "end": "2026-11-09T20:00:00-06:00",
-          "allDay": false,
-          "venue": "Century College",
-          "venueKey": "century-college",
-          "city": "White Bear Lake",
-          "category": "arts-culture",
-          "tags": [
-            "film"
-          ],
-          "size": "S",
-          "url": "https://calendar.century.edu/student/event/10306-free-movie-screening-how-to-rob-a-bank",
-          "description": "Open to Students, Staff, and Faculty",
-          "sources": [
-            {
-              "name": "century-college",
-              "url": "https://calendar.century.edu/student/event/10306-free-movie-screening-how-to-rob-a-bank",
-              "fetchedAt": "2026-12-24T07:00:18Z"
-            }
-          ]
-        },
-        {
-          "id": "53a03a057bf2",
-          "title": "Theatre Performance: Sweeney Todd",
-          "start": "2026-11-12T19:00:00-06:00",
-          "end": "2026-11-12T20:00:00-06:00",
-          "allDay": false,
-          "venue": "Century College",
-          "venueKey": "century-college",
-          "city": "White Bear Lake",
-          "category": "performing-arts",
-          "tags": [],
-          "size": "M",
-          "url": "https://calendar.century.edu/community/event/10286-theatre-performance-sweeney-todd",
-          "sources": [
-            {
-              "name": "century-college",
-              "url": "https://calendar.century.edu/community/event/10286-theatre-performance-sweeney-todd",
-              "fetchedAt": "2026-12-24T07:00:18Z"
-            }
-          ]
-        },
-        {
-          "id": "fdc15094c03e",
-          "title": "Theatre Performance: Sweeney Todd",
-          "start": "2026-11-15T14:00:00-06:00",
-          "end": "2026-11-15T15:00:00-06:00",
-          "allDay": false,
-          "venue": "Century College",
-          "venueKey": "century-college",
-          "city": "White Bear Lake",
-          "category": "performing-arts",
-          "tags": [],
-          "size": "M",
-          "url": "https://calendar.century.edu/community/event/10288-theatre-performance-sweeney-todd",
-          "sources": [
-            {
-              "name": "century-college",
-              "url": "https://calendar.century.edu/community/event/10288-theatre-performance-sweeney-todd",
-              "fetchedAt": "2026-12-24T07:00:18Z"
-            }
-          ]
-        },
-        {
-          "id": "f638ab0f3e79",
-          "title": "Winter Concert Band Performance",
-          "start": "2026-11-20T19:30:00-06:00",
-          "end": "2026-11-20T21:30:00-06:00",
-          "allDay": false,
-          "venue": "Century College",
-          "venueKey": "century-college",
-          "city": "White Bear Lake",
-          "category": "music",
-          "tags": [
-            "concert"
-          ],
-          "size": "M",
-          "url": "https://calendar.century.edu/community/event/10039-winter-concert-band-performance",
-          "sources": [
-            {
-              "name": "century-college",
-              "url": "https://calendar.century.edu/community/event/10039-winter-concert-band-performance",
-              "fetchedAt": "2026-12-24T07:00:18Z"
-            }
-          ]
-        },
-        {
-          "id": "b229601c4185",
-          "title": "Train Show",
-          "start": "2026-11-21T09:00:00-06:00",
-          "end": "2026-11-21T15:00:00-06:00",
-          "allDay": false,
-          "venue": "Century College",
-          "venueKey": "century-college",
-          "city": "White Bear Lake",
-          "category": "performing-arts",
-          "tags": [],
-          "size": "M",
-          "url": "https://calendar.century.edu/community/event/10069-train-show",
-          "sources": [
-            {
-              "name": "century-college",
-              "url": "https://calendar.century.edu/community/event/10069-train-show",
-              "fetchedAt": "2026-12-24T07:00:18Z"
-            }
-          ]
-        },
-        {
-          "id": "9b3d4fd59649",
-          "title": "Fall Chamber Orchestra Concert",
-          "start": "2026-11-21T14:00:00-06:00",
-          "end": "2026-11-21T16:00:00-06:00",
-          "allDay": false,
-          "venue": "Century College",
-          "venueKey": "century-college",
-          "city": "White Bear Lake",
-          "category": "music",
-          "tags": [
-            "concert",
-            "symphony"
-          ],
-          "size": "M",
-          "url": "https://calendar.century.edu/community/event/10066-fall-chamber-orchestra-concert",
-          "sources": [
-            {
-              "name": "century-college",
-              "url": "https://calendar.century.edu/community/event/10066-fall-chamber-orchestra-concert",
-              "fetchedAt": "2026-12-24T07:00:18Z"
-            }
-          ]
-        },
         {
           "id": "fe4ea6e85233",
           "title": "Winter Choir Concert",
@@ -32688,11 +32442,34 @@
               "fetchedAt": "2026-12-07T15:51:23Z"
             }
           ]
+        },
+        {
+          "id": "01c9efc78cfe",
+          "title": "Spring Concert Band Performance",
+          "start": "2027-05-08T19:30:00-05:00",
+          "end": "2027-05-08T21:30:00-05:00",
+          "allDay": false,
+          "venue": "Century College",
+          "venueKey": "century-college",
+          "city": "White Bear Lake",
+          "category": "music",
+          "tags": [
+            "concert"
+          ],
+          "size": "M",
+          "url": "https://calendar.century.edu/community/event/10040-spring-concert-band-performance",
+          "sources": [
+            {
+              "name": "century-college",
+              "url": "https://calendar.century.edu/community/event/10040-spring-concert-band-performance",
+              "fetchedAt": "2026-12-26T07:00:28Z"
+            }
+          ]
         }
       ]
     },
     "cities-97-calendar": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "aedbd4ce18c3",
@@ -32999,19 +32776,19 @@
       ]
     },
     "city-of-andover": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "city-of-anoka": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "city-of-apple-valley": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "city-of-arden-hills": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "city-of-blaine": {
@@ -34820,7 +34597,7 @@
       ]
     },
     "city-of-brooklyn-park": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "e1ff04365c25",
@@ -35162,7 +34939,7 @@
       ]
     },
     "city-of-burnsville": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "a81e2f5ac9bd",
@@ -35559,11 +35336,11 @@
       ]
     },
     "city-of-carver": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "city-of-champlin": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "774e6a8e2819",
@@ -35591,19 +35368,19 @@
       ]
     },
     "city-of-chaska": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "city-of-coon-rapids": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "city-of-cottage-grove": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "city-of-eagan": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "8e6184a79ee8",
@@ -40777,11 +40554,11 @@
       ]
     },
     "city-of-excelsior": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "city-of-falcon-heights": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "92122361b8d9",
@@ -40807,7 +40584,7 @@
       ]
     },
     "city-of-farmington": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "79c603b36a24",
@@ -40833,51 +40610,51 @@
       ]
     },
     "city-of-forest-lake": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "city-of-golden-valley": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "city-of-hopkins": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "city-of-inver-grove-heights": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "city-of-lake-elmo": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "city-of-lakeville": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "city-of-le-sueur": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "city-of-little-canada": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "city-of-mahtomedi": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "city-of-maple-grove": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "city-of-maplewood": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "city-of-mendota-heights": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "ee1e1c22afb8",
@@ -40989,11 +40766,11 @@
       ]
     },
     "city-of-north-st-paul": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "city-of-oakdale": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "bbfbd5f225df",
@@ -41040,7 +40817,7 @@
       ]
     },
     "city-of-prior-lake": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "a157f965479d",
@@ -41419,43 +41196,43 @@
       ]
     },
     "city-of-richfield": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "city-of-robbinsdale": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "city-of-rogers": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "city-of-rosemount": {
-      "fetchedAt": "2026-12-24T07:00:18Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "city-of-roseville": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "city-of-stillwater": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "city-of-vadnais-heights": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "city-of-waconia": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "city-of-wayzata": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "city-of-west-st-paul": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "48428220bfc4",
@@ -41483,11 +41260,11 @@
       ]
     },
     "city-of-white-bear-lake": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "comedy-corner-underground": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "5960ccbe24b4",
@@ -42699,7 +42476,7 @@
       ]
     },
     "concordia-st-paul": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "7e888628f0a2",
@@ -42955,7 +42732,7 @@
       ]
     },
     "concordia-st-paul-athletics": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "256a366ac47d",
@@ -44292,7 +44069,7 @@
       ]
     },
     "dakota-county-library-farmington": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "6b7ef7b5f936",
@@ -45787,7 +45564,7 @@
       ]
     },
     "dakota-county-library-galaxie": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "60034d63bf9b",
@@ -47292,80 +47069,62 @@
               "fetchedAt": "2026-12-20T06:05:01Z"
             }
           ]
+        },
+        {
+          "id": "ff84261e5cc9",
+          "title": "Storytime for 2s–6s",
+          "start": "2027-02-16T09:30:00-06:00",
+          "end": "2027-02-16T10:00:00-06:00",
+          "allDay": false,
+          "venue": "Galaxie Library",
+          "venueKey": "galaxie-library",
+          "city": "Apple Valley",
+          "category": "learning-business",
+          "tags": [
+            "kids",
+            "library-program"
+          ],
+          "size": "S",
+          "url": "https://dakotacountylibrary.libcal.com/event/17726395",
+          "description": "Read, play, sing, talk and write together with Dakota County children's librarians. Enjoy stories and participate in activities to develop early literacy skills. For children ages 2 and older with their caregivers. Siblings welcome.",
+          "sources": [
+            {
+              "name": "dakota-county-library-galaxie",
+              "url": "https://dakotacountylibrary.libcal.com/event/17726395",
+              "fetchedAt": "2026-12-26T07:00:28Z"
+            }
+          ]
+        },
+        {
+          "id": "ff84261e5cc9",
+          "title": "Storytime for 2s–6s",
+          "start": "2027-02-16T10:30:00-06:00",
+          "end": "2027-02-16T11:00:00-06:00",
+          "allDay": false,
+          "venue": "Galaxie Library",
+          "venueKey": "galaxie-library",
+          "city": "Apple Valley",
+          "category": "learning-business",
+          "tags": [
+            "kids",
+            "library-program"
+          ],
+          "size": "S",
+          "url": "https://dakotacountylibrary.libcal.com/event/17726407",
+          "description": "Read, play, sing, talk and write together with Dakota County children's librarians. Enjoy stories and participate in activities to develop early literacy skills. For children ages 2 and older with their caregivers. Siblings welcome.",
+          "sources": [
+            {
+              "name": "dakota-county-library-galaxie",
+              "url": "https://dakotacountylibrary.libcal.com/event/17726407",
+              "fetchedAt": "2026-12-26T07:00:28Z"
+            }
+          ]
         }
       ]
     },
     "dakota-county-library-heritage": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
-        {
-          "id": "47a7b7ba9273",
-          "title": "Ask a Sewing Mentor",
-          "start": "2026-11-25T15:00:00-06:00",
-          "end": "2026-11-25T15:30:00-06:00",
-          "allDay": false,
-          "venue": "Heritage Library",
-          "venueKey": "heritage-library",
-          "city": "Lakeville",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://dakotacountylibrary.libcal.com/event/17267648",
-          "description": "Bring your sewing questions and get one-on-one time with a mentor who will help you learn how to use a sewing machine for your own needs or projects. Registration required. No prior sewing machine knowledge required. For adults and teens.",
-          "sources": [
-            {
-              "name": "dakota-county-library-heritage",
-              "url": "https://dakotacountylibrary.libcal.com/event/17267648",
-              "fetchedAt": "2026-12-07T15:51:23Z"
-            }
-          ]
-        },
-        {
-          "id": "47a7b7ba9273",
-          "title": "Ask a Sewing Mentor",
-          "start": "2026-11-25T15:30:00-06:00",
-          "end": "2026-11-25T16:00:00-06:00",
-          "allDay": false,
-          "venue": "Heritage Library",
-          "venueKey": "heritage-library",
-          "city": "Lakeville",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://dakotacountylibrary.libcal.com/event/17267619",
-          "description": "Bring your sewing questions and get one-on-one time with a mentor who will help you learn how to use a sewing machine for your own needs or projects. Registration required. No prior sewing machine knowledge required. For adults and teens.",
-          "sources": [
-            {
-              "name": "dakota-county-library-heritage",
-              "url": "https://dakotacountylibrary.libcal.com/event/17267619",
-              "fetchedAt": "2026-12-07T15:51:23Z"
-            }
-          ]
-        },
-        {
-          "id": "7e8a71648ac1",
-          "title": "Heritage Library Evening Book Discussion Group",
-          "start": "2026-11-25T18:30:00-06:00",
-          "end": "2026-11-25T19:30:00-06:00",
-          "allDay": false,
-          "venue": "Heritage Library",
-          "venueKey": "heritage-library",
-          "city": "Lakeville",
-          "category": "learning-business",
-          "tags": [
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://dakotacountylibrary.libcal.com/event/14572183",
-          "description": "Discuss a variety of great books with other members of the community. This month’s title is \"The Frozen River\" by Ariel Lawhon. New members are welcome. For adults.",
-          "sources": [
-            {
-              "name": "dakota-county-library-heritage",
-              "url": "https://dakotacountylibrary.libcal.com/event/14572183",
-              "fetchedAt": "2026-12-07T15:51:23Z"
-            }
-          ]
-        },
         {
           "id": "f7a2883bfd57",
           "title": "Storytime for Babies",
@@ -48006,7 +47765,7 @@
       ]
     },
     "dakota-county-library-inver-glen": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "b383d0bc6b2e",
@@ -48541,7 +48300,7 @@
       ]
     },
     "dakota-county-library-kaposia": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "6d68daf4c58b",
@@ -50094,11 +49853,33 @@
               "fetchedAt": "2026-12-24T07:00:18Z"
             }
           ]
+        },
+        {
+          "id": "c87c04fc5502",
+          "title": "The 2:40 Club",
+          "start": "2027-02-16T14:30:00-06:00",
+          "end": "2027-02-16T15:30:00-06:00",
+          "allDay": false,
+          "venue": "Kaposia Library",
+          "venueKey": "kaposia-library",
+          "city": "South St. Paul",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://dakotacountylibrary.libcal.com/event/17555706",
+          "description": "Join us for a fun drop-in activity featuring local organizations in South St. Paul. Presented by the South St. Paul Mayor's Youth Task Force. For youth ages 12–18.",
+          "sources": [
+            {
+              "name": "dakota-county-library-kaposia",
+              "url": "https://dakotacountylibrary.libcal.com/event/17555706",
+              "fetchedAt": "2026-12-26T07:00:28Z"
+            }
+          ]
         }
       ]
     },
     "dakota-county-library-pleasant-hill": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "8428346065e2",
@@ -51815,32 +51596,8 @@
       ]
     },
     "dakota-county-library-robert-trail": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
-        {
-          "id": "534f10558f37",
-          "title": "Storytime for Babies",
-          "start": "2026-11-25T10:00:00-06:00",
-          "end": "2026-11-25T10:30:00-06:00",
-          "allDay": false,
-          "venue": "Robert Trail Library",
-          "venueKey": "robert-trail-library",
-          "city": "Rosemount",
-          "category": "learning-business",
-          "tags": [
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://dakotacountylibrary.libcal.com/event/17024797",
-          "description": "Read, play and sing along with your young child in this interactive storytime designed for newborns and babies. For youth ages birth to age 2 with their caregivers.​",
-          "sources": [
-            {
-              "name": "dakota-county-library-robert-trail",
-              "url": "https://dakotacountylibrary.libcal.com/event/17024797",
-              "fetchedAt": "2026-12-07T15:51:23Z"
-            }
-          ]
-        },
         {
           "id": "5e4ffb1588f5",
           "title": "Waggin' Tales",
@@ -52190,33 +51947,8 @@
       ]
     },
     "dakota-county-library-wentworth": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
-        {
-          "id": "e54379707801",
-          "title": "Storytime for 2-6s",
-          "start": "2026-11-25T10:00:00-06:00",
-          "end": "2026-11-25T10:45:00-06:00",
-          "allDay": false,
-          "venue": "Wentworth Library",
-          "venueKey": "wentworth-library",
-          "city": "West St. Paul",
-          "category": "learning-business",
-          "tags": [
-            "kids",
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://dakotacountylibrary.libcal.com/event/16807210",
-          "description": "Read, play, sing, talk and write together with Dakota County children's librarians. Enjoy stories and participate in activities to develop early literacy skills. For children ages 2 and older with their caregivers. Siblings welcome.",
-          "sources": [
-            {
-              "name": "dakota-county-library-wentworth",
-              "url": "https://dakotacountylibrary.libcal.com/event/16807210",
-              "fetchedAt": "2026-12-07T15:51:23Z"
-            }
-          ]
-        },
         {
           "id": "3e30c7adcf12",
           "title": "Waggin' Tales",
@@ -53209,11 +52941,35 @@
               "fetchedAt": "2026-12-20T06:05:01Z"
             }
           ]
+        },
+        {
+          "id": "806ca675e8fb",
+          "title": "Storytime for Babies",
+          "start": "2027-02-16T10:00:00-06:00",
+          "end": "2027-02-16T10:45:00-06:00",
+          "allDay": false,
+          "venue": "Wentworth Library",
+          "venueKey": "wentworth-library",
+          "city": "West St. Paul",
+          "category": "learning-business",
+          "tags": [
+            "library-program"
+          ],
+          "size": "S",
+          "url": "https://dakotacountylibrary.libcal.com/event/16807298",
+          "description": "Read, play and sing along with your young child in this interactive storytime designed for newborns and babies. For ages birth to Age 2 with their caregivers.",
+          "sources": [
+            {
+              "name": "dakota-county-library-wentworth",
+              "url": "https://dakotacountylibrary.libcal.com/event/16807298",
+              "fetchedAt": "2026-12-26T07:00:28Z"
+            }
+          ]
         }
       ]
     },
     "dakota-county-library-wescott": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "f39e981ffcb1",
@@ -54878,16 +54634,38 @@
               "fetchedAt": "2026-12-25T07:00:23Z"
             }
           ]
+        },
+        {
+          "id": "ec2fe3afd916",
+          "title": "Feeding Your Baby",
+          "start": "2027-02-16T10:00:00-06:00",
+          "end": "2027-02-16T11:30:00-06:00",
+          "allDay": false,
+          "venue": "Wescott Library",
+          "venueKey": "wescott-library",
+          "city": "Eagan",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://dakotacountylibrary.libcal.com/event/17080794",
+          "description": "Join our international board-certified lactation consultant, a public health nurse, and other parents looking for support with feeding their babies. Share experiences with parents who are also adjusting to life with a baby. Bring your questions or come to listen. You can ask for tips on how to kn...",
+          "sources": [
+            {
+              "name": "dakota-county-library-wescott",
+              "url": "https://dakotacountylibrary.libcal.com/event/17080794",
+              "fetchedAt": "2026-12-26T07:00:28Z"
+            }
+          ]
         }
       ]
     },
     "day-block-brewing": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "4788a8632ba4",
           "title": "Minnesota Vikings Vs. Washington Commanders Pre-Game",
-          "start": "2026-12-26T12:00:00-06:00",
+          "start": "2026-12-26T14:00:00-06:00",
           "end": "2026-12-26T23:00:00-06:00",
           "allDay": false,
           "venue": "Day Block Brewing Company",
@@ -54897,7 +54675,7 @@
           "tags": [],
           "size": "S",
           "url": "https://www.dayblockbrewing.com/live-events/minnesota-vikings-vs-washington-commanders/",
-          "description": "GET DIRECTIONS SKOL Vikings! Game Day vs. the Washington Commanders This is the White out Game! Join us before the game or stick around to watch on our massive **150″ screens! We’re opening at 12 PM and are just blocks from U.S. Bank Stadium. Starting around 1 PM, enjoy our game-day lunch buffet...",
+          "description": "GET DIRECTIONS SKOL Vikings! Game Day vs. the Washington Commanders This is the White out Game! Join us before the game or stick around to watch on our massive **150″ screens! We’re opening at 2 PM and are just blocks from U.S. Bank Stadium. Starting around 2:15 PM, enjoy our game-day lunch buffe...",
           "location": {
             "lat": 44.975381626341,
             "lon": -93.253111996286,
@@ -55334,7 +55112,7 @@
       ]
     },
     "dodge-nature-center": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "2310721d5745",
@@ -55362,31 +55140,6 @@
               "name": "dodge-nature-center",
               "url": "https://www.dodgenaturecenter.org/event/storytime-on-the-trails-everybody-sleeps",
               "fetchedAt": "2026-12-22T01:38:30Z"
-            }
-          ]
-        },
-        {
-          "id": "f81f23e21971",
-          "title": "Offices Closed – Trails Open",
-          "start": "2026-12-24",
-          "end": "2026-12-25",
-          "allDay": true,
-          "venue": "Main Property, Main Office Entrance",
-          "venueKey": "main-property-main-office-entrance",
-          "city": "West St. Paul",
-          "category": "outdoors-recreation",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.dodgenaturecenter.org/event/offices-closed-trails-open-holidays-2026",
-          "description": "Dodge buildings and offices will be closed for the holiday. Trails are open during daylight hours for you to hike and explore!",
-          "location": {
-            "address": "365 Marie Avenue W, West St. Paul, MN 55118"
-          },
-          "sources": [
-            {
-              "name": "dodge-nature-center",
-              "url": "https://www.dodgenaturecenter.org/event/offices-closed-trails-open-holidays-2026",
-              "fetchedAt": "2026-12-06T16:33:14Z"
             }
           ]
         },
@@ -57104,7 +56857,7 @@
       ]
     },
     "dunwoody-college": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "a50e7498759d",
@@ -57402,7 +57155,7 @@
       ]
     },
     "east-bank-neighborhoods": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "40a5d85d1f92",
@@ -57474,35 +57227,8 @@
       ]
     },
     "east-side-freedom-library": {
-      "fetchedAt": "2026-12-24T07:00:18Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
-        {
-          "id": "15b0e2fefa4d",
-          "title": "TRILINGUA CINEMA presents: Sami Blood",
-          "start": "2026-12-25T20:15:00-06:00",
-          "end": "2026-12-25T22:05:00-06:00",
-          "allDay": false,
-          "venue": "East Side Freedom Library",
-          "venueKey": "east-side-freedom-library",
-          "city": "Saint Paul",
-          "category": "arts-culture",
-          "tags": [
-            "film"
-          ],
-          "size": "S",
-          "url": "https://eastsidefreedomlibrary.org/event/trilingua-cinema-presents-sami-blood/",
-          "description": "Elle Marja, 14, is a reindeer-breeding Sami girl. Exposed to the racism of the 1930s and phrenological examinations at her boarding school, she starts dreaming of another life. To achieve this other life she has to become someone else and break all ties with her family and culture. Director: Aman...",
-          "location": {
-            "address": "1105 Greenbrier St, Saint Paul, MN 55106"
-          },
-          "sources": [
-            {
-              "name": "east-side-freedom-library",
-              "url": "https://eastsidefreedomlibrary.org/event/trilingua-cinema-presents-sami-blood/",
-              "fetchedAt": "2026-12-10T06:07:40Z"
-            }
-          ]
-        },
         {
           "id": "47d2649d8dd2",
           "title": "TRILINGUA CINEMA presents: Nuisance Bear",
@@ -57560,7 +57286,7 @@
       ]
     },
     "eat-my-words": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "24da2a06bf68",
@@ -57628,29 +57354,8 @@
       ]
     },
     "elm-creek-brewing": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
-        {
-          "id": "ae14f6e2a6d2",
-          "title": "SEEK Sunday",
-          "start": "2026-11-01T11:00:00-06:00",
-          "end": "2026-11-01T21:00:00-06:00",
-          "allDay": false,
-          "venue": "Elm Creek Brewing",
-          "venueKey": "elm-creek-brewing",
-          "city": "Champlin",
-          "category": "food-drink",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.elmcreekbrewing.com/events/d5kk69msrhee354-fepf4-chdzm-wzfaf-s738d-rr5c8-7hrls-z5c23-7yd86-mdlfb-4gsy6-kj4ya-awz3x-2bhrf-ad8rd-38d3e-j8f98",
-          "sources": [
-            {
-              "name": "elm-creek-brewing",
-              "url": "https://www.elmcreekbrewing.com/events/d5kk69msrhee354-fepf4-chdzm-wzfaf-s738d-rr5c8-7hrls-z5c23-7yd86-mdlfb-4gsy6-kj4ya-awz3x-2bhrf-ad8rd-38d3e-j8f98",
-              "fetchedAt": "2026-12-06T21:32:26Z"
-            }
-          ]
-        },
         {
           "id": "996b6e687d21",
           "title": "Trivia Night",
@@ -58312,7 +58017,7 @@
       ]
     },
     "gopher-athletics": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "6e8d775192c0",
@@ -59753,7 +59458,7 @@
       ]
     },
     "grand-casino-arena": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "0914b8a41b18",
@@ -60969,7 +60674,7 @@
       ]
     },
     "gtcys": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "afcb4f6869ab",
@@ -62188,7 +61893,7 @@
       ]
     },
     "hamline-athletics": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "fa881003d361",
@@ -64036,11 +63741,11 @@
       ]
     },
     "hennepin-history-museum": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "hmong-museum": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "c26dd53931d9",
@@ -64245,11 +63950,11 @@
       ]
     },
     "hopkins-center-for-the-arts": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "k102-calendar": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "c7f585fca614",
@@ -64585,7 +64290,7 @@
       ]
     },
     "kdwb-calendar": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "84094e30a3b1",
@@ -64821,7 +64526,7 @@
       ]
     },
     "kfan-calendar": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "aedbd4ce18c3",
@@ -65263,7 +64968,7 @@
       ]
     },
     "kool-108-calendar": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "c7f585fca614",
@@ -65503,7 +65208,7 @@
       ]
     },
     "lake-city-chamber": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "6941dffd1423",
@@ -65530,7 +65235,7 @@
       ]
     },
     "lakewood-cemetery": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "ea3787e7f9e4",
@@ -65804,7 +65509,7 @@
       ]
     },
     "landmark-center": {
-      "fetchedAt": "2026-12-24T07:00:18Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "9ac2bc53c7f0",
@@ -66898,7 +66603,7 @@
       ]
     },
     "loppet-foundation": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "c5ea98467461",
@@ -67197,7 +66902,7 @@
       ]
     },
     "lower-northeast-neighborhoods-association": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "52babc3bcd5f",
@@ -67228,7 +66933,7 @@
       ]
     },
     "lyndale-neighborhood-association": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "dee777642a15",
@@ -67732,7 +67437,7 @@
       ]
     },
     "macalester-athletics": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "27b059bc50a2",
@@ -68829,32 +68534,8 @@
       ]
     },
     "macalester-events": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
-        {
-          "id": "1f1675cc2263",
-          "title": "Engaging Cinema Mystery Screening",
-          "start": "2026-12-08T17:00:00-06:00",
-          "end": "2026-12-08T20:00:00-06:00",
-          "allDay": false,
-          "venue": "Macalester College",
-          "venueKey": "macalester-college",
-          "city": "Saint Paul",
-          "category": "arts-culture",
-          "tags": [
-            "film"
-          ],
-          "size": "S",
-          "url": "https://events.macalester.edu/event/18282-engaging-cinema-mystery-screening",
-          "description": "The students of Engaging Cinema, a first year course in the Media and Cultural Studies Department, cordially invite you to a film screening. This event will be the culmination of a semester spent exploring the conventional ways that we watch and engage cinema (and how we might engage it different...",
-          "sources": [
-            {
-              "name": "macalester-events",
-              "url": "https://events.macalester.edu/event/18282-engaging-cinema-mystery-screening",
-              "fetchedAt": "2026-12-22T06:05:25Z"
-            }
-          ]
-        },
         {
           "id": "49561bf9a596",
           "title": "Jazz and Popular Music Combos Concert",
@@ -69050,325 +68731,11 @@
               "fetchedAt": "2026-12-07T15:51:23Z"
             }
           ]
-        },
-        {
-          "id": "43f65f68e067",
-          "title": "Orchestra Concerto Concert",
-          "start": "2027-03-06T20:00:00-06:00",
-          "end": "2027-03-06T21:00:00-06:00",
-          "allDay": false,
-          "venue": "Macalester College",
-          "venueKey": "macalester-college",
-          "city": "Saint Paul",
-          "category": "music",
-          "tags": [
-            "concert",
-            "symphony"
-          ],
-          "size": "M",
-          "url": "https://events.macalester.edu/event/18218-orchestra-concerto-concert",
-          "description": "Winners of the 2027 Concerto Competition perform with the Macalester Orchestra, under the direction of Chi-Chi Bestmann. The performance can be live-streamed here: https://video.ibm.com/channel/macalester-music-department.",
-          "sources": [
-            {
-              "name": "macalester-events",
-              "url": "https://events.macalester.edu/event/18218-orchestra-concerto-concert",
-              "fetchedAt": "2026-12-22T06:05:25Z"
-            }
-          ]
-        },
-        {
-          "id": "7f7071cc3d75",
-          "title": "MacJazz Concert",
-          "start": "2027-03-07T19:00:00-06:00",
-          "end": "2027-03-07T20:30:00-06:00",
-          "allDay": false,
-          "venue": "Macalester College",
-          "venueKey": "macalester-college",
-          "city": "Saint Paul",
-          "category": "music",
-          "tags": [
-            "concert"
-          ],
-          "size": "M",
-          "url": "https://events.macalester.edu/event/18219-macjazz-concert",
-          "description": "MacJazz performs under the direction of David Milne. The performance can be live-streamed here: https://video.ibm.com/channel/macalester-music-department.",
-          "sources": [
-            {
-              "name": "macalester-events",
-              "url": "https://events.macalester.edu/event/18219-macjazz-concert",
-              "fetchedAt": "2026-12-22T06:05:25Z"
-            }
-          ]
-        },
-        {
-          "id": "6806880890e8",
-          "title": "Featured Artist: Faculty and Guest Artist Recital with Natalia Moiseeva and Ivan Konev",
-          "start": "2027-03-24T20:00:00-05:00",
-          "end": "2027-03-24T21:30:00-05:00",
-          "allDay": false,
-          "venue": "Macalester College",
-          "venueKey": "macalester-college",
-          "city": "Saint Paul",
-          "category": "music",
-          "tags": [
-            "symphony"
-          ],
-          "size": "M",
-          "url": "https://events.macalester.edu/event/17544-featured-artist-faculty-and-guest-artist-recital-with-",
-          "description": "Macalester faculty violinist Natalia Moiseeva is joined by a guest pianist Ivan Konev (University of Wisconsin River Falls) for a dynamic evening of music by Richard Strauss, Mieczysław Weinberg, and Kevin Puts. Music of Weinberg is largely unknown in the West, yet it is considered one of the 20t...",
-          "sources": [
-            {
-              "name": "macalester-events",
-              "url": "https://events.macalester.edu/event/17544-featured-artist-faculty-and-guest-artist-recital-with-",
-              "fetchedAt": "2026-12-22T06:05:25Z"
-            }
-          ]
-        },
-        {
-          "id": "a1c3a9b933e0",
-          "title": "Thursday Noon Recital",
-          "start": "2027-03-25T12:00:00-05:00",
-          "end": "2027-03-25T13:00:00-05:00",
-          "allDay": false,
-          "venue": "Macalester College",
-          "venueKey": "macalester-college",
-          "city": "Saint Paul",
-          "category": "music",
-          "tags": [
-            "symphony"
-          ],
-          "size": "M",
-          "url": "https://events.macalester.edu/event/18243-thursday-noon-recital",
-          "description": "Music majors and minors perform in this free, noon-time concert. The performance can be live-streamed here: https://video.ibm.com/channel/macalester-music-department.",
-          "sources": [
-            {
-              "name": "macalester-events",
-              "url": "https://events.macalester.edu/event/18243-thursday-noon-recital",
-              "fetchedAt": "2026-12-22T06:05:25Z"
-            }
-          ]
-        },
-        {
-          "id": "f6c9da040266",
-          "title": "Max Chang Honors Recital",
-          "start": "2027-03-26T20:00:00-05:00",
-          "end": "2027-03-26T21:00:00-05:00",
-          "allDay": false,
-          "venue": "Macalester College",
-          "venueKey": "macalester-college",
-          "city": "Saint Paul",
-          "category": "music",
-          "tags": [
-            "symphony"
-          ],
-          "size": "M",
-          "url": "https://events.macalester.edu/event/18221-max-chang-honors-recital",
-          "description": "Max Chang (violin) presents his senior honors project in composition. The performance can be live-streamed here: https://video.ibm.com/channel/macalester-music-department.",
-          "sources": [
-            {
-              "name": "macalester-events",
-              "url": "https://events.macalester.edu/event/18221-max-chang-honors-recital",
-              "fetchedAt": "2026-12-22T06:05:25Z"
-            }
-          ]
-        },
-        {
-          "id": "52344d5977dc",
-          "title": "Max Chang Senior Capstone Recital",
-          "start": "2027-04-09T20:00:00-05:00",
-          "end": "2027-04-09T21:00:00-05:00",
-          "allDay": false,
-          "venue": "Macalester College",
-          "venueKey": "macalester-college",
-          "city": "Saint Paul",
-          "category": "music",
-          "tags": [
-            "symphony"
-          ],
-          "size": "M",
-          "url": "https://events.macalester.edu/event/18236-max-chang-senior-capstone-recital",
-          "description": "Max Chang (violin) presents his senior capstone. The performance can be live-streamed here: https://video.ibm.com/channel/macalester-music-department.",
-          "sources": [
-            {
-              "name": "macalester-events",
-              "url": "https://events.macalester.edu/event/18236-max-chang-senior-capstone-recital",
-              "fetchedAt": "2026-12-22T06:05:25Z"
-            }
-          ]
-        },
-        {
-          "id": "1cc0878b76d0",
-          "title": "Jazz and Popular Music Combos Concert",
-          "start": "2027-04-26T20:00:00-05:00",
-          "end": "2027-04-26T21:30:00-05:00",
-          "allDay": false,
-          "venue": "Macalester College",
-          "venueKey": "macalester-college",
-          "city": "Saint Paul",
-          "category": "music",
-          "tags": [
-            "concert"
-          ],
-          "size": "M",
-          "url": "https://events.macalester.edu/event/18234-jazz-and-popular-music-combos-concert",
-          "description": "Jazz and Popular Music Combos perform, coached by Pete Hennig. The performance can be live-streamed here: https://video.ibm.com/channel/macalester-music-department.",
-          "sources": [
-            {
-              "name": "macalester-events",
-              "url": "https://events.macalester.edu/event/18234-jazz-and-popular-music-combos-concert",
-              "fetchedAt": "2026-12-22T06:05:25Z"
-            }
-          ]
-        },
-        {
-          "id": "16877bb9c8ab",
-          "title": "Orchestra Concert",
-          "start": "2027-04-30T20:00:00-05:00",
-          "end": "2027-04-30T21:30:00-05:00",
-          "allDay": false,
-          "venue": "Macalester College",
-          "venueKey": "macalester-college",
-          "city": "Saint Paul",
-          "category": "music",
-          "tags": [
-            "concert",
-            "symphony"
-          ],
-          "size": "M",
-          "url": "https://events.macalester.edu/event/18235-orchestra-concert",
-          "description": "The Symphony Orchestra performs under the direction of Chi-Chi Bestmann. The performance can be live-streamed here: https://video.ibm.com/channel/macalester-music-department.",
-          "sources": [
-            {
-              "name": "macalester-events",
-              "url": "https://events.macalester.edu/event/18235-orchestra-concert",
-              "fetchedAt": "2026-12-22T06:05:25Z"
-            }
-          ]
-        },
-        {
-          "id": "9f44a90ccc68",
-          "title": "African Music Ensemble Concert",
-          "start": "2027-05-01T19:00:00-05:00",
-          "end": "2027-05-01T21:30:00-05:00",
-          "allDay": false,
-          "venue": "Macalester College",
-          "venueKey": "macalester-college",
-          "city": "Saint Paul",
-          "category": "music",
-          "tags": [
-            "concert"
-          ],
-          "size": "M",
-          "url": "https://events.macalester.edu/event/18222-african-music-ensemble-concert",
-          "description": "The African Music Ensemble performs under the direction of Sowah Mensah. The performance can be live-streamed here: https://video.ibm.com/channel/macalester-music-department.",
-          "sources": [
-            {
-              "name": "macalester-events",
-              "url": "https://events.macalester.edu/event/18222-african-music-ensemble-concert",
-              "fetchedAt": "2026-12-22T06:05:25Z"
-            }
-          ]
-        },
-        {
-          "id": "0a7a4190b038",
-          "title": "Chamber Ensembles Concert",
-          "start": "2027-05-02T15:00:00-05:00",
-          "end": "2027-05-02T17:00:00-05:00",
-          "allDay": false,
-          "venue": "Macalester College",
-          "venueKey": "macalester-college",
-          "city": "Saint Paul",
-          "category": "music",
-          "tags": [
-            "concert"
-          ],
-          "size": "M",
-          "url": "https://events.macalester.edu/event/18223-chamber-ensembles-concert",
-          "description": "Chamber Ensembles perform, coached by Chi-Chi Bestmann. The performance can be live-streamed here: https://video.ibm.com/channel/macalester-music-department.",
-          "sources": [
-            {
-              "name": "macalester-events",
-              "url": "https://events.macalester.edu/event/18223-chamber-ensembles-concert",
-              "fetchedAt": "2026-12-22T06:05:25Z"
-            }
-          ]
-        },
-        {
-          "id": "b3e2c3443724",
-          "title": "MacJazz Concert",
-          "start": "2027-05-02T19:00:00-05:00",
-          "end": "2027-05-02T20:30:00-05:00",
-          "allDay": false,
-          "venue": "Macalester College",
-          "venueKey": "macalester-college",
-          "city": "Saint Paul",
-          "category": "music",
-          "tags": [
-            "concert"
-          ],
-          "size": "M",
-          "url": "https://events.macalester.edu/event/18220-macjazz-concert",
-          "description": "MacJazz performs under the direction of David Milne. The performance can be live-streamed here: https://video.ibm.com/channel/macalester-music-department.",
-          "sources": [
-            {
-              "name": "macalester-events",
-              "url": "https://events.macalester.edu/event/18220-macjazz-concert",
-              "fetchedAt": "2026-12-22T06:05:25Z"
-            }
-          ]
-        },
-        {
-          "id": "35d2d025f83b",
-          "title": "Electronic Music Class Concert",
-          "start": "2027-05-03T19:00:00-05:00",
-          "end": "2027-05-03T21:00:00-05:00",
-          "allDay": false,
-          "venue": "Macalester College",
-          "venueKey": "macalester-college",
-          "city": "Saint Paul",
-          "category": "music",
-          "tags": [
-            "concert"
-          ],
-          "size": "M",
-          "url": "https://events.macalester.edu/event/18224-electronic-music-class-concert",
-          "description": "Students in Professor Reid Kruger's Electronic Music class present their final pieces. The performance can be live-streamed here: https://video.ibm.com/channel/macalester-music-department.",
-          "sources": [
-            {
-              "name": "macalester-events",
-              "url": "https://events.macalester.edu/event/18224-electronic-music-class-concert",
-              "fetchedAt": "2026-12-22T06:05:25Z"
-            }
-          ]
-        },
-        {
-          "id": "aa3f61077bfa",
-          "title": "Seniors in Recital",
-          "start": "2027-05-14T19:00:00-05:00",
-          "end": "2027-05-14T21:00:00-05:00",
-          "allDay": false,
-          "venue": "Macalester College",
-          "venueKey": "macalester-college",
-          "city": "Saint Paul",
-          "category": "music",
-          "tags": [
-            "symphony"
-          ],
-          "size": "M",
-          "url": "https://events.macalester.edu/event/18225-seniors-in-recital",
-          "description": "Graduating seniors present final pieces. The performance can be live-streamed here: https://video.ibm.com/channel/macalester-music-department.",
-          "sources": [
-            {
-              "name": "macalester-events",
-              "url": "https://events.macalester.edu/event/18225-seniors-in-recital",
-              "fetchedAt": "2026-12-22T06:05:25Z"
-            }
-          ]
         }
       ]
     },
     "meetup-2022-twincities-fun": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "b84777186109",
@@ -69638,7 +69005,7 @@
       ]
     },
     "meetup-applied-ai": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "d211aabcafa8",
@@ -69743,7 +69110,7 @@
       ]
     },
     "meetup-cross-country-skiing-twin-cities": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "bf836e885d51",
@@ -69854,7 +69221,7 @@
       ]
     },
     "meetup-dodgeballmn": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "9dca8ebcc6f2",
@@ -70093,7 +69460,7 @@
       ]
     },
     "meetup-downtown-minneapolis-board-and-card-games": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "fe2cd991ba44",
@@ -70356,33 +69723,8 @@
       ]
     },
     "meetup-drunk-philosophy": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
-        {
-          "id": "4710f75deb7b",
-          "title": "Veritas Broken Clock ... the Drunken Philosophy Sessions",
-          "start": "2026-12-25T18:00:00-06:00",
-          "end": "2026-12-25T20:00:00-06:00",
-          "allDay": false,
-          "venue": "Broken Clock Brewing",
-          "venueKey": "broken-clock-brewing",
-          "city": "Minneapolis",
-          "category": "nightlife-social",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.meetup.com/drunk-philosophy/events/317024229/",
-          "description": "Come prepared to listen, to learn and to figure out what you really think. We like to focus on topics that are interesting and somewhat controversial. Topics run the rhetorical gauntlet from silly to consequential. People are respectful, curious and smart. Ideas are vulnerable. You are assured to...",
-          "location": {
-            "address": "1712 Marshall St NE Suite 100, Minneapolis, MN 55413, Suite 100, Minneapolis, MN, Minneapolis, MN"
-          },
-          "sources": [
-            {
-              "name": "meetup-drunk-philosophy",
-              "url": "https://www.meetup.com/drunk-philosophy/events/317024229/",
-              "fetchedAt": "2026-12-07T15:51:23Z"
-            }
-          ]
-        },
         {
           "id": "aff045c5450e",
           "title": "Drunken Philosophy - Eastside ... at 3rd Act Brewing",
@@ -70620,19 +69962,46 @@
               "fetchedAt": "2026-12-13T06:06:41Z"
             }
           ]
+        },
+        {
+          "id": "bb05bb6660b3",
+          "title": "Drunken Philosophy - Westside ... at Luce Line Brewing in Plymouth",
+          "start": "2027-01-29T18:00:00-06:00",
+          "end": "2027-01-29T22:00:00-06:00",
+          "allDay": false,
+          "venue": "Luce Line Brewing",
+          "venueKey": "luce-line-brewing",
+          "city": "Plymouth",
+          "category": "food-drink",
+          "tags": [
+            "brewery"
+          ],
+          "size": "S",
+          "url": "https://www.meetup.com/drunk-philosophy/events/vzflcvykccbmc/",
+          "description": "Come prepared to listen, to learn and to figure out what you really think. We like to focus on topics that are interesting and somewhat controversial. Topics run the rhetorical gauntlet from silly to consequential. People are respectful, curious and smart. Ideas are vulnerable. You are assured to...",
+          "location": {
+            "address": "12901 16th Ave N, Plymouth, MN, Plymouth, MN"
+          },
+          "sources": [
+            {
+              "name": "meetup-drunk-philosophy",
+              "url": "https://www.meetup.com/drunk-philosophy/events/vzflcvykccbmc/",
+              "fetchedAt": "2026-12-26T07:00:28Z"
+            }
+          ]
         }
       ]
     },
     "meetup-edina-community-meetup": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "meetup-geekgaming": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "meetup-gotta-dance-soul-line-dancing-meetup": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "7a65d019e2cc",
@@ -70917,7 +70286,7 @@
       ]
     },
     "meetup-great-northern-union-chorus": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "222aacadea5b",
@@ -71172,7 +70541,7 @@
       ]
     },
     "meetup-h-f-minneapolis": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "5ac601f4a1a3",
@@ -71427,33 +70796,8 @@
       ]
     },
     "meetup-humanism-166": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
-        {
-          "id": "85b8bf942497",
-          "title": "December Luncheon with Humanist Friends!",
-          "start": "2026-12-25T13:00:00-06:00",
-          "end": "2026-12-25T15:00:00-06:00",
-          "allDay": false,
-          "venue": "Indian Kutir",
-          "venueKey": "indian-kutir",
-          "city": "Minneapolis",
-          "category": "nightlife-social",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.meetup.com/humanism-166/events/317744831/",
-          "description": "Come together for social time and to build friendships over food - a familiar theme around the world, and one we can enjoy right in our own humanist community! Please keep your RSVP updated - we have a limit of 25 people and want to be sure people who reply do attend. Thank you! Parking - There i...",
-          "location": {
-            "address": "3621 E. Lake Street, Minneapolis, MN, Minneapolis, MN"
-          },
-          "sources": [
-            {
-              "name": "meetup-humanism-166",
-              "url": "https://www.meetup.com/humanism-166/events/317744831/",
-              "fetchedAt": "2026-12-13T06:06:41Z"
-            }
-          ]
-        },
         {
           "id": "f6f285a3da97",
           "title": "SMART Recovery Support Group",
@@ -71680,15 +71024,40 @@
               "fetchedAt": "2026-12-23T06:05:20Z"
             }
           ]
+        },
+        {
+          "id": "36ca1a6729aa",
+          "title": "South Suburbs Humanist Coffee",
+          "start": "2027-01-05T09:00:00-06:00",
+          "end": "2027-01-05T11:00:00-06:00",
+          "allDay": false,
+          "venue": "Curiouser Coffee and Conservatory",
+          "venueKey": "curiouser-coffee-and-conservatory",
+          "city": "Apple Valley",
+          "category": "nightlife-social",
+          "tags": [],
+          "size": "S",
+          "url": "https://www.meetup.com/humanism-166/events/317530953/",
+          "description": "Human-ish? Humanist-curious? Just need coffee and good conversation? Join us Tuesday, December 8th (and every other Tuesday after) at Curiouser Coffee in Apple Valley for an easygoing morning hangout with local humanists and humanist-adjacent folks. We talk about life, the world, what keeps us up...",
+          "location": {
+            "address": "14889 Florence Trail, Apple Valley, MN, Apple Valley, MN"
+          },
+          "sources": [
+            {
+              "name": "meetup-humanism-166",
+              "url": "https://www.meetup.com/humanism-166/events/317530953/",
+              "fetchedAt": "2026-12-26T07:00:28Z"
+            }
+          ]
         }
       ]
     },
     "meetup-javascriptmn": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "meetup-lesbians-50ish": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "79513fcb8cb5",
@@ -71797,11 +71166,11 @@
       ]
     },
     "meetup-let-s-talk-recording": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "meetup-make-new-friends-break-the-bubble-msp": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "ac1f5888594c",
@@ -71989,7 +71358,7 @@
       ]
     },
     "meetup-men-who-read": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "bdfe8aa21869",
@@ -72017,8 +71386,8 @@
           ]
         },
         {
-          "id": "100dd34fbae5",
-          "title": "Book Discussion: From Scratch by Tembi Locke (Non-fiction)",
+          "id": "f2e0c1d727cc",
+          "title": "Book Discussion: The Organ Thieves by Chip Jones (Non-fiction)",
           "start": "2027-02-13T10:30:00-06:00",
           "end": "2027-02-13T11:30:00-06:00",
           "allDay": false,
@@ -72029,7 +71398,7 @@
           "tags": [],
           "size": "S",
           "url": "https://www.meetup.com/men-who-read/events/317019640/",
-          "description": "Join us for a discussion of From Scratch by Tembi Locke, a memoir of love, loss, and unexpected belonging set against the backdrop of the Sicilian countryside. After the death of her husband, Locke discovers how food, family, and tradition can help us rebuild a life we never imagined living. One...",
+          "description": "Think The Immortal Life of Henrietta Lacks meets Get Out — except this story really happened. In recognition of Black History Month, join us for a discussion of The Organ Thieves: The Shocking Story of the First Heart Transplant in the Segregated South by Chip Jones. In 1968, Bruce Tucker, a Blac...",
           "location": {
             "address": "3939 Central Avenue NE, Columbia Heights, MN, Columbia Heights, MN"
           },
@@ -72037,7 +71406,7 @@
             {
               "name": "meetup-men-who-read",
               "url": "https://www.meetup.com/men-who-read/events/317019640/",
-              "fetchedAt": "2026-12-09T06:07:12Z"
+              "fetchedAt": "2026-12-26T07:00:28Z"
             }
           ]
         },
@@ -72094,7 +71463,7 @@
       ]
     },
     "meetup-metro-jammers": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "34a215c81989",
@@ -72349,15 +71718,15 @@
       ]
     },
     "meetup-minneapolis-ai-engineer-meetup": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "meetup-minneapolis-astrology": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "meetup-minneapolis-barbershop-chorus-meetup-group": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "d8abe576d863",
@@ -72612,7 +71981,7 @@
       ]
     },
     "meetup-minneapolis-film-society": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "f105a529d67a",
@@ -72667,7 +72036,7 @@
       ]
     },
     "meetup-minneapolis-outdoor-lovers-meetup-group": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "3f5e55a72fba",
@@ -72719,7 +72088,7 @@
       ]
     },
     "meetup-minneapolis-salsa-meetup-group": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "760ae9f055c5",
@@ -72984,7 +72353,7 @@
       ]
     },
     "meetup-minneapolis-sci-fi-sometimes-fantasy-book-club-meetup": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "86fbe33de6b5",
@@ -73014,7 +72383,7 @@
       ]
     },
     "meetup-minneapolis-skeptics": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "783ceb1befa1",
@@ -73028,7 +72397,7 @@
           "category": "nightlife-social",
           "tags": [],
           "size": "S",
-          "url": "https://www.meetup.com/minneapolis-skeptics/events/pddmbvykccbsb/",
+          "url": "https://www.meetup.com/minneapolis-skeptics/events/317960288/",
           "description": "Our events are generally unstructured conversations about science, claims of the paranormal, evidence based medicine and more. The reservation starts at 5pm but you are welcome to stop by after that. At this time, Black Forest Inn's kitchen closes at 8:30pm and expects us out of there by 9pm. Ple...",
           "location": {
             "address": "1 E 26th St, Minneapolis, MN, Minneapolis, MN"
@@ -73036,7 +72405,7 @@
           "sources": [
             {
               "name": "meetup-minneapolis-skeptics",
-              "url": "https://www.meetup.com/minneapolis-skeptics/events/pddmbvykccbsb/",
+              "url": "https://www.meetup.com/minneapolis-skeptics/events/317960288/",
               "fetchedAt": "2026-12-07T15:51:23Z"
             }
           ]
@@ -73269,7 +72638,7 @@
       ]
     },
     "meetup-minneapolis-table-tennis": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "4b68d9e0a5a3",
@@ -73300,7 +72669,7 @@
       ]
     },
     "meetup-minnesota-board-game-get-together": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "5cff71ac51c3",
@@ -73559,7 +72928,7 @@
       ]
     },
     "meetup-minnesotaatheists": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "147732cd9b3b",
@@ -73806,7 +73175,7 @@
       ]
     },
     "meetup-minnesotadodgeball": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "fa2f14de03cc",
@@ -74019,11 +73388,11 @@
       ]
     },
     "meetup-mn-bytes-and-brews": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "meetup-mn-monthlymingle-for-people-in-their-40-s-and-up": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "f027c1ded98a",
@@ -74136,7 +73505,7 @@
       ]
     },
     "meetup-mn-ski-hawks": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "235f60cbf080",
@@ -74242,7 +73611,7 @@
       ]
     },
     "meetup-mnd-dandrpg": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "22fc01a0e23f",
@@ -74412,7 +73781,7 @@
             "board-games"
           ],
           "size": "S",
-          "url": "https://www.meetup.com/mnd-dandrpg/events/frqzvtykccbsb/",
+          "url": "https://www.meetup.com/mnd-dandrpg/events/317960768/",
           "description": "# 🐉 Ready to Roll? Join The version 5E Beginner Group⚔️ *NEW INFO* We have added an extra Session if there is a 5th Thursday of the month. ✨ Brand-New to Dungeons & Dragons? Perfect. ✨ Coming back after missing a few editions? Even better. This table is made for new adventurers and returning her...",
           "location": {
             "address": "3015 Utah Ave S, St Louis Park, MN, St Louis Park, MN"
@@ -74420,7 +73789,7 @@
           "sources": [
             {
               "name": "meetup-mnd-dandrpg",
-              "url": "https://www.meetup.com/mnd-dandrpg/events/frqzvtykccbsb/",
+              "url": "https://www.meetup.com/mnd-dandrpg/events/317960768/",
               "fetchedAt": "2026-12-14T06:08:55Z"
             }
           ]
@@ -74505,11 +73874,11 @@
       ]
     },
     "meetup-mnfilm": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "meetup-mnprism": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "e4ebd59c41b7",
@@ -74764,7 +74133,7 @@
       ]
     },
     "meetup-morning-star-bni": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "645579ccc6b4",
@@ -75019,7 +74388,7 @@
       ]
     },
     "meetup-msp-mens-meetup": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "5ecc334ff651",
@@ -75049,7 +74418,7 @@
       ]
     },
     "meetup-msp-pathfinders": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "127eea0cb4c9",
@@ -75257,6 +74626,33 @@
           ]
         },
         {
+          "id": "d0dc2f3f55f1",
+          "title": "Fox Den Board Game Cafe",
+          "start": "2027-01-11T18:30:00-06:00",
+          "end": "2027-01-11T21:30:00-06:00",
+          "allDay": false,
+          "venue": "Fox Den Board Game Cafe",
+          "venueKey": "fox-den-board-game-cafe",
+          "city": "Burnsville",
+          "category": "nightlife-social",
+          "tags": [
+            "board-games"
+          ],
+          "size": "S",
+          "url": "https://www.meetup.com/msp-pathfinders/events/317959827/",
+          "description": "SF2 1-22 Rescue in the Wreck (3-4) PF2 7-18 Freedom on the Sea (5-6) Table 1: The Alpine Forest Room SF2 1-22 Rescue in the Wreck (3-4) Description: [https://store.paizo.com/starfinder-society-scenario-1-22-rescue-in-the-wreck/](https://store.paizo.com/starfinder-society-scenario-1-22-rescue-in-t...",
+          "location": {
+            "address": "12450 River Ridge Ln #300, Burnsville, MN, Burnsville, MN"
+          },
+          "sources": [
+            {
+              "name": "meetup-msp-pathfinders",
+              "url": "https://www.meetup.com/msp-pathfinders/events/317959827/",
+              "fetchedAt": "2026-12-26T07:00:28Z"
+            }
+          ]
+        },
+        {
           "id": "03291cc828d2",
           "title": "PF2e Galaxy Games - EAGAN 11:30am (January 16th, 2027)",
           "start": "2027-01-16T11:30:00-06:00",
@@ -75281,36 +74677,11 @@
               "fetchedAt": "2026-12-25T07:00:23Z"
             }
           ]
-        },
-        {
-          "id": "f79bf2e7f7a6",
-          "title": "SF1 at GameZenter (Jan 17, 2027)",
-          "start": "2027-01-17T11:30:00-06:00",
-          "end": "2027-01-17T17:00:00-06:00",
-          "allDay": false,
-          "venue": "Gamezenter",
-          "venueKey": "gamezenter",
-          "city": "Roseville",
-          "category": "nightlife-social",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.meetup.com/msp-pathfinders/events/317927916/",
-          "description": "Scenario: The Scoured Stars Invasion [Level 5-8] GM: James Event: 9,063,126 Scenario Tags: Starship Players (6 seats): -- This will play as a regular, if long, scenario for characters levels 5 to 8. With most of the Starfinder Society’s agents trapped behind an impenetrable force field, it’s up t...",
-          "location": {
-            "address": "1975 County Road B2 W, Roseville, MN 55113, USA, Roseville, MN, Roseville, MN"
-          },
-          "sources": [
-            {
-              "name": "meetup-msp-pathfinders",
-              "url": "https://www.meetup.com/msp-pathfinders/events/317927916/",
-              "fetchedAt": "2026-12-23T06:05:20Z"
-            }
-          ]
         }
       ]
     },
     "meetup-north-loop-girl-walk": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "94025cb8dd64",
@@ -75515,7 +74886,7 @@
       ]
     },
     "meetup-powerbi-mn": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "6fbe05655d8d",
@@ -75547,7 +74918,7 @@
       ]
     },
     "meetup-real-estate-investing-rehab-meetup": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "b9749590f5e0",
@@ -75580,7 +74951,7 @@
       ]
     },
     "meetup-saint-paul-meditation-friday-night-zen": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "e5e402c7c5bc",
@@ -75844,7 +75215,7 @@
       ]
     },
     "meetup-saintpaulgamegroup": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "8cb7d3158e45",
@@ -76070,7 +75441,7 @@
       ]
     },
     "meetup-shutupandwriteminneapolis": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "930fd3062856",
@@ -76329,33 +75700,8 @@
       ]
     },
     "meetup-singles-single-parents-christian-fellowship": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
-        {
-          "id": "53f943250d1d",
-          "title": "Christmas dinner",
-          "start": "2026-12-25T13:00:00-06:00",
-          "end": "2026-12-25T15:00:00-06:00",
-          "allDay": false,
-          "venue": "Perkins Restaurant & Bakery",
-          "venueKey": "perkins-restaurant-and-bakery",
-          "city": "Bloomington",
-          "category": "nightlife-social",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317608233/",
-          "description": "Alone on the holidays - join us for dinner. RSVP needed. Contact Joan for details 612-226-8867",
-          "location": {
-            "address": "4201 W 78th St, Bloomington, MN 55435, USA, Bloomington, MN, Bloomington, MN"
-          },
-          "sources": [
-            {
-              "name": "meetup-singles-single-parents-christian-fellowship",
-              "url": "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317608233/",
-              "fetchedAt": "2026-12-13T06:06:41Z"
-            }
-          ]
-        },
         {
           "id": "fe21474015a7",
           "title": "Christmas Caroling",
@@ -76583,15 +75929,40 @@
               "fetchedAt": "2026-12-21T06:07:08Z"
             }
           ]
+        },
+        {
+          "id": "c1b839b411c7",
+          "title": "Monthly Social at Grace",
+          "start": "2027-01-08T18:30:00-06:00",
+          "end": "2027-01-08T20:30:00-06:00",
+          "allDay": false,
+          "venue": "Grace Covenant Church",
+          "venueKey": "grace-covenant-church",
+          "city": "Bloomington",
+          "category": "nightlife-social",
+          "tags": [],
+          "size": "S",
+          "url": "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317957242/",
+          "description": "Join us for a potluck dinner followed by watching a fun movieGreat fellowship. Contact Joan for more info - 612-226-8967.",
+          "location": {
+            "address": "10201 Nicollet Avenue, Bloomington, MN, Bloomington, MN"
+          },
+          "sources": [
+            {
+              "name": "meetup-singles-single-parents-christian-fellowship",
+              "url": "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317957242/",
+              "fetchedAt": "2026-12-26T07:00:28Z"
+            }
+          ]
         }
       ]
     },
     "meetup-slow-walk-twin-cities": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "meetup-social-minneapolis": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "d95a6cf29f5b",
@@ -76802,6 +76173,32 @@
           ]
         },
         {
+          "id": "6bfa93fe1cf8",
+          "title": "Serengeti Photo Safari! See the Great Migration \"Africa’s Best Wildlife Show\"",
+          "start": "2028-06-26T19:00:00-05:00",
+          "end": "2028-07-05T21:00:00-05:00",
+          "allDay": false,
+          "venue": "Minneapolis-Saint Paul International Airport (MSP)",
+          "venueKey": "minneapolis-saint-paul-international-airport-msp",
+          "city": "Saint Paul",
+          "category": "nightlife-social",
+          "tags": [],
+          "size": "S",
+          "costTier": "$$$",
+          "url": "https://www.meetup.com/social-minneapolis/events/317963924/",
+          "description": "We all have seen Lion King in one form or another . . . It's now time to go to the source. Our meetup is off to Africa for The Great Migration Photo Safari! We did this amazing trip in the summer of 2024 and 2026 and everybody had a blast! (see photos in the link below) Encounter the exotic wildl...",
+          "location": {
+            "address": "4300 Glumack Dr, St Paul, MN 55111, USA, Saint Paul, MN, Saint Paul, MN"
+          },
+          "sources": [
+            {
+              "name": "meetup-social-minneapolis",
+              "url": "https://www.meetup.com/social-minneapolis/events/317963924/",
+              "fetchedAt": "2026-12-26T07:00:28Z"
+            }
+          ]
+        },
+        {
           "id": "db1c16fe3d59",
           "title": "Alaska Glacier Cruise from San Francisco (10-Night) via The Inside Passage",
           "start": "2028-08-07T16:00:00-05:00",
@@ -76830,7 +76227,7 @@
       ]
     },
     "meetup-songwriters-circle-twincities": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "c7ebb3521c26",
@@ -77105,33 +76502,8 @@
       ]
     },
     "meetup-south-suburbs": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
-        {
-          "id": "a449a389f999",
-          "title": "Dec 25th Coffee Hangout",
-          "start": "2026-12-25T13:00:00-06:00",
-          "end": "2026-12-25T15:00:00-06:00",
-          "allDay": false,
-          "venue": "14214 Nicollet Avenue",
-          "venueKey": "14214-nicollet-avenue",
-          "city": "Burnsville",
-          "category": "nightlife-social",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.meetup.com/south-suburbs/events/317921521/",
-          "description": "Don't have christmas plans? Me neither, I'm Jewish. So let's spend it together.",
-          "location": {
-            "address": "14214 Nicollet Ave, Burnsville, MN 55337, USA, Burnsville, MN, Burnsville, MN"
-          },
-          "sources": [
-            {
-              "name": "meetup-south-suburbs",
-              "url": "https://www.meetup.com/south-suburbs/events/317921521/",
-              "fetchedAt": "2026-12-23T06:05:20Z"
-            }
-          ]
-        },
         {
           "id": "c401a0648c2b",
           "title": "Coffee & conversation (Constellation Coffee)",
@@ -77160,7 +76532,7 @@
       ]
     },
     "meetup-tale-weavers-toastmasters-club": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "a879bd6ea25a",
@@ -77435,33 +76807,8 @@
       ]
     },
     "meetup-tc-metro-suburban-mah-jongg-club": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
-        {
-          "id": "080443aa7a0e",
-          "title": "Friday Night Mah Jongg at New Brighton Community Center",
-          "start": "2026-12-25T18:00:00-06:00",
-          "end": "2026-12-25T21:00:00-06:00",
-          "allDay": false,
-          "venue": "New Brighton Community Center,",
-          "venueKey": "new-brighton-community-center",
-          "city": "New Brighton",
-          "category": "nightlife-social",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317718535/",
-          "description": "Updated New Brighton Community Center is Closed Friday 12/25 Regular Friday Schedule resumes January 1st Japanese Riichi and American Style Mah Jongg Venue We average 2 tables of American and Riichi Mahjong each American Mah Jongg players bring the current NMJL card Friendly bunch of Mahjong play...",
-          "location": {
-            "address": "400 10th St NW, New Brighton, MN, New Brighton, MN"
-          },
-          "sources": [
-            {
-              "name": "meetup-tc-metro-suburban-mah-jongg-club",
-              "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317718535/",
-              "fetchedAt": "2026-12-20T06:05:01Z"
-            }
-          ]
-        },
         {
           "id": "487f0de9b9b0",
           "title": "Saturday Mah Jongg @New Brighton",
@@ -77690,11 +77037,36 @@
               "fetchedAt": "2026-12-25T07:00:23Z"
             }
           ]
+        },
+        {
+          "id": "a3c452853f7d",
+          "title": "Friday Night Mah Jongg at New Brighton Community Center",
+          "start": "2027-01-01T18:00:00-06:00",
+          "end": "2027-01-01T21:00:00-06:00",
+          "allDay": false,
+          "venue": "New Brighton Community Center,",
+          "venueKey": "new-brighton-community-center",
+          "city": "New Brighton",
+          "category": "nightlife-social",
+          "tags": [],
+          "size": "S",
+          "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317805002/",
+          "description": "Updated 2.14.26 We average 2 tables of Mahjong! Japanese Riichi and American Style Mah Jongg Venue American Style bring the current NMJL card The climate at New Brighton TC Metro & Suburban Mah Jongg Club is beginner friendly. It's the best kept secret.",
+          "location": {
+            "address": "400 10th St NW, New Brighton, MN, New Brighton, MN"
+          },
+          "sources": [
+            {
+              "name": "meetup-tc-metro-suburban-mah-jongg-club",
+              "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317805002/",
+              "fetchedAt": "2026-12-26T07:00:28Z"
+            }
+          ]
         }
       ]
     },
     "meetup-the-board-walks-twin-cities": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "29607facab68",
@@ -77899,7 +77271,7 @@
       ]
     },
     "meetup-the-first-draft": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "31bc87b04c64",
@@ -78173,7 +77545,7 @@
       ]
     },
     "meetup-the-no-friends-club": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "511537b6550f",
@@ -78205,7 +77577,7 @@
       ]
     },
     "meetup-the-original-kings-ranch-connection": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "6de855a6b661",
@@ -78317,7 +77689,7 @@
       ]
     },
     "meetup-tribeofonelove": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "c08630bd25e3",
@@ -78372,7 +77744,7 @@
       ]
     },
     "meetup-twin-cities-arcaders": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "7ca80bdffaa1",
@@ -78509,7 +77881,7 @@
       ]
     },
     "meetup-twin-cities-asian-american-community": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "2861cd4ba646",
@@ -78745,65 +78117,8 @@
       ]
     },
     "meetup-twin-cities-hikers": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
-        {
-          "id": "1077c020597e",
-          "title": "Christmas Morning Hike at Richardson Nature Center, Bloomington - 2 Options",
-          "start": "2026-12-25T09:00:00-06:00",
-          "end": "2026-12-25T11:00:00-06:00",
-          "allDay": false,
-          "venue": "Richardson Nature Center",
-          "venueKey": "richardson-nature-center",
-          "city": "Bloomington",
-          "category": "outdoors-recreation",
-          "tags": [
-            "hike",
-            "kids",
-            "nature-program"
-          ],
-          "size": "S",
-          "url": "https://www.meetup.com/twin-cities-hikers/events/317804825/",
-          "description": "Please join us on Christmas morning to hike in the woodlands and around the ponds and prairies at Richardson Nature Center in Bloomington. The route will be on paved, grass and wood chip trails. If there is snow on the trail, you may wish to wear grippers on your boots. Option 1 is a moderately p...",
-          "location": {
-            "address": "8737 E Bush Lake Rd, Bloomington, MN, Bloomington, MN"
-          },
-          "sources": [
-            {
-              "name": "meetup-twin-cities-hikers",
-              "url": "https://www.meetup.com/twin-cities-hikers/events/317804825/",
-              "fetchedAt": "2026-12-17T06:05:20Z"
-            }
-          ]
-        },
-        {
-          "id": "89bec88183a4",
-          "title": "Dec 25th Hike-MN River Valley Trails in Bloomington +Grand Szechuan Restaurant",
-          "start": "2026-12-25T10:00:00-06:00",
-          "end": "2026-12-25T12:30:00-06:00",
-          "allDay": false,
-          "venue": "Gideon Pond House",
-          "venueKey": "gideon-pond-house",
-          "city": "Bloomington",
-          "category": "outdoors-recreation",
-          "tags": [
-            "hike",
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://www.meetup.com/twin-cities-hikers/events/317632101/",
-          "description": "Let’s meet up for a Christmas morning hike on the Minnesota River Valley National Wildlife Refuge trails! We will hike from the Pond Dakota Mission Park to the Old Cedar Avenue Bridge and back. Following the hike, join us (optional) for food/drinks at Grand Szechuan Restaurant, 10602 France Ave S...",
-          "location": {
-            "address": "401 E 104th St, Bloomington, MN 55420, USA, Bloomington, MN, Bloomington, MN"
-          },
-          "sources": [
-            {
-              "name": "meetup-twin-cities-hikers",
-              "url": "https://www.meetup.com/twin-cities-hikers/events/317632101/",
-              "fetchedAt": "2026-12-17T06:05:20Z"
-            }
-          ]
-        },
         {
           "id": "669bab30325f",
           "title": "Saturday AM Hike - Lebanon Hills Holland Lake Trailhead + Lunch",
@@ -78993,15 +78308,74 @@
               "fetchedAt": "2026-12-24T07:00:18Z"
             }
           ]
+        },
+        {
+          "id": "acb089cedd0e",
+          "title": "6th Annual New Year's Eve Hike & Campfire, Richardson Nature Center, Bloomington",
+          "start": "2026-12-31T17:00:00-06:00",
+          "end": "2026-12-31T21:00:00-06:00",
+          "allDay": false,
+          "venue": "Richardson Nature Center",
+          "venueKey": "richardson-nature-center",
+          "city": "Bloomington",
+          "category": "holiday-seasonal",
+          "tags": [
+            "hike",
+            "nature-program",
+            "new-years"
+          ],
+          "size": "L",
+          "costTier": "$",
+          "url": "https://www.meetup.com/twin-cities-hikers/events/317257966/",
+          "description": "Close out 2026 by joining us for a really cool hike and campfire at Richardson Nature Center in Bloomington! We will hike around the prairie trail, through the woods and to the Tall Pine Trail. Headlamps (or flashlights) are a must for this hike. it will be a moderately paced hike followed by a c...",
+          "location": {
+            "address": "8737 E Bush Lake Rd, Bloomington, MN, Bloomington, MN"
+          },
+          "sources": [
+            {
+              "name": "meetup-twin-cities-hikers",
+              "url": "https://www.meetup.com/twin-cities-hikers/events/317257966/",
+              "fetchedAt": "2026-12-26T07:00:28Z"
+            }
+          ]
+        },
+        {
+          "id": "b1d03da772f6",
+          "title": "New Year's Day Hike at Richardson Nature Center in Bloomington",
+          "start": "2027-01-01T09:00:00-06:00",
+          "end": "2027-01-01T11:00:00-06:00",
+          "allDay": false,
+          "venue": "Richardson Nature Center",
+          "venueKey": "richardson-nature-center",
+          "city": "Bloomington",
+          "category": "outdoors-recreation",
+          "tags": [
+            "hike",
+            "kids",
+            "nature-program"
+          ],
+          "size": "S",
+          "url": "https://www.meetup.com/twin-cities-hikers/events/317910054/",
+          "description": "Please join us on the first morning of 2027 for a moderately paced 5.5 mile hike (17-18 minute miles) in the woodlands and around the ponds and prairies at Richardson Nature Center in Bloomington. The route will be on paved, grass and wood chip trails. If there is snow on the trail, you may wish...",
+          "location": {
+            "address": "8737 E Bush Lake Rd, Bloomington, MN, Bloomington, MN"
+          },
+          "sources": [
+            {
+              "name": "meetup-twin-cities-hikers",
+              "url": "https://www.meetup.com/twin-cities-hikers/events/317910054/",
+              "fetchedAt": "2026-12-26T07:00:28Z"
+            }
+          ]
         }
       ]
     },
     "meetup-twin-cities-rhug": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "meetup-twin-cities-rock-climbing-meetup-group": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "20e478e2ae3a",
@@ -79247,7 +78621,7 @@
       ]
     },
     "meetup-twin-cities-social": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "4f20764dd7a0",
@@ -79502,7 +78876,7 @@
       ]
     },
     "meetup-twin-cities-women-in-their-20s": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "a628c639b0d4",
@@ -79707,7 +79081,7 @@
       ]
     },
     "meetup-twincitiesboardgames": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "3c560d0ac09a",
@@ -79758,6 +79132,31 @@
               "name": "meetup-twincitiesboardgames",
               "url": "https://www.meetup.com/twincitiesboardgames/events/317741129/",
               "fetchedAt": "2026-12-21T06:07:08Z"
+            }
+          ]
+        },
+        {
+          "id": "2d50b84e7eb4",
+          "title": "Throne of Catan",
+          "start": "2026-12-27T18:00:00-06:00",
+          "end": "2026-12-27T21:00:00-06:00",
+          "allDay": false,
+          "venue": "Uptown",
+          "venueKey": "uptown",
+          "city": "Minneapolis",
+          "category": "nightlife-social",
+          "tags": [],
+          "size": "S",
+          "url": "https://www.meetup.com/twincitiesboardgames/events/317962329/",
+          "description": "Throne is the game of games and Catan is well-suited to it. Organizer Eric will DM you with venue details. throneofcatan.com",
+          "location": {
+            "address": "Uptown, Minneapolis, MN, USA, Minneapolis, MN, Minneapolis, MN"
+          },
+          "sources": [
+            {
+              "name": "meetup-twincitiesboardgames",
+              "url": "https://www.meetup.com/twincitiesboardgames/events/317962329/",
+              "fetchedAt": "2026-12-26T07:00:28Z"
             }
           ]
         },
@@ -79895,7 +79294,7 @@
       ]
     },
     "meetup-uptown-girls-minneapolis-meetup": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "537bd77a88a0",
@@ -79948,8 +79347,8 @@
           ]
         },
         {
-          "id": "4b883dd8da04",
-          "title": "UGs Sat. Brunch at the Copper Hen",
+          "id": "c6c241b06fb4",
+          "title": "UGs Sat. Brunch at TBD",
           "start": "2027-01-16T11:00:00-06:00",
           "end": "2027-01-16T13:00:00-06:00",
           "allDay": false,
@@ -79960,7 +79359,7 @@
           "tags": [],
           "size": "S",
           "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/317953012/",
-          "description": "We rarely go here because usually there's a big hassle to get reservations but I was able to get places for eight of us if you guys want to come to the first brunch of the Uptown girls! https://www.copperhenkitchen.com/fall-brunch-menu",
+          "description": "I'll post on here a week or so beforehand where we're going for this week.",
           "location": {
             "address": "2515 Nicollet Ave, Minneapolis, MN 55404, USA, Minneapolis, MN, Minneapolis, MN"
           },
@@ -79968,7 +79367,7 @@
             {
               "name": "meetup-uptown-girls-minneapolis-meetup",
               "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/317953012/",
-              "fetchedAt": "2026-12-25T07:00:23Z"
+              "fetchedAt": "2026-12-26T07:00:28Z"
             }
           ]
         },
@@ -79998,27 +79397,27 @@
           ]
         },
         {
-          "id": "daaf72a3f188",
-          "title": "UGs Sat. Brunch at the Copper Hen",
+          "id": "a5696a0f3b0a",
+          "title": "UGs Sat. Brunch at TBD",
           "start": "2027-01-30T11:00:00-06:00",
           "end": "2027-01-30T13:00:00-06:00",
           "allDay": false,
-          "venue": "The Copper Hen Cakery & Kitchen",
-          "venueKey": "the-copper-hen-cakery-and-kitchen",
+          "venue": "Uptown area, Minneapolis",
+          "venueKey": "uptown-area-minneapolis",
           "city": "Minneapolis",
           "category": "nightlife-social",
           "tags": [],
           "size": "S",
-          "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/rnfmcvykccbnc/",
-          "description": "We rarely go here because usually there's a big hassle to get reservations but I was able to get places for eight of us if you guys want to come to the first brunch of the Uptown girls! https://www.copperhenkitchen.com/fall-brunch-menu",
+          "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/lkhmcvykccbnc/",
+          "description": "I'll post on here a week or so beforehand where we're going for this week.",
           "location": {
-            "address": "2515 Nicollet Ave, Minneapolis, MN 55404, USA, Minneapolis, MN, Minneapolis, MN"
+            "address": "Lagoon, Minneapolis, MN, Minneapolis, MN"
           },
           "sources": [
             {
               "name": "meetup-uptown-girls-minneapolis-meetup",
-              "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/rnfmcvykccbnc/",
-              "fetchedAt": "2026-12-25T07:00:23Z"
+              "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/lkhmcvykccbnc/",
+              "fetchedAt": "2026-12-26T07:00:28Z"
             }
           ]
         },
@@ -80048,27 +79447,27 @@
           ]
         },
         {
-          "id": "9bea96d8523f",
-          "title": "UGs Sat. Brunch at the Copper Hen",
+          "id": "63473fb87fe5",
+          "title": "UGs Sat. Brunch at TBD",
           "start": "2027-02-13T11:00:00-06:00",
           "end": "2027-02-13T13:00:00-06:00",
           "allDay": false,
-          "venue": "The Copper Hen Cakery & Kitchen",
-          "venueKey": "the-copper-hen-cakery-and-kitchen",
+          "venue": "Uptown area, Minneapolis",
+          "venueKey": "uptown-area-minneapolis",
           "city": "Minneapolis",
           "category": "nightlife-social",
           "tags": [],
           "size": "S",
-          "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/rnfmcvykcdbrb/",
-          "description": "We rarely go here because usually there's a big hassle to get reservations but I was able to get places for eight of us if you guys want to come to the first brunch of the Uptown girls! https://www.copperhenkitchen.com/fall-brunch-menu",
+          "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/lkhmcvykcdbrb/",
+          "description": "I'll post on here a week or so beforehand where we're going for this week.",
           "location": {
-            "address": "2515 Nicollet Ave, Minneapolis, MN 55404, USA, Minneapolis, MN, Minneapolis, MN"
+            "address": "Lagoon, Minneapolis, MN, Minneapolis, MN"
           },
           "sources": [
             {
               "name": "meetup-uptown-girls-minneapolis-meetup",
-              "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/rnfmcvykcdbrb/",
-              "fetchedAt": "2026-12-25T07:00:23Z"
+              "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/lkhmcvykcdbrb/",
+              "fetchedAt": "2026-12-26T07:00:28Z"
             }
           ]
         },
@@ -80098,27 +79497,27 @@
           ]
         },
         {
-          "id": "8de0bcb02523",
-          "title": "UGs Sat. Brunch at the Copper Hen",
+          "id": "6ae532d3d9de",
+          "title": "UGs Sat. Brunch at TBD",
           "start": "2027-02-27T11:00:00-06:00",
           "end": "2027-02-27T13:00:00-06:00",
           "allDay": false,
-          "venue": "The Copper Hen Cakery & Kitchen",
-          "venueKey": "the-copper-hen-cakery-and-kitchen",
+          "venue": "Uptown area, Minneapolis",
+          "venueKey": "uptown-area-minneapolis",
           "city": "Minneapolis",
           "category": "nightlife-social",
           "tags": [],
           "size": "S",
-          "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/rnfmcvykcdbkc/",
-          "description": "We rarely go here because usually there's a big hassle to get reservations but I was able to get places for eight of us if you guys want to come to the first brunch of the Uptown girls! https://www.copperhenkitchen.com/fall-brunch-menu",
+          "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/lkhmcvykcdbkc/",
+          "description": "I'll post on here a week or so beforehand where we're going for this week.",
           "location": {
-            "address": "2515 Nicollet Ave, Minneapolis, MN 55404, USA, Minneapolis, MN, Minneapolis, MN"
+            "address": "Lagoon, Minneapolis, MN, Minneapolis, MN"
           },
           "sources": [
             {
               "name": "meetup-uptown-girls-minneapolis-meetup",
-              "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/rnfmcvykcdbkc/",
-              "fetchedAt": "2026-12-25T07:00:23Z"
+              "url": "https://www.meetup.com/uptown-girls-minneapolis-meetup/events/lkhmcvykcdbkc/",
+              "fetchedAt": "2026-12-26T07:00:28Z"
             }
           ]
         },
@@ -80150,11 +79549,11 @@
       ]
     },
     "meetup-vegan-adventure-club": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "meetup-walk-around-the-world-book-club": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "88e57296db21",
@@ -80186,7 +79585,7 @@
       ]
     },
     "meetup-weird-movie-club-twin-cities": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "3b515416c4dd",
@@ -80285,7 +79684,7 @@
           "size": "S",
           "costTier": "$$",
           "url": "https://www.meetup.com/weird-movie-club-twin-cities/events/317770780/",
-          "description": "\"Bronson\" is a loose biopic not of Charles Bronson the actor, but of a legendarily violent English prisoner who took on the same name. Director Nicholas Winding Refn, who is best known for \"Drive,\" turned this Bronson's already wild story into a surreal and tremendously fun masterpiece. \"Bronson\"...",
+          "description": "\"Bronson\" (2008, 92 min.) is a loose biopic not of Charles Bronson the actor, but of a legendarily violent English prisoner who took on the same name. Director Nicholas Winding Refn, who is best known for \"Drive,\" turned this Bronson's already wild story into a surreal and tremendously fun master...",
           "location": {
             "address": "90 West 4th Street, Saint Paul, MN, Saint Paul, MN"
           },
@@ -80300,7 +79699,7 @@
       ]
     },
     "meetup-wellness50-twincities": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "73703ac09657",
@@ -80492,7 +79891,7 @@
       ]
     },
     "meetup-western-suburbs-womens-group": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "61ae01227468",
@@ -80552,7 +79951,7 @@
       ]
     },
     "meetup-wild-ai": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "76bd187156c6",
@@ -80827,7 +80226,7 @@
       ]
     },
     "meetup-young-adults-meditation-group": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "50e8baa73949",
@@ -80932,7 +80331,7 @@
       ]
     },
     "midtown-global-market": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "138baf4d7356",
@@ -81618,7 +81017,7 @@
       ]
     },
     "mill-city-running": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "aaaddd0ce998",
@@ -81643,7 +81042,7 @@
       ]
     },
     "minneapolis-craft-market": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "343052b23b0b",
@@ -82308,7 +81707,7 @@
       ]
     },
     "minneapolis-parks": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "9ec3bf24c741",
@@ -85107,7 +84506,7 @@
       ]
     },
     "minnesota-museum-of-american-art": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "a528fcdec020",
@@ -85134,11 +84533,11 @@
       ]
     },
     "mn-native-plant-society": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "modist-brewing": {
-      "fetchedAt": "2026-12-24T07:00:18Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "c00e10c27497",
@@ -85173,7 +84572,7 @@
       ]
     },
     "neighborhood-roots": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "fbd74e4db823",
@@ -85247,7 +84646,7 @@
       ]
     },
     "new-prague-chamber": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "f6c4bbe31236",
@@ -85628,7 +85027,7 @@
       ]
     },
     "north-loop-neighborhood-association": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "cf061a70a4ce",
@@ -86003,11 +85402,11 @@
       ]
     },
     "northeast-farmers-market": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": []
     },
     "northwestern-st-paul-athletics": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "4892218ccc9a",
@@ -87632,7 +87031,7 @@
       ]
     },
     "norway-house": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "3db61548d59a",
@@ -88483,7 +87882,7 @@
       ]
     },
     "orpheum-theatre": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "f2de9391cecf",
@@ -88751,7 +88150,7 @@
       ]
     },
     "pantages-theatre": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "1f8eb021b979",
@@ -89009,7 +88408,7 @@
       ]
     },
     "parkway-theater": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "50a6019a75fe",
@@ -89764,7 +89163,7 @@
       ]
     },
     "perpich-center": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "f996e90a5095",
@@ -90243,7 +89642,7 @@
       ]
     },
     "ramsey-county-historical-society": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "f81c2a8a4d54",
@@ -90409,29 +89808,8 @@
       ]
     },
     "saint-marks-cathedral": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
-        {
-          "id": "9e52388d27ab",
-          "title": "Christmas Eucharist",
-          "start": "2026-12-25T10:00:00-06:00",
-          "end": "2026-12-25T11:30:00-06:00",
-          "allDay": false,
-          "venue": "Saint Mark's Episcopal Cathedral",
-          "venueKey": "saint-marks-episcopal-cathedral",
-          "city": "Minneapolis",
-          "category": "music",
-          "tags": [],
-          "size": "M",
-          "url": "https://ourcathedral.org/event/christmas-eucharist/",
-          "sources": [
-            {
-              "name": "saint-marks-cathedral",
-              "url": "https://ourcathedral.org/event/christmas-eucharist/",
-              "fetchedAt": "2026-12-06T19:48:09Z"
-            }
-          ]
-        },
         {
           "id": "080845a97833",
           "title": "Choral Evensong",
@@ -91010,7 +90388,7 @@
       ]
     },
     "saint-paul-rivercentre": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "4f3f275e4dfd",
@@ -91417,7 +90795,7 @@
       ]
     },
     "schubert-club": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "d7069fbecda3",
@@ -92710,7 +92088,7 @@
       ]
     },
     "science-museum-of-minnesota": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "5f358e4536e9",
@@ -93116,7 +92494,7 @@
       ]
     },
     "scott-county-fair": {
-      "fetchedAt": "2026-12-24T07:00:18Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "ab1d9bbce6e8",
@@ -93141,7 +92519,7 @@
       ]
     },
     "scott-county-historical-society": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "9740ee5f6a64",
@@ -93188,7 +92566,7 @@
       ]
     },
     "scott-county-library-belle-plaine": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "7f07135b4908",
@@ -93997,11 +93375,35 @@
               "fetchedAt": "2026-12-19T06:05:14Z"
             }
           ]
+        },
+        {
+          "id": "04e472b0ff0a",
+          "title": "Eligibilty Specialist at the Belle Plaine Library",
+          "start": "2027-02-24T14:00:00-06:00",
+          "end": "2027-02-24T17:00:00-06:00",
+          "allDay": false,
+          "venue": "Belle Plaine Library",
+          "venueKey": "belle-plaine-library",
+          "city": "Belle Plaine",
+          "category": "learning-business",
+          "tags": [
+            "library-program"
+          ],
+          "size": "S",
+          "url": "https://scottlib.libcal.com/event/18248710",
+          "description": "Chat with Scott County Specialist about applying for SNAP, CASH, Emergency Assistance and Medical Assistance.",
+          "sources": [
+            {
+              "name": "scott-county-library-belle-plaine",
+              "url": "https://scottlib.libcal.com/event/18248710",
+              "fetchedAt": "2026-12-26T07:00:28Z"
+            }
+          ]
         }
       ]
     },
     "scott-county-library-jordan": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "de828dd1bb3f",
@@ -94816,7 +94218,7 @@
       ]
     },
     "scott-county-library-new-prague": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "4e31847cc739",
@@ -95799,11 +95201,36 @@
               "fetchedAt": "2026-12-25T07:00:23Z"
             }
           ]
+        },
+        {
+          "id": "f6386c95b8cc",
+          "title": "Fiber Arts Social Hour at the New Prague Library",
+          "start": "2027-02-23T16:30:00-06:00",
+          "end": "2027-02-23T17:45:00-06:00",
+          "allDay": false,
+          "venue": "New Prague Library",
+          "venueKey": "new-prague-library",
+          "city": "New Prague",
+          "category": "nightlife-social",
+          "tags": [
+            "library-program",
+            "meetup"
+          ],
+          "size": "S",
+          "url": "https://scottlib.libcal.com/event/17906754",
+          "description": "Bring any fiber art project (sewing, knitting, crocheting, embroidery, etc.) and socialize at the library with fellow makers! Cozy, warm refreshments will be provided. All 12 people are welcome to join. *Are you an expert at one of these crafts and interested in helping share basic skills? Contac...",
+          "sources": [
+            {
+              "name": "scott-county-library-new-prague",
+              "url": "https://scottlib.libcal.com/event/17906754",
+              "fetchedAt": "2026-12-26T07:00:28Z"
+            }
+          ]
         }
       ]
     },
     "scott-county-library-prior-lake": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "57edb59e8e3b",
@@ -98126,30 +97553,8 @@
       ]
     },
     "scott-county-library-savage": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
-        {
-          "id": "ca3b49afd130",
-          "title": "Savage Public Computer Aide",
-          "start": "2026-11-25T14:00:00-06:00",
-          "end": "2026-11-25T16:00:00-06:00",
-          "allDay": false,
-          "venue": "Savage Library",
-          "venueKey": "savage-library",
-          "city": "Savage",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://scottlib.libcal.com/event/17927240",
-          "description": "Volunteers work on a one-to-one basis with customers in the library. They will assist customers who want help with basic computer skills, the use of the Internet, or with applications provided by the library system.",
-          "sources": [
-            {
-              "name": "scott-county-library-savage",
-              "url": "https://scottlib.libcal.com/event/17927240",
-              "fetchedAt": "2026-12-07T15:51:23Z"
-            }
-          ]
-        },
         {
           "id": "1bbcefbd8f60",
           "title": "Savage Preschool Early Literacy Class",
@@ -99353,52 +98758,8 @@
       ]
     },
     "scott-county-library-shakopee": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
-        {
-          "id": "52fdd8e179ba",
-          "title": "Shakopee Public Computer Aide",
-          "start": "2026-11-25T13:00:00-06:00",
-          "end": "2026-11-25T15:00:00-06:00",
-          "allDay": false,
-          "venue": "Shakopee Library",
-          "venueKey": "shakopee-library",
-          "city": "Shakopee",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://scottlib.libcal.com/event/16891974",
-          "description": "Volunteers work on a one-to-one basis with customers in the library. They will assist customers who want help with basic computer skills, the use of the internet, or with applications provided by the library system.",
-          "sources": [
-            {
-              "name": "scott-county-library-shakopee",
-              "url": "https://scottlib.libcal.com/event/16891974",
-              "fetchedAt": "2026-12-07T15:51:23Z"
-            }
-          ]
-        },
-        {
-          "id": "52fdd8e179ba",
-          "title": "Shakopee Public Computer Aide",
-          "start": "2026-11-25T16:15:00-06:00",
-          "end": "2026-11-25T18:30:00-06:00",
-          "allDay": false,
-          "venue": "Shakopee Library",
-          "venueKey": "shakopee-library",
-          "city": "Shakopee",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://scottlib.libcal.com/event/17594923",
-          "description": "Volunteers work on a one-to-one basis with customers in the library. They will assist customers who want help with basic computer skills, the use of the internet, or with applications provided by the library system.",
-          "sources": [
-            {
-              "name": "scott-county-library-shakopee",
-              "url": "https://scottlib.libcal.com/event/17594923",
-              "fetchedAt": "2026-12-07T15:51:23Z"
-            }
-          ]
-        },
         {
           "id": "9e00c2ac3d46",
           "title": "Shakopee Public Computer Aide",
@@ -102868,11 +102229,81 @@
               "fetchedAt": "2026-12-25T07:00:23Z"
             }
           ]
+        },
+        {
+          "id": "970241e8b8eb",
+          "title": "Public Computer Aide at Shakopee Library",
+          "start": "2027-02-23T15:00:00-06:00",
+          "end": "2027-02-23T17:00:00-06:00",
+          "allDay": false,
+          "venue": "Shakopee Library",
+          "venueKey": "shakopee-library",
+          "city": "Shakopee",
+          "category": "learning-business",
+          "tags": [
+            "library-program"
+          ],
+          "size": "S",
+          "url": "https://scottlib.libcal.com/event/18325503",
+          "description": "Volunteers work on a one-to-one basis with customers in the library. They will assist customers who want help with basic computer skills, the use of the Internet, or with applications provided by the library system.",
+          "sources": [
+            {
+              "name": "scott-county-library-shakopee",
+              "url": "https://scottlib.libcal.com/event/18325503",
+              "fetchedAt": "2026-12-25T07:00:23Z"
+            }
+          ]
+        },
+        {
+          "id": "ac4c8a99a484",
+          "title": "Shakopee Public Computer Aide",
+          "start": "2027-02-24T13:00:00-06:00",
+          "end": "2027-02-24T15:00:00-06:00",
+          "allDay": false,
+          "venue": "Shakopee Library",
+          "venueKey": "shakopee-library",
+          "city": "Shakopee",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://scottlib.libcal.com/event/18327314",
+          "description": "Volunteers work on a one-to-one basis with customers in the library. They will assist customers who want help with basic computer skills, the use of the internet, or with applications provided by the library system.",
+          "sources": [
+            {
+              "name": "scott-county-library-shakopee",
+              "url": "https://scottlib.libcal.com/event/18327314",
+              "fetchedAt": "2026-12-26T07:00:28Z"
+            }
+          ]
+        },
+        {
+          "id": "d1f84d749bce",
+          "title": "Public Computer Aide at Shakopee Library",
+          "start": "2027-02-24T16:15:00-06:00",
+          "end": "2027-02-24T18:30:00-06:00",
+          "allDay": false,
+          "venue": "Shakopee Library",
+          "venueKey": "shakopee-library",
+          "city": "Shakopee",
+          "category": "learning-business",
+          "tags": [
+            "library-program"
+          ],
+          "size": "S",
+          "url": "https://scottlib.libcal.com/event/18309727",
+          "description": "Volunteers work on a one-to-one basis with customers in the library. They will assist customers who want help with basic computer skills, the use of the internet, or with applications provided by the library system.",
+          "sources": [
+            {
+              "name": "scott-county-library-shakopee",
+              "url": "https://scottlib.libcal.com/event/18309727",
+              "fetchedAt": "2026-12-26T07:00:28Z"
+            }
+          ]
         }
       ]
     },
     "sheldon-theatre": {
-      "fetchedAt": "2026-12-24T07:00:18Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "fe238897a5fd",
@@ -103001,7 +102432,7 @@
       ]
     },
     "somali-museum-of-minnesota": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "96937b98e27e",
@@ -103268,7 +102699,7 @@
       ]
     },
     "sound-unseen": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "de99a1344771",
@@ -103949,7 +103380,7 @@
       ]
     },
     "st-anthony-west-neighborhood": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "01f1fbcba008",
@@ -104315,7 +103746,7 @@
       ]
     },
     "st-catherine-athletics": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "626c8bb9e8c8",
@@ -105030,7 +104461,7 @@
       ]
     },
     "state-theatre": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "e3f7a6f926d1",
@@ -105295,58 +104726,8 @@
       ]
     },
     "stillwater-public-library": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
-        {
-          "id": "f98c1931429d",
-          "title": "Preschool Storytime",
-          "start": "2026-11-25T10:30:00-06:00",
-          "end": "2026-11-25T11:00:00-06:00",
-          "allDay": false,
-          "venue": "Stillwater Public Library",
-          "venueKey": "stillwater-public-library",
-          "city": "Stillwater",
-          "category": "learning-business",
-          "tags": [
-            "kids",
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://washcolib.libcal.com/event/16844638",
-          "description": "Join Baby Bear and Miss Kim for stories, songs, poems and more to nurture early literacy skills. No registration is required. This program will take place upstairs in the Margaret Rivers Meeting Room on the upper level of the library. Same program will be repeated at 11:30 AM. This storytime is d...",
-          "sources": [
-            {
-              "name": "stillwater-public-library",
-              "url": "https://washcolib.libcal.com/event/16844638",
-              "fetchedAt": "2026-12-07T15:51:23Z"
-            }
-          ]
-        },
-        {
-          "id": "f98c1931429d",
-          "title": "Preschool Storytime",
-          "start": "2026-11-25T11:30:00-06:00",
-          "end": "2026-11-25T12:00:00-06:00",
-          "allDay": false,
-          "venue": "Stillwater Public Library",
-          "venueKey": "stillwater-public-library",
-          "city": "Stillwater",
-          "category": "learning-business",
-          "tags": [
-            "kids",
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://washcolib.libcal.com/event/16845516",
-          "description": "Join Baby Bear and Miss Kim for stories, songs, poems and more to nurture early literacy skills. No registration is required. This program will take place upstairs in the Margaret Rivers Meeting Room on the upper level of the library. Repeats the 10:30 AM program. This storytime is developmentall...",
-          "sources": [
-            {
-              "name": "stillwater-public-library",
-              "url": "https://washcolib.libcal.com/event/16845516",
-              "fetchedAt": "2026-12-07T15:51:23Z"
-            }
-          ]
-        },
         {
           "id": "0a824028c3e5",
           "title": "Stillwater Public Library Closed",
@@ -109361,7 +108742,7 @@
       ]
     },
     "summit-brewing": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "ea17a6a38406",
@@ -109591,7 +108972,7 @@
       ]
     },
     "surly-brewing": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "43bd303f3bfa",
@@ -110292,29 +109673,8 @@
       ]
     },
     "target-center": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
-        {
-          "id": "91abd57b3edd",
-          "title": "Minnesota Timberwolves vs Oklahoma City Thunder",
-          "start": "2026-12-25T19:00:00-06:00",
-          "allDay": false,
-          "venue": "Target Center",
-          "venueKey": "target-center",
-          "city": "Minneapolis",
-          "category": "sports",
-          "tags": [],
-          "size": "XL",
-          "url": "https://www.targetcenter.com/events/detail/minnesota-timberwolves-oklahoma-city-thunder-december-25",
-          "description": "Please visit the Timberwolves' Know Before You Go page for details on gate times, ticket delivery and more.",
-          "sources": [
-            {
-              "name": "target-center",
-              "url": "https://www.targetcenter.com/events/detail/minnesota-timberwolves-oklahoma-city-thunder-december-25",
-              "fetchedAt": "2026-12-06T18:43:18Z"
-            }
-          ]
-        },
         {
           "id": "c7f585fca614",
           "title": "Trans-Siberian Orchestra",
@@ -111630,7 +110990,7 @@
       ]
     },
     "tommie-athletics": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "d2c26a77071c",
@@ -113587,7 +112947,7 @@
       ]
     },
     "trylon-cinema": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "b70826e32b61",
@@ -114276,7 +113636,7 @@
       ]
     },
     "twin-city-model-railroad-museum": {
-      "fetchedAt": "2026-12-24T07:00:18Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "345f139a3b77",
@@ -114307,7 +113667,7 @@
       ]
     },
     "u-s-bank-stadium": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "7e237608aae9",
@@ -114603,7 +113963,7 @@
       ]
     },
     "umn-events": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "0a96f323f5c9",
@@ -115599,7 +114959,7 @@
       ]
     },
     "union-depot": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "fb5abd2f84f7",
@@ -124705,7 +124065,7 @@
       ]
     },
     "utepils-brewing": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "a3a2146c2090",
@@ -132576,7 +131936,7 @@
       ]
     },
     "visit-faribault": {
-      "fetchedAt": "2026-12-24T07:00:18Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "e876282898f3",
@@ -132659,7 +132019,7 @@
       ]
     },
     "vocalessence": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "232a495ac38b",
@@ -132803,7 +132163,7 @@
       ]
     },
     "washington-county": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "18f7b0f1fd40",
@@ -132829,7 +132189,7 @@
       ]
     },
     "washington-county-historical-society": {
-      "fetchedAt": "2026-12-24T07:00:18Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "909416bc2002",
@@ -132913,7 +132273,7 @@
       ]
     },
     "washington-county-library-hardwood-creek": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "308f48db7da4",
@@ -135658,34 +135018,58 @@
               "fetchedAt": "2026-12-25T07:00:23Z"
             }
           ]
+        },
+        {
+          "id": "432a3ad56f8e",
+          "title": "Dungeons & Dragons Club for Teens",
+          "start": "2027-02-06T13:00:00-06:00",
+          "end": "2027-02-06T16:00:00-06:00",
+          "allDay": false,
+          "venue": "Hardwood Creek Library",
+          "venueKey": "hardwood-creek-library",
+          "city": "Forest Lake",
+          "category": "nightlife-social",
+          "tags": [
+            "board-games"
+          ],
+          "size": "S",
+          "url": "https://washcolib.libcal.com/event/18164759",
+          "description": "Teens who are interested in Dungeons & Dragons (D&D) are invited to play with a friendly group at Hardwood Creek Library in Forest Lake. All experience levels are welcome. Dice and character sheets are provided. This program is for teens ages 12–18 years old. Players are encouraged to attend each...",
+          "sources": [
+            {
+              "name": "washington-county-library-hardwood-creek",
+              "url": "https://washcolib.libcal.com/event/18164759",
+              "fetchedAt": "2026-12-26T07:00:28Z"
+            }
+          ]
+        },
+        {
+          "id": "90d315a3adee",
+          "title": "Celtic Reels and Songs",
+          "start": "2027-02-06T13:00:00-06:00",
+          "end": "2027-02-06T14:00:00-06:00",
+          "allDay": false,
+          "venue": "Hardwood Creek Library",
+          "venueKey": "hardwood-creek-library",
+          "city": "Forest Lake",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://washcolib.libcal.com/event/17819939",
+          "description": "Enjoy an afternoon of traditional Celtic music with Paul Imholte at Hardwood Creek Library in Forest Lake. Featuring music from Ireland and Scotland, this lively performance will include traditional dance tunes such as reels, jigs, strathspeys, waltzes and hornpipes, along with Irish songs and he...",
+          "sources": [
+            {
+              "name": "washington-county-library-hardwood-creek",
+              "url": "https://washcolib.libcal.com/event/17819939",
+              "fetchedAt": "2026-12-26T07:00:28Z"
+            }
+          ]
         }
       ]
     },
     "washington-county-library-lake-elmo": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
-        {
-          "id": "a017ec5e1f6d",
-          "title": "American Mah Jongg",
-          "start": "2026-11-25T13:00:00-06:00",
-          "end": "2026-11-25T16:00:00-06:00",
-          "allDay": false,
-          "venue": "Lake Elmo Library",
-          "venueKey": "lake-elmo-library",
-          "city": "Lake Elmo",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://washcolib.libcal.com/event/16989453",
-          "description": "Join us every Wednesday (except holidays) for American Mah Jongg at Lake Elmo Library in the Rosalie E. Wahl Room. This program is intended for players who already understand the basics of American Mah Jongg. If you do not have a 2026 National Mah Jongg League card, the library has cards availabl...",
-          "sources": [
-            {
-              "name": "washington-county-library-lake-elmo",
-              "url": "https://washcolib.libcal.com/event/16989453",
-              "fetchedAt": "2026-12-07T15:51:23Z"
-            }
-          ]
-        },
         {
           "id": "1e3aab51eecd",
           "title": "500 Cards",
@@ -136960,6 +136344,30 @@
           ]
         },
         {
+          "id": "195ec327a632",
+          "title": "Story Time Art Creations",
+          "start": "2027-02-05T10:30:00-06:00",
+          "end": "2027-02-05T12:30:00-06:00",
+          "allDay": false,
+          "venue": "Lake Elmo Library",
+          "venueKey": "lake-elmo-library",
+          "city": "Lake Elmo",
+          "category": "learning-business",
+          "tags": [
+            "library-program"
+          ],
+          "size": "S",
+          "url": "https://washcolib.libcal.com/event/17528294",
+          "description": "Every Friday morning, come in to Lake Elmo Library to create your own art using materials from the Art Cart. This program is intended for all ages, and the materials may vary each week.",
+          "sources": [
+            {
+              "name": "washington-county-library-lake-elmo",
+              "url": "https://washcolib.libcal.com/event/17528294",
+              "fetchedAt": "2026-12-26T07:00:28Z"
+            }
+          ]
+        },
+        {
           "id": "320569055920",
           "title": "Storytime",
           "start": "2027-02-05T10:30:00-06:00",
@@ -136983,58 +136391,34 @@
               "fetchedAt": "2026-12-25T07:00:23Z"
             }
           ]
+        },
+        {
+          "id": "1e2221bc909e",
+          "title": "500 Cards",
+          "start": "2027-02-06T10:30:00-06:00",
+          "end": "2027-02-06T13:00:00-06:00",
+          "allDay": false,
+          "venue": "Lake Elmo Library",
+          "venueKey": "lake-elmo-library",
+          "city": "Lake Elmo",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://washcolib.libcal.com/event/13908644",
+          "description": "Join us for a weekly card game in Meeting Room A B at the Lake Elmo Library. This program is intended for adults. Registration is not required.",
+          "sources": [
+            {
+              "name": "washington-county-library-lake-elmo",
+              "url": "https://washcolib.libcal.com/event/13908644",
+              "fetchedAt": "2026-12-26T07:00:28Z"
+            }
+          ]
         }
       ]
     },
     "washington-county-library-oakdale": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
-        {
-          "id": "fff219bbecb9",
-          "title": "Storytime at the Oakdale Discovery Center: Feeling Grateful",
-          "start": "2026-11-25T10:30:00-06:00",
-          "end": "2026-11-25T11:30:00-06:00",
-          "allDay": false,
-          "venue": "Oakdale Library",
-          "venueKey": "oakdale-library",
-          "city": "Oakdale",
-          "category": "learning-business",
-          "tags": [
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://washcolib.libcal.com/event/17834447",
-          "description": "Join us for storytime at the Oakdale Discovery Center, 4444 Hadley Avenue North, Oakdale, MN 55128, on the last Wednesday of most months! With a new theme each month, we'll sing, talk, read, write, and play together to strengthen early learning skills. Storytime will be followed by a craft. Suppl...",
-          "sources": [
-            {
-              "name": "washington-county-library-oakdale",
-              "url": "https://washcolib.libcal.com/event/17834447",
-              "fetchedAt": "2026-12-07T15:51:23Z"
-            }
-          ]
-        },
-        {
-          "id": "073192a69474",
-          "title": "Stitches & Giggles",
-          "start": "2026-11-25T17:00:00-06:00",
-          "end": "2026-11-25T19:00:00-06:00",
-          "allDay": false,
-          "venue": "Oakdale Library",
-          "venueKey": "oakdale-library",
-          "city": "Oakdale",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://washcolib.libcal.com/event/15715449",
-          "description": "All ages and skill levels are welcome at this knitting, crocheting, and crafting group, which meets every Wednesday at Oakdale Library. Some supplies are available, or you can bring your own project. No registration is necessary. Drop in and make new friends!",
-          "sources": [
-            {
-              "name": "washington-county-library-oakdale",
-              "url": "https://washcolib.libcal.com/event/15715449",
-              "fetchedAt": "2026-12-07T15:51:23Z"
-            }
-          ]
-        },
         {
           "id": "1dbcd0a47621",
           "title": "Storytime",
@@ -138522,37 +137906,81 @@
               "fetchedAt": "2026-12-25T07:00:23Z"
             }
           ]
-        }
-      ]
-    },
-    "washington-county-library-park-grove": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
-      "events": [
+        },
         {
-          "id": "e6738328cc85",
-          "title": "Music and Movement Storytime at Cottage Grove Service Center",
-          "start": "2026-11-25T10:30:00-06:00",
-          "end": "2026-11-25T11:00:00-06:00",
+          "id": "81d84875b01d",
+          "title": "Let's Make Stuff: Mosaic Tiles",
+          "start": "2027-02-06T14:00:00-06:00",
+          "end": "2027-02-06T16:00:00-06:00",
           "allDay": false,
-          "venue": "Park Grove Library",
-          "venueKey": "park-grove-library",
-          "city": "Cottage Grove",
+          "venue": "Oakdale Library",
+          "venueKey": "oakdale-library",
+          "city": "Oakdale",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://washcolib.libcal.com/event/17876422",
+          "description": "Join us for Let’s Make Stuff!, a hands-on creative program where you can get crafty and learn something new by creating your own mosaic tile coasters. Each participant can make up to four coasters using colorful tiles to create unique designs. If you would like your coasters sealed, you will need...",
+          "sources": [
+            {
+              "name": "washington-county-library-oakdale",
+              "url": "https://washcolib.libcal.com/event/17876422",
+              "fetchedAt": "2026-12-26T07:00:28Z"
+            }
+          ]
+        },
+        {
+          "id": "cf7436ddd8c8",
+          "title": "Storytime",
+          "start": "2027-02-08T10:00:00-06:00",
+          "end": "2027-02-08T11:00:00-06:00",
+          "allDay": false,
+          "venue": "Oakdale Library",
+          "venueKey": "oakdale-library",
+          "city": "Oakdale",
           "category": "learning-business",
           "tags": [
             "kids",
             "library-program"
           ],
           "size": "S",
-          "url": "https://washcolib.libcal.com/event/16318527",
-          "description": "Join us at Cottage Grove Service Center, 13000 Ravine Parkway South, Cottage Grove, for a special storytime focused on music and movement! This storytime is great for practicing gross motor, listening, and social skills. We will sing, dance, play, read a story, and learn mindful movements and bre...",
+          "url": "https://washcolib.libcal.com/event/15150180",
+          "description": "Join us at the Oakdale Library as we sing, talk, read, write, and play at storytime! Storytime is a great opportunity to meet new friends, socialize, and strengthen early literacy skills. Following storytime, we'll have open playtime until 11 a.m. Families are welcome to drop in! This indoor/in-p...",
           "sources": [
             {
-              "name": "washington-county-library-park-grove",
-              "url": "https://washcolib.libcal.com/event/16318527",
-              "fetchedAt": "2026-12-07T15:51:23Z"
+              "name": "washington-county-library-oakdale",
+              "url": "https://washcolib.libcal.com/event/15150180",
+              "fetchedAt": "2026-12-26T07:00:28Z"
             }
           ]
         },
+        {
+          "id": "912dc05376ae",
+          "title": "1:1 Tech Help",
+          "start": "2027-02-08T10:30:00-06:00",
+          "end": "2027-02-08T11:00:00-06:00",
+          "allDay": false,
+          "venue": "Oakdale Library",
+          "venueKey": "oakdale-library",
+          "city": "Oakdale",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://washcolib.libcal.com/event/18011794",
+          "description": "Do you need help with a technology issue or have a tech question? Schedule a 30-minute appointment with a technology assistant at Oakdale Library. We offer basic help and instruction for a variety of devices, including laptops, iPhones, Android phones, Kindles, Nooks, iPads, and more. Bring your...",
+          "sources": [
+            {
+              "name": "washington-county-library-oakdale",
+              "url": "https://washcolib.libcal.com/event/18011794",
+              "fetchedAt": "2026-12-26T07:00:28Z"
+            }
+          ]
+        }
+      ]
+    },
+    "washington-county-library-park-grove": {
+      "fetchedAt": "2026-12-26T07:00:28Z",
+      "events": [
         {
           "id": "7b1e8d8e096f",
           "title": "Blazing Needles at Cottage Grove Service Center",
@@ -139594,78 +139022,8 @@
       ]
     },
     "washington-county-library-r-h-stafford": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
-        {
-          "id": "3a831daa45af",
-          "title": "Storytime",
-          "start": "2026-11-25T10:30:00-06:00",
-          "end": "2026-11-25T11:00:00-06:00",
-          "allDay": false,
-          "venue": "R.H. Stafford Library",
-          "venueKey": "r-h-stafford-library",
-          "city": "Woodbury",
-          "category": "learning-business",
-          "tags": [
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://washcolib.libcal.com/event/17179908",
-          "description": "Join us in the children's area at R.H. Stafford Library for storytime! Together we'll read stories, sing fun songs, and participate in other learning activities to practice our language and social skills. Storytime is designed for developmental ages 2–6. Everyone is always welcome! Registration i...",
-          "sources": [
-            {
-              "name": "washington-county-library-r-h-stafford",
-              "url": "https://washcolib.libcal.com/event/17179908",
-              "fetchedAt": "2026-12-07T15:51:23Z"
-            }
-          ]
-        },
-        {
-          "id": "93942cccefe8",
-          "title": "Dungeons & Dragons Club for Tween/Teen",
-          "start": "2026-11-25T13:00:00-06:00",
-          "end": "2026-11-25T15:00:00-06:00",
-          "allDay": false,
-          "venue": "R.H. Stafford Library",
-          "venueKey": "r-h-stafford-library",
-          "city": "Woodbury",
-          "category": "nightlife-social",
-          "tags": [
-            "board-games"
-          ],
-          "size": "S",
-          "url": "https://washcolib.libcal.com/event/17360691",
-          "description": "Join the Dungeons & Dragons Club for Tweens/Teens at R.H. Stafford Library. Led by teen participants, this weekly program is an opportunity to enjoy social time with other young people while practicing reading, math, and cooperation skills. This program is for tweens and teens ages 10 and up. To...",
-          "sources": [
-            {
-              "name": "washington-county-library-r-h-stafford",
-              "url": "https://washcolib.libcal.com/event/17360691",
-              "fetchedAt": "2026-12-07T15:51:23Z"
-            }
-          ]
-        },
-        {
-          "id": "ef2bf079c51e",
-          "title": "1:1 Tech Help",
-          "start": "2026-11-25T14:00:00-06:00",
-          "end": "2026-11-25T15:00:00-06:00",
-          "allDay": false,
-          "venue": "R.H. Stafford Library",
-          "venueKey": "r-h-stafford-library",
-          "city": "Woodbury",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://washcolib.libcal.com/event/17009348",
-          "description": "Do you need help with technology? Meet one-on-one with a library staff at R.H. Stafford Library for help with your questions and tech issues. We can help you with topics, including: Searching the Internet. Setting up an email account. Using Libby and e-readers. Learning iPhone and Android phone b...",
-          "sources": [
-            {
-              "name": "washington-county-library-r-h-stafford",
-              "url": "https://washcolib.libcal.com/event/17009348",
-              "fetchedAt": "2026-12-07T15:51:23Z"
-            }
-          ]
-        },
         {
           "id": "cf426a04d1fe",
           "title": "Baby Storytime",
@@ -142450,30 +141808,8 @@
       ]
     },
     "washington-county-library-wildwood": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
-        {
-          "id": "d57c77deaafd",
-          "title": "Get Help with Medicare",
-          "start": "2026-11-25T12:30:00-06:00",
-          "end": "2026-11-25T16:15:00-06:00",
-          "allDay": false,
-          "venue": "Wildwood Library",
-          "venueKey": "wildwood-library",
-          "city": "Mahtomedi",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://washcolib.libcal.com/event/17900806",
-          "description": "Do you have questions about Medicare, Medigap (Medicate Supplement), or Medicare Advantage plans? Come to Wildwood Library in Mahtomedi and meet with a volunteer from The Metropolitan Area Agency on Aging(MAAA for individualized Medicare counseling. MAAA is a nonprofit organization that supports...",
-          "sources": [
-            {
-              "name": "washington-county-library-wildwood",
-              "url": "https://washcolib.libcal.com/event/17900806",
-              "fetchedAt": "2026-12-07T15:51:23Z"
-            }
-          ]
-        },
         {
           "id": "50ba5137a46f",
           "title": "BINGO",
@@ -143713,30 +143049,8 @@
       ]
     },
     "white-squirrel-bar": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
-        {
-          "id": "232ee947298c",
-          "title": "The Mary Cutrufello Band",
-          "start": "2026-12-25T18:00:00-06:00",
-          "end": "2026-12-25T20:00:00-06:00",
-          "allDay": false,
-          "venue": "The White Squirrel Bar",
-          "venueKey": "white-squirrel-bar",
-          "city": "Saint Paul",
-          "category": "music",
-          "tags": [],
-          "size": "M",
-          "url": "https://whitesquirrelbar.com/event/the-mary-cutrufello-band-4/",
-          "description": "A rock and roll band! Killer harmonies, rippin’ solos, cool songs, funny shit in between. Hailed as a country guitarist, Mary Cutrufello grew up on East Coast classic rock. (Yes, think Springsteen!) This tight, taut trio explores her songs old and new with the fearless guitars, stories, and betwe...",
-          "sources": [
-            {
-              "name": "white-squirrel-bar",
-              "url": "https://whitesquirrelbar.com/event/the-mary-cutrufello-band-4/",
-              "fetchedAt": "2026-12-07T15:51:23Z"
-            }
-          ]
-        },
         {
           "id": "276bc9f501a0",
           "title": "Alex Sandberg",
@@ -146473,13 +145787,13 @@
       ]
     },
     "winter-skolstice": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:28Z",
       "events": [
         {
           "id": "7154927007c1",
           "title": "Live Music: Myah Holinka",
-          "start": "2026-12-26T18:00:00-06:00",
-          "end": "2026-12-26T21:00:00-06:00",
+          "start": "2026-12-26T14:00:00-06:00",
+          "end": "2026-12-26T17:00:00-06:00",
           "allDay": false,
           "venue": "Xfinity Warming Haus",
           "venueKey": "xfinity-warming-haus",
