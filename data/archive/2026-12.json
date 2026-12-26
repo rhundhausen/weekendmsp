@@ -41539,6 +41539,28 @@
     ]
   },
   {
+    "id": "f81f23e21971",
+    "title": "Offices Closed – Trails Open",
+    "start": "2026-12-24",
+    "end": "2026-12-25",
+    "allDay": true,
+    "venue": "Main Property, Main Office Entrance",
+    "venueKey": "main-property-main-office-entrance",
+    "city": "West St. Paul",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.dodgenaturecenter.org/event/offices-closed-trails-open-holidays-2026",
+    "description": "Dodge buildings and offices will be closed for the holiday. Trails are open during daylight hours for you to hike and explore!",
+    "sources": [
+      {
+        "name": "dodge-nature-center",
+        "url": "https://www.dodgenaturecenter.org/event/offices-closed-trails-open-holidays-2026",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
     "id": "0840e8e9795b",
     "title": "Morning Star Business Networking",
     "start": "2026-12-24T07:00:00-06:00",
@@ -41856,6 +41878,366 @@
         "name": "winter-skolstice",
         "url": "https://winterskolstice.com/event/initials-game/",
         "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "0b8028642e47",
+    "title": "Garbage and Recycling Zone A",
+    "start": "2026-12-25",
+    "allDay": true,
+    "venue": "City of Blaine",
+    "venueKey": "city-of-blaine",
+    "city": "Blaine",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.blainemn.gov/Calendar.aspx?EID=13044",
+    "sources": [
+      {
+        "name": "city-of-blaine",
+        "url": "https://www.blainemn.gov/Calendar.aspx?EID=13044",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "ec7b57dcc4ad",
+    "title": "Stillwater Public Library Closed",
+    "start": "2026-12-25",
+    "allDay": true,
+    "venue": "Stillwater Public Library",
+    "venueKey": "stillwater-public-library",
+    "city": "Stillwater",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/15377744",
+    "description": "Stillwater Public Library 2026 Closing Dates: New Year’s Day Thursday, January 1, 2026 Martin Luther King Jr. Day Monday, January 19, 2026 Presidents’ Day Monday, February 16, 2026 Easter Sunday, April 5, 2026 Memorial Day Monday, May 25, 2026 Juneteenth Friday, June 19, 2026 Independence Day Fri...",
+    "sources": [
+      {
+        "name": "stillwater-public-library",
+        "url": "https://washcolib.libcal.com/event/15377744",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "a0f09c1c9a22",
+    "title": "Bird Banding",
+    "start": "2026-12-25T08:00:00-06:00",
+    "end": "2026-12-25T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Carpenter St. Croix Nature Center",
+    "venueKey": "carpenter-st-croix-nature-center",
+    "city": "Hastings",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.hastingsmn.org/events/details/bird-banding-12-25-2026-116621",
+    "description": "Have you ever wondered what bird banding is all about? Bird Banding records can help us learn how long birds live, where they travel, when and where they migrate and many other interesting facts. Carpenter Nature Center has been banding birds for over 30 years. On the fourth Friday of the month b...",
+    "sources": [
+      {
+        "name": "hastings-chamber",
+        "url": "https://www.hastingsmn.org/events/details/bird-banding-12-25-2026-116621",
+        "fetchedAt": "2026-12-13T06:06:41Z"
+      }
+    ]
+  },
+  {
+    "id": "1077c020597e",
+    "title": "Christmas Morning Hike at Richardson Nature Center, Bloomington - 2 Options",
+    "start": "2026-12-25T09:00:00-06:00",
+    "end": "2026-12-25T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Richardson Nature Center",
+    "venueKey": "richardson-nature-center",
+    "city": "Bloomington",
+    "category": "outdoors-recreation",
+    "tags": [
+      "hike",
+      "kids",
+      "nature-program"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/twin-cities-hikers/events/317804825/",
+    "description": "Please join us on Christmas morning to hike in the woodlands and around the ponds and prairies at Richardson Nature Center in Bloomington. The route will be on paved, grass and wood chip trails. If there is snow on the trail, you may wish to wear grippers on your boots. Option 1 is a moderately p...",
+    "sources": [
+      {
+        "name": "meetup-twin-cities-hikers",
+        "url": "https://www.meetup.com/twin-cities-hikers/events/317804825/",
+        "fetchedAt": "2026-12-17T06:05:20Z"
+      }
+    ]
+  },
+  {
+    "id": "89bec88183a4",
+    "title": "Dec 25th Hike-MN River Valley Trails in Bloomington +Grand Szechuan Restaurant",
+    "start": "2026-12-25T10:00:00-06:00",
+    "end": "2026-12-25T12:30:00-06:00",
+    "allDay": false,
+    "venue": "Gideon Pond House",
+    "venueKey": "gideon-pond-house",
+    "city": "Bloomington",
+    "category": "outdoors-recreation",
+    "tags": [
+      "hike",
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/twin-cities-hikers/events/317632101/",
+    "description": "Let’s meet up for a Christmas morning hike on the Minnesota River Valley National Wildlife Refuge trails! We will hike from the Pond Dakota Mission Park to the Old Cedar Avenue Bridge and back. Following the hike, join us (optional) for food/drinks at Grand Szechuan Restaurant, 10602 France Ave S...",
+    "sources": [
+      {
+        "name": "meetup-twin-cities-hikers",
+        "url": "https://www.meetup.com/twin-cities-hikers/events/317632101/",
+        "fetchedAt": "2026-12-17T06:05:20Z"
+      }
+    ]
+  },
+  {
+    "id": "9e52388d27ab",
+    "title": "Christmas Eucharist",
+    "start": "2026-12-25T10:00:00-06:00",
+    "end": "2026-12-25T11:30:00-06:00",
+    "allDay": false,
+    "venue": "Saint Mark's Episcopal Cathedral",
+    "venueKey": "saint-marks-episcopal-cathedral",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://ourcathedral.org/event/christmas-eucharist/",
+    "sources": [
+      {
+        "name": "saint-marks-cathedral",
+        "url": "https://ourcathedral.org/event/christmas-eucharist/",
+        "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "53f943250d1d",
+    "title": "Christmas dinner",
+    "start": "2026-12-25T13:00:00-06:00",
+    "end": "2026-12-25T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Perkins Restaurant & Bakery",
+    "venueKey": "perkins-restaurant-and-bakery",
+    "city": "Bloomington",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317608233/",
+    "description": "Alone on the holidays - join us for dinner. RSVP needed. Contact Joan for details 612-226-8867",
+    "sources": [
+      {
+        "name": "meetup-singles-single-parents-christian-fellowship",
+        "url": "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317608233/",
+        "fetchedAt": "2026-12-13T06:06:41Z"
+      }
+    ]
+  },
+  {
+    "id": "85b8bf942497",
+    "title": "December Luncheon with Humanist Friends!",
+    "start": "2026-12-25T13:00:00-06:00",
+    "end": "2026-12-25T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Indian Kutir",
+    "venueKey": "indian-kutir",
+    "city": "Minneapolis",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/humanism-166/events/317744831/",
+    "description": "Come together for social time and to build friendships over food - a familiar theme around the world, and one we can enjoy right in our own humanist community! Please keep your RSVP updated - we have a limit of 25 people and want to be sure people who reply do attend. Thank you! Parking - There i...",
+    "sources": [
+      {
+        "name": "meetup-humanism-166",
+        "url": "https://www.meetup.com/humanism-166/events/317744831/",
+        "fetchedAt": "2026-12-13T06:06:41Z"
+      }
+    ]
+  },
+  {
+    "id": "a449a389f999",
+    "title": "Dec 25th Coffee Hangout",
+    "start": "2026-12-25T13:00:00-06:00",
+    "end": "2026-12-25T15:00:00-06:00",
+    "allDay": false,
+    "venue": "14214 Nicollet Avenue",
+    "venueKey": "14214-nicollet-avenue",
+    "city": "Burnsville",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/south-suburbs/events/317921521/",
+    "description": "Don't have christmas plans? Me neither, I'm Jewish. So let's spend it together.",
+    "sources": [
+      {
+        "name": "meetup-south-suburbs",
+        "url": "https://www.meetup.com/south-suburbs/events/317921521/",
+        "fetchedAt": "2026-12-23T06:05:20Z"
+      }
+    ]
+  },
+  {
+    "id": "b394bc343040",
+    "title": "Bonnie and Clyde in 35mm",
+    "start": "2026-12-25T15:15:00-06:00",
+    "end": "2026-12-25T16:15:00-06:00",
+    "allDay": false,
+    "venue": "Trylon Cinema",
+    "venueKey": "trylon-cinema",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.trylon.org/?post_type=film&p=213793",
+    "description": "Friday, December 25–Sunday, December 27",
+    "sources": [
+      {
+        "name": "trylon-cinema",
+        "url": "https://www.trylon.org/?post_type=film&p=213793",
+        "fetchedAt": "2026-12-20T06:05:01Z"
+      }
+    ]
+  },
+  {
+    "id": "080443aa7a0e",
+    "title": "Friday Night Mah Jongg at New Brighton Community Center",
+    "start": "2026-12-25T18:00:00-06:00",
+    "end": "2026-12-25T21:00:00-06:00",
+    "allDay": false,
+    "venue": "New Brighton Community Center,",
+    "venueKey": "new-brighton-community-center",
+    "city": "New Brighton",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317718535/",
+    "description": "Updated New Brighton Community Center is Closed Friday 12/25 Regular Friday Schedule resumes January 1st Japanese Riichi and American Style Mah Jongg Venue We average 2 tables of American and Riichi Mahjong each American Mah Jongg players bring the current NMJL card Friendly bunch of Mahjong play...",
+    "sources": [
+      {
+        "name": "meetup-tc-metro-suburban-mah-jongg-club",
+        "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317718535/",
+        "fetchedAt": "2026-12-20T06:05:01Z"
+      }
+    ]
+  },
+  {
+    "id": "232ee947298c",
+    "title": "The Mary Cutrufello Band",
+    "start": "2026-12-25T18:00:00-06:00",
+    "end": "2026-12-25T20:00:00-06:00",
+    "allDay": false,
+    "venue": "The White Squirrel Bar",
+    "venueKey": "white-squirrel-bar",
+    "city": "Saint Paul",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://whitesquirrelbar.com/event/the-mary-cutrufello-band-4/",
+    "description": "A rock and roll band! Killer harmonies, rippin’ solos, cool songs, funny shit in between. Hailed as a country guitarist, Mary Cutrufello grew up on East Coast classic rock. (Yes, think Springsteen!) This tight, taut trio explores her songs old and new with the fearless guitars, stories, and betwe...",
+    "sources": [
+      {
+        "name": "white-squirrel-bar",
+        "url": "https://whitesquirrelbar.com/event/the-mary-cutrufello-band-4/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "4710f75deb7b",
+    "title": "Veritas Broken Clock ... the Drunken Philosophy Sessions",
+    "start": "2026-12-25T18:00:00-06:00",
+    "end": "2026-12-25T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Broken Clock Brewing",
+    "venueKey": "broken-clock-brewing",
+    "city": "Minneapolis",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/drunk-philosophy/events/317024229/",
+    "description": "Come prepared to listen, to learn and to figure out what you really think. We like to focus on topics that are interesting and somewhat controversial. Topics run the rhetorical gauntlet from silly to consequential. People are respectful, curious and smart. Ideas are vulnerable. You are assured to...",
+    "sources": [
+      {
+        "name": "meetup-drunk-philosophy",
+        "url": "https://www.meetup.com/drunk-philosophy/events/317024229/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "91abd57b3edd",
+    "title": "Minnesota Timberwolves vs Oklahoma City Thunder",
+    "start": "2026-12-25T19:00:00-06:00",
+    "allDay": false,
+    "venue": "Target Center",
+    "venueKey": "target-center",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [],
+    "size": "XL",
+    "url": "https://www.targetcenter.com/events/detail/minnesota-timberwolves-oklahoma-city-thunder-december-25",
+    "description": "Please visit the Timberwolves' Know Before You Go page for details on gate times, ticket delivery and more.",
+    "sources": [
+      {
+        "name": "target-center",
+        "url": "https://www.targetcenter.com/events/detail/minnesota-timberwolves-oklahoma-city-thunder-december-25",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "15b0e2fefa4d",
+    "title": "TRILINGUA CINEMA presents: Sami Blood",
+    "start": "2026-12-25T20:15:00-06:00",
+    "end": "2026-12-25T22:05:00-06:00",
+    "allDay": false,
+    "venue": "East Side Freedom Library",
+    "venueKey": "east-side-freedom-library",
+    "city": "Saint Paul",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "url": "https://eastsidefreedomlibrary.org/event/trilingua-cinema-presents-sami-blood/",
+    "description": "Elle Marja, 14, is a reindeer-breeding Sami girl. Exposed to the racism of the 1930s and phrenological examinations at her boarding school, she starts dreaming of another life. To achieve this other life she has to become someone else and break all ties with her family and culture. Director: Aman...",
+    "sources": [
+      {
+        "name": "east-side-freedom-library",
+        "url": "https://eastsidefreedomlibrary.org/event/trilingua-cinema-presents-sami-blood/",
+        "fetchedAt": "2026-12-10T06:07:40Z"
+      }
+    ]
+  },
+  {
+    "id": "47d2649d8dd2",
+    "title": "TRILINGUA CINEMA presents: Nuisance Bear",
+    "start": "2026-12-26T16:25:00-06:00",
+    "end": "2026-12-26T00:00:00-06:00",
+    "allDay": false,
+    "venue": "East Side Freedom Library",
+    "venueKey": "east-side-freedom-library",
+    "city": "Saint Paul",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "url": "https://eastsidefreedomlibrary.org/event/trilingua-cinema-presents-nuisance-bear/",
+    "description": "Please note: the 6:20 PM showing is SOLD OUT! A 4:25 PM showing has been added this same day. Please click below to get tickets! This is a free screening Presented by TriLingua Cinema’s Youth Advisory Council. SYNOPSIS A polar bear is forced to navigate a human world of tourists, wildlife officer...",
+    "sources": [
+      {
+        "name": "east-side-freedom-library",
+        "url": "https://eastsidefreedomlibrary.org/event/trilingua-cinema-presents-nuisance-bear/",
+        "fetchedAt": "2026-12-10T06:07:40Z"
       }
     ]
   }
