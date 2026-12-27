@@ -66,6 +66,13 @@
     "from": "placeholder",
     "checked": "2026-12-22"
   },
+  "3801-145th-street-west": {
+    "lat": 44.740179052915,
+    "lon": -93.596017883175,
+    "address": "3801 145th St W, Shakopee, MN 55379",
+    "from": "page",
+    "checked": "2026-12-27"
+  },
   "3950-green-heights-trail-southwest": {
     "lat": 44.710759373756,
     "lon": -93.440578449314,
@@ -75,7 +82,7 @@
   },
   "3981-lexington-avenue-south": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "3m-arena-at-mariucci": {
     "from": "none",
@@ -123,7 +130,7 @@
   },
   "56-brewing": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "612brew-is-becoming-padraigs-brewing": {
     "lat": 44.998771288271,
@@ -177,11 +184,11 @@
   "amc-southdale-16": {
     "address": "400 Southdale Ctr, Edina, MN 55435, MN",
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "american-swedish-institute": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "anoka-county-government-center": {
     "lat": 45.250209,
@@ -234,7 +241,7 @@
   },
   "augsburg-university": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "bachmans": {
     "lat": 44.893984974523,
@@ -273,15 +280,15 @@
   },
   "barnes-noble-blaine": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "barnes-noble-burnsville": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "barnes-noble-eagan": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "barnes-noble-eden-prairie": {
     "lat": 44.854110992353,
@@ -313,11 +320,11 @@
   },
   "barnes-noble-minnetonka": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "barnes-noble-woodbury": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "barrel-theory-beer-company": {
     "lat": 44.959255450079,
@@ -328,7 +335,7 @@
   },
   "baseline-tennis-center": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "baseline-tennis-courts": {
     "from": "none",
@@ -354,7 +361,7 @@
   },
   "bauhaus-brew-labs": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "bde-maka-ska-pavilion": {
     "lat": 44.9484246,
@@ -379,7 +386,7 @@
   },
   "berlin": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "bethel-university": {
     "from": "placeholder",
@@ -458,7 +465,7 @@
   "brkthrough-roseville": {
     "address": "1595 MN-36 Space 150, Roseville, MN 55113, MN",
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "broadway-pizza": {
     "lat": 44.86710068808,
@@ -504,7 +511,7 @@
   },
   "buetow-music-center-auditorium-300-hamline-ave-n-st-paul-mn-55104-usa": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "buffalo-community-center": {
     "lat": 45.174405249332,
@@ -530,7 +537,7 @@
   },
   "buffalo-wild-wings-roseville": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "buffalo-wild-wings-savage": {
     "from": "none",
@@ -542,6 +549,10 @@
     "address": "251 Civic Center Parkway, Burnsville, MN 55337",
     "from": "page",
     "checked": "2026-12-06"
+  },
+  "canterbury-park": {
+    "from": "none",
+    "checked": "2026-12-27"
   },
   "carl-w-kroening-nature-center": {
     "lat": 45.0480936,
@@ -559,7 +570,7 @@
   },
   "carpenter-st-croix-nature-center": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "casket-arts": {
     "lat": 45.005100223331,
@@ -567,6 +578,13 @@
     "address": "681 17th Ave NE, Minneapolis, MN 55413",
     "from": "page",
     "checked": "2026-12-06"
+  },
+  "casket-arts-campus-casket-arts": {
+    "lat": 45.005100223331,
+    "lon": -93.253098890151,
+    "address": "681 17th Ave NE, Minneapolis, MN 55413",
+    "from": "page",
+    "checked": "2026-12-27"
   },
   "cathedral-of-saint-paul": {
     "lat": 44.946602878047,
@@ -610,15 +628,15 @@
   },
   "century-college": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "chanhassen-library": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "chaska-library": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "chaska-public-safety-facility": {
     "lat": 44.805316831452,
@@ -640,6 +658,13 @@
     "address": "510 Hall Ave, Saint Paul, 55107",
     "from": "feed",
     "checked": "2026-12-06"
+  },
+  "cinema-grill": {
+    "lat": 45.008237246169,
+    "lon": -93.380376071527,
+    "address": "2749 Winnetka Ave N, New Hope, MN 55427",
+    "from": "page",
+    "checked": "2026-12-27"
   },
   "city-council-chambers-at-city-hall": {
     "lat": 44.884746999737,
@@ -668,7 +693,7 @@
   },
   "city-of-brooklyn-park": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "city-of-champlin": {
     "lat": 45.172233498822,
@@ -683,7 +708,7 @@
   },
   "city-of-eagan": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "city-of-falcon-heights": {
     "lat": 44.991754320529,
@@ -716,7 +741,7 @@
   },
   "city-of-prior-lake": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "city-of-rosemount": {
     "from": "none",
@@ -784,7 +809,14 @@
   },
   "concordia-university-st-paul": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
+  },
+  "constellation-coffee": {
+    "lat": 44.734611664985,
+    "lon": -93.207380383306,
+    "address": "14800 Galaxie Ave, Unit 100, Apple Valley, MN",
+    "from": "page",
+    "checked": "2026-12-27"
   },
   "coon-lake-community-center": {
     "lat": 45.309750916224,
@@ -830,12 +862,12 @@
   },
   "crooked-lake-library": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "crooners-supper-club": {
     "address": "6161 Hwy 65 NE, Minneapolis, MN 55432, MN",
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "curiouser-coffee-and-conservatory": {
     "lat": 44.732931383851,
@@ -1014,7 +1046,7 @@
   },
   "elm-creek-brewing": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "elm-creek-park-reserve": {
     "lat": 45.135937877362,
@@ -1025,7 +1057,7 @@
   },
   "elmer-l-andersen-library": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "everett-mcclay-vfw-post-1296": {
     "lat": 44.851496046204,
@@ -1051,11 +1083,11 @@
   "farlows-on-the-water": {
     "address": "2080 S McCall Rd, Englewood, FL",
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "farmington-library": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "fat-pants-brewing-co": {
     "lat": 44.853002939655,
@@ -1066,7 +1098,7 @@
   },
   "fine-line": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "fire-hall": {
     "lat": 44.468157739491,
@@ -1179,7 +1211,7 @@
   },
   "galaxie-library": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "galaxy-games": {
     "lat": 44.804681590702,
@@ -1211,7 +1243,7 @@
   },
   "gibbs-farm": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "gideon-pond-house": {
     "lat": 44.815360979511,
@@ -1236,11 +1268,11 @@
   },
   "graebner-memorial-chapel-1259-carroll-ave-st-paul-mn-55104-usa": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "grand-casino-arena": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "grand-szechuan": {
     "lat": 44.811873236705,
@@ -1251,7 +1283,7 @@
   },
   "graze-food-hall-by-travail": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "greater-twin-cities-youth-symphonies": {
     "lat": 44.942205385949,
@@ -1283,15 +1315,15 @@
   },
   "hamline-university": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "hardwood-creek-library": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "harriet-island": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "harrison-park": {
     "lat": 44.9827416,
@@ -1309,7 +1341,7 @@
   },
   "heritage-library": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "hiawatha-school-park": {
     "lat": 44.9264488,
@@ -1364,6 +1396,13 @@
     "from": "feed",
     "checked": "2026-12-06"
   },
+  "hora-mn-suite-319": {
+    "lat": 44.945187045152,
+    "lon": -93.097104494194,
+    "address": "75 5th St. W., Suite 319, Saint Paul, MN 55102",
+    "from": "page",
+    "checked": "2026-12-27"
+  },
   "hourglass-cafe-and-bar": {
     "lat": 44.936200080131,
     "lon": -93.114141644926,
@@ -1387,7 +1426,7 @@
   },
   "humphrey-school-forum-room": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "hyland-lake-park-reserve-visitor-center": {
     "lat": 44.823365722615,
@@ -1416,6 +1455,13 @@
     "address": "701 North 5th Street, Minneapolis, MN",
     "from": "page",
     "checked": "2026-12-07"
+  },
+  "indeed-brewing-company-taproom-and-low-dose-thc-dispensary": {
+    "lat": 45.003126004454,
+    "lon": -93.252267782025,
+    "address": "711 NE 15th Ave, Minneapolis, MN",
+    "from": "page",
+    "checked": "2026-12-27"
   },
   "indian-kutir": {
     "lat": 44.9483039951,
@@ -1447,7 +1493,7 @@
   },
   "inver-glen-library": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "jbj-bbq-hot-pot-restaurant-and-bar": {
     "lat": 44.972235436884,
@@ -1458,7 +1504,7 @@
   },
   "jean-k-freeman-aquatic-center": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "jensen-lake-trailhead-lebanon-hills-regional-park": {
     "lat": 44.7798719,
@@ -1490,7 +1536,7 @@
   },
   "kaposia-library": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "keewaydin-park": {
     "lat": 44.9074817,
@@ -1515,11 +1561,11 @@
   },
   "lake-city-area-arts": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "lake-elmo-library": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "lake-elmo-park-reserve": {
     "lat": 44.971224899571,
@@ -1562,7 +1608,7 @@
   },
   "lakefront-park": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "lakeville-area-arts-center": {
     "lat": 44.646416949708,
@@ -1602,7 +1648,7 @@
   "las-sendas-golf-club": {
     "address": "7555 E Eagle Crest Drive, Mesa, AZ 85207",
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "leaning-tower-of-pizza": {
     "lat": 44.959805360126,
@@ -1655,7 +1701,7 @@
   },
   "lloyd-ultan-recital-hall": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "lodestone-coffee-and-games-llc": {
     "lat": 44.952706235256,
@@ -1705,6 +1751,13 @@
     "from": "page",
     "checked": "2026-12-07"
   },
+  "lumber-exchange-building": {
+    "lat": 44.9797258,
+    "lon": -93.2716979,
+    "address": "10 S 5th St, Minneapolis, MN 55402",
+    "from": "page",
+    "checked": "2026-12-27"
+  },
   "luminary-arts-center": {
     "lat": 44.9895997,
     "lon": -93.2743392,
@@ -1741,7 +1794,7 @@
   },
   "macalester-college": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "magers-and-quinn": {
     "lat": 44.947657965161,
@@ -1836,7 +1889,7 @@
   },
   "mcnamara-alumni-center": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "medicine-lake-plymouth-east-side-beach-parking-lot": {
     "lat": 45.0153076,
@@ -1866,6 +1919,10 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "mill-city-running-highland": {
+    "from": "none",
+    "checked": "2026-12-27"
+  },
   "mill-city-running-northeast": {
     "from": "none",
     "checked": "2026-12-13"
@@ -1890,7 +1947,7 @@
   },
   "minneapolis-convention-center": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "minneapolis-institute-of-art": {
     "lat": 44.959155408275,
@@ -1901,7 +1958,7 @@
   },
   "minneapolis-parks": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "minneapolis-saint-paul-international-airport-msp": {
     "lat": 44.8831237,
@@ -1933,7 +1990,7 @@
   },
   "minnesota-jcc-sabes-center-minneapolis-4330-cedar-lake-rd": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "minnesota-museum-of-american-art": {
     "lat": 44.947114951969,
@@ -1944,7 +2001,7 @@
   },
   "minnesota-state-fair-grandstand": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "minnesota-veterans-home": {
     "lat": 44.91395,
@@ -1962,7 +2019,7 @@
   },
   "mississippi-library": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "mississippi-river-gorge-regional-park-grand-rounds-kiosk": {
     "lat": 44.93834531985,
@@ -1984,7 +2041,7 @@
   },
   "mn-ski-hawks": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "moa-north-lot": {
     "address": "2100 Lindau Lane Bloomington, North Parking Lot, Minneapolis, MN",
@@ -2026,6 +2083,11 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "murphy-winter-hike": {
+    "address": "9501 Sunset Lake Rd, Prior Lake, MN",
+    "from": "none",
+    "checked": "2026-12-27"
+  },
   "musser-cortile-landmark-center": {
     "lat": 44.945187045152,
     "lon": -93.097104494194,
@@ -2042,11 +2104,11 @@
   },
   "mystic-lake-amphitheater": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "mystic-lake-casino-hotel": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "new-brighton-community-center": {
     "lat": 45.065191475392,
@@ -2057,7 +2119,7 @@
   },
   "new-prague": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "new-prague-library": {
     "lat": 44.543515713525,
@@ -2138,7 +2200,14 @@
   },
   "north-central-library": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
+  },
+  "north-gallery-landmark-center": {
+    "lat": 44.945187045152,
+    "lon": -93.097104494194,
+    "address": "75 5th St. W., St. Paul, MN 55104",
+    "from": "page",
+    "checked": "2026-12-27"
   },
   "north-hennepin-community-college": {
     "lat": 45.108821985645,
@@ -2187,7 +2256,7 @@
     "lon": -93.2502153,
     "address": "711 County Rd 10 NE, Blaine, MN 55434",
     "from": "zip",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "norway-house": {
     "lat": 44.962661709576,
@@ -2224,9 +2293,16 @@
     "from": "page",
     "checked": "2026-12-13"
   },
+  "olives-fresh-pizza-bar-edina": {
+    "lat": 44.898402779252,
+    "lon": -93.399298686636,
+    "address": "5820 Lincoln Dr, Edina, MN 55436",
+    "from": "page",
+    "checked": "2026-12-27"
+  },
   "online": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "open-book": {
     "lat": 44.975822956903,
@@ -2272,12 +2348,12 @@
   },
   "outdoor-queers-walking-and-hiking-meetup-group": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "oxford-community-center": {
     "address": "Oxford Community Center, St Paul, MN, St Paul, MN",
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "palace-community-center": {
     "lat": 44.929116879448,
@@ -2288,7 +2364,7 @@
   },
   "palace-theatre": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "pantages-theatre": {
     "lat": 44.977904159476,
@@ -2313,11 +2389,11 @@
   },
   "park-grove-library": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "park-square-theater": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "parkway-theater": {
     "lat": 44.915808358139,
@@ -2398,11 +2474,11 @@
   },
   "pleasant-hill-library": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "please-register-to-receive-weekly-locations": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "plymouth-congregational-church": {
     "lat": 44.964032607113,
@@ -2462,12 +2538,12 @@
   },
   "r-h-stafford-library": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "racks-sports-bar": {
     "address": "2400 Cliff Road East, Eagan, MN",
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "railway-crossing-at-golden-hills-dr": {
     "from": "none",
@@ -2475,7 +2551,7 @@
   },
   "rapson-hall-100-auditorium": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "real-brokerage": {
     "lat": 44.857646926022,
@@ -2535,7 +2611,7 @@
   },
   "ridder-arena": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "riverdale-village-shopping-center": {
     "lat": 45.201156106757,
@@ -2567,7 +2643,7 @@
   },
   "robert-trail-library": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "rock-elm-revival": {
     "lat": 45.021933858867,
@@ -2627,7 +2703,7 @@
   },
   "rum-river-library": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "sabathani-community-center": {
     "lat": 44.934200302516,
@@ -2680,7 +2756,7 @@
   },
   "savage-library": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "science-museum-of-minnesota": {
     "lat": 44.943274416736,
@@ -2698,7 +2774,7 @@
   },
   "scott-county-fairgrounds": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "scott-county-historical-society": {
     "lat": 44.796970185749,
@@ -2710,7 +2786,7 @@
   "seasons-52": {
     "address": "8930 Tamiami Trail N, Naples, FL 34108",
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "sebastian-joes-kingfield": {
     "lat": 44.925014691504,
@@ -2735,7 +2811,7 @@
   },
   "shakopee-library": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "sheldon-theatre": {
     "lat": 44.564027,
@@ -2757,6 +2833,10 @@
     "address": "1934 State Hwy 13, Burnsville, MN 55337, MN",
     "from": "page",
     "checked": "2026-12-13"
+  },
+  "siebert-field": {
+    "from": "none",
+    "checked": "2026-12-27"
   },
   "sisters-sludge-coffee-cafe-and-wine-bar": {
     "lat": 44.935072284729,
@@ -2817,7 +2897,7 @@
   },
   "st-marks-cathedral": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "st-paul-tap": {
     "lat": 44.930676289986,
@@ -2835,11 +2915,11 @@
   },
   "state-theatre-orpheum-theatre": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "state-theatre-state-theatre-minnesota": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "steel-toe-brewing": {
     "lat": 44.940755125568,
@@ -2885,7 +2965,7 @@
   },
   "summit-brewing": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "sun-ray-lanes": {
     "lat": 44.950624946842,
@@ -2896,7 +2976,7 @@
   },
   "surly-brewing": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "surly-brewing-co": {
     "lat": 44.972848512981,
@@ -2914,11 +2994,11 @@
   },
   "target-center": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "target-field": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "ted-mann-concert-hall": {
     "lat": 44.9706865,
@@ -2929,7 +3009,7 @@
   },
   "the-armory": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "the-basilica-of-saint-mary": {
     "lat": 44.972669975199,
@@ -2937,6 +3017,13 @@
     "address": "1600 Hennepin Ave, Minneapolis, MN 55403",
     "from": "page",
     "checked": "2026-12-07"
+  },
+  "the-copper-hen-cakery-and-kitchen": {
+    "lat": 44.957024156031,
+    "lon": -93.277783696575,
+    "address": "2515 Nicollet Ave, Minneapolis, MN 55404",
+    "from": "page",
+    "checked": "2026-12-27"
   },
   "the-coven": {
     "lat": 44.886503241731,
@@ -2947,11 +3034,11 @@
   },
   "the-e-m-pearson-theatre-312-hamline-ave-n-st-paul-mn-55104-usa": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "the-fitzgerald-theatre": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "the-hertz-place": {
     "lat": 45.017025220368,
@@ -2976,7 +3063,7 @@
   },
   "the-myth": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "the-original-kings-ranch-connection": {
     "lat": 45.282199332687,
@@ -3045,7 +3132,7 @@
   "thomas-c-savage-visitor-center-fort-snelling-state-park": {
     "address": "Fort Snelling State Park Trail, Minneapolis, MN, Minneapolis, MN",
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "thompson-county-park-dakota-lodge": {
     "lat": 44.911365662145,
@@ -3070,7 +3157,7 @@
   },
   "treasure-island-resort-and-casino": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "trillium-woods": {
     "lat": 45.058089610156,
@@ -3085,6 +3172,13 @@
     "address": "2827 Hennepin Ave, Minneapolis, MN 55408",
     "from": "page",
     "checked": "2026-12-06"
+  },
+  "troubadour-wine-bar": {
+    "lat": 44.951493618173,
+    "lon": -93.29817786411,
+    "address": "2827 Hennepin Ave, Minneapolis, MN 55408",
+    "from": "page",
+    "checked": "2026-12-27"
   },
   "trove-brewing": {
     "lat": 44.746450332156,
@@ -3102,11 +3196,11 @@
   },
   "tu-dance-center": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "turf-club": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "twin-cities-asian-american-community": {
     "from": "none",
@@ -3114,7 +3208,7 @@
   },
   "twin-cities-rock-climbing-meetup-group": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "twin-city-model-railroad-museum": {
     "lat": 44.962185248912,
@@ -3157,7 +3251,7 @@
   },
   "university-of-minnesota": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "university-of-minnesota-school-of-music": {
     "lat": 44.97005100395,
@@ -3168,7 +3262,7 @@
   },
   "university-of-northwestern-st-paul": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "university-of-st-thomas": {
     "from": "placeholder",
@@ -3195,11 +3289,16 @@
   "uptown": {
     "address": "Uptown, Minneapolis, MN, USA, Minneapolis, MN, Minneapolis, MN",
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
+  },
+  "uptown-area-minneapolis": {
+    "address": "Lagoon, Minneapolis, MN, Minneapolis, MN",
+    "from": "none",
+    "checked": "2026-12-27"
   },
   "us-bank-stadium-u-s-bank-stadium": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "utepils": {
     "lat": 44.9790369,
@@ -3224,7 +3323,7 @@
   },
   "varsity-theater": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "venn-brewing": {
     "lat": 44.919748407853,
@@ -3270,7 +3369,7 @@
   },
   "victoria-library": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "viking-lakes": {
     "lat": 44.856662823308,
@@ -3295,11 +3394,11 @@
   },
   "virtual-sign-up-to-receive-a-meeting-link": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "waconia-library": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "wagners-garden-center": {
     "lat": 44.893876475131,
@@ -3322,6 +3421,13 @@
     "from": "page",
     "checked": "2026-12-20"
   },
+  "wayzata-gleason-elementary-school": {
+    "lat": 44.980582898215,
+    "lon": -93.502113333627,
+    "address": "210 County Rd 101 N, Plymouth, MN",
+    "from": "page",
+    "checked": "2026-12-27"
+  },
   "wayzata-high-school": {
     "lat": 45.0450821,
     "lon": -93.5107454,
@@ -3338,11 +3444,11 @@
   },
   "wentworth-library": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "wescott-library": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "wescott-library-dakota-county-library": {
     "lat": 44.818872320307,
@@ -3374,7 +3480,7 @@
   },
   "white-squirrel-bar": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "whitetail-woods-regional-park": {
     "lat": 44.701371562719,
@@ -3392,7 +3498,7 @@
   },
   "wildwood-library": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "willy-mccoys": {
     "lat": 44.810458850798,
@@ -3403,7 +3509,7 @@
   },
   "winsted-mn-united-states": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "wood-lake-nature-center": {
     "lat": 44.882277760863,
@@ -3428,7 +3534,7 @@
   },
   "xcel-energy-center-grand-casino-arena": {
     "from": "none",
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
   },
   "xfinity-warming-haus": {
     "lat": 44.857642086751,
