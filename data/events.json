@@ -116,1199 +116,6 @@
     ]
   },
   {
-    "id": "43bd303f3bfa",
-    "title": "Cactus Bowl: University Of Minnesota vs. University Of Central Florida 6:30PM in the Loon Room",
-    "start": "2026-12-26",
-    "allDay": true,
-    "venue": "Surly Brewing",
-    "venueKey": "surly-brewing",
-    "city": "Minneapolis",
-    "category": "food-drink",
-    "tags": [],
-    "size": "S",
-    "url": "https://surlybrewing.com/event/cactus-bowl-university-of-minnesota-vs-university-of-central-florida-630pm/",
-    "sources": [
-      {
-        "name": "surly-brewing",
-        "url": "https://surlybrewing.com/event/cactus-bowl-university-of-minnesota-vs-university-of-central-florida-630pm/",
-        "fetchedAt": "2026-12-22T01:38:30Z"
-      }
-    ]
-  },
-  {
-    "id": "aedbd4ce18c3",
-    "title": "Soul Asylum",
-    "start": "2026-12-26",
-    "allDay": true,
-    "venue": "First Avenue",
-    "venueKey": "first-avenue",
-    "city": "Minneapolis",
-    "category": "music",
-    "tags": [
-      "concert"
-    ],
-    "size": "L",
-    "url": "https://cities971.iheart.com/calendar/content/2026-12-26-soul-asylum-first-avenue",
-    "description": "Soul Asylum. WHEN: Saturday, December 26th, 2026 | 7:30pm. WHERE: First Avenue, Minneapolis, MN. 18+ Show. CLICK HERE for full show and ticket information!",
-    "sources": [
-      {
-        "name": "cities-97-calendar",
-        "url": "https://cities971.iheart.com/calendar/content/2026-12-26-soul-asylum-first-avenue",
-        "fetchedAt": "2026-12-07T15:51:23Z"
-      },
-      {
-        "name": "kfan-calendar",
-        "url": "https://cities971.iheart.com/calendar/content/2026-12-26-soul-asylum-first-avenue",
-        "fetchedAt": "2026-12-07T15:51:23Z"
-      }
-    ]
-  },
-  {
-    "id": "94025cb8dd64",
-    "title": "North Loop Girls Who Walk Winter Coffee Social",
-    "start": "2026-12-26T09:00:00-06:00",
-    "end": "2026-12-26T11:00:00-06:00",
-    "allDay": false,
-    "venue": "WeWork 729 N Washington Ave",
-    "venueKey": "wework-729-n-washington-ave",
-    "city": "Minneapolis",
-    "category": "outdoors-recreation",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.meetup.com/north-loop-girl-walk/events/317364252/",
-    "description": "✨ If anyone would like to contribute to the meetup fee (I just got billed 🤓) my venmo is skye-brianne (: No obligation tho!!! ✨ It's winter! With the cold weather officially here, we are pausing walks and just meeting up for coffee. Join us at FRGMNT in North Loop! ✨ Walks, talks, socials & gals...",
-    "sources": [
-      {
-        "name": "meetup-north-loop-girl-walk",
-        "url": "https://www.meetup.com/north-loop-girl-walk/events/317364252/",
-        "fetchedAt": "2026-12-06T19:48:09Z"
-      }
-    ]
-  },
-  {
-    "id": "fb5abd2f84f7",
-    "title": "Free Saturday Yoga",
-    "start": "2026-12-26T09:00:00-06:00",
-    "end": "2026-12-26T10:00:00-06:00",
-    "allDay": false,
-    "venue": "Union Depot",
-    "venueKey": "union-depot",
-    "city": "Saint Paul",
-    "category": "community-civic",
-    "tags": [
-      "free-admission"
-    ],
-    "size": "M",
-    "costTier": "free",
-    "url": "https://www.uniondepot.org/event/saturday-morning-yoga-3-2/2026-12-26/",
-    "description": "Description: Start your weekend with Morning Yoga—open to all levels, with the first Saturday of each month tailored specifically for beginners. This grounding and energizing practice helps set the tone for the day ahead. What to Bring: Yoga mat, water, and towel (if needed) Instructor: Hosted by...",
-    "sources": [
-      {
-        "name": "union-depot",
-        "url": "https://www.uniondepot.org/event/saturday-morning-yoga-3-2/2026-12-26/",
-        "fetchedAt": "2026-12-06T16:33:14Z"
-      }
-    ]
-  },
-  {
-    "id": "669bab30325f",
-    "title": "Saturday AM Hike - Lebanon Hills Holland Lake Trailhead + Lunch",
-    "start": "2026-12-26T09:15:00-06:00",
-    "end": "2026-12-26T11:15:00-06:00",
-    "allDay": false,
-    "venue": "1100 Cliff Rd",
-    "venueKey": "1100-cliff-rd",
-    "city": "Eagan",
-    "category": "outdoors-recreation",
-    "tags": [
-      "hike",
-      "kids"
-    ],
-    "size": "S",
-    "url": "https://www.meetup.com/twin-cities-hikers/events/317454922/",
-    "description": "Please join us for a moderate-paced hike on wooded trails, around the beautiful and picturesque ponds and lakes of Lebanon Hills Regional Park in Eagan. We will choose a route from several options, ranging from approximately 4.5 to 5.4 miles in length. Let's meet up outside the Holland Lake Trail...",
-    "sources": [
-      {
-        "name": "meetup-twin-cities-hikers",
-        "url": "https://www.meetup.com/twin-cities-hikers/events/317454922/",
-        "fetchedAt": "2026-12-19T06:05:14Z"
-      }
-    ]
-  },
-  {
-    "id": "29607facab68",
-    "title": "Walk & Talk About Life's Big Questions",
-    "start": "2026-12-26T09:30:00-06:00",
-    "end": "2026-12-26T12:00:00-06:00",
-    "allDay": false,
-    "venue": "Bde Maka Ska Pavilion",
-    "venueKey": "bde-maka-ska-pavilion",
-    "city": "Minneapolis",
-    "category": "outdoors-recreation",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.meetup.com/the-board-walks-twin-cities/events/316943190/",
-    "description": "[The Board Walks](http://www.theboardwalks.com/) are for curious people who love deep conversations. If that sounds like you, bring a thoughtful topic and join us for a 5-mile walk (10,000+ steps!). HOW IT WORKS Step 1: Bring a topic Before you arrive, think of one topic you want to explore. A qu...",
-    "sources": [
-      {
-        "name": "meetup-the-board-walks-twin-cities",
-        "url": "https://www.meetup.com/the-board-walks-twin-cities/events/316943190/",
-        "fetchedAt": "2026-12-07T15:51:23Z"
-      }
-    ]
-  },
-  {
-    "id": "ba832af90bea",
-    "title": "Build Your Own Fort Drop-In",
-    "start": "2026-12-26T09:30:00-06:00",
-    "end": "2026-12-26T16:45:00-06:00",
-    "allDay": false,
-    "venue": "Wildwood Library",
-    "venueKey": "wildwood-library",
-    "city": "Mahtomedi",
-    "category": "learning-business",
-    "tags": [
-      "kids"
-    ],
-    "size": "S",
-    "url": "https://washcolib.libcal.com/event/18003268",
-    "description": "Can you build a fort using supplies provided by the library? Stop by Wildwood Library in Mahtomedi for some creative construction fun! Fort builders will have access to cardboard, assorted craft supplies, and a set of Makedo tools. Please note that some materials contain small pieces that may pos...",
-    "sources": [
-      {
-        "name": "washington-county-library-wildwood",
-        "url": "https://washcolib.libcal.com/event/18003268",
-        "fetchedAt": "2026-12-07T15:51:23Z"
-      }
-    ]
-  },
-  {
-    "id": "5797c3ab7c66",
-    "title": "Air-Dry Snowpeople Drop In Program at Eagan Art House",
-    "start": "2026-12-26T10:00:00-06:00",
-    "end": "2026-12-26T12:00:00-06:00",
-    "allDay": false,
-    "venue": "3981 Lexington Avenue South",
-    "venueKey": "3981-lexington-avenue-south",
-    "city": "Eagan",
-    "category": "community-civic",
-    "tags": [],
-    "size": "S",
-    "url": "https://cityofeagan.com/eaganarthouse.org",
-    "description": "Using air-dry clay, sculpt your own snowpeople to decorate inside your home. If weather allows, build a real-life version of your snowperson sculpture outside out of real snow when you are done! Perfect for any age. All experience levels welcome.Drop in to the Eagan Art House any time between 10...",
-    "sources": [
-      {
-        "name": "city-of-eagan",
-        "url": "https://cityofeagan.com/eaganarthouse.org",
-        "fetchedAt": "2026-12-24T07:00:18Z"
-      }
-    ]
-  },
-  {
-    "id": "607b6de2f991",
-    "title": "Children's Story Time",
-    "start": "2026-12-26T10:00:00-06:00",
-    "allDay": false,
-    "venue": "Barnes & Noble Burnsville",
-    "venueKey": "barnes-noble-burnsville",
-    "city": "Burnsville",
-    "category": "learning-business",
-    "tags": [
-      "library-program"
-    ],
-    "size": "S",
-    "url": "https://stores.barnesandnoble.com/store/2096?view=calendar",
-    "sources": [
-      {
-        "name": "barnes-noble-burnsville",
-        "url": "https://stores.barnesandnoble.com/store/2096?view=calendar",
-        "fetchedAt": "2026-12-07T15:51:23Z"
-      }
-    ]
-  },
-  {
-    "id": "7dbf8af470c8",
-    "title": "CHANchats: Coffee with Communities of Belonging",
-    "start": "2026-12-26T10:00:00-06:00",
-    "end": "2026-12-26T11:00:00-06:00",
-    "allDay": false,
-    "venue": "Chanhassen Library",
-    "venueKey": "chanhassen-library",
-    "city": "Chanhassen",
-    "category": "learning-business",
-    "tags": [],
-    "size": "S",
-    "url": "https://carverlib.libcal.com/event/16967344",
-    "description": "Adults. Drop by weekly in the library lobby to possibly meet someone new and learn about this community building initiative. BYOC (Bring Your Own Coffee). On the second Saturday of each month, the group instead gathers inside the library's large meeting room for a CHANforum special topic or activ...",
-    "sources": [
-      {
-        "name": "carver-county-library-chanhassen",
-        "url": "https://carverlib.libcal.com/event/16967344",
-        "fetchedAt": "2026-12-07T15:51:23Z"
-      }
-    ]
-  },
-  {
-    "id": "8e1e3bd4c617",
-    "title": "Sat AM - Hike the Mississippi River Gorge Loop + Himalayan Restaurant",
-    "start": "2026-12-26T10:00:00-06:00",
-    "end": "2026-12-26T12:00:00-06:00",
-    "allDay": false,
-    "venue": "Mississippi River Gorge Regional Park - Grand Rounds Kiosk",
-    "venueKey": "mississippi-river-gorge-regional-park-grand-rounds-kiosk",
-    "city": "Minneapolis",
-    "category": "outdoors-recreation",
-    "tags": [
-      "hike",
-      "kids"
-    ],
-    "size": "S",
-    "url": "https://www.meetup.com/twin-cities-hikers/events/317660390/",
-    "description": "Let’s meet up for a brisk city outing with a 5.66 mile hike along the Mississippi River Gorge Regional Park trail, looping both sides of the river and including a section of the Winchell Trail. Following the hike (optional) join us for food/refreshments at Himalayan Restaurant, 2910 East Lake Str...",
-    "sources": [
-      {
-        "name": "meetup-twin-cities-hikers",
-        "url": "https://www.meetup.com/twin-cities-hikers/events/317660390/",
-        "fetchedAt": "2026-12-25T07:00:23Z"
-      }
-    ]
-  },
-  {
-    "id": "90451f12ebc6",
-    "title": "Selections from Creating Art, Thinking Science, a Kid’s Art Contest",
-    "start": "2026-12-26T10:00:00-06:00",
-    "end": "2026-12-26T16:00:00-06:00",
-    "allDay": false,
-    "venue": "Bell Museum",
-    "venueKey": "bell-museum",
-    "city": "Saint Paul",
-    "category": "arts-culture",
-    "tags": [
-      "kids",
-      "museum"
-    ],
-    "size": "S",
-    "url": "https://www.bellmuseum.umn.edu/event/selections-from-creating-art-thinking-science-a-kids-art-contest/2026-12-26/",
-    "description": "View winning art work from a collaborative project between St. Paul 5th graders and the Bell Museum! Students from the St. Paul Public School district learned about Minnesota wildlife food chains and created art pieces based on what they learned. Come see their work in a pop up display in our Ima...",
-    "sources": [
-      {
-        "name": "bell-museum",
-        "url": "https://www.bellmuseum.umn.edu/event/selections-from-creating-art-thinking-science-a-kids-art-contest/2026-12-26/",
-        "fetchedAt": "2026-12-06T16:33:14Z"
-      }
-    ]
-  },
-  {
-    "id": "938868d70567",
-    "title": "Storytime at Minneapolis Barnes \\u0026 Noble!",
-    "start": "2026-12-26T10:00:00-06:00",
-    "allDay": false,
-    "venue": "Barnes & Noble Greenway Lakes Commons",
-    "venueKey": "barnes-noble-greenway-lakes",
-    "city": "Minneapolis",
-    "category": "learning-business",
-    "tags": [
-      "library-program"
-    ],
-    "size": "S",
-    "url": "https://stores.barnesandnoble.com/store/2516?view=calendar",
-    "sources": [
-      {
-        "name": "barnes-noble-greenway-lakes",
-        "url": "https://stores.barnesandnoble.com/store/2516?view=calendar",
-        "fetchedAt": "2026-12-07T15:51:23Z"
-      }
-    ]
-  },
-  {
-    "id": "9c7ea65a5cdd",
-    "title": "Prior Lake Waggin' Tales Reading Time with Luna",
-    "start": "2026-12-26T10:00:00-06:00",
-    "end": "2026-12-26T12:00:00-06:00",
-    "allDay": false,
-    "venue": "Prior Lake Library",
-    "venueKey": "prior-lake-library",
-    "city": "Prior Lake",
-    "category": "learning-business",
-    "tags": [
-      "kids"
-    ],
-    "size": "S",
-    "url": "https://scottlib.libcal.com/event/18193234",
-    "description": "Read to certified therapy dog, Luna! Call 952-447-3375 to check dates and times. Kids or adults can spend time practicing reading to a trained therapy dog with a good ear for stories. Bring your own books, or pick one of ours. All ages are welcome! Best for beginning readers or children and adult...",
-    "sources": [
-      {
-        "name": "scott-county-library-prior-lake",
-        "url": "https://scottlib.libcal.com/event/18193234",
-        "fetchedAt": "2026-12-15T06:06:57Z"
-      }
-    ]
-  },
-  {
-    "id": "bf836e885d51",
-    "title": "Hike/Ski Lebanon Hills Park",
-    "start": "2026-12-26T10:00:00-06:00",
-    "end": "2026-12-26T13:00:00-06:00",
-    "allDay": false,
-    "venue": "Lebanon Hills Regional Park",
-    "venueKey": "lebanon-hills-regional-park",
-    "city": "Eagan",
-    "category": "outdoors-recreation",
-    "tags": [
-      "hike"
-    ],
-    "size": "S",
-    "url": "https://www.meetup.com/cross-country-skiing-twin-cities/events/317789873/",
-    "description": "North Stars Wednesday Wanderers Event. To see host info and last minute updates see [North Star Calendar](https://www.north-stars.org/content.aspx?page_id=4091&club_id=402040&item_id=3142613). Go to North Star Calendar to see location and directions. Hike/Ski Lebanon Hills Park. Meet at 10 am ins...",
-    "sources": [
-      {
-        "name": "meetup-cross-country-skiing-twin-cities",
-        "url": "https://www.meetup.com/cross-country-skiing-twin-cities/events/317789873/",
-        "fetchedAt": "2026-12-24T07:00:18Z"
-      }
-    ]
-  },
-  {
-    "id": "eaa980ecbeba",
-    "title": "Winter Waltz",
-    "start": "2026-12-26T10:00:00-06:00",
-    "end": "2026-12-26T16:00:00-06:00",
-    "allDay": false,
-    "venue": "Bell Museum",
-    "venueKey": "bell-museum",
-    "city": "Saint Paul",
-    "category": "arts-culture",
-    "tags": [
-      "museum"
-    ],
-    "size": "S",
-    "url": "https://www.bellmuseum.umn.edu/event/winter-waltz/2026-12-26/",
-    "description": "Recommended for all ages Join us to revel in winter! We’re celebrating the release of the Bell Museum’s latest original planetarium production, A Dance of Seasons with special experiences focused on the seasons. See a planetarium show! Follow the seasons through Minnesota’s distinct ecosystems in...",
-    "sources": [
-      {
-        "name": "bell-museum",
-        "url": "https://www.bellmuseum.umn.edu/event/winter-waltz/2026-12-26/",
-        "fetchedAt": "2026-12-06T16:33:14Z"
-      }
-    ]
-  },
-  {
-    "id": "31c7f03d185e",
-    "title": "Host a Lefse Class Party",
-    "start": "2026-12-26T10:30:00-06:00",
-    "end": "2026-12-26T12:30:00-06:00",
-    "allDay": false,
-    "venue": "Norway House",
-    "venueKey": "norway-house",
-    "city": "Minneapolis",
-    "category": "arts-culture",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.norwayhouse.org/event-calendar/2f8rmbc3achbbkw8h864pf65bb542d-rhxwc-3pcj6-syphx",
-    "sources": [
-      {
-        "name": "norway-house",
-        "url": "https://www.norwayhouse.org/event-calendar/2f8rmbc3achbbkw8h864pf65bb542d-rhxwc-3pcj6-syphx",
-        "fetchedAt": "2026-12-06T21:32:26Z"
-      }
-    ]
-  },
-  {
-    "id": "381807df1ac1",
-    "title": "Storytime with Barnes \\u0026 Noble",
-    "start": "2026-12-26T10:30:00-06:00",
-    "allDay": false,
-    "venue": "Barnes & Noble Eagan",
-    "venueKey": "barnes-noble-eagan",
-    "city": "Eagan",
-    "category": "learning-business",
-    "tags": [
-      "library-program"
-    ],
-    "size": "S",
-    "url": "https://stores.barnesandnoble.com/store/2820?view=calendar",
-    "sources": [
-      {
-        "name": "barnes-noble-eagan",
-        "url": "https://stores.barnesandnoble.com/store/2820?view=calendar",
-        "fetchedAt": "2026-12-07T15:51:23Z"
-      }
-    ]
-  },
-  {
-    "id": "10e30255a2b6",
-    "title": "Bilingual Stories and a Song at the Shakopee Library",
-    "start": "2026-12-26T11:00:00-06:00",
-    "end": "2026-12-26T11:20:00-06:00",
-    "allDay": false,
-    "venue": "Shakopee Library",
-    "venueKey": "shakopee-library",
-    "city": "Shakopee",
-    "category": "learning-business",
-    "tags": [
-      "library-program"
-    ],
-    "size": "S",
-    "url": "https://scottlib.libcal.com/event/15781786",
-    "description": "Join us at the Shakopee Library for a short (15-20 minutes) drop-in Bilingual (English/Spanish) Storytime on Saturday mornings. We will share two stories and a song or activity together! Get here early and grab a seat in the Children's area!",
-    "sources": [
-      {
-        "name": "scott-county-library-shakopee",
-        "url": "https://scottlib.libcal.com/event/15781786",
-        "fetchedAt": "2026-12-07T15:51:23Z"
-      }
-    ]
-  },
-  {
-    "id": "4aa3aa7eab2b",
-    "title": "Pinstripe Bowl Virginia vs. Northwestern 11AM",
-    "start": "2026-12-26T11:00:00-06:00",
-    "end": "2026-12-26T14:30:00-06:00",
-    "allDay": false,
-    "venue": "Surly Brewing",
-    "venueKey": "surly-brewing",
-    "city": "Minneapolis",
-    "category": "food-drink",
-    "tags": [],
-    "size": "S",
-    "url": "https://surlybrewing.com/event/pinstripe-bowl-virginia-vs-northwestern-11am/",
-    "sources": [
-      {
-        "name": "surly-brewing",
-        "url": "https://surlybrewing.com/event/pinstripe-bowl-virginia-vs-northwestern-11am/",
-        "fetchedAt": "2026-12-15T06:06:57Z"
-      }
-    ]
-  },
-  {
-    "id": "7c3a23736aa6",
-    "title": "Storytime",
-    "start": "2026-12-26T11:00:00-06:00",
-    "allDay": false,
-    "venue": "Barnes & Noble Blaine",
-    "venueKey": "barnes-noble-blaine",
-    "city": "Blaine",
-    "category": "learning-business",
-    "tags": [
-      "library-program"
-    ],
-    "size": "S",
-    "url": "https://stores.barnesandnoble.com/store/2786?view=calendar",
-    "sources": [
-      {
-        "name": "barnes-noble-blaine",
-        "url": "https://stores.barnesandnoble.com/store/2786?view=calendar",
-        "fetchedAt": "2026-12-07T15:51:23Z"
-      }
-    ]
-  },
-  {
-    "id": "ecd8a6c2b17e",
-    "title": "Troll Stories in the Saga Center",
-    "start": "2026-12-26T11:00:00-06:00",
-    "end": "2026-12-26T12:00:00-06:00",
-    "allDay": false,
-    "venue": "Norway House",
-    "venueKey": "norway-house",
-    "city": "Minneapolis",
-    "category": "arts-culture",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.norwayhouse.org/event-calendar/troll-stories-in-the-saga-center",
-    "sources": [
-      {
-        "name": "norway-house",
-        "url": "https://www.norwayhouse.org/event-calendar/troll-stories-in-the-saga-center",
-        "fetchedAt": "2026-12-06T21:32:26Z"
-      }
-    ]
-  },
-  {
-    "id": "127eea0cb4c9",
-    "title": "PF2e Galaxy Games - EAGAN 11:30am (December 26th, 2026)",
-    "start": "2026-12-26T11:30:00-06:00",
-    "end": "2026-12-26T15:30:00-06:00",
-    "allDay": false,
-    "venue": "Galaxy Games",
-    "venueKey": "galaxy-games",
-    "city": "Eagan",
-    "category": "nightlife-social",
-    "tags": [],
-    "size": "S",
-    "costTier": "$",
-    "url": "https://www.meetup.com/msp-pathfinders/events/317531551/",
-    "description": "PF2 #7-11 The Darkness Within (7-8) SF2 #1-16 The Beasts of Bo: Part Two (3-4) PF2 #7-11 The Darkness Within (7-8) GM: Alex Tags: None Available Spots (0 left): Jacob, Scott, Matthew, Brad, Paul, Mark Chronicle sign-ups: Coming soon *WAITLIST: SF2 #1-16 The Beasts of Bo: Part Two (3-4) GM: Katie...",
-    "sources": [
-      {
-        "name": "meetup-msp-pathfinders",
-        "url": "https://www.meetup.com/msp-pathfinders/events/317531551/",
-        "fetchedAt": "2026-12-08T06:05:52Z"
-      }
-    ]
-  },
-  {
-    "id": "138baf4d7356",
-    "title": "Kwanzaa - The Six Day Celebration!",
-    "start": "2026-12-26T12:00:00-06:00",
-    "end": "2026-12-31T15:00:00-06:00",
-    "allDay": false,
-    "venue": "Midtown Global Market",
-    "venueKey": "midtown-global-market",
-    "city": "Minneapolis",
-    "category": "community-civic",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.midtownglobalmarket.org/new-events/2026/12/26/kwanzaa",
-    "sources": [
-      {
-        "name": "midtown-global-market",
-        "url": "https://www.midtownglobalmarket.org/new-events/2026/12/26/kwanzaa",
-        "fetchedAt": "2026-12-21T06:07:08Z"
-      }
-    ]
-  },
-  {
-    "id": "14d9a3cd77df",
-    "title": "Dorit’s Tavern Cinematic Holiday Pop-Up",
-    "start": "2026-12-26T12:00:00-06:00",
-    "end": "2026-12-26T21:00:00-06:00",
-    "allDay": false,
-    "venue": "Surly Brewing",
-    "venueKey": "surly-brewing",
-    "city": "Minneapolis",
-    "category": "food-drink",
-    "tags": [],
-    "size": "S",
-    "url": "https://surlybrewing.com/event/dorits-tavern-cinematic-holiday-pop-up-2/2026-12-26/",
-    "description": "Dorit’s Tavern is back with a new take on our Surly holiday pop-up! This year, we’re giving Dorit’s a cinematic holiday makeover inspired by the holiday movies we know and love. And yes, we believe a certain action-packed Christmas Eve story belongs in the holiday movie lineup, too. From Tuesday,...",
-    "sources": [
-      {
-        "name": "surly-brewing",
-        "url": "https://surlybrewing.com/event/dorits-tavern-cinematic-holiday-pop-up-2/2026-12-26/",
-        "fetchedAt": "2026-12-06T19:48:09Z"
-      }
-    ]
-  },
-  {
-    "id": "5f358e4536e9",
-    "title": "Dune: Part Three",
-    "start": "2026-12-26T12:30:00-06:00",
-    "end": "2026-12-26T21:45:00-06:00",
-    "allDay": false,
-    "venue": "Science Museum of Minnesota",
-    "venueKey": "science-museum-of-minnesota",
-    "city": "Saint Paul",
-    "category": "arts-culture",
-    "tags": [],
-    "size": "M",
-    "url": "https://smm.org/event/dune-part-three-12-26/",
-    "description": "| The journey to Arrakis ends in the iconic Omnitheater, bringing Denis Villeneuve’s epic trilogy to a breathtaking conclusion. Dune: Part Three is set nearly two decades after Paul Atreides seized control of the Imperium. Now a ruthless Emperor, Paul must face the consequences of his reign as ol...",
-    "sources": [
-      {
-        "name": "science-museum-of-minnesota",
-        "url": "https://smm.org/event/dune-part-three-12-26/",
-        "fetchedAt": "2026-12-06T16:33:14Z"
-      }
-    ]
-  },
-  {
-    "id": "276bc9f501a0",
-    "title": "Alex Sandberg",
-    "start": "2026-12-26T13:00:00-06:00",
-    "end": "2026-12-26T16:00:00-06:00",
-    "allDay": false,
-    "venue": "The White Squirrel Bar",
-    "venueKey": "white-squirrel-bar",
-    "city": "Saint Paul",
-    "category": "music",
-    "tags": [],
-    "size": "M",
-    "url": "https://whitesquirrelbar.com/event/alex-sandberg/",
-    "sources": [
-      {
-        "name": "white-squirrel-bar",
-        "url": "https://whitesquirrelbar.com/event/alex-sandberg/",
-        "fetchedAt": "2026-12-07T15:51:23Z"
-      }
-    ]
-  },
-  {
-    "id": "487f0de9b9b0",
-    "title": "Saturday Mah Jongg @New Brighton",
-    "start": "2026-12-26T13:00:00-06:00",
-    "end": "2026-12-26T15:30:00-06:00",
-    "allDay": false,
-    "venue": "New Brighton Community Center",
-    "venueKey": "new-brighton-community-center",
-    "city": "New Brighton",
-    "category": "nightlife-social",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317727214/",
-    "description": "Every Saturday! Room 222 American Mah Jongg and Riichi meet in the same room!!! American Mah Jongg bring the current NMJL card. Best kept secret ;-)",
-    "sources": [
-      {
-        "name": "meetup-tc-metro-suburban-mah-jongg-club",
-        "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317727214/",
-        "fetchedAt": "2026-12-20T06:05:01Z"
-      }
-    ]
-  },
-  {
-    "id": "4cc462e3ca28",
-    "title": "Dungeons & Dragons Club for Teens",
-    "start": "2026-12-26T13:00:00-06:00",
-    "end": "2026-12-26T16:00:00-06:00",
-    "allDay": false,
-    "venue": "Hardwood Creek Library",
-    "venueKey": "hardwood-creek-library",
-    "city": "Forest Lake",
-    "category": "nightlife-social",
-    "tags": [
-      "board-games"
-    ],
-    "size": "S",
-    "url": "https://washcolib.libcal.com/event/17241130",
-    "description": "Teens who are interested in Dungeons & Dragons (D&D) are invited to play with a friendly group at Hardwood Creek Library in Forest Lake. All experience levels are welcome. Dice and character sheets are provided. This program is for teens ages 12–18 years old. Players are encouraged to attend each...",
-    "sources": [
-      {
-        "name": "washington-county-library-hardwood-creek",
-        "url": "https://washcolib.libcal.com/event/17241130",
-        "fetchedAt": "2026-12-07T15:51:23Z"
-      }
-    ]
-  },
-  {
-    "id": "50a6019a75fe",
-    "title": "Home Alone (1990)",
-    "start": "2026-12-26T13:00:00-06:00",
-    "end": "2026-12-26T15:00:00-06:00",
-    "allDay": false,
-    "venue": "Parkway Theater",
-    "venueKey": "parkway-theater",
-    "city": "Minneapolis",
-    "category": "music",
-    "tags": [],
-    "size": "M",
-    "url": "https://www.theparkwaytheater.com/all-events/home-alone-26",
-    "sources": [
-      {
-        "name": "parkway-theater",
-        "url": "https://www.theparkwaytheater.com/all-events/home-alone-26",
-        "fetchedAt": "2026-12-07T02:44:44Z"
-      }
-    ]
-  },
-  {
-    "id": "f6f285a3da97",
-    "title": "SMART Recovery Support Group",
-    "start": "2026-12-26T13:00:00-06:00",
-    "end": "2026-12-26T14:30:00-06:00",
-    "allDay": false,
-    "venue": "First Unitarian Society of Minneapolis",
-    "venueKey": "first-unitarian-society-of-minneapolis",
-    "city": "Minneapolis",
-    "category": "nightlife-social",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.meetup.com/humanism-166/events/317727023/",
-    "description": "Looking to beat an addiction? SMART Recovery is a stigma-free and self-empowering secular program serving those with an addictive behavior. This post is for promotional purposes only and no rsvp is required to respect the confidentiality of attendees. Anyone seeking a secular recovery program is...",
-    "sources": [
-      {
-        "name": "meetup-humanism-166",
-        "url": "https://www.meetup.com/humanism-166/events/317727023/",
-        "fetchedAt": "2026-12-17T06:05:20Z"
-      }
-    ]
-  },
-  {
-    "id": "4788a8632ba4",
-    "title": "Minnesota Vikings Vs. Washington Commanders Pre-Game",
-    "start": "2026-12-26T14:00:00-06:00",
-    "end": "2026-12-26T23:00:00-06:00",
-    "allDay": false,
-    "venue": "Day Block Brewing Company",
-    "venueKey": "day-block-brewing-company",
-    "city": "Minneapolis",
-    "category": "food-drink",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.dayblockbrewing.com/live-events/minnesota-vikings-vs-washington-commanders/",
-    "description": "GET DIRECTIONS SKOL Vikings! Game Day vs. the Washington Commanders This is the White out Game! Join us before the game or stick around to watch on our massive **150″ screens! We’re opening at 2 PM and are just blocks from U.S. Bank Stadium. Starting around 2:15 PM, enjoy our game-day lunch buffe...",
-    "sources": [
-      {
-        "name": "day-block-brewing",
-        "url": "https://www.dayblockbrewing.com/live-events/minnesota-vikings-vs-washington-commanders/",
-        "fetchedAt": "2026-12-16T06:05:10Z"
-      }
-    ]
-  },
-  {
-    "id": "7154927007c1",
-    "title": "Live Music: Myah Holinka",
-    "start": "2026-12-26T14:00:00-06:00",
-    "end": "2026-12-26T17:00:00-06:00",
-    "allDay": false,
-    "venue": "Xfinity Warming Haus",
-    "venueKey": "xfinity-warming-haus",
-    "city": "Eagan",
-    "category": "music",
-    "tags": [
-      "concert",
-      "family-friendly"
-    ],
-    "size": "M",
-    "url": "https://winterskolstice.com/event/live-music/",
-    "description": "🎶Live Music at Winter SKOLstice!❄️ Make Saturday night a little more magical at Winter SKOLstice at Viking Lakes! Join us for live music featuring Myah Holinka performing inside the Warming Haus, powered by Xfinity. Enjoy an evening of live entertainment, hit the skating rink, grab some deliciou...",
-    "sources": [
-      {
-        "name": "winter-skolstice",
-        "url": "https://winterskolstice.com/event/live-music/",
-        "fetchedAt": "2026-12-07T15:51:23Z"
-      }
-    ]
-  },
-  {
-    "id": "cf061a70a4ce",
-    "title": "Triple Espresso Comedy Show",
-    "start": "2026-12-26T14:00:00-06:00",
-    "end": "2026-12-26T15:30:00-06:00",
-    "allDay": false,
-    "venue": "Luminary Arts Center",
-    "venueKey": "luminary-arts-center",
-    "city": "Minneapolis",
-    "category": "performing-arts",
-    "tags": [
-      "comedy"
-    ],
-    "size": "M",
-    "url": "https://northloop.org/event/triple-espresso-comedy-show/2026-12-26/1/",
-    "description": "Triple Espresso: A Highly Caffeinated Comedy is back in Minneapolis, MN for 3 weeks only at the Luminary Arts Center (North Loop near Target Field). Triple Espresso tells the story of three guys whose bid for showbiz fame and fortune ended in 4-minutes of magnificent failure on national televisio...",
-    "sources": [
-      {
-        "name": "north-loop-neighborhood-association",
-        "url": "https://northloop.org/event/triple-espresso-comedy-show/2026-12-26/1/",
-        "fetchedAt": "2026-12-07T15:51:23Z"
-      }
-    ]
-  },
-  {
-    "id": "8c37439bfc95",
-    "title": "Duke’s Mayo Bowl UNC vs. Illinois 2:30PM",
-    "start": "2026-12-26T14:30:00-06:00",
-    "end": "2026-12-26T17:00:00-06:00",
-    "allDay": false,
-    "venue": "Surly Brewing",
-    "venueKey": "surly-brewing",
-    "city": "Minneapolis",
-    "category": "food-drink",
-    "tags": [],
-    "size": "S",
-    "url": "https://surlybrewing.com/event/dukes-mayo-bowl-unc-vs-illinois-230pm/",
-    "sources": [
-      {
-        "name": "surly-brewing",
-        "url": "https://surlybrewing.com/event/dukes-mayo-bowl-unc-vs-illinois-230pm/",
-        "fetchedAt": "2026-12-15T06:06:57Z"
-      }
-    ]
-  },
-  {
-    "id": "fe21474015a7",
-    "title": "Christmas Caroling",
-    "start": "2026-12-26T15:00:00-06:00",
-    "end": "2026-12-26T17:00:00-06:00",
-    "allDay": false,
-    "venue": "Yorkshire of Edina Senior Living",
-    "venueKey": "yorkshire-of-edina-senior-living",
-    "city": "Edina",
-    "category": "nightlife-social",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317608327/",
-    "description": "Join us for fellowship and caroling - contact Joan for details 612-226-8867",
-    "sources": [
-      {
-        "name": "meetup-singles-single-parents-christian-fellowship",
-        "url": "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317608327/",
-        "fetchedAt": "2026-12-13T06:06:41Z"
-      }
-    ]
-  },
-  {
-    "id": "fd144fd4ceaf",
-    "title": "Bonnie and Clyde in 35mm",
-    "start": "2026-12-26T15:15:00-06:00",
-    "end": "2026-12-26T16:15:00-06:00",
-    "allDay": false,
-    "venue": "Trylon Cinema",
-    "venueKey": "trylon-cinema",
-    "city": "Minneapolis",
-    "category": "arts-culture",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.trylon.org/?post_type=film&p=213793",
-    "description": "Friday, December 25–Sunday, December 27",
-    "sources": [
-      {
-        "name": "trylon-cinema",
-        "url": "https://www.trylon.org/?post_type=film&p=213793",
-        "fetchedAt": "2026-12-20T06:05:01Z"
-      }
-    ]
-  },
-  {
-    "id": "1b9a719a167b",
-    "title": "Buraanbur Class",
-    "start": "2026-12-26T16:00:00-06:00",
-    "end": "2026-12-26T17:00:00-06:00",
-    "allDay": false,
-    "venue": "Somali Museum",
-    "venueKey": "somali-museum",
-    "city": "Minneapolis",
-    "category": "arts-culture",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.somalimuseum.org/events/buraanbur-class-csk73",
-    "sources": [
-      {
-        "name": "somali-museum-of-minnesota",
-        "url": "https://www.somalimuseum.org/events/buraanbur-class-csk73",
-        "fetchedAt": "2026-12-15T06:06:57Z"
-      }
-    ]
-  },
-  {
-    "id": "b22b9b5680b8",
-    "title": "Early Evening Jazz: ANTrio (FKA Ari Nahum Trio)",
-    "start": "2026-12-26T16:30:00-06:00",
-    "end": "2026-12-26T18:30:00-06:00",
-    "allDay": false,
-    "venue": "Berlin",
-    "venueKey": "berlin",
-    "city": "Minneapolis",
-    "category": "music",
-    "tags": [],
-    "size": "M",
-    "url": "https://www.berlinmpls.com/calendar/early-evening-jazz-ari-nahum-trio-dec-2026",
-    "sources": [
-      {
-        "name": "berlin",
-        "url": "https://www.berlinmpls.com/calendar/early-evening-jazz-ari-nahum-trio-dec-2026",
-        "fetchedAt": "2026-12-06T21:32:26Z"
-      }
-    ]
-  },
-  {
-    "id": "2b7182ab0815",
-    "title": "Dinner and games",
-    "start": "2026-12-26T17:00:00-06:00",
-    "end": "2026-12-26T20:00:00-06:00",
-    "allDay": false,
-    "venue": "Denny's Restaurant",
-    "venueKey": "dennys-restaurant",
-    "city": "Bloomington",
-    "category": "nightlife-social",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317608189/",
-    "description": "Dinner, games and fellowship at Denny's",
-    "sources": [
-      {
-        "name": "meetup-singles-single-parents-christian-fellowship",
-        "url": "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317608189/",
-        "fetchedAt": "2026-12-14T06:08:55Z"
-      }
-    ]
-  },
-  {
-    "id": "c00e10c27497",
-    "title": "Vikings vs Commanders Pre-Game & Watch Party",
-    "start": "2026-12-26T17:00:00-06:00",
-    "end": "2026-12-26T23:00:00-06:00",
-    "allDay": false,
-    "venue": "Modist Brewing Company",
-    "venueKey": "modist-brewing-company",
-    "city": "Minneapolis",
-    "category": "food-drink",
-    "tags": [
-      "brewery"
-    ],
-    "size": "S",
-    "costTier": "$",
-    "url": "https://modistbrewing.com/events/vikings-vs-commanders-pre-game-watch-party/",
-    "description": "What better way to deal with disappointment than taking anti-disappointmant? Taking it around friends and fellow Vikings fans of course! We’re having a pre-game Skoloft party and watch party this Saturday as the Vikings host the Commanders. Join us before the game and/or during the game to find o...",
-    "sources": [
-      {
-        "name": "modist-brewing",
-        "url": "https://modistbrewing.com/events/vikings-vs-commanders-pre-game-watch-party/",
-        "fetchedAt": "2026-12-24T07:00:18Z"
-      }
-    ]
-  },
-  {
-    "id": "177d47d30e23",
-    "title": "Kids Dance Camp",
-    "start": "2026-12-26T17:30:00-06:00",
-    "end": "2026-12-26T18:30:00-06:00",
-    "allDay": false,
-    "venue": "Somali Museum",
-    "venueKey": "somali-museum",
-    "city": "Minneapolis",
-    "category": "arts-culture",
-    "tags": [
-      "kids"
-    ],
-    "size": "S",
-    "url": "https://www.somalimuseum.org/events/kids-dance-camp-pjt3b",
-    "sources": [
-      {
-        "name": "somali-museum-of-minnesota",
-        "url": "https://www.somalimuseum.org/events/kids-dance-camp-pjt3b",
-        "fetchedAt": "2026-12-15T06:06:57Z"
-      }
-    ]
-  },
-  {
-    "id": "ba2581890bad",
-    "title": "Traditional Dance Class",
-    "start": "2026-12-26T17:30:00-06:00",
-    "end": "2026-12-26T18:30:00-06:00",
-    "allDay": false,
-    "venue": "Somali Museum of Minnesota",
-    "venueKey": "somali-museum-of-minnesota",
-    "city": "Minneapolis",
-    "category": "arts-culture",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.somalimuseum.org/events/traditional-dance-class-5ct44",
-    "sources": [
-      {
-        "name": "somali-museum-of-minnesota",
-        "url": "https://www.somalimuseum.org/events/traditional-dance-class-5ct44",
-        "fetchedAt": "2026-12-15T06:06:57Z"
-      }
-    ]
-  },
-  {
-    "id": "0914b8a41b18",
-    "title": "Minnesota Wild vs. Winnipeg",
-    "start": "2026-12-26T18:00:00-06:00",
-    "allDay": false,
-    "venue": "Grand Casino Arena",
-    "venueKey": "grand-casino-arena",
-    "city": "Saint Paul",
-    "category": "sports",
-    "tags": [],
-    "size": "XL",
-    "url": "https://www.grandcasinoarena.com/events/detail/minnesota-wild-vs-winnipeg-26",
-    "sources": [
-      {
-        "name": "grand-casino-arena",
-        "url": "https://www.grandcasinoarena.com/events/detail/minnesota-wild-vs-winnipeg-26",
-        "fetchedAt": "2026-12-06T18:43:18Z"
-      }
-    ]
-  },
-  {
-    "id": "9817fe2ed637",
-    "title": "Big Trouble",
-    "start": "2026-12-26T18:00:00-06:00",
-    "end": "2026-12-26T20:00:00-06:00",
-    "allDay": false,
-    "venue": "The White Squirrel Bar",
-    "venueKey": "white-squirrel-bar",
-    "city": "Saint Paul",
-    "category": "music",
-    "tags": [],
-    "size": "M",
-    "url": "https://whitesquirrelbar.com/event/big-trouble-4/",
-    "sources": [
-      {
-        "name": "white-squirrel-bar",
-        "url": "https://whitesquirrelbar.com/event/big-trouble-4/",
-        "fetchedAt": "2026-12-07T15:51:23Z"
-      }
-    ]
-  },
-  {
-    "id": "aff045c5450e",
-    "title": "Drunken Philosophy - Eastside ... at 3rd Act Brewing",
-    "start": "2026-12-26T18:00:00-06:00",
-    "end": "2026-12-26T21:00:00-06:00",
-    "allDay": false,
-    "venue": "3rd Act Craft Brewery",
-    "venueKey": "3rd-act-craft-brewery",
-    "city": "Woodbury",
-    "category": "food-drink",
-    "tags": [
-      "brewery"
-    ],
-    "size": "S",
-    "url": "https://www.meetup.com/drunk-philosophy/events/317652658/",
-    "description": "Come prepared to listen, to learn and to figure out what you really think. We like to focus on topics that are interesting and somewhat controversial. Topics run the rhetorical gauntlet from silly to consequential. People are respectful, curious and smart. Ideas are vulnerable. You are assured to...",
-    "sources": [
-      {
-        "name": "meetup-drunk-philosophy",
-        "url": "https://www.meetup.com/drunk-philosophy/events/317652658/",
-        "fetchedAt": "2026-12-07T15:51:23Z"
-      }
-    ]
-  },
-  {
-    "id": "b84777186109",
-    "title": "VIKINGS vs COMMANDERS",
-    "start": "2026-12-26T18:30:00-06:00",
-    "end": "2026-12-26T22:30:00-06:00",
-    "allDay": false,
-    "venue": "Willy McCoys",
-    "venueKey": "willy-mccoys",
-    "city": "Bloomington",
-    "category": "nightlife-social",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.meetup.com/2022-twincities-fun/events/317849300/",
-    "description": "Are you ready for some FOOTBALL? Join us on Saturday to cheer on the Vikes! This is a night game on the day after Christmas!! White out game!! Saturday December 26th 7pm kickoff!! Willy McCoys 10700 France Ave South Bloomington, MN Happy Hour menu available during the game 2 for 1 drinks \\ ~All B...",
-    "sources": [
-      {
-        "name": "meetup-2022-twincities-fun",
-        "url": "https://www.meetup.com/2022-twincities-fun/events/317849300/",
-        "fetchedAt": "2026-12-17T06:05:20Z"
-      }
-    ]
-  },
-  {
-    "id": "32a80c77bfda",
-    "title": "Minnesota Vikings vs. Washington Commanders",
-    "start": "2026-12-26T19:00:00-06:00",
-    "end": "2026-12-26T22:00:00-06:00",
-    "allDay": false,
-    "venue": "Surly Brewing",
-    "venueKey": "surly-brewing",
-    "city": "Minneapolis",
-    "category": "food-drink",
-    "tags": [],
-    "size": "S",
-    "url": "https://surlybrewing.com/event/minnesota-vikings-vs-washington-commanders/",
-    "sources": [
-      {
-        "name": "surly-brewing",
-        "url": "https://surlybrewing.com/event/minnesota-vikings-vs-washington-commanders/",
-        "fetchedAt": "2026-12-22T01:38:30Z"
-      }
-    ]
-  },
-  {
-    "id": "7e237608aae9",
-    "title": "Vikings v. Washington Commanders",
-    "start": "2026-12-26T19:10:00-06:00",
-    "allDay": false,
-    "venue": "U.S. Bank Stadium",
-    "venueKey": "u-s-bank-stadium",
-    "city": "Minneapolis",
-    "category": "sports",
-    "tags": [],
-    "size": "XL",
-    "url": "https://www.usbankstadium.com/events/detail/vikings-commanders-2026",
-    "description": "The Minnesota Vikings play at home against the Washington Commanders on Saturday, December 26, at 7:10 pm CT.",
-    "sources": [
-      {
-        "name": "u-s-bank-stadium",
-        "url": "https://www.usbankstadium.com/events/detail/vikings-commanders-2026",
-        "fetchedAt": "2026-12-15T06:06:57Z"
-      }
-    ]
-  },
-  {
-    "id": "30624151d251",
-    "title": "Bryan Nichols Quintet",
-    "start": "2026-12-26T19:30:00-06:00",
-    "end": "2026-12-26T22:00:00-06:00",
-    "allDay": false,
-    "venue": "Berlin",
-    "venueKey": "berlin",
-    "city": "Minneapolis",
-    "category": "music",
-    "tags": [],
-    "size": "M",
-    "url": "https://www.berlinmpls.com/calendar/bryan-nichols-quintet-dec-2026",
-    "sources": [
-      {
-        "name": "berlin",
-        "url": "https://www.berlinmpls.com/calendar/bryan-nichols-quintet-dec-2026",
-        "fetchedAt": "2026-12-06T21:32:26Z"
-      }
-    ]
-  },
-  {
-    "id": "567cd4dedb41",
-    "title": "SOLD OUT: The Blue Ox Jazz Trio performs A Charlie Brown Christmas",
-    "start": "2026-12-26T19:30:00-06:00",
-    "end": "2026-12-26T21:00:00-06:00",
-    "allDay": false,
-    "venue": "Parkway Theater",
-    "venueKey": "parkway-theater",
-    "city": "Minneapolis",
-    "category": "music",
-    "tags": [],
-    "size": "M",
-    "url": "https://www.theparkwaytheater.com/all-events/vince-guaraldi-jazz",
-    "sources": [
-      {
-        "name": "parkway-theater",
-        "url": "https://www.theparkwaytheater.com/all-events/vince-guaraldi-jazz",
-        "fetchedAt": "2026-12-07T02:44:44Z"
-      }
-    ]
-  },
-  {
-    "id": "f44f870c8d5f",
-    "title": "Contra Dancing",
-    "start": "2026-12-26T19:30:00-06:00",
-    "end": "2026-12-26T21:30:00-06:00",
-    "allDay": false,
-    "venue": "Tapestry Folkdance Center",
-    "venueKey": "tapestry-folkdance-center",
-    "city": "Minneapolis",
-    "category": "nightlife-social",
-    "tags": [],
-    "size": "S",
-    "costTier": "$$",
-    "url": "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317608168/",
-    "description": "Similar to square dancing only in long lines. No partner necessary. Live music. Hosted by Joan H. 612-791-1960 for more information.",
-    "sources": [
-      {
-        "name": "meetup-singles-single-parents-christian-fellowship",
-        "url": "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317608168/",
-        "fetchedAt": "2026-12-16T06:05:10Z"
-      }
-    ]
-  },
-  {
-    "id": "5960ccbe24b4",
-    "title": "Northstar All-stars Comedy Show",
-    "start": "2026-12-26T20:00:00-06:00",
-    "end": "2026-12-26T21:30:00-06:00",
-    "allDay": false,
-    "venue": "Comedy Corner Underground",
-    "venueKey": "comedy-corner-underground",
-    "city": "Minneapolis",
-    "category": "performing-arts",
-    "tags": [
-      "comedy"
-    ],
-    "size": "M",
-    "costTier": "$$",
-    "url": "https://ccu.stageti.me/e/northstar-all-stars-comedy-show",
-    "description": "The holidays are here and it's gonna be hilarious. The Comedy Corner Underground proudly presents their newest present to the local comedy fan: North Star All-Stars. All their local favs, back for one weekend. This showcase will have locals big and small who've moved on to the coasts and are back...",
-    "sources": [
-      {
-        "name": "comedy-corner-underground",
-        "url": "https://ccu.stageti.me/e/northstar-all-stars-comedy-show",
-        "fetchedAt": "2026-12-06T18:43:18Z"
-      }
-    ]
-  },
-  {
     "id": "760ae9f055c5",
     "title": "Minneapolis Salsa Bachata Bash | Mr. & Mrs. Claus",
     "start": "2026-12-26T20:00:00-06:00",
@@ -1328,74 +135,6 @@
         "name": "meetup-minneapolis-salsa-meetup-group",
         "url": "https://www.meetup.com/minneapolis-salsa-meetup-group/events/317739412/",
         "fetchedAt": "2026-12-15T06:06:57Z"
-      }
-    ]
-  },
-  {
-    "id": "3619e08e29c1",
-    "title": "John Magnuson Trio w. Matt Catflisch Duo",
-    "start": "2026-12-26T21:00:00-06:00",
-    "end": "2026-12-27T00:00:00-06:00",
-    "allDay": false,
-    "venue": "The White Squirrel Bar",
-    "venueKey": "white-squirrel-bar",
-    "city": "Saint Paul",
-    "category": "music",
-    "tags": [],
-    "size": "M",
-    "url": "https://whitesquirrelbar.com/event/john-magnuson-trio/",
-    "description": "Back in the 90’s, John Magnuson was in a Minneapolis band called the Carpetbaggers. On November 20, 2020, Magnuson released an album called “Barely Noticeable”. On October 3, 2024, he released “Waiting For The Water To Recede”. On July 31, 2026, he released “Denial, USA”. His Trio+ consists of Jo...",
-    "sources": [
-      {
-        "name": "white-squirrel-bar",
-        "url": "https://whitesquirrelbar.com/event/john-magnuson-trio/",
-        "fetchedAt": "2026-12-18T06:05:19Z"
-      }
-    ]
-  },
-  {
-    "id": "429432b55062",
-    "title": "Funny Bachelors a Comedy Dating Show",
-    "start": "2026-12-26T22:00:00-06:00",
-    "end": "2026-12-26T23:30:00-06:00",
-    "allDay": false,
-    "venue": "Comedy Corner Underground",
-    "venueKey": "comedy-corner-underground",
-    "city": "Minneapolis",
-    "category": "performing-arts",
-    "tags": [
-      "comedy"
-    ],
-    "size": "M",
-    "costTier": "$$",
-    "url": "https://ccu.stageti.me/e/funny-bachelors-a-comedy-dating-show-2",
-    "description": "Funny Bachelors is where real singles go on actual blind dates LIVE on stage, while a panel of comedians roasts, riffs, and lovingly sabotages the whole thing using every nuance of a first date as target practice. It’s part comedy show, part reality dating experiment, and fully chaotic fun. We ha...",
-    "sources": [
-      {
-        "name": "comedy-corner-underground",
-        "url": "https://ccu.stageti.me/e/funny-bachelors-a-comedy-dating-show-2",
-        "fetchedAt": "2026-12-06T18:43:18Z"
-      }
-    ]
-  },
-  {
-    "id": "27410bd20aef",
-    "title": "Late Night Lounge: DJ Greenery",
-    "start": "2026-12-26T22:30:00-06:00",
-    "end": "2026-12-27T00:30:00-06:00",
-    "allDay": false,
-    "venue": "Berlin",
-    "venueKey": "berlin",
-    "city": "Minneapolis",
-    "category": "music",
-    "tags": [],
-    "size": "M",
-    "url": "https://www.berlinmpls.com/calendar/late-night-lounge-dj-greenery-december-2026",
-    "sources": [
-      {
-        "name": "berlin",
-        "url": "https://www.berlinmpls.com/calendar/late-night-lounge-dj-greenery-december-2026",
-        "fetchedAt": "2026-12-20T06:05:01Z"
       }
     ]
   },
@@ -5850,7 +4589,7 @@
     "tags": [],
     "size": "S",
     "url": "https://www.meetup.com/msp-pathfinders/events/317696566/",
-    "description": "PFS2 #6-08 Upon Wheels and Rime (1-4) & SFS2 #2-09 Nyori Nightlife (1-2) Pathfinder/Starfinder Society at Sebastian Joe's Fall brings thoughts of hot chocolate and dice at Sebastian Joe's Minneapolis Kingfield! They also have ice cream. There is only street parking available for this location. Ne...",
+    "description": "PFS2 #6-08 Upon Wheels and Rime (1-4) Pathfinder/Starfinder Society at Sebastian Joe's Fall brings thoughts of hot chocolate and dice at Sebastian Joe's Minneapolis Kingfield! They also have ice cream. There is only street parking available for this location. New to Pathfinder or Starfinder? Grea...",
     "sources": [
       {
         "name": "meetup-msp-pathfinders",
@@ -7215,8 +5954,8 @@
   {
     "id": "2d7c7717c126",
     "title": "✨✨ HAPPY NEW YEARS…. Food & Drinks ✨ 🍾🥂",
-    "start": "2026-12-31T16:00:00-06:00",
-    "end": "2026-12-31T18:00:00-06:00",
+    "start": "2026-12-31T15:30:00-06:00",
+    "end": "2026-12-31T17:30:00-06:00",
     "allDay": false,
     "venue": "Pinstripes",
     "venueKey": "pinstripes",
@@ -8276,6 +7015,30 @@
     ]
   },
   {
+    "id": "0234c8421af6",
+    "title": "Luce Line State Trail Candlelight First Day Hike",
+    "start": "2027-01-01T17:00:00-06:00",
+    "end": "2027-01-01T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Wayzata Gleason Elementary School,",
+    "venueKey": "wayzata-gleason-elementary-school",
+    "city": "Plymouth",
+    "category": "outdoors-recreation",
+    "tags": [
+      "hike"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/2022-twincities-fun/events/317968911/",
+    "description": "We had such a nice time at Cleary Lake, I thought I’d try another one. Details are in the link below and since I’ve never done this event or trail before, it’s the best I have: https://www.dnr.state.mn.us/state-parks/event.html?id=3680 Please do your best to arrive on time.",
+    "sources": [
+      {
+        "name": "meetup-2022-twincities-fun",
+        "url": "https://www.meetup.com/2022-twincities-fun/events/317968911/",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "9887a1d9f608",
     "title": "Augsburg University Men's Wrestling vs Augustana University (SD)",
     "start": "2027-01-01T17:00:00-06:00",
@@ -8656,6 +7419,31 @@
         "name": "union-depot",
         "url": "https://www.uniondepot.org/event/saturday-morning-yoga-3-2/2027-01-02/",
         "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "62b4aa625fb5",
+    "title": "Saturday AM Hike - Lebanon Hills Holland Lake Trailhead + Lunch",
+    "start": "2027-01-02T09:15:00-06:00",
+    "end": "2027-01-02T11:15:00-06:00",
+    "allDay": false,
+    "venue": "1100 Cliff Rd",
+    "venueKey": "1100-cliff-rd",
+    "city": "Eagan",
+    "category": "outdoors-recreation",
+    "tags": [
+      "hike",
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/twin-cities-hikers/events/317454965/",
+    "description": "Please join us for a moderate-paced hike on wooded trails, around the beautiful and picturesque ponds and lakes of Lebanon Hills Regional Park in Eagan. We will choose a route from several options, ranging from approximately 4.5 to 5.4 miles in length. Let's meet up outside the Holland Lake Trail...",
+    "sources": [
+      {
+        "name": "meetup-twin-cities-hikers",
+        "url": "https://www.meetup.com/twin-cities-hikers/events/317454965/",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -9220,6 +8008,28 @@
         "name": "macalester-athletics",
         "url": "https://athletics.macalester.edu/calendar.aspx?game_id=11212&sport_id=2",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "18c1d396e4b6",
+    "title": "Saturday Mah Jongg @New Brighton",
+    "start": "2027-01-02T13:00:00-06:00",
+    "end": "2027-01-02T15:30:00-06:00",
+    "allDay": false,
+    "venue": "New Brighton Community Center",
+    "venueKey": "new-brighton-community-center",
+    "city": "New Brighton",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317813659/",
+    "description": "Every Saturday! Room 222 American Mah Jongg and Riichi meet in the same room!!! American Mah Jongg bring the current NMJL card. Best kept secret ;-)",
+    "sources": [
+      {
+        "name": "meetup-tc-metro-suburban-mah-jongg-club",
+        "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317813659/",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -9991,7 +8801,6 @@
     "id": "77c659fe38c0",
     "title": "JoAnn Schinderle with Khadijah Cooper",
     "start": "2027-01-02T20:00:00-06:00",
-    "end": "2027-01-02T21:30:00-06:00",
     "allDay": false,
     "venue": "Comedy Corner Underground",
     "venueKey": "comedy-corner-underground",
@@ -10007,7 +8816,8 @@
         "url": "https://ccu.stageti.me/e/joann-schinderle-with-khadijah-cooper",
         "fetchedAt": "2026-12-14T06:08:55Z"
       }
-    ]
+    ],
+    "end": "2027-01-02T21:30:00-06:00"
   },
   {
     "id": "80fff8df2ee4",
@@ -10754,6 +9564,27 @@
         "name": "comedy-corner-underground",
         "url": "https://ccu.stageti.me/e/joann-schinderle-with-khadijah-cooper",
         "fetchedAt": "2026-12-14T06:08:55Z"
+      }
+    ]
+  },
+  {
+    "id": "3fb68a7b986d",
+    "title": "Ursa Minor",
+    "start": "2027-01-03T21:00:00-06:00",
+    "end": "2027-01-04T00:00:00-06:00",
+    "allDay": false,
+    "venue": "The White Squirrel Bar",
+    "venueKey": "white-squirrel-bar",
+    "city": "Saint Paul",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://whitesquirrelbar.com/event/ursa-minor-2/",
+    "sources": [
+      {
+        "name": "white-squirrel-bar",
+        "url": "https://whitesquirrelbar.com/event/ursa-minor-2/",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -11633,7 +10464,6 @@
     "id": "9c5a72fc9c6d",
     "title": "Comedy Magic Up Close",
     "start": "2027-01-04T20:00:00-06:00",
-    "end": "2027-01-04T21:30:00-06:00",
     "allDay": false,
     "venue": "Comedy Corner Underground",
     "venueKey": "comedy-corner-underground",
@@ -11644,14 +10474,15 @@
     ],
     "size": "M",
     "url": "https://ccu.stageti.me/e/comedy-magic-up-close",
-    "description": "Join us for a weekly show of stand-up comedy and close-up magic with comedy mentalist Parker William.",
     "sources": [
       {
         "name": "comedy-corner-underground",
         "url": "https://ccu.stageti.me/e/comedy-magic-up-close",
         "fetchedAt": "2026-12-23T06:05:20Z"
       }
-    ]
+    ],
+    "description": "Join us for a weekly show of stand-up comedy and close-up magic with comedy mentalist Parker William.",
+    "end": "2027-01-04T21:30:00-06:00"
   },
   {
     "id": "82cf779e3bc3",
@@ -15274,16 +14105,16 @@
       "free-admission"
     ],
     "size": "M",
+    "costTier": "free",
     "url": "https://ccu.stageti.me/e/the-thursday-mic",
+    "description": "This show is 100% free to attend - and all seating is first come first serve with our without a reserved ticket. So like, just show and lets do this. Seating usually starting between 630-645, the show runs roughly 60 minutes and is very not clean comedy so buckle the fuck up. We run out of seats...",
     "sources": [
       {
         "name": "comedy-corner-underground",
         "url": "https://ccu.stageti.me/e/the-thursday-mic",
         "fetchedAt": "2026-12-11T06:07:22Z"
       }
-    ],
-    "description": "This show is 100% free to attend - and all seating is first come first serve with our without a reserved ticket. So like, just show and lets do this. Seating usually starting between 630-645, the show runs roughly 60 minutes and is very not clean comedy so buckle the fuck up. We run out of seats...",
-    "costTier": "free"
+    ]
   },
   {
     "id": "0e285af173ad",
@@ -15445,7 +14276,6 @@
     "id": "386990d0b88d",
     "title": "Orange Aide presented by Jackson Hicks & Greg Orange",
     "start": "2027-01-07T20:30:00-06:00",
-    "end": "2027-01-07T22:00:00-06:00",
     "allDay": false,
     "venue": "Comedy Corner Underground",
     "venueKey": "comedy-corner-underground",
@@ -15455,14 +14285,15 @@
     "size": "M",
     "costTier": "$",
     "url": "https://ccu.stageti.me/e/orange-aide-presented-by-jackson-hicks-greg-orange-7",
-    "description": "Hosted by Gregory Orange and Jackson Hicks, Orange-Aid has become one of the most successful local showcases, highlighting the best comedic talent Minneapolis has to offer. Buy a ticket. Laugh. Feel good? At least one of those.",
     "sources": [
       {
         "name": "comedy-corner-underground",
         "url": "https://ccu.stageti.me/e/orange-aide-presented-by-jackson-hicks-greg-orange-7",
         "fetchedAt": "2026-12-21T06:07:08Z"
       }
-    ]
+    ],
+    "description": "Hosted by Gregory Orange and Jackson Hicks, Orange-Aid has become one of the most successful local showcases, highlighting the best comedic talent Minneapolis has to offer. Buy a ticket. Laugh. Feel good? At least one of those.",
+    "end": "2027-01-07T22:00:00-06:00"
   },
   {
     "id": "c6c66c818557",
@@ -16750,7 +15581,6 @@
     "id": "fc0b41935100",
     "title": "Claire Sundbye with Joslyne Debonis",
     "start": "2027-01-08T20:00:00-06:00",
-    "end": "2027-01-08T21:30:00-06:00",
     "allDay": false,
     "venue": "Comedy Corner Underground",
     "venueKey": "comedy-corner-underground",
@@ -16760,14 +15590,15 @@
     "size": "M",
     "costTier": "$$",
     "url": "https://ccu.stageti.me/e/claire-sundbye-with-joslyne-debonis",
-    "description": "Claire Sundbye is a Chicago based comedian, proudly born and raised in Kansas. Her animated, quick-witted, and conversational delivery-style leave audiences everywhere laughing! Claire is a regular at Laugh Factory, Zanies, and Comedians You Should Know. She opens for nationally touring acts incl...",
     "sources": [
       {
         "name": "comedy-corner-underground",
         "url": "https://ccu.stageti.me/e/claire-sundbye-with-joslyne-debonis",
         "fetchedAt": "2026-12-06T18:43:18Z"
       }
-    ]
+    ],
+    "description": "Claire Sundbye is a Chicago based comedian, proudly born and raised in Kansas. Her animated, quick-witted, and conversational delivery-style leave audiences everywhere laughing! Claire is a regular at Laugh Factory, Zanies, and Comedians You Should Know. She opens for nationally touring acts incl...",
+    "end": "2027-01-08T21:30:00-06:00"
   },
   {
     "id": "56a18042ffb4",
@@ -17741,7 +16572,7 @@
     "size": "S",
     "costTier": "$",
     "url": "https://www.meetup.com/twin-cities-asian-american-community/events/317729707/",
-    "description": "I am teaching Chinese mahjong for new beginners who have not played mahjong before or have very limited playing experience and want to get better. Saturday 1/9 @ 1:00pm Meet: INDIGO INDOOR Garage Lobby by mailroom (not leasing office lobby) 8001 33rd Ave S. No drop-ins and no late cancelation 24h...",
+    "description": "I am teaching Chinese mahjong for new beginners who have not played mahjong before or have very limited playing experience and want to get better. Saturday 1/9 @ 1:00pmm - FULL House Meet: INDIGO INDOOR Garage Lobby by mailroom (not leasing office lobby) 8001 33rd Ave S. No drop-ins and no late c...",
     "sources": [
       {
         "name": "meetup-twin-cities-asian-american-community",
@@ -18117,6 +16948,28 @@
     ]
   },
   {
+    "id": "b16e9af3b903",
+    "title": "Dinner and Fellowship",
+    "start": "2027-01-09T16:30:00-06:00",
+    "end": "2027-01-09T18:30:00-06:00",
+    "allDay": false,
+    "venue": "Perkins Restaurant & Bakery",
+    "venueKey": "perkins-restaurant-and-bakery",
+    "city": "Bloomington",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317957260/",
+    "description": "Join us for dinner, making new friends and great fellowship.",
+    "sources": [
+      {
+        "name": "meetup-singles-single-parents-christian-fellowship",
+        "url": "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317957260/",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "78d44ee9716f",
     "title": "Break the Bubble",
     "start": "2027-01-09T17:00:00-06:00",
@@ -18388,6 +17241,29 @@
     ]
   },
   {
+    "id": "acbc63eb64f0",
+    "title": "Contra Dancing",
+    "start": "2027-01-09T19:30:00-06:00",
+    "end": "2027-01-09T21:30:00-06:00",
+    "allDay": false,
+    "venue": "Tapestry Folkdance Center",
+    "venueKey": "tapestry-folkdance-center",
+    "city": "Minneapolis",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$",
+    "url": "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317903784/",
+    "description": "Similar to square dancing only in long lines. No partner necessary. Live music. Hosted by Joan H. 612-791-1960 for more information.",
+    "sources": [
+      {
+        "name": "meetup-singles-single-parents-christian-fellowship",
+        "url": "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317903784/",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "b4eef1c48881",
     "title": "Lissie // 4th Annual Winter Residency",
     "start": "2027-01-09T19:30:00-06:00",
@@ -18564,6 +17440,28 @@
         "name": "american-swedish-institute",
         "url": "https://asimn.org/events-calendar/intro-to-inkle-loom-weaving-workshop-with-josie-cooke-2/",
         "fetchedAt": "2026-12-08T06:05:52Z"
+      }
+    ]
+  },
+  {
+    "id": "a5e21bc2fcdc",
+    "title": "Lunch Bunch",
+    "start": "2027-01-10T11:30:00-06:00",
+    "end": "2027-01-10T13:30:00-06:00",
+    "allDay": false,
+    "venue": "VFW Post 5555",
+    "venueKey": "vfw-post-5555",
+    "city": "Richfield",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317957214/",
+    "description": "Join us after church for lunch, fellowship, prayers and getting to know each other.",
+    "sources": [
+      {
+        "name": "meetup-singles-single-parents-christian-fellowship",
+        "url": "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317957214/",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -24785,6 +23683,7 @@
     "id": "5b71fabcdff3",
     "title": "Duo Battles by Mahdi Gotti & Nicholas Kendall",
     "start": "2027-01-14T20:30:00-06:00",
+    "end": "2027-01-14T22:00:00-06:00",
     "allDay": false,
     "venue": "Comedy Corner Underground",
     "venueKey": "comedy-corner-underground",
@@ -24794,15 +23693,14 @@
     "size": "M",
     "costTier": "$",
     "url": "https://ccu.stageti.me/e/duo-battles-by-mahdi-gotti-nicholas-kendall-3",
+    "description": "Duo battles hosted by Nicholas Kendall and Mahdi Gotti is a indie comedy show that launched last year at Fulton brewery and now they're bringing it to CCU! Duo battles is a comedy show competition where two comedians hit the stage at the same time and do a set together. Comedians can work togethe...",
     "sources": [
       {
         "name": "comedy-corner-underground",
         "url": "https://ccu.stageti.me/e/duo-battles-by-mahdi-gotti-nicholas-kendall-3",
         "fetchedAt": "2026-12-21T06:07:08Z"
       }
-    ],
-    "description": "Duo battles hosted by Nicholas Kendall and Mahdi Gotti is a indie comedy show that launched last year at Fulton brewery and now they're bringing it to CCU! Duo battles is a comedy show competition where two comedians hit the stage at the same time and do a set together. Comedians can work togethe...",
-    "end": "2027-01-14T22:00:00-06:00"
+    ]
   },
   {
     "id": "24c0f83a2a89",
@@ -25207,12 +24105,12 @@
     "category": "outdoors-recreation",
     "tags": [],
     "size": "S",
-    "url": "https://www.meetup.com/twin-cities-rock-climbing-meetup-group/events/kfwlcvykccbtb/",
+    "url": "https://www.meetup.com/twin-cities-rock-climbing-meetup-group/events/317967073/",
     "description": "All ability levels welcome! If you haven't been to this gym before you will be required to do a short orientation. Rental equipment is available if you don't own shoes or a harness. Refer to [www.verticalendeavors.com](http://www.verticalendeavors.com/) for admission and rental prices We will mee...",
     "sources": [
       {
         "name": "meetup-twin-cities-rock-climbing-meetup-group",
-        "url": "https://www.meetup.com/twin-cities-rock-climbing-meetup-group/events/kfwlcvykccbtb/",
+        "url": "https://www.meetup.com/twin-cities-rock-climbing-meetup-group/events/317967073/",
         "fetchedAt": "2026-12-24T07:00:18Z"
       }
     ]
@@ -25713,12 +24611,12 @@
       "brewery"
     ],
     "size": "S",
-    "url": "https://www.meetup.com/drunk-philosophy/events/vzflcvykccbtb/",
+    "url": "https://www.meetup.com/drunk-philosophy/events/317971185/",
     "description": "Come prepared to listen, to learn and to figure out what you really think. We like to focus on topics that are interesting and somewhat controversial. Topics run the rhetorical gauntlet from silly to consequential. People are respectful, curious and smart. Ideas are vulnerable. You are assured to...",
     "sources": [
       {
         "name": "meetup-drunk-philosophy",
-        "url": "https://www.meetup.com/drunk-philosophy/events/vzflcvykccbtb/",
+        "url": "https://www.meetup.com/drunk-philosophy/events/317971185/",
         "fetchedAt": "2026-12-20T06:05:01Z"
       }
     ]
@@ -25844,7 +24742,6 @@
     "id": "90e94b24507a",
     "title": "Connor Hangsleben with Noah Mailloux",
     "start": "2027-01-15T20:00:00-06:00",
-    "end": "2027-01-15T21:30:00-06:00",
     "allDay": false,
     "venue": "Comedy Corner Underground",
     "venueKey": "comedy-corner-underground",
@@ -25854,14 +24751,15 @@
     "size": "M",
     "costTier": "$$",
     "url": "https://ccu.stageti.me/e/connor-hangsleben-with-noah-mailloux",
-    "description": "Connor Hangsleben is a nationally touring comedian currently based out of his home state of Minnesota. He tours the country with his insightful small town kid act, that has gotten featured on Jeff and Larry's Comedy Roundup on Sirius XM. After starting comedy in Minnesota, he quickly made the jum...",
     "sources": [
       {
         "name": "comedy-corner-underground",
         "url": "https://ccu.stageti.me/e/connor-hangsleben-with-noah-mailloux",
         "fetchedAt": "2026-12-06T18:43:18Z"
       }
-    ]
+    ],
+    "description": "Connor Hangsleben is a nationally touring comedian currently based out of his home state of Minnesota. He tours the country with his insightful small town kid act, that has gotten featured on Jeff and Larry's Comedy Roundup on Sirius XM. After starting comedy in Minnesota, he quickly made the jum...",
+    "end": "2027-01-15T21:30:00-06:00"
   },
   {
     "id": "ce72bf75a489",
@@ -27279,7 +26177,7 @@
     "tags": [],
     "size": "M",
     "url": "https://whitesquirrelbar.com/event/trellis/",
-    "description": "Searchlights is a 4-piece Indie rock band creating cinematic soundscapes. Melancholic guitar lines swell with atmosphere, soft texture gives way to heart stopping bass and propulsive drums — simple drones evolve into artful grooves. Their unexampled style incorporates a wash of guitars and bass,...",
+    "description": "Trellis was Founded by members Dan Bullard (guitar), Nate Seim (drums), Tim Greenwood (bass), and Tyler Jensen (guitar), Trellis serves as a source of fellowship and a structure of support for artistic expression and personal growth for both the band’s members and listeners. The band has been bui...",
     "sources": [
       {
         "name": "white-squirrel-bar",
@@ -27329,6 +26227,29 @@
         "name": "hamline-athletics",
         "url": "https://hamlineathletics.com/calendar.aspx?game_id=9928&sport_id=6",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "249cf9bfea63",
+    "title": "Jazz Combo at MetroNOME Brewery (Tickets Required)",
+    "start": "2027-01-16T19:00:00-06:00",
+    "end": "2027-01-16T20:00:00-06:00",
+    "allDay": false,
+    "venue": "MetroNOME Brewery",
+    "venueKey": "metronome-brewery",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [
+      "brewery"
+    ],
+    "size": "S",
+    "url": "https://metronomebrewery.com/live-music/saturday-night-jazz-s1-e3-marianna-trench/",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://metronomebrewery.com/live-music/saturday-night-jazz-s1-e3-marianna-trench/",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -27598,6 +26519,28 @@
     ]
   },
   {
+    "id": "f79bf2e7f7a6",
+    "title": "SF1 at GameZenter (Jan 17, 2027)",
+    "start": "2027-01-17T11:30:00-06:00",
+    "end": "2027-01-17T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Gamezenter",
+    "venueKey": "gamezenter",
+    "city": "Roseville",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/msp-pathfinders/events/317927916/",
+    "description": "Scenario: The Scoured Stars Invasion [Level 5-8] GM: James Event: 9,063,126 Scenario Tags: Starship Players (6 seats): -- This will play as a regular, if long, scenario for characters levels 5 to 8. With most of the Starfinder Society’s agents trapped behind an impenetrable force field, it’s up t...",
+    "sources": [
+      {
+        "name": "meetup-msp-pathfinders",
+        "url": "https://www.meetup.com/msp-pathfinders/events/317927916/",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "fcf3918f3347",
     "title": "Mahjong Class – Beginner",
     "start": "2027-01-17T12:00:00-06:00",
@@ -27688,6 +26631,29 @@
     ]
   },
   {
+    "id": "33f25b45ed50",
+    "title": "Dive Bar Orchestra w. Aurora Baer, Andra Suchy & the Cat Ladies",
+    "start": "2027-01-17T13:00:00-06:00",
+    "end": "2027-01-17T16:00:00-06:00",
+    "allDay": false,
+    "venue": "The White Squirrel Bar",
+    "venueKey": "white-squirrel-bar",
+    "city": "Saint Paul",
+    "category": "music",
+    "tags": [
+      "symphony"
+    ],
+    "size": "M",
+    "url": "https://whitesquirrelbar.com/event/dive-bar-orchestra/",
+    "sources": [
+      {
+        "name": "white-squirrel-bar",
+        "url": "https://whitesquirrelbar.com/event/dive-bar-orchestra/",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "4c2ca52e60aa",
     "title": "SOLD OUT: Intergenerational Nordic Handcraft Workshop: Needle-Felted Tiny Snowman",
     "start": "2027-01-17T13:00:00-06:00",
@@ -27735,29 +26701,6 @@
         "name": "american-swedish-institute",
         "url": "https://asimn.org/events-calendar/starting-with-slojd-dala-horse-decoration/",
         "fetchedAt": "2026-12-22T01:38:30Z"
-      }
-    ]
-  },
-  {
-    "id": "9fdec264b493",
-    "title": "Dive Bar Orchestra",
-    "start": "2027-01-17T13:00:00-06:00",
-    "end": "2027-01-17T16:00:00-06:00",
-    "allDay": false,
-    "venue": "The White Squirrel Bar",
-    "venueKey": "white-squirrel-bar",
-    "city": "Saint Paul",
-    "category": "music",
-    "tags": [
-      "symphony"
-    ],
-    "size": "M",
-    "url": "https://whitesquirrelbar.com/event/dive-bar-orchestra/",
-    "sources": [
-      {
-        "name": "white-squirrel-bar",
-        "url": "https://whitesquirrelbar.com/event/dive-bar-orchestra/",
-        "fetchedAt": "2026-12-16T06:05:10Z"
       }
     ]
   },
@@ -30927,6 +29870,31 @@
         "name": "dakota-county-library-robert-trail",
         "url": "https://dakotacountylibrary.libcal.com/event/16820258",
         "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "517cbc6b356a",
+    "title": "Community Class With Limón Dance Company",
+    "start": "2027-01-20T18:00:00-06:00",
+    "end": "2027-01-20T19:30:00-06:00",
+    "allDay": false,
+    "venue": "TU Dance Center",
+    "venueKey": "tu-dance-center",
+    "city": "Minneapolis",
+    "category": "performing-arts",
+    "tags": [
+      "dance"
+    ],
+    "size": "M",
+    "costTier": "$$",
+    "url": "https://events.tc.umn.edu/northrop/event/30107-community-class-with-limon-dance-company",
+    "description": "This class is free for University of Minnesota students, faculty and staff. This class has a capacity of 30 students, and registration is required. Participants will receive a 10% off discount code to attend the Limón Dance Company performance (https://www.northrop.umn.edu/events/Limon-dance-com...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/northrop/event/30107-community-class-with-limon-dance-company",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -35662,8 +34630,8 @@
     ]
   },
   {
-    "id": "2cbf1a526ab2",
-    "title": "Venus Yevu",
+    "id": "ea181e9d4683",
+    "title": "Venus Yevu w. Merrick Henry, justHANO",
     "start": "2027-01-23T21:00:00-06:00",
     "end": "2027-01-24T00:00:00-06:00",
     "allDay": false,
@@ -35674,11 +34642,12 @@
     "tags": [],
     "size": "M",
     "url": "https://whitesquirrelbar.com/event/venus-yevu-2/",
+    "description": "Venus Yevu uses her voice as a platform to empower, uplift, and resonate with her audience. Her songs derive from personal experiences that she hopes listeners can relate to and echo their own circumstances. MERRICK HENRY: Pop music recording artist Merrick Henry delivers high-energy music throug...",
     "sources": [
       {
         "name": "white-squirrel-bar",
         "url": "https://whitesquirrelbar.com/event/venus-yevu-2/",
-        "fetchedAt": "2026-12-07T15:51:23Z"
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -38899,8 +37868,8 @@
     ]
   },
   {
-    "id": "90cb72be3547",
-    "title": "Otto Schmitt Distinguished Lecture Series",
+    "id": "ec1bf118a1c8",
+    "title": "Otto Schmitt Distinguished Lecture + Poster Competition",
     "start": "2027-01-27T13:30:00-06:00",
     "end": "2027-01-27T18:00:00-06:00",
     "allDay": false,
@@ -38912,12 +37881,13 @@
       "lecture"
     ],
     "size": "S",
-    "url": "https://events.tc.umn.edu/engineering-in-medicine/event/28624-otto-schmitt-distinguished-lecture-series",
+    "url": "https://events.tc.umn.edu/engineering-in-medicine/event/28624-otto-schmitt-distinguished-lecture-poster-competition",
+    "description": "Student Poster Competition with Cash Prizes: The IEM Otto Schmitt Student Poster Competition is open to all undergraduate, graduate, and postdocs currently enrolled at the University of Minnesota. Cash prizes will be awarded. Research Themes:Data Science & AI Cardiovascular Engineering Neuroengin...",
     "sources": [
       {
         "name": "umn-events",
-        "url": "https://events.tc.umn.edu/engineering-in-medicine/event/28624-otto-schmitt-distinguished-lecture-series",
-        "fetchedAt": "2026-12-23T06:05:20Z"
+        "url": "https://events.tc.umn.edu/engineering-in-medicine/event/28624-otto-schmitt-distinguished-lecture-poster-competition",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -40868,6 +39838,7 @@
     "id": "1d6a2af57395",
     "title": "Buzzer Beater by Elliot Weber & Teddy Kaste",
     "start": "2027-01-28T20:30:00-06:00",
+    "end": "2027-01-28T22:00:00-06:00",
     "allDay": false,
     "venue": "Comedy Corner Underground",
     "venueKey": "comedy-corner-underground",
@@ -40877,15 +39848,14 @@
     "size": "M",
     "costTier": "$",
     "url": "https://ccu.stageti.me/e/buzzer-beater-by-elliot-weber-teddy-kaste",
+    "description": "Have you ever been at a comedy show and thought, “Although I’m enjoying this, I wish this person would leave the stage now?” If so, The Buzzer Show is for you. The Buzzer Show is a unique comedy competition where every comedian gets 2 minutes of guaranteed stage time. After that, the audience can...",
     "sources": [
       {
         "name": "comedy-corner-underground",
         "url": "https://ccu.stageti.me/e/buzzer-beater-by-elliot-weber-teddy-kaste",
         "fetchedAt": "2026-12-21T06:07:08Z"
       }
-    ],
-    "description": "Have you ever been at a comedy show and thought, “Although I’m enjoying this, I wish this person would leave the stage now?” If so, The Buzzer Show is for you. The Buzzer Show is a unique comedy competition where every comedian gets 2 minutes of guaranteed stage time. After that, the audience can...",
-    "end": "2027-01-28T22:00:00-06:00"
+    ]
   },
   {
     "id": "88f4ad8d4235",
@@ -40905,6 +39875,27 @@
         "name": "berlin",
         "url": "https://www.berlinmpls.com/calendar/crates-el-mal-querer-by-rosalia",
         "fetchedAt": "2026-12-23T06:05:20Z"
+      }
+    ]
+  },
+  {
+    "id": "31dada49f2b0",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-01-29",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -41900,6 +40891,7 @@
     "id": "9f54fce5b30f",
     "title": "Peter Wong With Arman Shah",
     "start": "2027-01-29T20:00:00-06:00",
+    "end": "2027-01-29T21:30:00-06:00",
     "allDay": false,
     "venue": "Comedy Corner Underground",
     "venueKey": "comedy-corner-underground",
@@ -41909,6 +40901,7 @@
     "size": "M",
     "costTier": "$$",
     "url": "https://ccu.stageti.me/e/peter-wong-with-arman-shah",
+    "description": "Peter Wong is a New York City-based comedian and actor who has appeared on Nateland, SiriusXM, and in the 2025 horror film Ick. He has shared the stage with acclaimed comedians including Gary Gulman, Dan Soder, and Shane Gillis. His comedy special, Don't Move, is available on YouTube. Arman Shah...",
     "sources": [
       {
         "name": "comedy-corner-underground",
@@ -41998,6 +40991,27 @@
         "name": "state-theatre",
         "url": "https://hennepinarts.org/events/aries-spears-2027",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "33a641f8b37a",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-01-30",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -43127,6 +42141,53 @@
     ]
   },
   {
+    "id": "fd1425d7dd6f",
+    "title": "Drunken Philosophy - Southside ... at Nine Mile Brewery Company",
+    "start": "2027-01-30T19:00:00-06:00",
+    "end": "2027-01-30T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Nine Mile Brewery Company",
+    "venueKey": "nine-mile-brewery-company",
+    "city": "Bloomington",
+    "category": "food-drink",
+    "tags": [
+      "brewery"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/drunk-philosophy/events/bsktbvykccbnc/",
+    "description": "Come prepared to listen, to learn and to figure out what you really think. We like to focus on topics that are interesting and somewhat controversial. Topics run the rhetorical gauntlet from silly to consequential. People are respectful, curious and smart. Ideas are vulnerable. You are assured to...",
+    "sources": [
+      {
+        "name": "meetup-drunk-philosophy",
+        "url": "https://www.meetup.com/drunk-philosophy/events/bsktbvykccbnc/",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
+    "id": "02be151d91c0",
+    "title": "Northrop Presents: Missa Brevis - Limón Dance Company with University Singers",
+    "start": "2027-01-30T19:30:00-06:00",
+    "end": "2027-01-30T20:30:00-06:00",
+    "allDay": false,
+    "venue": "Carlson Family Stage",
+    "venueKey": "carlson-family-stage",
+    "city": "Minneapolis",
+    "category": "performing-arts",
+    "tags": [
+      "dance"
+    ],
+    "size": "M",
+    "url": "https://www.northrop.umn.edu/events/Limon-dance-company-2027",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://www.northrop.umn.edu/events/Limon-dance-company-2027",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "30f2fcbc7c42",
     "title": "Limón Dance Company",
     "start": "2027-01-30T19:30:00-06:00",
@@ -43236,6 +42297,29 @@
     ]
   },
   {
+    "id": "5b5c6dbe1ea8",
+    "title": "Peter Wong With Arman Shah",
+    "start": "2027-01-30T20:00:00-06:00",
+    "end": "2027-01-30T21:30:00-06:00",
+    "allDay": false,
+    "venue": "Comedy Corner Underground",
+    "venueKey": "comedy-corner-underground",
+    "city": "Minneapolis",
+    "category": "performing-arts",
+    "tags": [],
+    "size": "M",
+    "costTier": "$$",
+    "url": "https://ccu.stageti.me/e/peter-wong-with-arman-shah",
+    "description": "Peter Wong is a New York City-based comedian and actor who has appeared on Nateland, SiriusXM, and in the 2025 horror film Ick. He has shared the stage with acclaimed comedians including Gary Gulman, Dan Soder, and Shane Gillis. His comedy special, Don't Move, is available on YouTube. Arman Shah...",
+    "sources": [
+      {
+        "name": "comedy-corner-underground",
+        "url": "https://ccu.stageti.me/e/peter-wong-with-arman-shah",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "9f417b691074",
     "title": "Calavrosa w. Xawaro & Hatebeast",
     "start": "2027-01-30T21:00:00-06:00",
@@ -43254,6 +42338,27 @@
         "name": "white-squirrel-bar",
         "url": "https://whitesquirrelbar.com/event/lost-evidence-w-xawaro/",
         "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "5f5f5356c611",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-01-31",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -43863,6 +42968,27 @@
         "name": "washington-county-library-hardwood-creek",
         "url": "https://washcolib.libcal.com/event/18165928",
         "fetchedAt": "2026-12-16T06:05:10Z"
+      }
+    ]
+  },
+  {
+    "id": "fc0154ab1424",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-02-01",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -44804,6 +43930,27 @@
     ]
   },
   {
+    "id": "bb24b643e381",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-02-02",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "14790dea7318",
     "title": "Storytime for 2s–6s",
     "start": "2027-02-02T09:30:00-06:00",
@@ -44825,6 +43972,28 @@
         "name": "dakota-county-library-galaxie",
         "url": "https://dakotacountylibrary.libcal.com/event/17726393",
         "fetchedAt": "2026-12-11T06:07:22Z"
+      }
+    ]
+  },
+  {
+    "id": "1a0f23c445f1",
+    "title": "1st Tue - Feb 2027 Snowshoeing or Hiking at Lake Elmo Regional Park",
+    "start": "2027-02-02T09:45:00-06:00",
+    "end": "2027-02-02T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Nordic Center at Lake Elmo Park Reserve",
+    "venueKey": "nordic-center-at-lake-elmo-park-reserve",
+    "city": "Lake Elmo",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/wellness50-twincities/events/317972228/",
+    "description": "Come experience winter outside with us. We will snowshoe if there is enough snow, otherwise we will hike. Washington County Parks will have snowshoes for us to use. All abilities are welcome. If we cannot snowshoe, the hiking/walking options include a dirt trail around Eagle Point Lake and a pave...",
+    "sources": [
+      {
+        "name": "meetup-wellness50-twincities",
+        "url": "https://www.meetup.com/wellness50-twincities/events/317972228/",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -46154,6 +45323,27 @@
         "name": "white-squirrel-bar",
         "url": "https://whitesquirrelbar.com/event/kara-cole/",
         "fetchedAt": "2026-12-24T07:00:18Z"
+      }
+    ]
+  },
+  {
+    "id": "35dbb55ddfff",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-02-03",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -47521,6 +46711,27 @@
         "name": "state-theatre",
         "url": "https://hennepinarts.org/events/william-shakespeares-romeo-juliet-film-in-concert-2027",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "82a5692af999",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-02-04",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -49126,6 +48337,27 @@
     ]
   },
   {
+    "id": "336c9ffcb738",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-02-05",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "83d9089fbf46",
     "title": "University of Minnesota Men's Swimming & Diving vs First Chance Meet",
     "start": "2027-02-05",
@@ -50307,6 +49539,27 @@
         "name": "comedy-corner-underground",
         "url": "https://ccu.stageti.me/e/the-drunk-black-history-show",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "46fee417ccbe",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-02-06",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -51628,6 +50881,27 @@
     ]
   },
   {
+    "id": "4bfa958de258",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-02-07",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "9a9fb40552c8",
     "title": "City of Lakes Loppet Winter Festival",
     "start": "2027-02-07T07:00:00-06:00",
@@ -52087,6 +51361,27 @@
     ]
   },
   {
+    "id": "711604767cb7",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-02-08",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "f763449f7763",
     "title": "Storytime for Babies",
     "start": "2027-02-08T09:30:00-06:00",
@@ -52323,6 +51618,30 @@
         "name": "anoka-county-library-columbia-heights",
         "url": "https://anokacounty.libcal.com/event/18090112",
         "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "aaabba6c5d28",
+    "title": "Baby Storytime",
+    "start": "2027-02-08T10:30:00-06:00",
+    "end": "2027-02-08T11:00:00-06:00",
+    "allDay": false,
+    "venue": "R.H. Stafford Library",
+    "venueKey": "r-h-stafford-library",
+    "city": "Woodbury",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17934401",
+    "description": "Join us at R.H. Stafford Library in Woodbury for an interactive storytime for babies and their grownups! We'll share books, songs, rhymes, and more to practice early literacy skills. After storytime, stay for play and social time designed just for babies. Baby storytime is recommended for develop...",
+    "sources": [
+      {
+        "name": "washington-county-library-r-h-stafford",
+        "url": "https://washcolib.libcal.com/event/17934401",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -52927,6 +52246,27 @@
         "name": "umn-events",
         "url": "https://cla.umn.edu/music/news-events/events/university-wind-ensemble-0",
         "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "9c0510886841",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-02-09",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -53938,6 +53278,27 @@
         "name": "carver-county-library-chaska",
         "url": "https://carverlib.libcal.com/event/17615199",
         "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "bde91cc49107",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-02-10",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -54985,6 +54346,27 @@
         "name": "berlin",
         "url": "https://www.berlinmpls.com/calendar/bfa-open-jam-feb-10-2027",
         "fetchedAt": "2026-12-23T06:05:20Z"
+      }
+    ]
+  },
+  {
+    "id": "49ad25374e3a",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-02-11",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -56140,6 +55522,27 @@
     ]
   },
   {
+    "id": "641f2852d57d",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-02-12",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "974a60cca2f7",
     "title": "Upper Deck Golf",
     "start": "2027-02-12T07:00:00-06:00",
@@ -56889,6 +56292,27 @@
     ]
   },
   {
+    "id": "73ea7207b958",
+    "title": "Jazz Ensemble I with Terrell Stafford, Trumpet",
+    "start": "2027-02-12T19:30:00-06:00",
+    "end": "2027-02-12T20:30:00-06:00",
+    "allDay": false,
+    "venue": "Ted Mann Concert Hall",
+    "venueKey": "ted-mann-concert-hall",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://cla.umn.edu/music/news-events/events/jazz-ensemble-i-terrell-stafford-trumpet",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://cla.umn.edu/music/news-events/events/jazz-ensemble-i-terrell-stafford-trumpet",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "d82d9927ce8a",
     "title": "Water Polo vs Virginia Military Institute",
     "start": "2027-02-12T19:45:00-06:00",
@@ -56948,6 +56372,27 @@
         "name": "parkway-theater",
         "url": "https://www.theparkwaytheater.com/all-events/neil-tribute-2027",
         "fetchedAt": "2026-12-22T01:38:30Z"
+      }
+    ]
+  },
+  {
+    "id": "1db0b2b575f1",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-02-13",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -58176,6 +57621,27 @@
     ]
   },
   {
+    "id": "0bb8c18c12a7",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-02-14",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "ec19d1859ce3",
     "title": "University of Minnesota Tennis vs Milwaukee",
     "start": "2027-02-14T09:00:00-06:00",
@@ -58463,6 +57929,27 @@
         "name": "gtcys",
         "url": "https://gtcys.org/event/no-school-presidents-day",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "fa0ed75a350d",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-02-15",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -58810,6 +58297,27 @@
         "name": "orpheum-theatre",
         "url": "https://hennepinarts.org/events/the-legend-of-korra-in-concert-2027",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "a27c62771ba8",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-02-16",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -59430,6 +58938,30 @@
     ]
   },
   {
+    "id": "59035d6ac629",
+    "title": "Teen Hangout Zone",
+    "start": "2027-02-16T14:30:00-06:00",
+    "end": "2027-02-16T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Kaposia Library",
+    "venueKey": "kaposia-library",
+    "city": "South St. Paul",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/17029671",
+    "description": "Drop-in after school to play games, make crafts and hang out with other teens. For youth ages 12–18.",
+    "sources": [
+      {
+        "name": "dakota-county-library-kaposia",
+        "url": "https://dakotacountylibrary.libcal.com/event/17029671",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "c87c04fc5502",
     "title": "The 2:40 Club",
     "start": "2027-02-16T14:30:00-06:00",
@@ -59948,6 +59480,27 @@
         "name": "carver-county-library-chaska",
         "url": "https://carverlib.libcal.com/event/17615200",
         "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "d8c4bf384378",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-02-17",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -60783,6 +60336,27 @@
         "name": "berlin",
         "url": "https://www.berlinmpls.com/calendar/bfa-open-jam-feb-17-2027",
         "fetchedAt": "2026-12-23T06:05:20Z"
+      }
+    ]
+  },
+  {
+    "id": "1abed7fe43f4",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-02-18",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -61755,6 +61329,27 @@
     ]
   },
   {
+    "id": "5c81cb299dfc",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-02-19",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "f82db0df28f6",
     "title": "Swimming & Diving vs MIAC Championships",
     "start": "2027-02-19",
@@ -62242,6 +61837,27 @@
     ]
   },
   {
+    "id": "a3f497644361",
+    "title": "Bobby Jaycox",
+    "start": "2027-02-19T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Comedy Corner Underground",
+    "venueKey": "comedy-corner-underground",
+    "city": "Minneapolis",
+    "category": "performing-arts",
+    "tags": [],
+    "size": "M",
+    "costTier": "$$",
+    "url": "https://ccu.stageti.me/e/bobby-jaycox",
+    "sources": [
+      {
+        "name": "comedy-corner-underground",
+        "url": "https://ccu.stageti.me/e/bobby-jaycox",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "c07e75c150a3",
     "title": "KC and The Sunshine Band",
     "start": "2027-02-19T20:00:00-06:00",
@@ -62282,6 +61898,27 @@
         "name": "white-squirrel-bar",
         "url": "https://whitesquirrelbar.com/event/marty-foul-w-vin-aestis/",
         "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "38b8a5d7b87f",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-02-20",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -62882,6 +62519,28 @@
     ]
   },
   {
+    "id": "7a50764e20e6",
+    "title": "Jazba 2027: A Bollywood-Fusion Dance Competition",
+    "start": "2027-02-20T18:00:00-06:00",
+    "end": "2027-02-20T19:00:00-06:00",
+    "allDay": false,
+    "venue": "Northrop",
+    "venueKey": "northrop",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "L",
+    "url": "https://events.tc.umn.edu/northrop/event/30196-jazba-2027-a-bollywood-fusion-dance-competition",
+    "description": "Jazba's 13th season hails teams from around the nation to compete for qualifying points towards Legends, the Desi Dance Network's Official Bollywood-Fusion Dance Championship. In addition to providing a grand spectacle of culture and entertainment, Jazba is proud to honor a 13-year-long partnersh...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/northrop/event/30196-jazba-2027-a-bollywood-fusion-dance-competition",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "8b123934c9f6",
     "title": "The University of St. Thomas Men's Hockey vs Arizona State",
     "start": "2027-02-20T18:00:00-06:00",
@@ -62994,6 +62653,27 @@
         "name": "cedar-cultural-center",
         "url": "https://www.thecedar.org/events/cedar-commissions-2026-night-2",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "e0803c5370e3",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-02-21",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -63275,6 +62955,27 @@
         "name": "k102-calendar",
         "url": "https://k102.iheart.com/calendar/content/2026-07-07-k102-secret-show-6-7726",
         "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "6868d8d26d6f",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-02-22",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -63872,6 +63573,27 @@
     ]
   },
   {
+    "id": "0ab13a6d923f",
+    "title": "Pernille Haaland: Nordic AF",
+    "start": "2027-02-22T18:00:00-06:00",
+    "allDay": false,
+    "venue": "Comedy Corner Underground",
+    "venueKey": "comedy-corner-underground",
+    "city": "Minneapolis",
+    "category": "performing-arts",
+    "tags": [],
+    "size": "M",
+    "costTier": "$$",
+    "url": "https://ccu.stageti.me/e/pernille-haaland-nordic-af-1",
+    "sources": [
+      {
+        "name": "comedy-corner-underground",
+        "url": "https://ccu.stageti.me/e/pernille-haaland-nordic-af-1",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "7962a08ea95a",
     "title": "Analog Game Night",
     "start": "2027-02-22T18:00:00-06:00",
@@ -63964,6 +63686,27 @@
         "name": "white-squirrel-bar",
         "url": "https://whitesquirrelbar.com/event/kage-the-band-w/",
         "fetchedAt": "2026-12-18T06:05:19Z"
+      }
+    ]
+  },
+  {
+    "id": "259906d5887c",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-02-23",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -64652,6 +64395,27 @@
     ]
   },
   {
+    "id": "4b267f95002b",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-02-24",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "a095b6278994",
     "title": "Welcome Wednesday",
     "start": "2027-02-24",
@@ -64669,6 +64433,28 @@
         "name": "carver-county-library-chaska",
         "url": "https://carverlib.libcal.com/event/17615201",
         "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "d2a5802e88da",
+    "title": "Annual AI Forum: Navigating the Future of AI at the University of Minnesota",
+    "start": "2027-02-24T09:00:00-06:00",
+    "end": "2027-02-24T15:00:00-06:00",
+    "allDay": false,
+    "venue": "McNamara Alumni Center",
+    "venueKey": "mcnamara-alumni-center",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/AI-Hub/event/30095-annual-ai-forum-navigating-the-future-of-ai-at-the",
+    "description": "Join the UMN AI Hub for the Annual AI Forum: Navigating the Future of AI at the University of Minnesota (https://z.umn.edu/AIForum). Centered on a theme of intentionality, this free, hybrid event brings together faculty, researchers, and staff from across the University system to explore practica...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/AI-Hub/event/30095-annual-ai-forum-navigating-the-future-of-ai-at-the",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -65328,6 +65114,27 @@
     ]
   },
   {
+    "id": "127249463b98",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-02-25",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "44576484f3a6",
     "title": "University Opera Theatre Presents Gianni Schicchi",
     "start": "2027-02-25",
@@ -65487,6 +65294,54 @@
         "name": "stillwater-public-library",
         "url": "https://washcolib.libcal.com/event/17028431",
         "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "49e59e6f5f0c",
+    "title": "Savage Toddler Early Literacy Class",
+    "start": "2027-02-25T10:30:00-06:00",
+    "end": "2027-02-25T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Savage Library",
+    "venueKey": "savage-library",
+    "city": "Savage",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/17307831",
+    "description": "Children and their parents/caregivers are welcome to join us for our FREE and FUN story- and play-based early literacy classes that use the five important early literacy practices of \"Talking, Singing, Reading, Writing & Playing\". Best for ages 18-36 months. Siblings are welcome at the toddler an...",
+    "sources": [
+      {
+        "name": "scott-county-library-savage",
+        "url": "https://scottlib.libcal.com/event/17307831",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
+    "id": "aa221501dcef",
+    "title": "Prior Lake Baby Lap Sit Early Literacy Class",
+    "start": "2027-02-25T10:30:00-06:00",
+    "end": "2027-02-25T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Prior Lake Library",
+    "venueKey": "prior-lake-library",
+    "city": "Prior Lake",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/18194319",
+    "description": "Babies and their parents/caregivers are welcome to join us for our FREE and FUN story- and play-based early literacy classes that use the five important pre-readings practices of \"Talk, Sing, Read, Write, and Play.\" Enjoy time with your baby as they listen to stories and songs based on the class...",
+    "sources": [
+      {
+        "name": "scott-county-library-prior-lake",
+        "url": "https://scottlib.libcal.com/event/18194319",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -65912,6 +65767,27 @@
     ]
   },
   {
+    "id": "f279e28f07db",
+    "title": "The Haters Club w. The River High & Carcetti",
+    "start": "2027-02-25T21:00:00-06:00",
+    "end": "2027-02-26T00:00:00-06:00",
+    "allDay": false,
+    "venue": "The White Squirrel Bar",
+    "venueKey": "white-squirrel-bar",
+    "city": "Saint Paul",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://whitesquirrelbar.com/event/the-haters-club-w-the-river-high-carcetti/",
+    "sources": [
+      {
+        "name": "white-squirrel-bar",
+        "url": "https://whitesquirrelbar.com/event/the-haters-club-w-the-river-high-carcetti/",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "330958c1c1a3",
     "title": "University Opera Theatre Presents Gianni Schicchi",
     "start": "2027-02-26",
@@ -65930,6 +65806,27 @@
         "name": "umn-events",
         "url": "https://cla.umn.edu/music/news-events/events/university-opera-theatre-presents-gianni-schicchi",
         "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "79809d801563",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-02-26",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -66473,6 +66370,27 @@
         "name": "umn-events",
         "url": "https://cla.umn.edu/music/news-events/events/university-opera-theatre-presents-gianni-schicchi",
         "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "970021297ec0",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-02-27",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -67050,6 +66968,27 @@
     ]
   },
   {
+    "id": "49ee7c3fa6fa",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-02-28",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "84d360d84845",
     "title": "University Opera Theatre Presents Gianni Schicchi",
     "start": "2027-02-28",
@@ -67451,6 +67390,27 @@
     ]
   },
   {
+    "id": "ce2330d6cf0b",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-03-01",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "c550ef5a3e7d",
     "title": "Toddler Storytime",
     "start": "2027-03-01T10:30:00-06:00",
@@ -67830,6 +67790,27 @@
         "name": "dodge-nature-center",
         "url": "https://www.dodgenaturecenter.org/event/trivia-on-the-trails-syrup-season/2027-03-02",
         "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "b9425930cbf9",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-03-02",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -68389,6 +68370,27 @@
         "name": "orpheum-theatre",
         "url": "https://hennepinarts.org/events/roger-waters-presents-legacy-a-pink-floyd-show-2027",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "f976c5309017",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-03-03",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -68960,6 +68962,27 @@
         "name": "berlin",
         "url": "https://www.berlinmpls.com/calendar/ryley-walker-march-2027",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "b72e02ecb3ad",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-03-04",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -69593,6 +69616,27 @@
     ]
   },
   {
+    "id": "5791a4a7bb74",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-03-05",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "90e6b5039b99",
     "title": "Jeff Arcuri: The Road Trip Tour",
     "start": "2027-03-05",
@@ -69959,6 +70003,27 @@
         "name": "kdwb-calendar",
         "url": "https://cities971.iheart.com/calendar/content/2027-03-05-ashe-palace-theatre",
         "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "735c7c73e54d",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-03-06",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -70480,6 +70545,27 @@
     ]
   },
   {
+    "id": "19789a36da5a",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-03-07",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "f11a6f6f6a7f",
     "title": "University of Minnesota Men's Swimming & Diving vs Last Chance Meet",
     "start": "2027-03-07T10:00:00-06:00",
@@ -70567,6 +70653,27 @@
         "name": "grand-casino-arena",
         "url": "https://www.grandcasinoarena.com/events/detail/minnesota-wild-vs-washington-9",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "a2c3d524298f",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-03-08",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -70911,6 +71018,27 @@
     ]
   },
   {
+    "id": "cfb1fe1945c0",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-03-09",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "5df61e7f752a",
     "title": "Winter Birding Walk",
     "start": "2027-03-09T10:00:00-06:00",
@@ -71202,6 +71330,27 @@
         "name": "grand-casino-arena",
         "url": "https://www.grandcasinoarena.com/events/detail/minnesota-wild-vs-carolina-10",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "50997f11244f",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-03-10",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -71707,6 +71856,27 @@
     ]
   },
   {
+    "id": "a4df57c3f66c",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-03-11",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "24175102e544",
     "title": "Nature Storytime at The Trailhead",
     "start": "2027-03-11T10:00:00-06:00",
@@ -72118,6 +72288,27 @@
     ]
   },
   {
+    "id": "dba225a6311f",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-03-12",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "3ac3153e4422",
     "title": "Cuentos Infantiles en The Trailhead – Spanish Storytime",
     "start": "2027-03-12T10:00:00-06:00",
@@ -72462,6 +72653,27 @@
         "name": "target-center",
         "url": "https://www.targetcenter.com/events/detail/jhene-aiko",
         "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "e47b87171839",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-03-13",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -72941,6 +73153,27 @@
         "name": "cedar-cultural-center",
         "url": "https://www.thecedar.org/events/first-avenue-presents-dan-and-peggy-reeder",
         "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "63ea6d4a15a9",
+    "title": "Spring Flower Show | University of Minnesota Landscape Arboretum",
+    "start": "2027-03-14",
+    "allDay": true,
+    "venue": "3675 Arboretum Drive",
+    "venueKey": "3675-arboretum-drive",
+    "city": "Chaska",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+    "description": "Buzz into the Arboretum for an early taste of spring with thousands of plants, including spring bulbs, orchids and tropicals, on display in the Oswald Visitor Center and Snyder Building. This year's flower show gives visitors an up-close look at the often hidden world of plant pollination, whethe...",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://events.tc.umn.edu/landscape-arboretum/event/30073-spring-flower-show-university-of-minnesota-landscape-a",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -76783,6 +77016,28 @@
     ]
   },
   {
+    "id": "135b7c01e6ad",
+    "title": "Calling All Writers: Critical Review",
+    "start": "2027-03-27T10:00:00-05:00",
+    "end": "2027-03-27T12:00:00-05:00",
+    "allDay": false,
+    "venue": "Chanhassen Library",
+    "venueKey": "chanhassen-library",
+    "city": "Chanhassen",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://carverlib.libcal.com/event/17583899",
+    "description": "Adults. Registration required. NEW! A critique group offers something every creator needs: honest, thoughtful feedback. Share your writing and suggest resources for publishing options.",
+    "sources": [
+      {
+        "name": "carver-county-library-chanhassen",
+        "url": "https://carverlib.libcal.com/event/17583899",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "bd35579ab656",
     "title": "CHANchats: Coffee with Communities of Belonging",
     "start": "2027-03-27T10:00:00-05:00",
@@ -78458,6 +78713,27 @@
         "name": "saint-marks-cathedral",
         "url": "https://ourcathedral.org/event/choral-evensong/2027-04-04/",
         "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "951c88809c4a",
+    "title": "Mona and the Tinman w. Celtic Meltdown",
+    "start": "2027-04-04T18:00:00-05:00",
+    "end": "2027-04-04T20:00:00-05:00",
+    "allDay": false,
+    "venue": "The White Squirrel Bar",
+    "venueKey": "white-squirrel-bar",
+    "city": "Saint Paul",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://whitesquirrelbar.com/event/mona-and-the-tinman-w-celtic-meltdown/",
+    "sources": [
+      {
+        "name": "white-squirrel-bar",
+        "url": "https://whitesquirrelbar.com/event/mona-and-the-tinman-w-celtic-meltdown/",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -80966,6 +81242,27 @@
     ]
   },
   {
+    "id": "ba2e5b14d8ed",
+    "title": "Alec Collins",
+    "start": "2027-04-16T18:00:00-05:00",
+    "end": "2027-04-16T20:00:00-05:00",
+    "allDay": false,
+    "venue": "The White Squirrel Bar",
+    "venueKey": "white-squirrel-bar",
+    "city": "Saint Paul",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://whitesquirrelbar.com/event/alec-collins-2/",
+    "sources": [
+      {
+        "name": "white-squirrel-bar",
+        "url": "https://whitesquirrelbar.com/event/alec-collins-2/",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "fb21aae2801e",
     "title": "University of Minnesota Baseball vs Southern California",
     "start": "2027-04-16T18:02:00-05:00",
@@ -82213,8 +82510,8 @@
     ]
   },
   {
-    "id": "db8c4283b9e9",
-    "title": "Jazz Ensemble I & II",
+    "id": "79d7b61e62f0",
+    "title": "Jazz Ensemble I and II Present \"Battle of the Bands\" with Ballroom Dance Club",
     "start": "2027-04-21T19:30:00-05:00",
     "end": "2027-04-21T20:30:00-05:00",
     "allDay": false,
@@ -82224,12 +82521,12 @@
     "category": "arts-culture",
     "tags": [],
     "size": "S",
-    "url": "https://cla.umn.edu/music/news-events/events/jazz-ensemble-i-and-ii-1",
+    "url": "https://cla.umn.edu/music/news-events/events/jazz-ensemble-i-and-ii-present-battle-bands-ballroom-dance-club",
     "sources": [
       {
         "name": "umn-events",
-        "url": "https://cla.umn.edu/music/news-events/events/jazz-ensemble-i-and-ii-1",
-        "fetchedAt": "2026-12-23T06:05:20Z"
+        "url": "https://cla.umn.edu/music/news-events/events/jazz-ensemble-i-and-ii-present-battle-bands-ballroom-dance-club",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -83280,8 +83577,8 @@
     ]
   },
   {
-    "id": "841ba7f0c483",
-    "title": "University Band & Guest Ensemble",
+    "id": "9d98bc0dff7b",
+    "title": "University Band With Guest Ensemble",
     "start": "2027-04-26T19:30:00-05:00",
     "end": "2027-04-26T20:30:00-05:00",
     "allDay": false,
@@ -83296,7 +83593,7 @@
       {
         "name": "umn-events",
         "url": "https://cla.umn.edu/music/news-events/events/university-band-guest-ensemble",
-        "fetchedAt": "2026-12-23T06:05:20Z"
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -83676,6 +83973,27 @@
         "name": "utepils-brewing",
         "url": "https://utepilsbrewing.com/events/trivia-mafia-3/2027-04-28/",
         "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "de3631d69661",
+    "title": "Sonic Dialogues: Afrobeat(s) Arkestra with World Music Ensemble",
+    "start": "2027-04-28T19:00:00-05:00",
+    "end": "2027-04-28T20:00:00-05:00",
+    "allDay": false,
+    "venue": "Lloyd Ultan Recital Hall",
+    "venueKey": "lloyd-ultan-recital-hall",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://cla.umn.edu/music/news-events/events/sonic-dialogues-afrobeats-arkestra-world-music-ensemble",
+    "sources": [
+      {
+        "name": "umn-events",
+        "url": "https://cla.umn.edu/music/news-events/events/sonic-dialogues-afrobeats-arkestra-world-music-ensemble",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -84071,8 +84389,8 @@
     ]
   },
   {
-    "id": "b24eca7938a4",
-    "title": "University Symphony Orchestra with Greater Twin Cities Youth Symphonies (GTCYS)",
+    "id": "5c5e93564060",
+    "title": "Mahler's 3rd Symphony: University Symphony Orchestra with GTCYS Symphony",
     "start": "2027-04-30T19:30:00-05:00",
     "end": "2027-04-30T20:30:00-05:00",
     "allDay": false,
@@ -84084,12 +84402,12 @@
       "symphony"
     ],
     "size": "M",
-    "url": "https://cla.umn.edu/music/news-events/events/university-symphony-orchestra-greater-twin-cities-youth-symphonies-gtcys",
+    "url": "https://cla.umn.edu/music/news-events/events/mahlers-3rd-symphony-university-symphony-orchestra-gtcys-symphony",
     "sources": [
       {
         "name": "umn-events",
-        "url": "https://cla.umn.edu/music/news-events/events/university-symphony-orchestra-greater-twin-cities-youth-symphonies-gtcys",
-        "fetchedAt": "2026-12-23T06:05:20Z"
+        "url": "https://cla.umn.edu/music/news-events/events/mahlers-3rd-symphony-university-symphony-orchestra-gtcys-symphony",
+        "fetchedAt": "2026-12-27T07:00:22Z"
       }
     ]
   },
@@ -84436,29 +84754,6 @@
         "name": "hamline-athletics",
         "url": "https://hamlineathletics.com/calendar.aspx?game_id=10011&sport_id=1",
         "fetchedAt": "2026-12-06T18:43:18Z"
-      }
-    ]
-  },
-  {
-    "id": "afc930bf289b",
-    "title": "University Treble Chorus and Campus Singers - Spring Fling",
-    "start": "2027-05-01T19:30:00-05:00",
-    "end": "2027-05-01T20:30:00-05:00",
-    "allDay": false,
-    "venue": "Ted Mann Concert Hall",
-    "venueKey": "ted-mann-concert-hall",
-    "city": "Minneapolis",
-    "category": "music",
-    "tags": [
-      "choral"
-    ],
-    "size": "M",
-    "url": "https://cla.umn.edu/music/news-events/events/university-treble-chorus-and-campus-singers-spring-fling",
-    "sources": [
-      {
-        "name": "umn-events",
-        "url": "https://cla.umn.edu/music/news-events/events/university-treble-chorus-and-campus-singers-spring-fling",
-        "fetchedAt": "2026-12-23T06:05:20Z"
       }
     ]
   },
