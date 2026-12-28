@@ -154,6 +154,10 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "990-lone-oak-rd": {
+    "from": "placeholder",
+    "checked": "2026-12-28"
+  },
   "aaw-gallery-of-wood-art-landmark-center": {
     "lat": 44.945187045152,
     "lon": -93.097104494194,
@@ -2594,6 +2598,10 @@
     "address": "4055 Nicollet Ave S, Minneapolis, MN 55409",
     "from": "feed",
     "checked": "2026-12-23"
+  },
+  "richard-t-anderson-conservation-area": {
+    "from": "placeholder",
+    "checked": "2026-12-28"
   },
   "richardson-nature-center": {
     "lat": 44.845643395391,

@@ -43414,6 +43414,29 @@
     ]
   },
   {
+    "id": "760ae9f055c5",
+    "title": "Minneapolis Salsa Bachata Bash | Mr. & Mrs. Claus",
+    "start": "2026-12-26T20:00:00-06:00",
+    "end": "2026-12-27T02:00:00-06:00",
+    "allDay": false,
+    "venue": "Minneapolis Salsa Bachata Dance",
+    "venueKey": "minneapolis-salsa-bachata-dance",
+    "city": "Saint Paul",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$",
+    "url": "https://www.meetup.com/minneapolis-salsa-meetup-group/events/317739412/",
+    "description": "THEME: MR. & MRS. CLUAS This event is perfect for salsa AND bachata lovers of all levels. Whether you're a seasoned pro or just starting out on the dance floor, you'll have a blast. 𝗖𝗢𝗠𝗣𝗟𝗜𝗠𝗘𝗡𝗧𝗔𝗥𝗬 𝗟𝗘𝗦𝗦𝗢𝗡𝗦 8PM Salsa Lesson 9PM Bachata Lesson 𝟮 𝗗𝗔𝗡𝗖𝗘 𝗥𝗢𝗢𝗠𝗦 Room 1: 100%...",
+    "sources": [
+      {
+        "name": "meetup-minneapolis-salsa-meetup-group",
+        "url": "https://www.meetup.com/minneapolis-salsa-meetup-group/events/317739412/",
+        "fetchedAt": "2026-12-15T06:06:57Z"
+      }
+    ]
+  },
+  {
     "id": "3619e08e29c1",
     "title": "John Magnuson Trio w. Matt Catflisch Duo",
     "start": "2026-12-26T21:00:00-06:00",
@@ -43478,6 +43501,802 @@
         "name": "berlin",
         "url": "https://www.berlinmpls.com/calendar/late-night-lounge-dj-greenery-december-2026",
         "fetchedAt": "2026-12-20T06:05:01Z"
+      }
+    ]
+  },
+  {
+    "id": "79f10a88f91a",
+    "title": "The Rocky Horror Picture Show (1975)",
+    "start": "2026-12-26T23:30:00-06:00",
+    "end": "2026-12-27T02:00:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/rocky-horror-transvestite-soup-dec-2026",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/rocky-horror-transvestite-soup-dec-2026",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
+    "id": "a81e2f5ac9bd",
+    "title": "Adult Open Hockey (18 & older only)",
+    "start": "2026-12-27T09:00:00-06:00",
+    "end": "2026-12-27T10:30:00-06:00",
+    "allDay": false,
+    "venue": "Burnsville Ice Center",
+    "venueKey": "burnsville-ice-center",
+    "city": "Burnsville",
+    "category": "sports",
+    "tags": [
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22494",
+    "description": "Adult Open Hockey is for skaters 18 and older only. We accept the first 30 skaters and 3 goalies on a first come first served in person basis. Helmets are required, and all other gear is recommended.",
+    "sources": [
+      {
+        "name": "city-of-burnsville",
+        "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22494",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "2195f9ca45c8",
+    "title": "Winter Waltz",
+    "start": "2026-12-27T10:00:00-06:00",
+    "end": "2026-12-27T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Bell Museum",
+    "venueKey": "bell-museum",
+    "city": "Saint Paul",
+    "category": "arts-culture",
+    "tags": [
+      "museum"
+    ],
+    "size": "S",
+    "url": "https://www.bellmuseum.umn.edu/event/winter-waltz/2026-12-27/",
+    "description": "Recommended for all ages Join us to revel in winter! We’re celebrating the release of the Bell Museum’s latest original planetarium production, A Dance of Seasons with special experiences focused on the seasons. See a planetarium show! Follow the seasons through Minnesota’s distinct ecosystems in...",
+    "sources": [
+      {
+        "name": "bell-museum",
+        "url": "https://www.bellmuseum.umn.edu/event/winter-waltz/2026-12-27/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "3e0cc776abe3",
+    "title": "Selections from Creating Art, Thinking Science, a Kid’s Art Contest",
+    "start": "2026-12-27T10:00:00-06:00",
+    "end": "2026-12-27T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Bell Museum",
+    "venueKey": "bell-museum",
+    "city": "Saint Paul",
+    "category": "arts-culture",
+    "tags": [
+      "kids",
+      "museum"
+    ],
+    "size": "S",
+    "url": "https://www.bellmuseum.umn.edu/event/selections-from-creating-art-thinking-science-a-kids-art-contest/2026-12-27/",
+    "description": "View winning art work from a collaborative project between St. Paul 5th graders and the Bell Museum! Students from the St. Paul Public School district learned about Minnesota wildlife food chains and created art pieces based on what they learned. Come see their work in a pop up display in our Ima...",
+    "sources": [
+      {
+        "name": "bell-museum",
+        "url": "https://www.bellmuseum.umn.edu/event/selections-from-creating-art-thinking-science-a-kids-art-contest/2026-12-27/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "92ede8bde0d7",
+    "title": "Sun AM Hike at Louisville Swamp - MN NWR - Shakopee +Delia's Mexican Grill",
+    "start": "2026-12-27T10:00:00-06:00",
+    "end": "2026-12-27T12:30:00-06:00",
+    "allDay": false,
+    "venue": "3801 145th Street West",
+    "venueKey": "3801-145th-street-west",
+    "city": "Shakopee",
+    "category": "outdoors-recreation",
+    "tags": [
+      "hike",
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/twin-cities-hikers/events/317632965/",
+    "description": "Let’s meet up for a winter hike in the Louisville Swamp Unit of the Minnesota River Valley National Wildlife Refuge! Following the hike(optional), join us down the road in Jordan for food/refreshments at Delia's Mexican Grill, 209 Broadway St. South, Jordan, MN 55352 [https://deliasmexicangrill.c...",
+    "sources": [
+      {
+        "name": "meetup-twin-cities-hikers",
+        "url": "https://www.meetup.com/twin-cities-hikers/events/317632965/",
+        "fetchedAt": "2026-12-21T06:07:08Z"
+      }
+    ]
+  },
+  {
+    "id": "dc4aa542b1d8",
+    "title": "Winter Drop-In Program",
+    "start": "2026-12-27T10:00:00-06:00",
+    "end": "2026-12-27T12:00:00-06:00",
+    "allDay": false,
+    "venue": "3981 Lexington Avenue South",
+    "venueKey": "3981-lexington-avenue-south",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/eaganarthouse.org",
+    "description": "Make a blow-out noisemaker- without the noise! A fun, flashy (and quiet) way to celebrate the oncoming New Year. Perfect for any age. All experience levels welcome.Drop in to the Eagan Art House any time between 10 a.m.-Noon! No registration required.Available while space and supplies last",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/eaganarthouse.org",
+        "fetchedAt": "2026-12-24T07:00:18Z"
+      }
+    ]
+  },
+  {
+    "id": "0d644a113320",
+    "title": "A Touch of Zen",
+    "start": "2026-12-27T11:00:00-06:00",
+    "end": "2026-12-27T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Trylon Cinema",
+    "venueKey": "trylon-cinema",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.trylon.org/?post_type=film&p=214004",
+    "description": "Sunday, December 27–Tuesday, December 29",
+    "sources": [
+      {
+        "name": "trylon-cinema",
+        "url": "https://www.trylon.org/?post_type=film&p=214004",
+        "fetchedAt": "2026-12-20T06:05:01Z"
+      }
+    ]
+  },
+  {
+    "id": "ea17a6a38406",
+    "title": "Summit Sundays",
+    "start": "2026-12-27T11:00:00-06:00",
+    "end": "2026-12-27T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Summit Brewing",
+    "venueKey": "summit-brewing",
+    "city": "Saint Paul",
+    "category": "learning-business",
+    "tags": [
+      "conference"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.summitbrewing.com/event/summit-sundays-22/",
+    "sources": [
+      {
+        "name": "summit-brewing",
+        "url": "https://www.summitbrewing.com/event/summit-sundays-22/",
+        "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "a28719c17721",
+    "title": "Lunch Bunch",
+    "start": "2026-12-27T11:30:00-06:00",
+    "end": "2026-12-27T13:30:00-06:00",
+    "allDay": false,
+    "venue": "VFW Post 5555",
+    "venueKey": "vfw-post-5555",
+    "city": "Richfield",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317608118/",
+    "description": "Join us after church for lunch, fellowship, prayers and getting to know each other.",
+    "sources": [
+      {
+        "name": "meetup-singles-single-parents-christian-fellowship",
+        "url": "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317608118/",
+        "fetchedAt": "2026-12-16T06:05:10Z"
+      }
+    ]
+  },
+  {
+    "id": "22fc01a0e23f",
+    "title": "Deadlands: The Weird West (Savage Worlds - Adventure Edition)",
+    "start": "2026-12-27T12:00:00-06:00",
+    "end": "2026-12-27T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Dreamers Vault Games - Saint Louis Park",
+    "venueKey": "dreamers-vault-games-saint-louis-park",
+    "city": "St. Louis Park",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/mnd-dandrpg/events/317738691/",
+    "description": "New Players Welcome, no experience necessary! Deadlands Savage Worlds Adventure Edition What to bring? - a pencil, a set of standard polyhedral gaming dice, and your imagination! The Weird West of Deadlands is much like the Wild West of our own world, but with a few fantastic differences. The mos...",
+    "sources": [
+      {
+        "name": "meetup-mnd-dandrpg",
+        "url": "https://www.meetup.com/mnd-dandrpg/events/317738691/",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "28e464215055",
+    "title": "Mahjong Class -Beginner",
+    "start": "2026-12-27T12:00:00-06:00",
+    "end": "2026-12-27T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Surly Brewing",
+    "venueKey": "surly-brewing",
+    "city": "Minneapolis",
+    "category": "nightlife-social",
+    "tags": [
+      "board-games"
+    ],
+    "size": "S",
+    "url": "https://surlybrewing.com/event/mahjong-class-beginner/",
+    "sources": [
+      {
+        "name": "surly-brewing",
+        "url": "https://surlybrewing.com/event/mahjong-class-beginner/",
+        "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "3a78e7beb578",
+    "title": "Public Skating",
+    "start": "2026-12-27T12:00:00-06:00",
+    "end": "2026-12-27T13:30:00-06:00",
+    "allDay": false,
+    "venue": "Burnsville Ice Center",
+    "venueKey": "burnsville-ice-center",
+    "city": "Burnsville",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22500",
+    "sources": [
+      {
+        "name": "city-of-burnsville",
+        "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22500",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "3c560d0ac09a",
+    "title": "Bi-Weekly Open Gaming @Dreamer's Vault - Minneapolis",
+    "start": "2026-12-27T12:00:00-06:00",
+    "end": "2026-12-27T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Dreamer's Vault Games",
+    "venueKey": "dreamers-vault-games",
+    "city": "Minneapolis",
+    "category": "nightlife-social",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/twincitiesboardgames/events/317738710/",
+    "description": "Hey Gang! Open Gaming at Dreamer's Vault! Bring your favorites & let's play! Teens to adults are welcome. Children under 13 are fine as long they are well-behaved, & don't distract other players. Same goes for those over 13!",
+    "sources": [
+      {
+        "name": "meetup-twincitiesboardgames",
+        "url": "https://www.meetup.com/twincitiesboardgames/events/317738710/",
+        "fetchedAt": "2026-12-20T06:05:01Z"
+      }
+    ]
+  },
+  {
+    "id": "4079a65f2f67",
+    "title": "NO GAME Sunday at Dreamer's Vault Roseville (12/27/2026)",
+    "start": "2026-12-27T12:00:00-06:00",
+    "end": "2026-12-27T12:05:00-06:00",
+    "allDay": false,
+    "venue": "Dreamer's Vault",
+    "venueKey": "dreamers-vault",
+    "city": "Roseville",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/msp-pathfinders/events/317194325/",
+    "description": "Xmas weekend! No games. Have fun, eat leftovers, see friends and family, sleep in...well those are my plans at least! Happy holidays!",
+    "sources": [
+      {
+        "name": "meetup-msp-pathfinders",
+        "url": "https://www.meetup.com/msp-pathfinders/events/317194325/",
+        "fetchedAt": "2026-12-10T06:07:40Z"
+      }
+    ]
+  },
+  {
+    "id": "639ab50dc764",
+    "title": "Dorit’s Tavern Cinematic Holiday Pop-Up",
+    "start": "2026-12-27T12:00:00-06:00",
+    "end": "2026-12-27T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Surly Brewing",
+    "venueKey": "surly-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://surlybrewing.com/event/dorits-tavern-cinematic-holiday-pop-up-3/2026-12-27/",
+    "description": "Dorit’s Tavern is back with a new take on our Surly holiday pop-up! This year, we’re giving Dorit’s a cinematic holiday makeover inspired by the holiday movies we know and love. And yes, we believe a certain action-packed Christmas Eve story belongs in the holiday movie lineup, too. From Tuesday,...",
+    "sources": [
+      {
+        "name": "surly-brewing",
+        "url": "https://surlybrewing.com/event/dorits-tavern-cinematic-holiday-pop-up-3/2026-12-27/",
+        "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "d93ad710834f",
+    "title": "Sunday Mahj @Byerly's in Roseville",
+    "start": "2026-12-27T12:00:00-06:00",
+    "end": "2026-12-27T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Lunds and Byerlys",
+    "venueKey": "lunds-and-byerlys",
+    "city": "Roseville",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317738754/",
+    "description": "Drop-in Style Mah Jongg! Join us when you can. We average 3 Tables [https://www.facebook.com/groups/760102576818036/?ref=share&mibextid=NSMWBT](https://www.facebook.com/groups/760102576818036/?ref=share&mibextid=NSMWBT) American Style Mah Jongg Bring a current NMJL Card and set if you have one. W...",
+    "sources": [
+      {
+        "name": "meetup-tc-metro-suburban-mah-jongg-club",
+        "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317738754/",
+        "fetchedAt": "2026-12-21T06:07:08Z"
+      }
+    ]
+  },
+  {
+    "id": "f51d7ab6f901",
+    "title": "Shakopee Public Computer Aide",
+    "start": "2026-12-27T12:05:00-06:00",
+    "end": "2026-12-27T15:45:00-06:00",
+    "allDay": false,
+    "venue": "Shakopee Library",
+    "venueKey": "shakopee-library",
+    "city": "Shakopee",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/16323478",
+    "description": "Volunteers work on a one-to-one basis with customers in the library. They will assist customers who want help with basic computer skills, the use of the Internet, or with applications provided by the library system.",
+    "sources": [
+      {
+        "name": "scott-county-library-shakopee",
+        "url": "https://scottlib.libcal.com/event/16323478",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "0611426d96cc",
+    "title": "Dune: Part Three",
+    "start": "2026-12-27T12:30:00-06:00",
+    "end": "2026-12-27T21:45:00-06:00",
+    "allDay": false,
+    "venue": "Science Museum of Minnesota",
+    "venueKey": "science-museum-of-minnesota",
+    "city": "Saint Paul",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "M",
+    "url": "https://smm.org/event/dune-part-three-12-27/",
+    "description": "| The journey to Arrakis ends in the iconic Omnitheater, bringing Denis Villeneuve’s epic trilogy to a breathtaking conclusion. Dune: Part Three is set nearly two decades after Paul Atreides seized control of the Imperium. Now a ruthless Emperor, Paul must face the consequences of his reign as ol...",
+    "sources": [
+      {
+        "name": "science-museum-of-minnesota",
+        "url": "https://smm.org/event/dune-part-three-12-27/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "9ac2bc53c7f0",
+    "title": "Public Building Tour",
+    "start": "2026-12-27T12:30:00-06:00",
+    "end": "2026-12-27T13:15:00-06:00",
+    "allDay": false,
+    "venue": "Landmark Center",
+    "venueKey": "landmark-center",
+    "city": "Saint Paul",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "M",
+    "costTier": "free",
+    "url": "https://www.landmarkcenter.org/event/public-building-tour-106/",
+    "description": "Join a Landmark Center volunteer tour guide for a free building tour. Learn about the building’s history, gangster connections, and restoration. Tours are held every Sunday, walk-ins are welcome and no reservation is needed. Tours begin at the Information Desk at 12:30 pm and are 45 minutes in le...",
+    "sources": [
+      {
+        "name": "landmark-center",
+        "url": "https://www.landmarkcenter.org/event/public-building-tour-106/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "2594c5f72382",
+    "title": "Sunday Afternoon Easy Hike - Cedar Nicols Trailhead",
+    "start": "2026-12-27T13:00:00-06:00",
+    "end": "2026-12-27T15:00:00-06:00",
+    "allDay": false,
+    "venue": "3711 Nicols Rd",
+    "venueKey": "3711-nicols-rd",
+    "city": "Burnsville",
+    "category": "outdoors-recreation",
+    "tags": [
+      "hike"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/twin-cities-hikers/events/317916315/",
+    "description": "This is an easy hike on a flat asphalt trail starting at the Cedar Nichols Trailhead. We will hike 4 miles at an 18 minutes per mile pace on an out-and-back route. There are 2 alternating routes, both on the Minnesota River Greenway Trail. One is to go north on the recently completed trail toward...",
+    "sources": [
+      {
+        "name": "meetup-twin-cities-hikers",
+        "url": "https://www.meetup.com/twin-cities-hikers/events/317916315/",
+        "fetchedAt": "2026-12-22T06:05:25Z"
+      }
+    ]
+  },
+  {
+    "id": "30503ead0a2d",
+    "title": "Cap’n Al w. Chickaboom & Troglodyte, The Knolls",
+    "start": "2026-12-27T13:00:00-06:00",
+    "end": "2026-12-27T16:00:00-06:00",
+    "allDay": false,
+    "venue": "The White Squirrel Bar",
+    "venueKey": "white-squirrel-bar",
+    "city": "Saint Paul",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://whitesquirrelbar.com/event/capn-al-w-chickaboom-troglodyte-the-knolls/",
+    "sources": [
+      {
+        "name": "white-squirrel-bar",
+        "url": "https://whitesquirrelbar.com/event/capn-al-w-chickaboom-troglodyte-the-knolls/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "a2f3798c4389",
+    "title": "Host a Lefse Class Party",
+    "start": "2026-12-27T13:00:00-06:00",
+    "end": "2026-12-27T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Norway House",
+    "venueKey": "norway-house",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.norwayhouse.org/event-calendar/2f8rmbc3achbbkw8h864pf65bb542d-rhxwc-3pcj6-syphx-cajjy-52h8z",
+    "sources": [
+      {
+        "name": "norway-house",
+        "url": "https://www.norwayhouse.org/event-calendar/2f8rmbc3achbbkw8h864pf65bb542d-rhxwc-3pcj6-syphx-cajjy-52h8z",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "e4ebd59c41b7",
+    "title": "Game Day at Dreamers Vault Games in Roseville",
+    "start": "2026-12-27T13:00:00-06:00",
+    "end": "2026-12-27T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Dreamers Vault Games Roseville",
+    "venueKey": "dreamers-vault-games-roseville",
+    "city": "Roseville",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/mnprism/events/317739589/",
+    "description": "This is an open game day for longer, more table-top like games, art, and socializing. Bring what games you have or play what others bring. Common games that are played are • Ticket to Ride • Betrayal at House on the Hill • Dice Forge • Wingspan • Radical Queer Witches • Exploding Kittens There is...",
+    "sources": [
+      {
+        "name": "meetup-mnprism",
+        "url": "https://www.meetup.com/mnprism/events/317739589/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "fe2cd991ba44",
+    "title": "Board and Card Games @ Minneapolis Cider Company (NE Mpls)",
+    "start": "2026-12-27T13:00:00-06:00",
+    "end": "2026-12-27T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Minneapolis Cider Company",
+    "venueKey": "minneapolis-cider-company",
+    "city": "Minneapolis",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/minnesota-board-and-card-games/events/316669539/",
+    "description": "This is a one-off event since our regular venue is unavailable. Attendance is limited to six total players, Our focus is fun, approachable modern low-to-middle-weight board and card games. Please be mindful when managing your RSVP.",
+    "sources": [
+      {
+        "name": "meetup-downtown-minneapolis-board-and-card-games",
+        "url": "https://www.meetup.com/minnesota-board-and-card-games/events/316669539/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "34a215c81989",
+    "title": "Jam Cozy",
+    "start": "2026-12-27T14:00:00-06:00",
+    "end": "2026-12-27T17:00:00-06:00",
+    "allDay": false,
+    "venue": "3026 Lincoln St NE",
+    "venueKey": "3026-lincoln-st-ne",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.meetup.com/metro-jammers/events/315547349/",
+    "description": "Minimum Skill Requirement * You don't have to be a rock star, just the basic ability to play all of the major notes or chords on your instrument, plus some variations like minors, diminished, major & minor 7th, etc.. * Beginners are welcome. This is a great place to learn. Don't worry if you don'...",
+    "sources": [
+      {
+        "name": "meetup-metro-jammers",
+        "url": "https://www.meetup.com/metro-jammers/events/315547349/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "4e45c34b71bb",
+    "title": "Triple Espresso Comedy Show",
+    "start": "2026-12-27T14:00:00-06:00",
+    "end": "2026-12-27T15:30:00-06:00",
+    "allDay": false,
+    "venue": "Luminary Arts Center",
+    "venueKey": "luminary-arts-center",
+    "city": "Minneapolis",
+    "category": "performing-arts",
+    "tags": [
+      "comedy"
+    ],
+    "size": "M",
+    "url": "https://northloop.org/event/triple-espresso-comedy-show/2026-12-27/",
+    "description": "Triple Espresso: A Highly Caffeinated Comedy is back in Minneapolis, MN for 3 weeks only at the Luminary Arts Center (North Loop near Target Field). Triple Espresso tells the story of three guys whose bid for showbiz fame and fortune ended in 4-minutes of magnificent failure on national televisio...",
+    "sources": [
+      {
+        "name": "north-loop-neighborhood-association",
+        "url": "https://northloop.org/event/triple-espresso-comedy-show/2026-12-27/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "c7f585fca614",
+    "title": "Trans-Siberian Orchestra",
+    "start": "2026-12-27T15:00:00-06:00",
+    "end": "2026-12-27T19:30:00-06:00",
+    "allDay": false,
+    "venue": "Target Center",
+    "venueKey": "target-center",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [
+      "concert",
+      "symphony"
+    ],
+    "size": "XL",
+    "url": "https://www.targetcenter.com/events/detail/transsiberianorchestra26",
+    "description": "Live Nation presents the legendary Trans-Siberian Orchestra, returning to Target Center on December 27 for two epic shows. Known for their electrifying blend of rock and classical music, TSO transforms the stage with larger than life production, dazzling lights, lasers and unforgettable performan...",
+    "sources": [
+      {
+        "name": "cities-97-calendar",
+        "url": "https://kfan.iheart.com/calendar/content/2026-12-27-trans-siberian-orchestra-target-center",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      },
+      {
+        "name": "k102-calendar",
+        "url": "https://kfan.iheart.com/calendar/content/2026-12-27-trans-siberian-orchestra-target-center",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      },
+      {
+        "name": "kfan-calendar",
+        "url": "https://kfan.iheart.com/calendar/content/2026-12-27-trans-siberian-orchestra-target-center",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      },
+      {
+        "name": "kool-108-calendar",
+        "url": "https://kfan.iheart.com/calendar/content/2026-12-27-trans-siberian-orchestra-target-center",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      },
+      {
+        "name": "target-center",
+        "url": "https://www.targetcenter.com/events/detail/transsiberianorchestra26",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "5cff71ac51c3",
+    "title": "GameNight! at Tamarack Tap Room - Boardgames on Sundays starting at 3:15pm",
+    "start": "2026-12-27T15:15:00-06:00",
+    "end": "2026-12-27T20:00:00-06:00",
+    "allDay": false,
+    "venue": "8418 Tamarack Village",
+    "venueKey": "8418-tamarack-village",
+    "city": "Woodbury",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/minnesota-board-game-get-together/events/317741134/",
+    "description": "GameNight! at Tamarack Tap Room FUN Board/Card Games every Sunday from 3:15pm to 8pm After 10 years, and more locations than I can remember, let's try going to another good location that is boardgame friendly, located in the twin cities, has good beer, assorted food options, and good parking! All...",
+    "sources": [
+      {
+        "name": "meetup-minnesota-board-game-get-together",
+        "url": "https://www.meetup.com/minnesota-board-game-get-together/events/317741134/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      },
+      {
+        "name": "meetup-twincitiesboardgames",
+        "url": "https://www.meetup.com/twincitiesboardgames/events/317741129/",
+        "fetchedAt": "2026-12-21T06:07:08Z"
+      }
+    ]
+  },
+  {
+    "id": "080845a97833",
+    "title": "Choral Evensong",
+    "start": "2026-12-27T17:00:00-06:00",
+    "end": "2026-12-27T18:00:00-06:00",
+    "allDay": false,
+    "venue": "Saint Mark's Episcopal Cathedral",
+    "venueKey": "saint-marks-episcopal-cathedral",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [
+      "choral",
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://ourcathedral.org/event/choral-evensong/2026-12-27/",
+    "description": "Choral evensong with members of the Cathedral Choir or, on selected Sundays, a visiting choir. It is a beautifully structured liturgy rooted in the Book of Common Prayer , blending scripture, prayer, and music into a contemplative evening service.",
+    "sources": [
+      {
+        "name": "saint-marks-cathedral",
+        "url": "https://ourcathedral.org/event/choral-evensong/2026-12-27/",
+        "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "147732cd9b3b",
+    "title": "In-person Trivia night (Sundays @ Venn Brewery)",
+    "start": "2026-12-27T17:30:00-06:00",
+    "end": "2026-12-27T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Venn Brewing",
+    "venueKey": "venn-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [
+      "brewery",
+      "trivia"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/minnesotaatheists/events/317742335/",
+    "description": "Some of our brainiac members are interested in testing their recall of all things trivia - gasp! - with other people present at Venn Brewery in SE Minneapolis. Looks like they have lots of tasty sounding beers there. For food, there is a food truck scheduled but the taproom allows you to bring yo...",
+    "sources": [
+      {
+        "name": "meetup-minnesotaatheists",
+        "url": "https://www.meetup.com/minnesotaatheists/events/317742335/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "2d50b84e7eb4",
+    "title": "Throne of Catan",
+    "start": "2026-12-27T18:00:00-06:00",
+    "end": "2026-12-27T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Uptown",
+    "venueKey": "uptown",
+    "city": "Minneapolis",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/twincitiesboardgames/events/317962329/",
+    "description": "Throne is the game of games and Catan is well-suited to it. Organizer Eric will DM you with venue details. throneofcatan.com",
+    "sources": [
+      {
+        "name": "meetup-twincitiesboardgames",
+        "url": "https://www.meetup.com/twincitiesboardgames/events/317962329/",
+        "fetchedAt": "2026-12-26T07:00:28Z"
+      }
+    ]
+  },
+  {
+    "id": "48ad3e7c0696",
+    "title": "SOLD OUT: Chloe Radcliffe",
+    "start": "2026-12-27T19:00:00-06:00",
+    "end": "2026-12-27T20:30:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/chloe-radcliffe",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/chloe-radcliffe",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
+    "id": "5aff8b018009",
+    "title": "The Solomon Sessions 2.0: DK-Sol",
+    "start": "2026-12-27T19:00:00-06:00",
+    "end": "2026-12-27T21:30:00-06:00",
+    "allDay": false,
+    "venue": "Berlin",
+    "venueKey": "berlin",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.berlinmpls.com/calendar/solomon-parham-residency-week-3",
+    "sources": [
+      {
+        "name": "berlin",
+        "url": "https://www.berlinmpls.com/calendar/solomon-parham-residency-week-3",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "480db523600e",
+    "title": "Ambivalent Chaos w.Down Infierno",
+    "start": "2026-12-27T21:00:00-06:00",
+    "end": "2026-12-28T00:00:00-06:00",
+    "allDay": false,
+    "venue": "The White Squirrel Bar",
+    "venueKey": "white-squirrel-bar",
+    "city": "Saint Paul",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://whitesquirrelbar.com/event/ambivalent-chaos-w-down-infierno/",
+    "sources": [
+      {
+        "name": "white-squirrel-bar",
+        "url": "https://whitesquirrelbar.com/event/ambivalent-chaos-w-down-infierno/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
   }
