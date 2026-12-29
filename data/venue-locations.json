@@ -1246,8 +1246,11 @@
     "checked": "2026-12-06"
   },
   "gibbs-farm": {
-    "from": "none",
-    "checked": "2026-12-27"
+    "lat": 44.992279,
+    "lon": -93.188545,
+    "address": "2097 W Larpenteur Ave, Saint Paul, MN 55113",
+    "from": "feed",
+    "checked": "2026-12-29"
   },
   "gideon-pond-house": {
     "lat": 44.815360979511,
