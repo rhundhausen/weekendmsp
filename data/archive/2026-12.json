@@ -45513,5 +45513,1303 @@
         "fetchedAt": "2026-12-07T15:51:23Z"
       }
     ]
+  },
+  {
+    "id": "0a7fc47d3842",
+    "title": "Garbage and Recycling Zone B",
+    "start": "2026-12-29",
+    "allDay": true,
+    "venue": "City of Blaine",
+    "venueKey": "city-of-blaine",
+    "city": "Blaine",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.blainemn.gov/Calendar.aspx?EID=13141",
+    "sources": [
+      {
+        "name": "city-of-blaine",
+        "url": "https://www.blainemn.gov/Calendar.aspx?EID=13141",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "f85eeac9e183",
+    "title": "Pop-Tarts Bowl: Clemson vs. Oklahoma State 4:30PM",
+    "start": "2026-12-29",
+    "allDay": true,
+    "venue": "Surly Brewing",
+    "venueKey": "surly-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://surlybrewing.com/event/pop-tarts-bowl-clemson-vs-oklahoma-state-430pm/",
+    "sources": [
+      {
+        "name": "surly-brewing",
+        "url": "https://surlybrewing.com/event/pop-tarts-bowl-clemson-vs-oklahoma-state-430pm/",
+        "fetchedAt": "2026-12-15T06:06:57Z"
+      }
+    ]
+  },
+  {
+    "id": "a4ccfae1def7",
+    "title": "Developmental Hockey Ice",
+    "start": "2026-12-29T06:00:00-06:00",
+    "end": "2026-12-29T07:00:00-06:00",
+    "allDay": false,
+    "venue": "Burnsville Ice Center",
+    "venueKey": "burnsville-ice-center",
+    "city": "Burnsville",
+    "category": "sports",
+    "tags": [
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22570",
+    "description": "These 1-hour sessions offer hockey skaters the opportunity to work on their skating skills either individually or through private lessons with an instructor depending on the age of the skater. On ice supervision is required for all skaters ages 17 & under, & the instructor needs to wear skates. A...",
+    "sources": [
+      {
+        "name": "city-of-burnsville",
+        "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22570",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "e27ba652617a",
+    "title": "Breaded Chicken Breast over Alfredo Fettucini Broccoli Tropical Fruit Breadstick",
+    "start": "2026-12-29T08:30:00-06:00",
+    "end": "2026-12-29T20:00:00-06:00",
+    "allDay": false,
+    "venue": "City of Blaine",
+    "venueKey": "city-of-blaine",
+    "city": "Blaine",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+    "sources": [
+      {
+        "name": "city-of-blaine",
+        "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+        "fetchedAt": "2026-12-08T06:05:52Z"
+      }
+    ]
+  },
+  {
+    "id": "1bdf128ed122",
+    "title": "9AM Wii Bowling",
+    "start": "2026-12-29T09:00:00-06:00",
+    "end": "2026-12-29T11:00:00-06:00",
+    "allDay": false,
+    "venue": "City of Blaine",
+    "venueKey": "city-of-blaine",
+    "city": "Blaine",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+    "sources": [
+      {
+        "name": "city-of-blaine",
+        "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "696c5ee600c7",
+    "title": "Billiards",
+    "start": "2026-12-29T09:00:00-06:00",
+    "end": "2026-12-29T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Club Prior",
+    "venueKey": "club-prior",
+    "city": "Prior Lake",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.priorlakemn.gov/Calendar.aspx?EID=1600",
+    "description": "9am - 12pm",
+    "sources": [
+      {
+        "name": "city-of-prior-lake",
+        "url": "https://www.priorlakemn.gov/Calendar.aspx?EID=1600",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "8f78119bc250",
+    "title": "Chair Yoga",
+    "start": "2026-12-29T09:15:00-06:00",
+    "end": "2026-12-29T10:00:00-06:00",
+    "allDay": false,
+    "venue": "City of Prior Lake",
+    "venueKey": "city-of-prior-lake",
+    "city": "Prior Lake",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.priorlakemn.gov/Calendar.aspx?EID=1593",
+    "description": "9:15 - 10am",
+    "sources": [
+      {
+        "name": "city-of-prior-lake",
+        "url": "https://www.priorlakemn.gov/Calendar.aspx?EID=1593",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "3a98bd74c00c",
+    "title": "LEGO®, DUPLO® & Mega Bloks",
+    "start": "2026-12-29T09:30:00-06:00",
+    "end": "2026-12-29T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Galaxie Library",
+    "venueKey": "galaxie-library",
+    "city": "Apple Valley",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/17304557",
+    "description": "Drop in anytime and get your imagination working by exploring the many things you can create with LEGO®, DUPLO® bricks and Mega Bloks. For youth ages 2–12.",
+    "sources": [
+      {
+        "name": "dakota-county-library-galaxie",
+        "url": "https://dakotacountylibrary.libcal.com/event/17304557",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "9460180c6392",
+    "title": "Knit and Stitch",
+    "start": "2026-12-29T09:30:00-06:00",
+    "end": "2026-12-29T11:00:00-06:00",
+    "allDay": false,
+    "venue": "City of Prior Lake",
+    "venueKey": "city-of-prior-lake",
+    "city": "Prior Lake",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.priorlakemn.gov/Calendar.aspx?EID=1551",
+    "description": "9:30 - 10am",
+    "sources": [
+      {
+        "name": "city-of-prior-lake",
+        "url": "https://www.priorlakemn.gov/Calendar.aspx?EID=1551",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "018001435a60",
+    "title": "Winter Waltz",
+    "start": "2026-12-29T10:00:00-06:00",
+    "end": "2026-12-29T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Bell Museum",
+    "venueKey": "bell-museum",
+    "city": "Saint Paul",
+    "category": "arts-culture",
+    "tags": [
+      "museum"
+    ],
+    "size": "S",
+    "url": "https://www.bellmuseum.umn.edu/event/winter-waltz/2026-12-29/",
+    "description": "Recommended for all ages Join us to revel in winter! We’re celebrating the release of the Bell Museum’s latest original planetarium production, A Dance of Seasons with special experiences focused on the seasons. See a planetarium show! Follow the seasons through Minnesota’s distinct ecosystems in...",
+    "sources": [
+      {
+        "name": "bell-museum",
+        "url": "https://www.bellmuseum.umn.edu/event/winter-waltz/2026-12-29/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "632c8e763c6a",
+    "title": "Winter Fun Family Storytime",
+    "start": "2026-12-29T10:00:00-06:00",
+    "end": "2026-12-29T10:30:00-06:00",
+    "allDay": false,
+    "venue": "Robert Trail Library",
+    "venueKey": "robert-trail-library",
+    "city": "Rosemount",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/18315209",
+    "description": "Read, play, sing, talk and write together with Dakota County children's librarians. Enjoy stories and participate in activities to develop early literacy skills. For babies and youth of all ages with their caregivers.",
+    "sources": [
+      {
+        "name": "dakota-county-library-robert-trail",
+        "url": "https://dakotacountylibrary.libcal.com/event/18315209",
+        "fetchedAt": "2026-12-22T01:38:30Z"
+      }
+    ]
+  },
+  {
+    "id": "8caba395ad54",
+    "title": "Blazing Needles at Cottage Grove Service Center",
+    "start": "2026-12-29T10:00:00-06:00",
+    "end": "2026-12-29T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Park Grove Library",
+    "venueKey": "park-grove-library",
+    "city": "Cottage Grove",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/16092841",
+    "description": "Do you have a needlework project you are working on? Join fellow enthusiasts for camaraderie, inspiration, and ideas on Tuesday mornings from 10 a.m. to noon at Cottage Grove Service Center, 13000 Ravine Parkway South, Cottage Grove. Bring your own project supplies. Come and go as you wish. Join...",
+    "sources": [
+      {
+        "name": "washington-county-library-park-grove",
+        "url": "https://washcolib.libcal.com/event/16092841",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "9aacf67c6c65",
+    "title": "Community Helpers: Police Visit",
+    "start": "2026-12-29T10:00:00-06:00",
+    "end": "2026-12-29T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Pleasant Hill Library",
+    "venueKey": "pleasant-hill-library",
+    "city": "Hastings",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/17555097",
+    "description": "Meet local police officers and learn how they help our community. Ask questions and get a special look at their work. For children ages 2 and older with caregivers. Siblings welcome.",
+    "sources": [
+      {
+        "name": "dakota-county-library-pleasant-hill",
+        "url": "https://dakotacountylibrary.libcal.com/event/17555097",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "d40b0177ddb4",
+    "title": "Feeding Your Baby",
+    "start": "2026-12-29T10:00:00-06:00",
+    "end": "2026-12-29T11:30:00-06:00",
+    "allDay": false,
+    "venue": "Wescott Library",
+    "venueKey": "wescott-library",
+    "city": "Eagan",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/15308334",
+    "description": "Join our international board-certified lactation consultant, a public health nurse, and other parents looking for support with feeding their babies. Share experiences with parents who are also adjusting to life with a baby. Bring your questions or come to listen. You can ask for tips on how to kn...",
+    "sources": [
+      {
+        "name": "dakota-county-library-wescott",
+        "url": "https://dakotacountylibrary.libcal.com/event/15308334",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "d708a1a71132",
+    "title": "Weekly Storytime",
+    "start": "2026-12-29T10:00:00-06:00",
+    "allDay": false,
+    "venue": "Barnes & Noble Maple Grove",
+    "venueKey": "barnes-noble-maple-grove",
+    "city": "Maple Grove",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://stores.barnesandnoble.com/store/2749?view=calendar",
+    "sources": [
+      {
+        "name": "barnes-noble-maple-grove",
+        "url": "https://stores.barnesandnoble.com/store/2749?view=calendar",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "e04dc53e31be",
+    "title": "10AM Learn to Play 500",
+    "start": "2026-12-29T10:00:00-06:00",
+    "end": "2026-12-29T11:30:00-06:00",
+    "allDay": false,
+    "venue": "City of Blaine",
+    "venueKey": "city-of-blaine",
+    "city": "Blaine",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+    "sources": [
+      {
+        "name": "city-of-blaine",
+        "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "e3059800be05",
+    "title": "Tuesday Mah Jongg in So. Mpls",
+    "start": "2026-12-29T10:00:00-06:00",
+    "end": "2026-12-29T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Hiawatha School Recreation Center",
+    "venueKey": "hiawatha-school-recreation-center",
+    "city": "Minneapolis",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317762977/",
+    "description": "Updated 2.14.26 We average 3 tables. Bring the current NMJL card. Venn Brewing as alternate location due to heat. Sign will be on door. Hope you join us!",
+    "sources": [
+      {
+        "name": "meetup-tc-metro-suburban-mah-jongg-club",
+        "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317762977/",
+        "fetchedAt": "2026-12-23T06:05:20Z"
+      }
+    ]
+  },
+  {
+    "id": "266ff24401ed",
+    "title": "Texas Hold'em",
+    "start": "2026-12-29T10:30:00-06:00",
+    "end": "2026-12-29T15:00:00-06:00",
+    "allDay": false,
+    "venue": "City of Prior Lake",
+    "venueKey": "city-of-prior-lake",
+    "city": "Prior Lake",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.priorlakemn.gov/Calendar.aspx?EID=1609",
+    "description": "10:30am - 3pm",
+    "sources": [
+      {
+        "name": "city-of-prior-lake",
+        "url": "https://www.priorlakemn.gov/Calendar.aspx?EID=1609",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "bd838ce094dd",
+    "title": "Prior Lake Sound Art Playground (ages 5-11)",
+    "start": "2026-12-29T10:30:00-06:00",
+    "end": "2026-12-29T11:30:00-06:00",
+    "allDay": false,
+    "venue": "Prior Lake Library",
+    "venueKey": "prior-lake-library",
+    "city": "Prior Lake",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/17884211",
+    "description": "Let's read with our ears! This class invites participants, ages 5-11 to explore how music, art and reading all spark imagination. We'll listen to music and turn what we hear into colorful art. By turning music into visual art, students will discover new creative connections. Please dress for a po...",
+    "sources": [
+      {
+        "name": "scott-county-library-prior-lake",
+        "url": "https://scottlib.libcal.com/event/17884211",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "c6855c80f140",
+    "title": "Tai Chi (Moving for Better Balance)",
+    "start": "2026-12-29T10:30:00-06:00",
+    "end": "2026-12-29T11:15:00-06:00",
+    "allDay": false,
+    "venue": "City of Prior Lake",
+    "venueKey": "city-of-prior-lake",
+    "city": "Prior Lake",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.priorlakemn.gov/Calendar.aspx?EID=1605",
+    "description": "10:30 - 11:15am",
+    "sources": [
+      {
+        "name": "city-of-prior-lake",
+        "url": "https://www.priorlakemn.gov/Calendar.aspx?EID=1605",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "5858379cdea0",
+    "title": "Hand and Foot (cards)",
+    "start": "2026-12-29T11:00:00-06:00",
+    "end": "2026-12-29T15:00:00-06:00",
+    "allDay": false,
+    "venue": "City of Prior Lake",
+    "venueKey": "city-of-prior-lake",
+    "city": "Prior Lake",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.priorlakemn.gov/Calendar.aspx?EID=1581",
+    "description": "11am - 3pm",
+    "sources": [
+      {
+        "name": "city-of-prior-lake",
+        "url": "https://www.priorlakemn.gov/Calendar.aspx?EID=1581",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "aa7372fcc2bb",
+    "title": "Shakopee Public Computer Aide",
+    "start": "2026-12-29T11:30:00-06:00",
+    "end": "2026-12-29T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Shakopee Library",
+    "venueKey": "shakopee-library",
+    "city": "Shakopee",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/16131046",
+    "description": "Volunteers work on a one-to-one basis with customers in the library. They will assist customers who want help with basic computer skills, the use of the Internet, or with applications provided by the library system.",
+    "sources": [
+      {
+        "name": "scott-county-library-shakopee",
+        "url": "https://scottlib.libcal.com/event/16131046",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "7e431ffb1bcd",
+    "title": "Rummikub Group",
+    "start": "2026-12-29T12:00:00-06:00",
+    "end": "2026-12-29T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Par 3 Community Golf Course",
+    "venueKey": "par-3-community-golf-course",
+    "city": "Mendota Heights",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.mendotaheightsmn.gov/Calendar.aspx?EID=2481",
+    "sources": [
+      {
+        "name": "city-of-mendota-heights",
+        "url": "https://www.mendotaheightsmn.gov/Calendar.aspx?EID=2481",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "a07df5157bbd",
+    "title": "Zumba",
+    "start": "2026-12-29T12:00:00-06:00",
+    "end": "2026-12-29T12:45:00-06:00",
+    "allDay": false,
+    "venue": "City of Prior Lake",
+    "venueKey": "city-of-prior-lake",
+    "city": "Prior Lake",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.priorlakemn.gov/Calendar.aspx?EID=1569",
+    "description": "12 - 12:45pm",
+    "sources": [
+      {
+        "name": "city-of-prior-lake",
+        "url": "https://www.priorlakemn.gov/Calendar.aspx?EID=1569",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "d35504a23c43",
+    "title": "Build Your Own Fort Drop-In",
+    "start": "2026-12-29T12:30:00-06:00",
+    "end": "2026-12-29T19:45:00-06:00",
+    "allDay": false,
+    "venue": "Wildwood Library",
+    "venueKey": "wildwood-library",
+    "city": "Mahtomedi",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/18003270",
+    "description": "Can you build a fort using supplies provided by the library? Stop by Wildwood Library in Mahtomedi for some creative construction fun! Fort builders will have access to cardboard, assorted craft supplies, and a set of Makedo tools. Please note that some materials contain small pieces that may pos...",
+    "sources": [
+      {
+        "name": "washington-county-library-wildwood",
+        "url": "https://washcolib.libcal.com/event/18003270",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "18f7b0f1fd40",
+    "title": "Winter Camp",
+    "start": "2026-12-29T13:00:00-06:00",
+    "end": "2026-12-29T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Nordic Center",
+    "venueKey": "nordic-center",
+    "city": "Lake Elmo",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.washingtoncountymn.gov/Calendar.aspx?EID=7517",
+    "sources": [
+      {
+        "name": "washington-county",
+        "url": "https://www.washingtoncountymn.gov/Calendar.aspx?EID=7517",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "1fb7e21ac364",
+    "title": "A Touch of Zen",
+    "start": "2026-12-29T13:00:00-06:00",
+    "end": "2026-12-29T14:00:00-06:00",
+    "allDay": false,
+    "venue": "Trylon Cinema",
+    "venueKey": "trylon-cinema",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.trylon.org/?post_type=film&p=214004",
+    "description": "Sunday, December 27–Tuesday, December 29",
+    "sources": [
+      {
+        "name": "trylon-cinema",
+        "url": "https://www.trylon.org/?post_type=film&p=214004",
+        "fetchedAt": "2026-12-29T07:00:17Z"
+      }
+    ]
+  },
+  {
+    "id": "3def2b8287b0",
+    "title": "Family History Research in the Bygdelag Special Collections Room",
+    "start": "2026-12-29T13:00:00-06:00",
+    "end": "2026-12-29T15:30:00-06:00",
+    "allDay": false,
+    "venue": "Norway House",
+    "venueKey": "norway-house",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.norwayhouse.org/event-calendar/family-history-research-in-the-bygdelag-special-collections-room-m79g7-fegzr-dsxdf-dn6mt-3h6jx-elryh-x5kla-n74am-8zh5g-m4lt5",
+    "sources": [
+      {
+        "name": "norway-house",
+        "url": "https://www.norwayhouse.org/event-calendar/family-history-research-in-the-bygdelag-special-collections-room-m79g7-fegzr-dsxdf-dn6mt-3h6jx-elryh-x5kla-n74am-8zh5g-m4lt5",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "4e75123f7ed4",
+    "title": "Prior Lake Public Computer Aide",
+    "start": "2026-12-29T13:00:00-06:00",
+    "end": "2026-12-29T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Prior Lake Library",
+    "venueKey": "prior-lake-library",
+    "city": "Prior Lake",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/16971483",
+    "description": "Volunteers work on a one-to-one basis with customers in the library. They will assist customers who want help with basic computer skills, the use of the Internet, or with applications provided by the library system.",
+    "sources": [
+      {
+        "name": "scott-county-library-prior-lake",
+        "url": "https://scottlib.libcal.com/event/16971483",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "56caf756a020",
+    "title": "1PM Int 500 Cards",
+    "start": "2026-12-29T13:00:00-06:00",
+    "end": "2026-12-29T15:00:00-06:00",
+    "allDay": false,
+    "venue": "City of Blaine",
+    "venueKey": "city-of-blaine",
+    "city": "Blaine",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+    "sources": [
+      {
+        "name": "city-of-blaine",
+        "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "6bc3109a688f",
+    "title": "2027 Vision Boards Workshop",
+    "start": "2026-12-29T13:00:00-06:00",
+    "end": "2026-12-29T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Wentworth Library",
+    "venueKey": "wentworth-library",
+    "city": "West St. Paul",
+    "category": "learning-business",
+    "tags": [
+      "workshop"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/18321358",
+    "description": "Ready to set intentions for the year ahead? Join us for a Vision Board Workshop. We’ll provide images, supplies, snacks, and a fun space to help you visualize your goals. You are also welcome to personalize your board by bringing your own images, quotes, or materials. Come solo or bring a friend....",
+    "sources": [
+      {
+        "name": "dakota-county-library-wentworth",
+        "url": "https://dakotacountylibrary.libcal.com/event/18321358",
+        "fetchedAt": "2026-12-23T06:05:20Z"
+      }
+    ]
+  },
+  {
+    "id": "41c29a96cbd6",
+    "title": "1:15PM Fitness Class",
+    "start": "2026-12-29T13:15:00-06:00",
+    "end": "2026-12-29T14:00:00-06:00",
+    "allDay": false,
+    "venue": "City of Blaine",
+    "venueKey": "city-of-blaine",
+    "city": "Blaine",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+    "sources": [
+      {
+        "name": "city-of-blaine",
+        "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "82ae5c1c51cb",
+    "title": "Tuesday Mah Jongg at BlackStack Brewery",
+    "start": "2026-12-29T14:00:00-06:00",
+    "end": "2026-12-29T16:30:00-06:00",
+    "allDay": false,
+    "venue": "BlackStack Brewing",
+    "venueKey": "blackstack-brewing",
+    "city": "Saint Paul",
+    "category": "food-drink",
+    "tags": [
+      "brewery"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317766097/",
+    "description": "Updated 2.14.26 We average 2 tables Intermediate and Advanced American Style Mah Jongg. Bring a current NMJL card and a Mah Jongg set if you have one. Please purchase a food or beverage item from BlackStack to show appreciation for allowing us to Meet-up at their amazing establishment. Join us!",
+    "sources": [
+      {
+        "name": "meetup-tc-metro-suburban-mah-jongg-club",
+        "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317766097/",
+        "fetchedAt": "2026-12-23T06:05:20Z"
+      }
+    ]
+  },
+  {
+    "id": "91333e6e26fa",
+    "title": "Winter STEM Party",
+    "start": "2026-12-29T14:00:00-06:00",
+    "end": "2026-12-29T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Pleasant Hill Library",
+    "venueKey": "pleasant-hill-library",
+    "city": "Hastings",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/17023346",
+    "description": "Explore fun STEM activities and experiments to celebrate the winter season. Registration required. For youth ages 6–12.",
+    "sources": [
+      {
+        "name": "dakota-county-library-pleasant-hill",
+        "url": "https://dakotacountylibrary.libcal.com/event/17023346",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "d03e94ae4ee5",
+    "title": "Youth Book Bingo",
+    "start": "2026-12-29T14:00:00-06:00",
+    "end": "2026-12-29T15:30:00-06:00",
+    "allDay": false,
+    "venue": "Wescott Library",
+    "venueKey": "wescott-library",
+    "city": "Eagan",
+    "category": "food-drink",
+    "tags": [
+      "bingo"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/16739977",
+    "description": "Come and play a few games of Bingo. When you win, you get a gently-used book to take home. One Bingo card per player per game. Adults may help our youngest friends with their game. For youth of all ages.",
+    "sources": [
+      {
+        "name": "dakota-county-library-wescott",
+        "url": "https://dakotacountylibrary.libcal.com/event/16739977",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "38d6f0ad1695",
+    "title": "Dorit’s Tavern Cinematic Holiday Pop-Up",
+    "start": "2026-12-29T15:00:00-06:00",
+    "end": "2026-12-29T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Surly Brewing",
+    "venueKey": "surly-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://surlybrewing.com/event/dorits-tavern-cinematic-holiday-pop-up/2026-12-29/",
+    "description": "Dorit’s Tavern is back with a new take on our Surly holiday pop-up! This year, we’re giving Dorit’s a cinematic holiday makeover inspired by the holiday movies we know and love. And yes, we believe a certain action-packed Christmas Eve story belongs in the holiday movie lineup, too. From Tuesday,...",
+    "sources": [
+      {
+        "name": "surly-brewing",
+        "url": "https://surlybrewing.com/event/dorits-tavern-cinematic-holiday-pop-up/2026-12-29/",
+        "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "c91f45cac0b6",
+    "title": "Teen Hang Out",
+    "start": "2026-12-29T15:00:00-06:00",
+    "end": "2026-12-29T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Hardwood Creek Library",
+    "venueKey": "hardwood-creek-library",
+    "city": "Forest Lake",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17206362",
+    "description": "Teens are invited to come hang out at Hardwood Creek Library and make a craft! Occasionally, some sessions might also include video games, other activities, or snacks. Teens are always welcome to bring homework and use the space to study. For ages 11–18 only.",
+    "sources": [
+      {
+        "name": "washington-county-library-hardwood-creek",
+        "url": "https://washcolib.libcal.com/event/17206362",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "e7ade2fa0c96",
+    "title": "Public Computer Aide at Shakopee Library",
+    "start": "2026-12-29T15:00:00-06:00",
+    "end": "2026-12-29T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Shakopee Library",
+    "venueKey": "shakopee-library",
+    "city": "Shakopee",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/18325495",
+    "description": "Volunteers work on a one-to-one basis with customers in the library. They will assist customers who want help with basic computer skills, the use of the Internet, or with applications provided by the library system.",
+    "sources": [
+      {
+        "name": "scott-county-library-shakopee",
+        "url": "https://scottlib.libcal.com/event/18325495",
+        "fetchedAt": "2026-12-23T06:05:20Z"
+      }
+    ]
+  },
+  {
+    "id": "1ee4809ca81b",
+    "title": "Tuesday Mahj in Bloomington",
+    "start": "2026-12-29T15:30:00-06:00",
+    "end": "2026-12-29T17:30:00-06:00",
+    "allDay": false,
+    "venue": "Nine Mile Brewing",
+    "venueKey": "nine-mile-brewing",
+    "city": "Bloomington",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317767144/",
+    "description": "Know how to play? Bloomington!! Woot! Woot! Join us at Nine9Mile Brewing!! American Style Mah Jongg Open Play! Average 4 tables! Bring your card and, as always, purchase a food and/or something to drink from this amazing venue out of appreciation for letting us Meetup and Mahj-on! #mahjonggitswha...",
+    "sources": [
+      {
+        "name": "meetup-tc-metro-suburban-mah-jongg-club",
+        "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317767144/",
+        "fetchedAt": "2026-12-23T06:05:20Z"
+      }
+    ]
+  },
+  {
+    "id": "f974bf7b4366",
+    "title": "Book a Tech Tutor",
+    "start": "2026-12-29T16:00:00-06:00",
+    "end": "2026-12-29T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Northtown Library",
+    "venueKey": "northtown-library",
+    "city": "Blaine",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/17259093",
+    "description": "Drop in for one-on-one technology help from a Northtown Library staff member. We can help you set up an email account, use popular software like Microsoft and Google Drive, learn about your cell phone, laptop, or tablet - and more! 30-minute drop-in appointments are offered on a first-come first-...",
+    "sources": [
+      {
+        "name": "anoka-county-library-northtown",
+        "url": "https://anokacounty.libcal.com/event/17259093",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "e7771e2c5500",
+    "title": "Family BINGO",
+    "start": "2026-12-29T16:30:00-06:00",
+    "end": "2026-12-29T17:30:00-06:00",
+    "allDay": false,
+    "venue": "Columbia Heights Public Library",
+    "venueKey": "columbia-heights-public-library",
+    "city": "Columbia Heights",
+    "category": "food-drink",
+    "tags": [
+      "bingo",
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://anokacounty.libcal.com/event/17937512",
+    "description": "Join us for family BINGO! Youth can play and win small prizes. Caregivers are welcome to stay and play with their children. Families.",
+    "sources": [
+      {
+        "name": "anoka-county-library-columbia-heights",
+        "url": "https://anokacounty.libcal.com/event/17937512",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "e3ff3024d8c6",
+    "title": "Spanish English Conversation Club | Tuesday",
+    "start": "2026-12-29T17:30:00-06:00",
+    "end": "2026-12-29T18:30:00-06:00",
+    "allDay": false,
+    "venue": "Minneapolis Salsa Bachata Dance",
+    "venueKey": "minneapolis-salsa-bachata-dance",
+    "city": "Saint Paul",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/minneapolis-salsa-meetup-group/events/317768154/",
+    "description": "Join our Spanish English Conversation Club! Looking for a fun and relaxed way to practice your English or Spanish skills while making new friends? Join us!! We welcome all levels of Spanish or English speakers to come and practice conversational skills in a supportive and comfortable environment....",
+    "sources": [
+      {
+        "name": "meetup-minneapolis-salsa-meetup-group",
+        "url": "https://www.meetup.com/minneapolis-salsa-meetup-group/events/317768154/",
+        "fetchedAt": "2026-12-17T06:05:20Z"
+      }
+    ]
+  },
+  {
+    "id": "ec843b0275c5",
+    "title": "Tuesday Game Night at Lodestone",
+    "start": "2026-12-29T17:30:00-06:00",
+    "end": "2026-12-29T21:30:00-06:00",
+    "allDay": false,
+    "venue": "Lodestone Coffee and Games LLC",
+    "venueKey": "lodestone-coffee-and-games-llc",
+    "city": "Minnetonka",
+    "category": "nightlife-social",
+    "tags": [
+      "board-games"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/twincitiesboardgames/events/317648088/",
+    "description": "Join us for Game Night every Tuesday. Bring your favorite games or choose from the store library. Games and coffee, all the best things.",
+    "sources": [
+      {
+        "name": "meetup-twincitiesboardgames",
+        "url": "https://www.meetup.com/twincitiesboardgames/events/317648088/",
+        "fetchedAt": "2026-12-23T06:05:20Z"
+      }
+    ]
+  },
+  {
+    "id": "783eb7494965",
+    "title": "Throne of Catan",
+    "start": "2026-12-29T18:00:00-06:00",
+    "end": "2026-12-29T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Uptown",
+    "venueKey": "uptown",
+    "city": "Minneapolis",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/twincitiesboardgames/events/317768508/",
+    "description": "Throne is the game of games and Catan is well-suited to it. Organizer Eric will DM you with venue details. throneofcatan.com",
+    "sources": [
+      {
+        "name": "meetup-twincitiesboardgames",
+        "url": "https://www.meetup.com/twincitiesboardgames/events/317768508/",
+        "fetchedAt": "2026-12-23T06:05:20Z"
+      }
+    ]
+  },
+  {
+    "id": "7a65d019e2cc",
+    "title": "Let's meet up...and do some soul line dancing TONIGHT!",
+    "start": "2026-12-29T18:00:00-06:00",
+    "end": "2026-12-29T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Oxford Community Center",
+    "venueKey": "oxford-community-center",
+    "city": "Saint Paul",
+    "category": "nightlife-social",
+    "tags": [
+      "meetup"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.meetup.com/gotta-dance-soul-line-dancing-meetup/events/317768922/",
+    "description": "Join \"Gotta Dance\" EVERY Tuesday night for a fun evening of soul line dancing! This is a drop-in class and it's for the beginner, as well as the seasoned line dancer. If you want to have a good time with some good people, then the \"Gotta Dance\" soul line dance class is the place to be! Hey Line D...",
+    "sources": [
+      {
+        "name": "meetup-gotta-dance-soul-line-dancing-meetup",
+        "url": "https://www.meetup.com/gotta-dance-soul-line-dancing-meetup/events/317768922/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "b8d7ba9a19e5",
+    "title": "The New Havoline Supremes",
+    "start": "2026-12-29T18:00:00-06:00",
+    "end": "2026-12-29T20:00:00-06:00",
+    "allDay": false,
+    "venue": "The White Squirrel Bar",
+    "venueKey": "white-squirrel-bar",
+    "city": "Saint Paul",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://whitesquirrelbar.com/event/the-new-havoline-supremes-6/",
+    "description": "The New Havoline Supremes are a Twin Cities based band, featuring the legendary Mary Cutrufello on guitar and vocals, and Dan Lowinger on guitar. Formed in October of 2023, the band plays a mix of classic country and Mary’s original tunes, and features Greg Schutte (Ryan Bingham, Mickey Hart, Cha...",
+    "sources": [
+      {
+        "name": "white-squirrel-bar",
+        "url": "https://whitesquirrelbar.com/event/the-new-havoline-supremes-6/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "b94a5b2d6efc",
+    "title": "Tech Help",
+    "start": "2026-12-29T18:00:00-06:00",
+    "end": "2026-12-29T18:30:00-06:00",
+    "allDay": false,
+    "venue": "Stillwater Public Library",
+    "venueKey": "stillwater-public-library",
+    "city": "Stillwater",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17257655",
+    "description": "Click here to make an appointment Examples of what we can help with: email setup and navigation, using a new device, internet basics, Libby setup Examples of what we cannot help with: virus protection, file migration, home visits, website development, video or photo editing Appointment Details: A...",
+    "sources": [
+      {
+        "name": "stillwater-public-library",
+        "url": "https://washcolib.libcal.com/event/17257655",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "c809c3cd80b5",
+    "title": "Headlight Hike at Schulze Lake (Lebanon Hills)",
+    "start": "2026-12-29T18:00:00-06:00",
+    "end": "2026-12-29T19:30:00-06:00",
+    "allDay": false,
+    "venue": "Lebanon Hills Regional Park - Holland Lake Trailhead (probably)",
+    "venueKey": "lebanon-hills-regional-park-holland-lake-trailhead-probably",
+    "city": "Eagan",
+    "category": "outdoors-recreation",
+    "tags": [
+      "hike"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/twin-cities-hikers/events/317922147/",
+    "description": "Welcome hikers to this TCHM Tuesday Evening Headlight Hike at Schulze Lake. This hike is located in Lebanon Hills Regional Park, at Schulze Lake trailhead, starting at the visitor center. Perhaps after work, may be the only good time available during the week, for some people to participate in a...",
+    "sources": [
+      {
+        "name": "meetup-twin-cities-hikers",
+        "url": "https://www.meetup.com/twin-cities-hikers/events/317922147/",
+        "fetchedAt": "2026-12-24T07:00:18Z"
+      }
+    ]
+  },
+  {
+    "id": "5092407ef241",
+    "title": "Shut Up & Write!® South Minneapolis",
+    "start": "2026-12-29T18:05:00-06:00",
+    "end": "2026-12-29T19:20:00-06:00",
+    "allDay": false,
+    "venue": "Sisters' Sludge Coffee Cafe and Wine Bar",
+    "venueKey": "sisters-sludge-coffee-cafe-and-wine-bar",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/shutupandwriteminneapolis/events/316272710/",
+    "description": "Feel free to sign up for this event is directly on the \"Shut Up And Write!\" website (if you want—here is fine too): http://shutupwrite.com/series/id2wK5tITAoT Details Join us for an hour (or more) of writing! We’ve discovered that it’s strikingly helpful to write with other writers. See if it’s t...",
+    "sources": [
+      {
+        "name": "meetup-shutupandwriteminneapolis",
+        "url": "https://www.meetup.com/shutupandwriteminneapolis/events/316272710/",
+        "fetchedAt": "2026-12-15T06:06:57Z"
+      }
+    ]
+  },
+  {
+    "id": "8cb7d3158e45",
+    "title": "Board Games at Bad Weather Brewing!",
+    "start": "2026-12-29T18:30:00-06:00",
+    "end": "2026-12-29T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Bad Weather Brewing Company",
+    "venueKey": "bad-weather-brewing-company",
+    "city": "Saint Paul",
+    "category": "food-drink",
+    "tags": [
+      "board-games",
+      "brewery"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/saintpaulboardgamegroup/events/317650022/",
+    "description": "Join us for an evening of fun and games at Bad Weather Brewing! I'll bring a couple dozen of my own games to share, but if there's something on your shelf you've been wanting to get on the table, feel free to bring it along! Whether you're just interested in meeting new folks and making connectio...",
+    "sources": [
+      {
+        "name": "meetup-saintpaulgamegroup",
+        "url": "https://www.meetup.com/saintpaulboardgamegroup/events/317650022/",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "b2ac1a368342",
+    "title": "Board and Card Games @ Minneapolis Cider Company (NE Mpls)",
+    "start": "2026-12-29T18:30:00-06:00",
+    "end": "2026-12-29T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Minneapolis Cider Company",
+    "venueKey": "minneapolis-cider-company",
+    "city": "Minneapolis",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/minnesota-board-and-card-games/events/317340385/",
+    "description": "Our focus is fun, approachable modern low-to-middle-weight board and card games. Please be mindful when managing your RSVP.",
+    "sources": [
+      {
+        "name": "meetup-downtown-minneapolis-board-and-card-games",
+        "url": "https://www.meetup.com/minnesota-board-and-card-games/events/317340385/",
+        "fetchedAt": "2026-12-09T06:07:12Z"
+      }
+    ]
+  },
+  {
+    "id": "c52960069037",
+    "title": "6:30PM Woodcarving Group",
+    "start": "2026-12-29T18:30:00-06:00",
+    "end": "2026-12-29T20:30:00-06:00",
+    "allDay": false,
+    "venue": "City of Blaine",
+    "venueKey": "city-of-blaine",
+    "city": "Blaine",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+    "sources": [
+      {
+        "name": "city-of-blaine",
+        "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "41701898c62b",
+    "title": "Trivia Mafia",
+    "start": "2026-12-29T19:00:00-06:00",
+    "end": "2026-12-29T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Arbeiter Brewing",
+    "venueKey": "arbeiter-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [
+      "trivia"
+    ],
+    "size": "S",
+    "url": "https://www.arbeiterbrewing.com/events/gt9gb7kbdnkdejh-mtrcw-5wybp",
+    "sources": [
+      {
+        "name": "arbeiter-brewing",
+        "url": "https://www.arbeiterbrewing.com/events/gt9gb7kbdnkdejh-mtrcw-5wybp",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "9a715e1aa0ab",
+    "title": "Tarek Abdelqader Quartet",
+    "start": "2026-12-29T19:00:00-06:00",
+    "end": "2026-12-29T21:30:00-06:00",
+    "allDay": false,
+    "venue": "Berlin",
+    "venueKey": "berlin",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.berlinmpls.com/calendar/tarek-abdelqader-quartet-dec-2026",
+    "sources": [
+      {
+        "name": "berlin",
+        "url": "https://www.berlinmpls.com/calendar/tarek-abdelqader-quartet-dec-2026",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "b94f79f34407",
+    "title": "Love Actually (2003) w/ pre-movie music by Colin Bracewell",
+    "start": "2026-12-29T19:00:00-06:00",
+    "end": "2026-12-29T22:30:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/love-actually-26",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/love-actually-26",
+        "fetchedAt": "2026-12-07T02:44:44Z"
+      }
+    ]
+  },
+  {
+    "id": "d8abe576d863",
+    "title": "Twin Cities Men's Barbershop Harmony",
+    "start": "2026-12-29T19:00:00-06:00",
+    "end": "2026-12-29T21:30:00-06:00",
+    "allDay": false,
+    "venue": "Oak Knoll Lutheran Church",
+    "venueKey": "oak-knoll-lutheran-church",
+    "city": "Minnetonka",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.meetup.com/minneapolis-barbershop-chorus-meetup-group/events/317769647/",
+    "description": "Singing a cappella harmony in 4-part barbershop style is our hobby and we really enjoy doing it! A big, full-quality sound combined with high energy and entertaining stage play make any Commodores show a truly memorable experience. We're looking for men who love to sing. We invite you to join us...",
+    "sources": [
+      {
+        "name": "meetup-minneapolis-barbershop-chorus-meetup-group",
+        "url": "https://www.meetup.com/minneapolis-barbershop-chorus-meetup-group/events/317769647/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "9d9816111edf",
+    "title": "Triple Espresso Comedy Show",
+    "start": "2026-12-29T19:30:00-06:00",
+    "end": "2026-12-29T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Luminary Arts Center",
+    "venueKey": "luminary-arts-center",
+    "city": "Minneapolis",
+    "category": "performing-arts",
+    "tags": [
+      "comedy"
+    ],
+    "size": "M",
+    "url": "https://northloop.org/event/triple-espresso-comedy-show/2026-12-29/",
+    "description": "Triple Espresso: A Highly Caffeinated Comedy is back in Minneapolis, MN for 3 weeks only at the Luminary Arts Center (North Loop near Target Field). Triple Espresso tells the story of three guys whose bid for showbiz fame and fortune ended in 4-minutes of magnificent failure on national televisio...",
+    "sources": [
+      {
+        "name": "north-loop-neighborhood-association",
+        "url": "https://northloop.org/event/triple-espresso-comedy-show/2026-12-29/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "b43960e44959",
+    "title": "Mind Out of Time a Bob Dylan Tribute",
+    "start": "2026-12-29T21:00:00-06:00",
+    "end": "2026-12-30T00:00:00-06:00",
+    "allDay": false,
+    "venue": "The White Squirrel Bar",
+    "venueKey": "white-squirrel-bar",
+    "city": "Saint Paul",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://whitesquirrelbar.com/event/mind-out-of-time-a-bob-dylan-tribute/",
+    "sources": [
+      {
+        "name": "white-squirrel-bar",
+        "url": "https://whitesquirrelbar.com/event/mind-out-of-time-a-bob-dylan-tribute/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
   }
 ]
