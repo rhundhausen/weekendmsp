@@ -7897,6 +7897,29 @@
     ]
   },
   {
+    "id": "774e6a8e2819",
+    "title": "Holiday Lights Tour",
+    "start": "2026-12-07T17:00:00-06:00",
+    "end": "2026-12-31T22:00:00-06:00",
+    "allDay": false,
+    "venue": "City of Champlin",
+    "venueKey": "city-of-champlin",
+    "city": "Champlin",
+    "category": "holiday-seasonal",
+    "tags": [
+      "christmas-lights"
+    ],
+    "size": "M",
+    "url": "https://www.champlinmn.gov/Calendar.aspx?view=list",
+    "sources": [
+      {
+        "name": "city-of-champlin",
+        "url": "https://www.champlinmn.gov/Calendar.aspx?view=list",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
     "id": "68735136d8fb",
     "title": "Pinata Making",
     "start": "2026-12-07T17:30:00-06:00",
@@ -48142,6 +48165,27 @@
     ]
   },
   {
+    "id": "870c6bef8680",
+    "title": "SOLD OUT! THIRD SHOW ADDED! Flocked Around and Found Out // Lizz Winstead’s 2026 Year in Review",
+    "start": "2026-12-30T19:30:00-06:00",
+    "end": "2026-12-31T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Parkway Theater",
+    "venueKey": "parkway-theater",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.theparkwaytheater.com/all-events/flocked-and-found",
+    "sources": [
+      {
+        "name": "parkway-theater",
+        "url": "https://www.theparkwaytheater.com/all-events/flocked-and-found",
+        "fetchedAt": "2026-12-29T07:00:17Z"
+      }
+    ]
+  },
+  {
     "id": "84094e30a3b1",
     "title": "Marshmello",
     "start": "2026-12-30T21:00:00-06:00",
@@ -48202,6 +48246,1652 @@
       {
         "name": "berlin",
         "url": "https://www.berlinmpls.com/calendar/the-cherry-pit-open-jam-minneapolis-dec-30-2026",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "d34c6313a5b6",
+    "title": "Stillwater Public Library Closed",
+    "start": "2026-12-31",
+    "allDay": true,
+    "venue": "Stillwater Public Library",
+    "venueKey": "stillwater-public-library",
+    "city": "Stillwater",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/15377745",
+    "description": "Stillwater Public Library 2026 Closing Dates: New Year’s Day Thursday, January 1, 2026 Martin Luther King Jr. Day Monday, January 19, 2026 Presidents’ Day Monday, February 16, 2026 Easter Sunday, April 5, 2026 Memorial Day Monday, May 25, 2026 Juneteenth Friday, June 19, 2026 Independence Day Fri...",
+    "sources": [
+      {
+        "name": "stillwater-public-library",
+        "url": "https://washcolib.libcal.com/event/15377745",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "ee70ca762886",
+    "title": "Garbage and Recycling Zone B",
+    "start": "2026-12-31",
+    "allDay": true,
+    "venue": "City of Blaine",
+    "venueKey": "city-of-blaine",
+    "city": "Blaine",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.blainemn.gov/Calendar.aspx?EID=13143",
+    "sources": [
+      {
+        "name": "city-of-blaine",
+        "url": "https://www.blainemn.gov/Calendar.aspx?EID=13143",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "fe06176557af",
+    "title": "Developmental Hockey Ice",
+    "start": "2026-12-31T06:00:00-06:00",
+    "end": "2026-12-31T07:00:00-06:00",
+    "allDay": false,
+    "venue": "Burnsville Ice Center",
+    "venueKey": "burnsville-ice-center",
+    "city": "Burnsville",
+    "category": "sports",
+    "tags": [
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22572",
+    "description": "These 1-hour sessions offer hockey skaters the opportunity to work on their skating skills either individually or through private lessons with an instructor depending on the age of the skater. On ice supervision is required for all skaters ages 17 & under, & the instructor needs to wear skates. A...",
+    "sources": [
+      {
+        "name": "city-of-burnsville",
+        "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22572",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "645579ccc6b4",
+    "title": "Morning Star Business Networking",
+    "start": "2026-12-31T07:00:00-06:00",
+    "end": "2026-12-31T08:30:00-06:00",
+    "allDay": false,
+    "venue": "Holiday Inn Blmgtn Arpt South- Mall Area",
+    "venueKey": "holiday-inn-blmgtn-arpt-south-mall-area",
+    "city": "Bloomington",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/morning-star-bni/events/317088136/",
+    "description": "Bring at least 25 business cards to pass and be ready to talk for a minute about your business. We meet at the Holiday Inn Bloomington. All are welcome to attend. Please RSVP here in advance.",
+    "sources": [
+      {
+        "name": "meetup-morning-star-bni",
+        "url": "https://www.meetup.com/morning-star-bni/events/317088136/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "101de6d100d9",
+    "title": "Friday Football Feast at Roseville",
+    "start": "2026-12-31T08:00:00-06:00",
+    "end": "2026-12-31T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Buffalo Wild Wings - Roseville",
+    "venueKey": "buffalo-wild-wings-roseville",
+    "city": "Saint Paul",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://kfan.iheart.com/calendar/content/2026-12-31-friday-football-feast-at-roseville",
+    "description": "Where: Buffalo Wild Wings Roseville. When: Thursday, December 31st. Doors open at 8am! Stop by to enjoy great food and drinks, chances to win great prizes, and to watch as Paul Allen, Nordo, Alec Lewis and Chad Greenway get you ready for Vikings vs. Jets!",
+    "sources": [
+      {
+        "name": "kfan-calendar",
+        "url": "https://kfan.iheart.com/calendar/content/2026-12-31-friday-football-feast-at-roseville",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "621b98ae9c40",
+    "title": "Swiss Cheeseburger Tater Tots Mixed Vegetables Pudding w/Whip Topping",
+    "start": "2026-12-31T08:30:00-06:00",
+    "end": "2026-12-31T20:00:00-06:00",
+    "allDay": false,
+    "venue": "City of Blaine",
+    "venueKey": "city-of-blaine",
+    "city": "Blaine",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+    "sources": [
+      {
+        "name": "city-of-blaine",
+        "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+        "fetchedAt": "2026-12-08T06:05:52Z"
+      }
+    ]
+  },
+  {
+    "id": "bd255d8b2c4e",
+    "title": "9:00AM Bridge",
+    "start": "2026-12-31T09:00:00-06:00",
+    "end": "2026-12-31T11:00:00-06:00",
+    "allDay": false,
+    "venue": "City of Blaine",
+    "venueKey": "city-of-blaine",
+    "city": "Blaine",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+    "sources": [
+      {
+        "name": "city-of-blaine",
+        "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "cb8a7bd5cbe6",
+    "title": "Walking Group",
+    "start": "2026-12-31T09:00:00-06:00",
+    "end": "2026-12-31T10:00:00-06:00",
+    "allDay": false,
+    "venue": "Please register to receive weekly locations!",
+    "venueKey": "please-register-to-receive-weekly-locations",
+    "city": "Mendota Heights",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.mendotaheightsmn.gov/Calendar.aspx?EID=2654",
+    "sources": [
+      {
+        "name": "city-of-mendota-heights",
+        "url": "https://www.mendotaheightsmn.gov/Calendar.aspx?EID=2654",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "14e7a5676c8e",
+    "title": "Noon Year’s Eve",
+    "start": "2026-12-31T10:00:00-06:00",
+    "end": "2026-12-31T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Union Depot",
+    "venueKey": "union-depot",
+    "city": "Saint Paul",
+    "category": "community-civic",
+    "tags": [
+      "family-friendly",
+      "free-admission"
+    ],
+    "size": "M",
+    "costTier": "free",
+    "url": "https://www.uniondepot.org/event/noon-years-eve/",
+    "description": "Union Depot is kicking off the New Year at noon! Join us at this family-friendly event on December 31 from 10 a.m. – 12 p.m.! Noon Year’s Eve will feature music, dancing, crafts, games, a princess meet and greet, an apple juice toast and balloon drop at noon, and more! We are looking forward to c...",
+    "sources": [
+      {
+        "name": "union-depot",
+        "url": "https://www.uniondepot.org/event/noon-years-eve/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "1886c378b323",
+    "title": "Winter Waltz",
+    "start": "2026-12-31T10:00:00-06:00",
+    "end": "2026-12-31T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Bell Museum",
+    "venueKey": "bell-museum",
+    "city": "Saint Paul",
+    "category": "arts-culture",
+    "tags": [
+      "museum"
+    ],
+    "size": "S",
+    "url": "https://www.bellmuseum.umn.edu/event/winter-waltz/2026-12-31/",
+    "description": "Recommended for all ages Join us to revel in winter! We’re celebrating the release of the Bell Museum’s latest original planetarium production, A Dance of Seasons with special experiences focused on the seasons. See a planetarium show! Follow the seasons through Minnesota’s distinct ecosystems in...",
+    "sources": [
+      {
+        "name": "bell-museum",
+        "url": "https://www.bellmuseum.umn.edu/event/winter-waltz/2026-12-31/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "27b2a4a48c40",
+    "title": "Noon Year’s Eve",
+    "start": "2026-12-31T10:00:00-06:00",
+    "end": "2026-12-31T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Xfinity Warming Haus",
+    "venueKey": "xfinity-warming-haus",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [
+      "family-friendly",
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://winterskolstice.com/event/noon-years-eve/",
+    "description": "🎉 Noon Year’s Eve at Winter SKOLstice! ❄️🎊 Who says you have to stay up until midnight to ring in the New Year? Join us at Winter SKOLstice at Viking Lakes on Thursday, December 31, for a family-friendly celebration that’s fun for all ages and bedtime-friendly, too! 🥳 We’re bringing the party...",
+    "sources": [
+      {
+        "name": "winter-skolstice",
+        "url": "https://winterskolstice.com/event/noon-years-eve/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "5d7f7a789ea1",
+    "title": "10AM Line Dancing",
+    "start": "2026-12-31T10:00:00-06:00",
+    "end": "2026-12-31T12:00:00-06:00",
+    "allDay": false,
+    "venue": "City of Blaine",
+    "venueKey": "city-of-blaine",
+    "city": "Blaine",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+    "sources": [
+      {
+        "name": "city-of-blaine",
+        "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "972e5b64cad1",
+    "title": "Winter Drop-In Program",
+    "start": "2026-12-31T10:00:00-06:00",
+    "end": "2026-12-31T12:00:00-06:00",
+    "allDay": false,
+    "venue": "3981 Lexington Avenue South",
+    "venueKey": "3981-lexington-avenue-south",
+    "city": "Eagan",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cityofeagan.com/eaganarthouse.org",
+    "description": "Create a personalized headband to wear to a New Years Eve celebration that night! Perfect for any age. All experience levels welcome.Drop in to the Eagan Art House any time between 10 a.m.-Noon! No registration required.Available while space and supplies last",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/eaganarthouse.org",
+        "fetchedAt": "2026-12-24T07:00:18Z"
+      }
+    ]
+  },
+  {
+    "id": "b8e0ab5f6036",
+    "title": "New Year's Eve Noon Dance Party at the Eagan Community Center",
+    "start": "2026-12-31T10:00:00-06:00",
+    "end": "2026-12-31T12:00:00-06:00",
+    "allDay": false,
+    "venue": "City of Eagan",
+    "venueKey": "city-of-eagan",
+    "city": "Eagan",
+    "category": "holiday-seasonal",
+    "tags": [
+      "dj-night",
+      "kids",
+      "new-years"
+    ],
+    "size": "L",
+    "costTier": "$",
+    "url": "https://cityofeagan.com/things-to-do/new-years-eve-noon-dance-party-4",
+    "description": "New Year's Eve Noon Dance Party! Ring in the New Year a little early at our New Year's Eve Noon Dance Party! Kids can dance, play, snack, and celebrate with all the fun of New Year’s Eve … without staying up until midnight! DJ Collin Kern will keep the party going with music and dancingA Touch of...",
+    "sources": [
+      {
+        "name": "city-of-eagan",
+        "url": "https://cityofeagan.com/things-to-do/new-years-eve-noon-dance-party-4",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "dac553737294",
+    "title": "Selections from Creating Art, Thinking Science, a Kid’s Art Contest",
+    "start": "2026-12-31T10:00:00-06:00",
+    "end": "2026-12-31T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Bell Museum",
+    "venueKey": "bell-museum",
+    "city": "Saint Paul",
+    "category": "arts-culture",
+    "tags": [
+      "kids",
+      "museum"
+    ],
+    "size": "S",
+    "url": "https://www.bellmuseum.umn.edu/event/selections-from-creating-art-thinking-science-a-kids-art-contest/2026-12-31/",
+    "description": "View winning art work from a collaborative project between St. Paul 5th graders and the Bell Museum! Students from the St. Paul Public School district learned about Minnesota wildlife food chains and created art pieces based on what they learned. Come see their work in a pop up display in our Ima...",
+    "sources": [
+      {
+        "name": "bell-museum",
+        "url": "https://www.bellmuseum.umn.edu/event/selections-from-creating-art-thinking-science-a-kids-art-contest/2026-12-31/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "ef581f70d0db",
+    "title": "500 Club",
+    "start": "2026-12-31T10:00:00-06:00",
+    "end": "2026-12-31T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Par 3 Community Golf Course",
+    "venueKey": "par-3-community-golf-course",
+    "city": "Mendota Heights",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.mendotaheightsmn.gov/Calendar.aspx?EID=2515",
+    "description": "Join us for coffee and Rummy 500 on Thursday mornings! This is a social group for those playing non-competitive 500. Beginners welcome!",
+    "sources": [
+      {
+        "name": "city-of-mendota-heights",
+        "url": "https://www.mendotaheightsmn.gov/Calendar.aspx?EID=2515",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "036a5499834f",
+    "title": "Noon Year's Eve Party",
+    "start": "2026-12-31T11:00:00-06:00",
+    "end": "2026-12-31T12:30:00-06:00",
+    "allDay": false,
+    "venue": "Pleasant Hill Library",
+    "venueKey": "pleasant-hill-library",
+    "city": "Hastings",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/17023423",
+    "description": "Come celebrate the New Year with crafts, games, and prizes. For youth ages 2 and older with their caregivers. Siblings welcome.",
+    "sources": [
+      {
+        "name": "dakota-county-library-pleasant-hill",
+        "url": "https://dakotacountylibrary.libcal.com/event/17023423",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "1a76ef600576",
+    "title": "Noon Year's Eve Party",
+    "start": "2026-12-31T11:00:00-06:00",
+    "end": "2026-12-31T12:30:00-06:00",
+    "allDay": false,
+    "venue": "Farmington Library",
+    "venueKey": "farmington-library",
+    "city": "Farmington",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/16597802",
+    "description": "Ring in the Noon Year at the library with crafts, music, and more. Balloon drop will take place at noon. For youth ages 2–12 with their caregivers.",
+    "sources": [
+      {
+        "name": "dakota-county-library-farmington",
+        "url": "https://dakotacountylibrary.libcal.com/event/16597802",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "1e761f52e9b7",
+    "title": "Noon Year's Eve Party 2026",
+    "start": "2026-12-31T11:00:00-06:00",
+    "end": "2026-12-31T13:00:00-06:00",
+    "allDay": false,
+    "venue": "Club Prior",
+    "venueKey": "club-prior",
+    "city": "Prior Lake",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.priorlakemn.gov/Calendar.aspx?EID=804",
+    "description": "11am - 1pm",
+    "sources": [
+      {
+        "name": "city-of-prior-lake",
+        "url": "https://www.priorlakemn.gov/Calendar.aspx?EID=804",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "6557aac8f805",
+    "title": "Noon Year's Eve Party at Shakopee Library for ages 5-12!",
+    "start": "2026-12-31T11:00:00-06:00",
+    "end": "2026-12-31T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Shakopee Library",
+    "venueKey": "shakopee-library",
+    "city": "Shakopee",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/18138190",
+    "description": "Best for ages 5-12 with an adult. Who says you have to stay up until midnight to celebrate? Join us for a morning of New Year's fun! Ring in the new year with creative craft stations, exciting games, snacks and more! We will count down together as the ball drops at 12pm to wrap up the celebration...",
+    "sources": [
+      {
+        "name": "scott-county-library-shakopee",
+        "url": "https://scottlib.libcal.com/event/18138190",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "a7f1f495d55a",
+    "title": "Prior Lake Public Computer Aide",
+    "start": "2026-12-31T11:00:00-06:00",
+    "end": "2026-12-31T13:00:00-06:00",
+    "allDay": false,
+    "venue": "Prior Lake Library",
+    "venueKey": "prior-lake-library",
+    "city": "Prior Lake",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/18107504",
+    "description": "Volunteers work on a one-to-one basis with customers in the library. They will assist customers who want help with basic computer skills, the use of the Internet, or with applications provided by the library system.",
+    "sources": [
+      {
+        "name": "scott-county-library-prior-lake",
+        "url": "https://scottlib.libcal.com/event/18107504",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "b7330fe57f41",
+    "title": "Stick and Puck",
+    "start": "2026-12-31T11:00:00-06:00",
+    "end": "2026-12-31T12:30:00-06:00",
+    "allDay": false,
+    "venue": "Burnsville Ice Center",
+    "venueKey": "burnsville-ice-center",
+    "city": "Burnsville",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22546",
+    "description": "These sessions are for hockey skaters of any age to come and skate with sticks & pucks! Come work on your skating skills, drills & stick handling. All equipment is required for any skater 17 & under. Helmets are required for any skater 18 & older. Scrimmages, games, & lessons of any kind are not...",
+    "sources": [
+      {
+        "name": "city-of-burnsville",
+        "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22546",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "c6eb9ff9b753",
+    "title": "11AM Social Hour",
+    "start": "2026-12-31T11:00:00-06:00",
+    "end": "2026-12-31T12:00:00-06:00",
+    "allDay": false,
+    "venue": "City of Blaine",
+    "venueKey": "city-of-blaine",
+    "city": "Blaine",
+    "category": "nightlife-social",
+    "tags": [
+      "meetup"
+    ],
+    "size": "S",
+    "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+    "sources": [
+      {
+        "name": "city-of-blaine",
+        "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+        "fetchedAt": "2026-12-08T06:05:52Z"
+      }
+    ]
+  },
+  {
+    "id": "e6d3d3f06f01",
+    "title": "Public Skating",
+    "start": "2026-12-31T11:00:00-06:00",
+    "end": "2026-12-31T12:30:00-06:00",
+    "allDay": false,
+    "venue": "Burnsville Ice Center",
+    "venueKey": "burnsville-ice-center",
+    "city": "Burnsville",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22523",
+    "sources": [
+      {
+        "name": "city-of-burnsville",
+        "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22523",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "0db8761af7fd",
+    "title": "Noon Year's Eve Party",
+    "start": "2026-12-31T11:30:00-06:00",
+    "end": "2026-12-31T12:15:00-06:00",
+    "allDay": false,
+    "venue": "Heritage Library",
+    "venueKey": "heritage-library",
+    "city": "Lakeville",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/16810928",
+    "description": "Ring in the Noon Year at the library with music and fun. Balloon drop will take place at noon. For youth ages 2–8 with their caregivers.",
+    "sources": [
+      {
+        "name": "dakota-county-library-heritage",
+        "url": "https://dakotacountylibrary.libcal.com/event/16810928",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "179e25fa5ff7",
+    "title": "Noon Year's Eve Party",
+    "start": "2026-12-31T11:30:00-06:00",
+    "end": "2026-12-31T12:30:00-06:00",
+    "allDay": false,
+    "venue": "Wentworth Library",
+    "venueKey": "wentworth-library",
+    "city": "West St. Paul",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/16806940",
+    "description": "Ring in the Noon Year at the library with crafts, bubbles, music, and more. Balloon drop will take place at noon. For youth ages 0–8 with their caregivers.",
+    "sources": [
+      {
+        "name": "dakota-county-library-wentworth",
+        "url": "https://dakotacountylibrary.libcal.com/event/16806940",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "1c83dd3524f4",
+    "title": "Noon Year's Eve Celebration",
+    "start": "2026-12-31T11:30:00-06:00",
+    "end": "2026-12-31T12:30:00-06:00",
+    "allDay": false,
+    "venue": "Waconia Library",
+    "venueKey": "waconia-library",
+    "city": "Waconia",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://carverlib.libcal.com/event/17002348",
+    "description": "All ages with a focus on children 3 . Too young to stay up until midnight? Join us for a celebration before New Year's Eve. As we countdown we will have music, dancing, and more!",
+    "sources": [
+      {
+        "name": "carver-county-library-waconia",
+        "url": "https://carverlib.libcal.com/event/17002348",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "22532f84c1cc",
+    "title": "Noon Year's Eve Celebration",
+    "start": "2026-12-31T11:30:00-06:00",
+    "end": "2026-12-31T12:30:00-06:00",
+    "allDay": false,
+    "venue": "Chanhassen Library",
+    "venueKey": "chanhassen-library",
+    "city": "Chanhassen",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://carverlib.libcal.com/event/16960059",
+    "description": "All ages with a focus on children 3 . Too young to stay up until midnight? Join us for a celebration before New Year's Eve. As we countdown we will have music, dancing, and more!",
+    "sources": [
+      {
+        "name": "carver-county-library-chanhassen",
+        "url": "https://carverlib.libcal.com/event/16960059",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "f535268fa457",
+    "title": "Countdown to Noon Dance Party",
+    "start": "2026-12-31T11:30:00-06:00",
+    "end": "2026-12-31T12:15:00-06:00",
+    "allDay": false,
+    "venue": "Wescott Library",
+    "venueKey": "wescott-library",
+    "city": "Eagan",
+    "category": "nightlife-social",
+    "tags": [
+      "dj-night"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/17067076",
+    "description": "Celebrate Noon Year's Eve twelve hours early. Wear your best party and dancing clothes and be ready to count down and ring in noon. For ages 0–6.",
+    "sources": [
+      {
+        "name": "dakota-county-library-wescott",
+        "url": "https://dakotacountylibrary.libcal.com/event/17067076",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "f58c5002c95f",
+    "title": "Noon Year's Eve Celebration",
+    "start": "2026-12-31T11:30:00-06:00",
+    "end": "2026-12-31T12:30:00-06:00",
+    "allDay": false,
+    "venue": "Chaska Library",
+    "venueKey": "chaska-library",
+    "city": "Chaska",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://carverlib.libcal.com/event/16966364",
+    "description": "All ages with a focus on children 3 . Too young to stay up until midnight? Join us for a celebration before New Year's Eve. As we countdown we will have music, dancing, and more!",
+    "sources": [
+      {
+        "name": "carver-county-library-chaska",
+        "url": "https://carverlib.libcal.com/event/16966364",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "cd6f4bfe8365",
+    "title": "Noon Year's Eve Luncheon",
+    "start": "2026-12-31T12:00:00-06:00",
+    "end": "2026-12-31T13:00:00-06:00",
+    "allDay": false,
+    "venue": "City of Blaine",
+    "venueKey": "city-of-blaine",
+    "city": "Blaine",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+    "sources": [
+      {
+        "name": "city-of-blaine",
+        "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+        "fetchedAt": "2026-12-08T06:05:52Z"
+      }
+    ]
+  },
+  {
+    "id": "fe41299d44e2",
+    "title": "Open Noon - 8pm",
+    "start": "2026-12-31T12:00:00-06:00",
+    "end": "2026-12-31T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Bad Weather Brewing",
+    "venueKey": "bad-weather-brewing",
+    "city": "Saint Paul",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.badweatherbrewery.com/events/2026/12/31/open-noon-8pm",
+    "sources": [
+      {
+        "name": "bad-weather-brewing",
+        "url": "https://www.badweatherbrewery.com/events/2026/12/31/open-noon-8pm",
+        "fetchedAt": "2026-12-14T06:08:55Z"
+      }
+    ]
+  },
+  {
+    "id": "076e8db65a5c",
+    "title": "Women's Basketball vs University of Chicago",
+    "start": "2026-12-31T13:00:00-06:00",
+    "end": "2026-12-31T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Macalester College",
+    "venueKey": "macalester-college",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://athletics.macalester.edu/calendar.aspx?game_id=11187&sport_id=3",
+    "description": "L 43-91 Streaming Video: https://miacsportsnetwork.com/macalester/?B=4865290",
+    "sources": [
+      {
+        "name": "macalester-athletics",
+        "url": "https://athletics.macalester.edu/calendar.aspx?game_id=11187&sport_id=3",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "1912964dc932",
+    "title": "1PM Game Day Fun!",
+    "start": "2026-12-31T13:00:00-06:00",
+    "end": "2026-12-31T14:00:00-06:00",
+    "allDay": false,
+    "venue": "City of Blaine",
+    "venueKey": "city-of-blaine",
+    "city": "Blaine",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+    "sources": [
+      {
+        "name": "city-of-blaine",
+        "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+        "fetchedAt": "2026-12-08T06:05:52Z"
+      }
+    ]
+  },
+  {
+    "id": "727581c60025",
+    "title": "Teen Dungeons & Dragons New Year's Special",
+    "start": "2026-12-31T13:00:00-06:00",
+    "end": "2026-12-31T15:30:00-06:00",
+    "allDay": false,
+    "venue": "Wentworth Library",
+    "venueKey": "wentworth-library",
+    "city": "West St. Paul",
+    "category": "nightlife-social",
+    "tags": [
+      "board-games"
+    ],
+    "size": "S",
+    "url": "https://dakotacountylibrary.libcal.com/event/18321477",
+    "description": "Join us for a special New Year's Eve session of Dungeons & Dragons. D&D is a fantasy tabletop RPG about adventure, storytelling, and creativity. Learn the game, go on adventures and make friends. Everything you need for a successful adventure will be provided. Beginners welcome. Snacks will be pr...",
+    "sources": [
+      {
+        "name": "dakota-county-library-wentworth",
+        "url": "https://dakotacountylibrary.libcal.com/event/18321477",
+        "fetchedAt": "2026-12-23T06:05:20Z"
+      }
+    ]
+  },
+  {
+    "id": "7b3c0917077f",
+    "title": "Skate Through The Decades",
+    "start": "2026-12-31T13:00:00-06:00",
+    "end": "2026-12-31T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Community Activity Center",
+    "venueKey": "community-activity-center",
+    "city": "Brooklyn Park",
+    "category": "community-civic",
+    "tags": [
+      "free-admission",
+      "kids"
+    ],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://www.brooklynpark.org/event/skate-through-the-decades/",
+    "description": "Dress in the style of your favorite decade and join us at the Community Activity Center (CAC) on New Year’s Eve for an afternoon of fun ! Boogie your way through a progressive playlist starting in the 1960s, leading up till today. Bring your own skates or rent a pair from the CAC. Free entry and...",
+    "sources": [
+      {
+        "name": "city-of-brooklyn-park",
+        "url": "https://www.brooklynpark.org/event/skate-through-the-decades/",
+        "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "bb4a581963a5",
+    "title": "Shakopee Public Computer Aide",
+    "start": "2026-12-31T13:00:00-06:00",
+    "end": "2026-12-31T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Shakopee Library",
+    "venueKey": "shakopee-library",
+    "city": "Shakopee",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/18327331",
+    "description": "Volunteers work on a one-to-one basis with customers in the library. They will assist customers who want help with basic computer skills, the use of the Internet, or with applications provided by the library system.",
+    "sources": [
+      {
+        "name": "scott-county-library-shakopee",
+        "url": "https://scottlib.libcal.com/event/18327331",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "94ef5bdf826e",
+    "title": "1:15PM Fitness Class",
+    "start": "2026-12-31T13:15:00-06:00",
+    "end": "2026-12-31T14:00:00-06:00",
+    "allDay": false,
+    "venue": "City of Blaine",
+    "venueKey": "city-of-blaine",
+    "city": "Blaine",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+    "sources": [
+      {
+        "name": "city-of-blaine",
+        "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "b92547c16cd3",
+    "title": "1:30-3:30PM Creative Corner",
+    "start": "2026-12-31T13:30:00-06:00",
+    "end": "2026-12-31T15:30:00-06:00",
+    "allDay": false,
+    "venue": "City of Blaine",
+    "venueKey": "city-of-blaine",
+    "city": "Blaine",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+    "sources": [
+      {
+        "name": "city-of-blaine",
+        "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "365e6443e84d",
+    "title": "Thursday Mah Jongg at Venn Brewery",
+    "start": "2026-12-31T14:30:00-06:00",
+    "end": "2026-12-31T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Venn Brewing Company",
+    "venueKey": "venn-brewing-company",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [
+      "brewery"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317793417/",
+    "description": "Updated 2.14.26 American Style Mah Jongg. We average 3 tables of Mah Jongg! Bring the current NMJL card and game of you have one. Please purchase food or drink from this amazing establishment to show our appreciation for allowing us to meet and play Mah Jongg every week! NOTE: FOR NEW YEARS EVE,...",
+    "sources": [
+      {
+        "name": "meetup-tc-metro-suburban-mah-jongg-club",
+        "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317793417/",
+        "fetchedAt": "2026-12-25T07:00:23Z"
+      }
+    ]
+  },
+  {
+    "id": "b420d3e42d4a",
+    "title": "Teen Art Cart",
+    "start": "2026-12-31T14:30:00-06:00",
+    "end": "2026-12-31T16:00:00-06:00",
+    "allDay": false,
+    "venue": "Hardwood Creek Library",
+    "venueKey": "hardwood-creek-library",
+    "city": "Forest Lake",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/17206319",
+    "description": "Drop by Hardwood Creek Library after school for time with the Art Cart in the teen area. The Art Cart brings a self-guided craft to the teen area. These crafts are designed to allow teens room to expand upon their own design through creativity and imagination. For ages 11–18 only. This program is...",
+    "sources": [
+      {
+        "name": "washington-county-library-hardwood-creek",
+        "url": "https://washcolib.libcal.com/event/17206319",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "1f76a28bba0f",
+    "title": "Dorit’s Tavern Cinematic Holiday Pop-Up",
+    "start": "2026-12-31T15:00:00-06:00",
+    "end": "2026-12-31T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Surly Brewing",
+    "venueKey": "surly-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://surlybrewing.com/event/dorits-tavern-cinematic-holiday-pop-up/2026-12-31/",
+    "description": "Dorit’s Tavern is back with a new take on our Surly holiday pop-up! This year, we’re giving Dorit’s a cinematic holiday makeover inspired by the holiday movies we know and love. And yes, we believe a certain action-packed Christmas Eve story belongs in the holiday movie lineup, too. From Tuesday,...",
+    "sources": [
+      {
+        "name": "surly-brewing",
+        "url": "https://surlybrewing.com/event/dorits-tavern-cinematic-holiday-pop-up/2026-12-31/",
+        "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "b16c24c05fb0",
+    "title": "Minnesota Timberwolves vs Denver Nuggets",
+    "start": "2026-12-31T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Target Center",
+    "venueKey": "target-center",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [],
+    "size": "XL",
+    "url": "https://www.targetcenter.com/events/detail/minnesota-timberwolves-denver-nuggets-december-31",
+    "description": "Please visit the Timberwolves' Know Before You Go page for details on gate times, ticket delivery and more.",
+    "sources": [
+      {
+        "name": "target-center",
+        "url": "https://www.targetcenter.com/events/detail/minnesota-timberwolves-denver-nuggets-december-31",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "da02ff5c6094",
+    "title": "New Year’s Eve at Surly",
+    "start": "2026-12-31T15:00:00-06:00",
+    "end": "2026-12-31T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Surly Brewing",
+    "venueKey": "surly-brewing",
+    "city": "Minneapolis",
+    "category": "holiday-seasonal",
+    "tags": [
+      "kids",
+      "new-years"
+    ],
+    "size": "L",
+    "costTier": "$",
+    "url": "https://surlybrewing.com/event/new-years-eve-at-surly/",
+    "description": "Ring in 2027 with us at Surly! A little something for everyone to celebrate the new year!",
+    "sources": [
+      {
+        "name": "surly-brewing",
+        "url": "https://surlybrewing.com/event/new-years-eve-at-surly/",
+        "fetchedAt": "2026-12-09T06:07:12Z"
+      }
+    ]
+  },
+  {
+    "id": "2d7c7717c126",
+    "title": "✨✨ HAPPY NEW YEARS…. Food & Drinks ✨ 🍾🥂",
+    "start": "2026-12-31T16:00:00-06:00",
+    "end": "2026-12-31T18:00:00-06:00",
+    "allDay": false,
+    "venue": "Pinstripes",
+    "venueKey": "pinstripes",
+    "city": "Edina",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/2022-twincities-fun/events/316145093/",
+    "description": "✨✨We'll have our traditional NY Eve gathering at Pinstrips ✨✨ Lets enjoy an end of year CHEERS w/food & drinks *Need some people to come early to help save tables I'll be there around 3:30pm ish 😊",
+    "sources": [
+      {
+        "name": "meetup-2022-twincities-fun",
+        "url": "https://www.meetup.com/2022-twincities-fun/events/316145093/",
+        "fetchedAt": "2026-12-16T06:05:10Z"
+      }
+    ]
+  },
+  {
+    "id": "6718d1cca61d",
+    "title": "New Year's Eve Day at Big Air",
+    "start": "2026-12-31T16:00:00-06:00",
+    "end": "2026-12-31T18:00:00-06:00",
+    "allDay": false,
+    "venue": "14290 Plymouth Ave",
+    "venueKey": "14290-plymouth-ave",
+    "city": "Burnsville",
+    "category": "holiday-seasonal",
+    "tags": [
+      "new-years"
+    ],
+    "size": "L",
+    "url": "https://www.meetup.com/south-suburbs/events/318007967/",
+    "description": "Come join us for New Year's Eve at Big Air in Burnsville, a trampoline park! Don't have any plans New Year's? Me neither. Let's celebrate! Tickets plus socks are about 36$ If things are going well, we might go to the bar afterwards so be prepared for that. I'll leave in the comments how to find m...",
+    "sources": [
+      {
+        "name": "meetup-south-suburbs",
+        "url": "https://www.meetup.com/south-suburbs/events/318007967/",
+        "fetchedAt": "2026-12-30T07:00:38Z"
+      }
+    ]
+  },
+  {
+    "id": "b9a96b392353",
+    "title": "NEW YEAR’S EVE | Laeton Olaleye / Xavier Johnson Ryan",
+    "start": "2026-12-31T16:15:00-06:00",
+    "end": "2026-12-31T17:30:00-06:00",
+    "allDay": false,
+    "venue": "Berlin",
+    "venueKey": "berlin",
+    "city": "Minneapolis",
+    "category": "holiday-seasonal",
+    "tags": [
+      "new-years"
+    ],
+    "size": "L",
+    "url": "https://www.berlinmpls.com/calendar/nye-early-evening-jazz-laeton-olaleye-xavier-johnson-ryan",
+    "sources": [
+      {
+        "name": "berlin",
+        "url": "https://www.berlinmpls.com/calendar/nye-early-evening-jazz-laeton-olaleye-xavier-johnson-ryan",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "187999202d77",
+    "title": "Thursday Night Gamers: Open Gaming at Davanni's - Richfield",
+    "start": "2026-12-31T16:30:00-06:00",
+    "end": "2026-12-31T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Davanni's Pizza & Hot Hoagies",
+    "venueKey": "davannis-pizza-and-hot-hoagies",
+    "city": "Richfield",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/twincitiesboardgames/events/317794128/",
+    "description": "It's another Thursday night game meetup! Please bring your favorites, we'll play what we can, majority will decide what gets played. Teenagers to adults are welcome. Hope to see you on Thursday!",
+    "sources": [
+      {
+        "name": "meetup-twincitiesboardgames",
+        "url": "https://www.meetup.com/twincitiesboardgames/events/317794128/",
+        "fetchedAt": "2026-12-23T06:05:20Z"
+      }
+    ]
+  },
+  {
+    "id": "4492a879cc35",
+    "title": "Winter Lights Walk with Humanists",
+    "start": "2026-12-31T16:30:00-06:00",
+    "end": "2026-12-31T18:30:00-06:00",
+    "allDay": false,
+    "venue": "First Unitarian Society of Minneapolis",
+    "venueKey": "first-unitarian-society-of-minneapolis",
+    "city": "Minneapolis",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/humanism-166/events/317791349/",
+    "description": "Come join fellow humanists and friends for a casual walk and bring in the New Year with cheer! 'Tis the season to enjoy winter lights and the festive energy of one another. We will begin at FUS, take a 4.5 mile stroll to and around Lake of the Isles, ending back at FUS. See photo attached for a m...",
+    "sources": [
+      {
+        "name": "meetup-humanism-166",
+        "url": "https://www.meetup.com/humanism-166/events/317791349/",
+        "fetchedAt": "2026-12-18T06:05:19Z"
+      }
+    ]
+  },
+  {
+    "id": "ac1f5888594c",
+    "title": "Break the Bubble / New Years Eve!",
+    "start": "2026-12-31T17:00:00-06:00",
+    "end": "2026-12-31T22:00:00-06:00",
+    "allDay": false,
+    "venue": "BlackStack Brewing",
+    "venueKey": "blackstack-brewing",
+    "city": "Saint Paul",
+    "category": "holiday-seasonal",
+    "tags": [
+      "new-years"
+    ],
+    "size": "L",
+    "url": "https://www.meetup.com/make-new-friends-break-the-bubble-msp/events/317558684/",
+    "description": "New Years Eve! This can be your party if you don't want to stay out late, it can be your pre-party, you don't even have to decide yet! So wait, this is a singles event right? Or a professional networking thing? Nope. Break the Bubble is for making friends, pure and simple. You can leave the pick-...",
+    "sources": [
+      {
+        "name": "meetup-make-new-friends-break-the-bubble-msp",
+        "url": "https://www.meetup.com/make-new-friends-break-the-bubble-msp/events/317558684/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "acb089cedd0e",
+    "title": "6th Annual New Year's Eve Hike & Campfire, Richardson Nature Center, Bloomington",
+    "start": "2026-12-31T17:00:00-06:00",
+    "end": "2026-12-31T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Richardson Nature Center",
+    "venueKey": "richardson-nature-center",
+    "city": "Bloomington",
+    "category": "holiday-seasonal",
+    "tags": [
+      "hike",
+      "nature-program",
+      "new-years"
+    ],
+    "size": "L",
+    "costTier": "$",
+    "url": "https://www.meetup.com/twin-cities-hikers/events/317257966/",
+    "description": "Close out 2026 by joining us for a really cool hike and campfire at Richardson Nature Center in Bloomington! We will hike around the prairie trail, through the woods and to the Tall Pine Trail. Headlamps (or flashlights) are a must for this hike. it will be a moderately paced hike followed by a c...",
+    "sources": [
+      {
+        "name": "meetup-twin-cities-hikers",
+        "url": "https://www.meetup.com/twin-cities-hikers/events/317257966/",
+        "fetchedAt": "2026-12-26T07:00:28Z"
+      }
+    ]
+  },
+  {
+    "id": "ad03c3d1e091",
+    "title": "Celebrate the New Year",
+    "start": "2026-12-31T17:00:00-06:00",
+    "end": "2027-01-01T00:00:00-06:00",
+    "allDay": false,
+    "venue": "VFW Post 5555",
+    "venueKey": "vfw-post-5555",
+    "city": "Richfield",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317608274/",
+    "description": "Ring in the New Year with us - dinner, games, music and dancing. Meet in the back room. Contact Joan for details - 612-226-8867",
+    "sources": [
+      {
+        "name": "meetup-singles-single-parents-christian-fellowship",
+        "url": "https://www.meetup.com/singles-single-parents-christian-fellowship/events/317608274/",
+        "fetchedAt": "2026-12-19T06:05:14Z"
+      }
+    ]
+  },
+  {
+    "id": "d39c09f544f6",
+    "title": "Board Games @ Fox Den Gaming in Burnsville",
+    "start": "2026-12-31T17:00:00-06:00",
+    "end": "2026-12-31T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Fox Den Board Game Cafe",
+    "venueKey": "fox-den-board-game-cafe",
+    "city": "Burnsville",
+    "category": "nightlife-social",
+    "tags": [
+      "board-games"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/twincitiesboardgames/events/317794287/",
+    "description": "Edit This game day is resuming with COVID restrictions. Those who are 2 weeks past their last vaccination dose are not required to wear masks. All others must wear masks while gaming. Signups for this event constitutes agreement of these restrictions. Thank you for keeping everyone safe! Euro/des...",
+    "sources": [
+      {
+        "name": "meetup-twincitiesboardgames",
+        "url": "https://www.meetup.com/twincitiesboardgames/events/317794287/",
+        "fetchedAt": "2026-12-24T07:00:18Z"
+      }
+    ]
+  },
+  {
+    "id": "02c7f5539034",
+    "title": "Shut Up & Write!® South Minneapolis Coffee Shop",
+    "start": "2026-12-31T18:00:00-06:00",
+    "end": "2026-12-31T19:30:00-06:00",
+    "allDay": false,
+    "venue": "Sisters' Sludge Coffee Cafe and Wine Bar",
+    "venueKey": "sisters-sludge-coffee-cafe-and-wine-bar",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/shutupandwriteminneapolis/events/317193105/",
+    "description": "Join us for an hour (or more) of writing! We’ve discovered that it’s strikingly helpful to write with other writers. See if it’s true for you at 6pm on Thursday Evenings. Be it a book, blog, script, essay, dissertation, resume, melody, poem or just plain work stuff, you are invited to write it wi...",
+    "sources": [
+      {
+        "name": "meetup-shutupandwriteminneapolis",
+        "url": "https://www.meetup.com/shutupandwriteminneapolis/events/317193105/",
+        "fetchedAt": "2026-12-17T06:05:20Z"
+      }
+    ]
+  },
+  {
+    "id": "25b80ae142e8",
+    "title": "Dungeons & Dragons 5E- BEGINNER PLAYERS ONLY or PRE 5E players",
+    "start": "2026-12-31T18:00:00-06:00",
+    "end": "2026-12-31T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Dreamers Vault Games - Saint Louis Park",
+    "venueKey": "dreamers-vault-games-saint-louis-park",
+    "city": "St. Louis Park",
+    "category": "nightlife-social",
+    "tags": [
+      "board-games"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/mnd-dandrpg/events/317794841/",
+    "description": "# 🐉 Ready to Roll? Join The version 5E Beginner Group⚔️ *NEW INFO* We have added an extra Session if there is a 5th Thursday of the month. ✨ Brand-New to Dungeons & Dragons? Perfect. ✨ Coming back after missing a few editions? Even better. This table is made for new adventurers and returning her...",
+    "sources": [
+      {
+        "name": "meetup-mnd-dandrpg",
+        "url": "https://www.meetup.com/mnd-dandrpg/events/317794841/",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "cba2ab075aee",
+    "title": "Fever Pitch",
+    "start": "2026-12-31T18:00:00-06:00",
+    "end": "2026-12-31T20:00:00-06:00",
+    "allDay": false,
+    "venue": "The White Squirrel Bar",
+    "venueKey": "white-squirrel-bar",
+    "city": "Saint Paul",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://whitesquirrelbar.com/event/fever-pitch/",
+    "description": "Mary Stone and Rod Smith – guitar and vocals Dan Kowalke – bass guitar and vocals Eric Kreidler- keyboard and vocals Lisa Tradewell – vocals and percussion Steve Smith – drums and vocals",
+    "sources": [
+      {
+        "name": "white-squirrel-bar",
+        "url": "https://whitesquirrelbar.com/event/fever-pitch/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "340720b32837",
+    "title": "Free Meat Raffle",
+    "start": "2026-12-31T18:30:00-06:00",
+    "end": "2026-12-31T20:30:00-06:00",
+    "allDay": false,
+    "venue": "Elm Creek Brewing",
+    "venueKey": "elm-creek-brewing",
+    "city": "Champlin",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.elmcreekbrewing.com/events/free-meat-raffle-keakm-tftym-zk4z5",
+    "sources": [
+      {
+        "name": "elm-creek-brewing",
+        "url": "https://www.elmcreekbrewing.com/events/free-meat-raffle-keakm-tftym-zk4z5",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "3f4adbb8f604",
+    "title": "Shut Up & Write!® at Wyldwolf Games in Minneapolis!",
+    "start": "2026-12-31T18:30:00-06:00",
+    "end": "2026-12-31T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Wyldwolf Games | Minneapolis",
+    "venueKey": "wyldwolf-games-minneapolis",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/shutupandwriteminneapolis/events/317795462/",
+    "description": "Join us for an hour of writing! We’ve discovered that it’s helpful to write with other writers. See if it’s true for you at Wyldwolf Games on Thursday evenings! Be it a book, blog, script, essay, dissertation, resume, melody, poem, or just plain work stuff, you are invited to write it with us. Th...",
+    "sources": [
+      {
+        "name": "meetup-shutupandwriteminneapolis",
+        "url": "https://www.meetup.com/shutupandwriteminneapolis/events/317795462/",
+        "fetchedAt": "2026-12-18T06:05:19Z"
+      }
+    ]
+  },
+  {
+    "id": "f98c7aa10ffe",
+    "title": "NEW YEAR’S EVE | Steve Kenny Quintet Play Coltrane",
+    "start": "2026-12-31T18:30:00-06:00",
+    "end": "2026-12-31T21:45:00-06:00",
+    "allDay": false,
+    "venue": "Berlin",
+    "venueKey": "berlin",
+    "city": "Minneapolis",
+    "category": "holiday-seasonal",
+    "tags": [
+      "new-years"
+    ],
+    "size": "L",
+    "url": "https://www.berlinmpls.com/calendar/steve-kenny-quintet-play-coltrane-nye-2026",
+    "sources": [
+      {
+        "name": "berlin",
+        "url": "https://www.berlinmpls.com/calendar/steve-kenny-quintet-play-coltrane-nye-2026",
+        "fetchedAt": "2026-12-06T21:32:26Z"
+      }
+    ]
+  },
+  {
+    "id": "124eed739b73",
+    "title": "Dune: Part Three",
+    "start": "2026-12-31T19:00:00-06:00",
+    "end": "2026-12-31T21:45:00-06:00",
+    "allDay": false,
+    "venue": "Science Museum of Minnesota",
+    "venueKey": "science-museum-of-minnesota",
+    "city": "Saint Paul",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "M",
+    "url": "https://smm.org/event/dune-part-three-12-31/",
+    "description": "| The journey to Arrakis ends in the iconic Omnitheater, bringing Denis Villeneuve’s epic trilogy to a breathtaking conclusion. Dune: Part Three is set nearly two decades after Paul Atreides seized control of the Imperium. Now a ruthless Emperor, Paul must face the consequences of his reign as ol...",
+    "sources": [
+      {
+        "name": "science-museum-of-minnesota",
+        "url": "https://smm.org/event/dune-part-three-12-31/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "3add0cce650e",
+    "title": "Mike Lester & Ben Katzner: New Year's Eve",
+    "start": "2026-12-31T19:00:00-06:00",
+    "end": "2026-12-31T20:30:00-06:00",
+    "allDay": false,
+    "venue": "Comedy Corner Underground",
+    "venueKey": "comedy-corner-underground",
+    "city": "Minneapolis",
+    "category": "holiday-seasonal",
+    "tags": [
+      "new-years"
+    ],
+    "size": "L",
+    "costTier": "$$",
+    "url": "https://ccu.stageti.me/e/mike-lester-ben-katzner-new-year-s-eve",
+    "description": "Ring in 2027 with two of Minneapolis's sharpest comics, longtime friends and former co-hosts of the Troll Hole Podcast. Ben Katzner is a stand-up and writer known for biting observational humor and storytelling. He's opened for Josh Johnson, Chad Daniels, Kyle Kinane and Zainab Johnson, played fe...",
+    "sources": [
+      {
+        "name": "comedy-corner-underground",
+        "url": "https://ccu.stageti.me/e/mike-lester-ben-katzner-new-year-s-eve",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "51baee8845c0",
+    "title": "Bachata Beginner | Thursday",
+    "start": "2026-12-31T19:00:00-06:00",
+    "end": "2026-12-31T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Minneapolis Salsa Bachata Dance",
+    "venueKey": "minneapolis-salsa-bachata-dance",
+    "city": "Saint Paul",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$",
+    "url": "https://www.meetup.com/minneapolis-salsa-meetup-group/events/317795851/",
+    "description": "Let's learn to BACHATA!!! Q: Who is this class for? A: It's perfect starting point for anyone who has never danced before. OR anyone who knows a little but not confident yet! Q: What will be covered in class? A: It is designed to give you a comprehensive understanding of the basics. You will lear...",
+    "sources": [
+      {
+        "name": "meetup-minneapolis-salsa-meetup-group",
+        "url": "https://www.meetup.com/minneapolis-salsa-meetup-group/events/317795851/",
+        "fetchedAt": "2026-12-22T06:05:25Z"
+      }
+    ]
+  },
+  {
+    "id": "5e4e6265bde8",
+    "title": "Cribbage Tournament",
+    "start": "2026-12-31T19:00:00-06:00",
+    "end": "2026-12-31T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Utepils",
+    "venueKey": "utepils",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://utepilsbrewing.com/events/cribbage-tournament/2026-12-31/",
+    "description": "Join us at our Taproom every Thursday for our weekly cribbage tournament! Up to 32 individuals may sign up to play, so get here early and sign up quickly. All skill levels are welcome to join. The winner of the tournament receives a gift card and the title of Cribbage Champion…at least for a week.",
+    "sources": [
+      {
+        "name": "utepils-brewing",
+        "url": "https://utepilsbrewing.com/events/cribbage-tournament/2026-12-31/",
+        "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "6de855a6b661",
+    "title": "ANNUAL NEW YEARS EVE PARTY at THE KING'S RANCH!!",
+    "start": "2026-12-31T19:00:00-06:00",
+    "end": "2027-01-01T01:30:00-06:00",
+    "allDay": false,
+    "venue": "The Original King's Ranch Connection",
+    "venueKey": "the-original-kings-ranch-connection",
+    "city": "Anoka",
+    "category": "holiday-seasonal",
+    "tags": [
+      "new-years"
+    ],
+    "size": "L",
+    "costTier": "$$",
+    "url": "https://www.meetup.com/the-original-kings-ranch-connection/events/317089539/",
+    "description": "WE KEEP IT A FUN AND SAFE PLACE FOR EVERYONE BY BEING AN ALCOHOL AND DRUG FREE ENVIRONMENT. JOIN US AT THE KING'S RANCH AND BRING IN THE NEW YEAR 2027! 🎭 JOIN US AS WE GATHER TO CELEBRATE MASQUERADE STYLE! FORMAL OR SEMI-FORMAL ATTIRE GREATLY ENCOURAGED!...ADDED FOR YOUR ENJOYMENT!! OVERFLOW DAN...",
+    "sources": [
+      {
+        "name": "meetup-the-original-kings-ranch-connection",
+        "url": "https://www.meetup.com/the-original-kings-ranch-connection/events/317089539/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "7e1aaa37983e",
+    "title": "Minnesota Frost vs. Hamilton",
+    "start": "2026-12-31T19:00:00-06:00",
+    "allDay": false,
+    "venue": "Grand Casino Arena",
+    "venueKey": "grand-casino-arena",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [],
+    "size": "XL",
+    "url": "https://www.grandcasinoarena.com/events/detail/minnesota-frost-vs-hamilton",
+    "sources": [
+      {
+        "name": "grand-casino-arena",
+        "url": "https://www.grandcasinoarena.com/events/detail/minnesota-frost-vs-hamilton",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "1ac5f8d8d85d",
+    "title": "Pop Syndrome @ Everett McClay VFW **non-hosted**",
+    "start": "2026-12-31T19:30:00-06:00",
+    "end": "2027-01-01T00:15:00-06:00",
+    "allDay": false,
+    "venue": "Everett McClay VFW Post 1296",
+    "venueKey": "everett-mcclay-vfw-post-1296",
+    "city": "Bloomington",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/2022-twincities-fun/events/317826022/",
+    "description": "Music starts at 7:30, earlier arrival is highly recommended if you’d like a seat. Enjoy the evening with music provided for free. Order a couple of drinks or a bite to show your appreciation. Do not bring in outside food or beverages.",
+    "sources": [
+      {
+        "name": "meetup-2022-twincities-fun",
+        "url": "https://www.meetup.com/2022-twincities-fun/events/317826022/",
+        "fetchedAt": "2026-12-28T07:00:36Z"
+      }
+    ]
+  },
+  {
+    "id": "5ded4ad44fcd",
+    "title": "NYE Comedy Show Outing!",
+    "start": "2026-12-31T19:30:00-06:00",
+    "end": "2026-12-31T22:30:00-06:00",
+    "allDay": false,
+    "venue": "Cinema Grill",
+    "venueKey": "cinema-grill",
+    "city": "New Hope",
+    "category": "holiday-seasonal",
+    "tags": [
+      "comedy",
+      "new-years"
+    ],
+    "size": "L",
+    "costTier": "$$",
+    "url": "https://www.meetup.com/minnesotaatheists/events/317901323/",
+    "description": "Comedian, Tiffany Norton, personally invited us to attend her New Year's Eve Comedy Show at the New Hope Cinema Grill. This sounds like a great way to bring in the new year!cinemagrill.com/on-stage/](https://www.cinemagrill.com/on-stage/) Scroll down and click on [Tiffany Norton's NYE Special 202...",
+    "sources": [
+      {
+        "name": "meetup-minnesotaatheists",
+        "url": "https://www.meetup.com/minnesotaatheists/events/317901323/",
+        "fetchedAt": "2026-12-21T06:07:08Z"
+      }
+    ]
+  },
+  {
+    "id": "d17c8af5d217",
+    "title": "InaFunk band, Bloomington Eagles, New Years Eve *** UNHOSTED",
+    "start": "2026-12-31T19:30:00-06:00",
+    "end": "2026-12-31T23:30:00-06:00",
+    "allDay": false,
+    "venue": "Richfield Bloomington Eagles club",
+    "venueKey": "richfield-bloomington-eagles-club",
+    "city": "Bloomington",
+    "category": "holiday-seasonal",
+    "tags": [
+      "free-admission",
+      "new-years"
+    ],
+    "size": "L",
+    "costTier": "free",
+    "url": "https://www.meetup.com/2022-twincities-fun/events/317826145/",
+    "description": "inafunk is a Twin Cities R&B, funk band performing a wide variety of danceable, harmony-laden material. As an 11-person group, inafunk features three sultry singers, a full horn section, funked up guitar playing, old school keys wound around super tight bass and drum playing. For sampling the ban...",
+    "sources": [
+      {
+        "name": "meetup-2022-twincities-fun",
+        "url": "https://www.meetup.com/2022-twincities-fun/events/317826145/",
+        "fetchedAt": "2026-12-18T06:05:19Z"
+      }
+    ]
+  },
+  {
+    "id": "e5e402c7c5bc",
+    "title": "Ringing in the New Year!",
+    "start": "2026-12-31T20:00:00-06:00",
+    "end": "2026-12-31T23:59:00-06:00",
+    "allDay": false,
+    "venue": "Clouds In Water Zen Center",
+    "venueKey": "clouds-in-water-zen-center",
+    "city": "Saint Paul",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/saint-paul-meditation-friday-night-zen/events/317901494/",
+    "description": "Wednesday, Dec. 31, 20256, 8 pm through Midnight, January 1, 2027. [[Registration requested](https://app.etapestry.com/cart/CloudsInTheWaterZenCenter/default/item.php?ref=25.0.150218809)] A fun alternative New Year's Eve celebration! Juken Zach, Sosan, and others will lead us as we reflect on the...",
+    "sources": [
+      {
+        "name": "meetup-saint-paul-meditation-friday-night-zen",
+        "url": "https://www.meetup.com/saint-paul-meditation-friday-night-zen/events/317901494/",
+        "fetchedAt": "2026-12-21T06:07:08Z"
+      }
+    ]
+  },
+  {
+    "id": "a220d5591828",
+    "title": "GRYFFIN",
+    "start": "2026-12-31T21:00:00-06:00",
+    "allDay": false,
+    "venue": "The Armory",
+    "venueKey": "the-armory",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "XL",
+    "url": "https://kdwb.iheart.com/calendar/content/2026-12-31-gryffin-the-armory",
+    "description": "GRYFFIN - New Years Eve. With Support From: VIPERACTIVE COSTA. WHEN: Thursday, December 31, 2026 | Doors at 8:30pm; Show at 9pm. WHERE: The Armory, Minneapolis, MN. CLICK HERE for full show and ticket information!",
+    "sources": [
+      {
+        "name": "kdwb-calendar",
+        "url": "https://kdwb.iheart.com/calendar/content/2026-12-31-gryffin-the-armory",
+        "fetchedAt": "2026-12-11T06:07:22Z"
+      }
+    ]
+  },
+  {
+    "id": "ac75342f9a3b",
+    "title": "Circle Circle w. Arrows At Dawn, The Handsome Traveler",
+    "start": "2026-12-31T21:00:00-06:00",
+    "end": "2027-01-01T00:00:00-06:00",
+    "allDay": false,
+    "venue": "The White Squirrel Bar",
+    "venueKey": "white-squirrel-bar",
+    "city": "Saint Paul",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://whitesquirrelbar.com/event/circle-circle/",
+    "sources": [
+      {
+        "name": "white-squirrel-bar",
+        "url": "https://whitesquirrelbar.com/event/circle-circle/",
+        "fetchedAt": "2026-12-12T06:05:59Z"
+      }
+    ]
+  },
+  {
+    "id": "212268d5d609",
+    "title": "NEW YEAR’S EVE | Mike Pifer & Grady (Not Grady)",
+    "start": "2026-12-31T22:30:00-06:00",
+    "end": "2027-01-01T01:00:00-06:00",
+    "allDay": false,
+    "venue": "Berlin",
+    "venueKey": "berlin",
+    "city": "Minneapolis",
+    "category": "holiday-seasonal",
+    "tags": [
+      "new-years"
+    ],
+    "size": "L",
+    "url": "https://www.berlinmpls.com/calendar/new-years-eve-2026-dj-set-minneapolis-mike-pifer-grady-not-grady-yl9er",
+    "sources": [
+      {
+        "name": "berlin",
+        "url": "https://www.berlinmpls.com/calendar/new-years-eve-2026-dj-set-minneapolis-mike-pifer-grady-not-grady-yl9er",
         "fetchedAt": "2026-12-06T21:32:26Z"
       }
     ]

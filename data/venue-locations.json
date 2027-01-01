@@ -682,11 +682,8 @@
     "checked": "2026-12-06"
   },
   "city-hall": {
-    "lat": 44.897454970432,
-    "lon": -93.085235064838,
-    "address": "1616 Humboldt Ave, West St. Paul, MN 55118",
-    "from": "page",
-    "checked": "2026-12-06"
+    "from": "placeholder",
+    "checked": "2027-01-01"
   },
   "city-of-anoka": {
     "from": "none",
