@@ -48251,6 +48251,28 @@
     ]
   },
   {
+    "id": "9e8d6390bb40",
+    "title": "Offices Closed – Trails Open",
+    "start": "2026-12-31",
+    "end": "2027-01-01",
+    "allDay": true,
+    "venue": "Main Property, Main Office Entrance",
+    "venueKey": "main-property-main-office-entrance",
+    "city": "West St. Paul",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.dodgenaturecenter.org/event/offices-closed-trails-open-newyears-2026",
+    "description": "Dodge buildings and offices will be closed for the New Year’s holiday. Trails are open during daylight hours for you to hike and explore!",
+    "sources": [
+      {
+        "name": "dodge-nature-center",
+        "url": "https://www.dodgenaturecenter.org/event/offices-closed-trails-open-newyears-2026",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
     "id": "d34c6313a5b6",
     "title": "Stillwater Public Library Closed",
     "start": "2026-12-31",
@@ -49826,6 +49848,31 @@
         "name": "meetup-saint-paul-meditation-friday-night-zen",
         "url": "https://www.meetup.com/saint-paul-meditation-friday-night-zen/events/317901494/",
         "fetchedAt": "2026-12-21T06:07:08Z"
+      }
+    ]
+  },
+  {
+    "id": "1bb1251b4597",
+    "title": "New Year's Eve Party | Salsa Bachata",
+    "start": "2026-12-31T21:00:00-06:00",
+    "end": "2027-01-01T02:00:00-06:00",
+    "allDay": false,
+    "venue": "Minneapolis Salsa Bachata Dance",
+    "venueKey": "minneapolis-salsa-bachata-dance",
+    "city": "Saint Paul",
+    "category": "holiday-seasonal",
+    "tags": [
+      "new-years"
+    ],
+    "size": "L",
+    "costTier": "$$",
+    "url": "https://www.meetup.com/minneapolis-salsa-meetup-group/events/317739567/",
+    "description": "LET'S CELEBRATE THE NEW YEAR BY DANCING! This event is perfect for salsa AND bachata lovers of all levels. Whether you're a seasoned pro or just starting out on the dance floor, you'll have a blast. 𝗖𝗢𝗠𝗣𝗟𝗜𝗠𝗘𝗡𝗧𝗔𝗥𝗬 𝗟𝗘𝗦𝗦𝗢𝗡𝗦 9PM Bachata Lesson DJ Shun & DJ Piña will be playing fir...",
+    "sources": [
+      {
+        "name": "meetup-minneapolis-salsa-meetup-group",
+        "url": "https://www.meetup.com/minneapolis-salsa-meetup-group/events/317739567/",
+        "fetchedAt": "2026-12-22T06:05:25Z"
       }
     ]
   },

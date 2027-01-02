@@ -1,0 +1,741 @@
+[
+  {
+    "id": "004265892d36",
+    "title": "Stillwater Public Library Closed",
+    "start": "2027-01-01",
+    "allDay": true,
+    "venue": "Stillwater Public Library",
+    "venueKey": "stillwater-public-library",
+    "city": "Stillwater",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://washcolib.libcal.com/event/15377746",
+    "description": "Stillwater Public Library 2026 Closing Dates: New Year’s Day Thursday, January 1, 2026 Martin Luther King Jr. Day Monday, January 19, 2026 Presidents’ Day Monday, February 16, 2026 Easter Sunday, April 5, 2026 Memorial Day Monday, May 25, 2026 Juneteenth Friday, June 19, 2026 Independence Day Fri...",
+    "sources": [
+      {
+        "name": "stillwater-public-library",
+        "url": "https://washcolib.libcal.com/event/15377746",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "47d9a0789958",
+    "title": "College Football Playoff Quarterfinal (Cotton Bowl) No. 3 Notre Dame vs. 11 Iowa 11AM",
+    "start": "2027-01-01",
+    "allDay": true,
+    "venue": "Surly Brewing",
+    "venueKey": "surly-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://surlybrewing.com/event/college-football-playoff-quarterfinal-cotton-bowl-no-3-notre-dame-vs-11-iowa-11am/",
+    "sources": [
+      {
+        "name": "surly-brewing",
+        "url": "https://surlybrewing.com/event/college-football-playoff-quarterfinal-cotton-bowl-no-3-notre-dame-vs-11-iowa-11am/",
+        "fetchedAt": "2026-12-24T07:00:18Z"
+      }
+    ]
+  },
+  {
+    "id": "e9e64dccd939",
+    "title": "College Football Playoff Quarterfinal (Rose Bowl Bowl) No. 4 Wake Forest vs. 5 Texas 7PM",
+    "start": "2027-01-01",
+    "allDay": true,
+    "venue": "Surly Brewing",
+    "venueKey": "surly-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://surlybrewing.com/event/college-football-playoff-quarterfinal-rose-bowl-bowl-no-4-wake-forest-vs-5-texas-7pm/",
+    "sources": [
+      {
+        "name": "surly-brewing",
+        "url": "https://surlybrewing.com/event/college-football-playoff-quarterfinal-rose-bowl-bowl-no-4-wake-forest-vs-5-texas-7pm/",
+        "fetchedAt": "2026-12-24T07:00:18Z"
+      }
+    ]
+  },
+  {
+    "id": "5f43fba56469",
+    "title": "Public Skating for 18 & older",
+    "start": "2027-01-01T09:00:00-06:00",
+    "end": "2027-01-01T10:30:00-06:00",
+    "allDay": false,
+    "venue": "Burnsville Ice Center",
+    "venueKey": "burnsville-ice-center",
+    "city": "Burnsville",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22726",
+    "description": "*These sessions are for skaters 18 & older only*",
+    "sources": [
+      {
+        "name": "city-of-burnsville",
+        "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22726",
+        "fetchedAt": "2026-12-11T06:07:22Z"
+      }
+    ]
+  },
+  {
+    "id": "b1d03da772f6",
+    "title": "New Year's Day Hike at Richardson Nature Center in Bloomington",
+    "start": "2027-01-01T09:00:00-06:00",
+    "end": "2027-01-01T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Richardson Nature Center",
+    "venueKey": "richardson-nature-center",
+    "city": "Bloomington",
+    "category": "outdoors-recreation",
+    "tags": [
+      "hike",
+      "kids",
+      "nature-program"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/twin-cities-hikers/events/317910054/",
+    "description": "Please join us on the first morning of 2027 for a moderately paced 5.5 mile hike (17-18 minute miles) in the woodlands and around the ponds and prairies at Richardson Nature Center in Bloomington. The route will be on paved, grass and wood chip trails. If there is snow on the trail, you may wish...",
+    "sources": [
+      {
+        "name": "meetup-twin-cities-hikers",
+        "url": "https://www.meetup.com/twin-cities-hikers/events/317910054/",
+        "fetchedAt": "2026-12-26T07:00:28Z"
+      }
+    ]
+  },
+  {
+    "id": "b278b60c0f11",
+    "title": "9-11AM Billiards",
+    "start": "2027-01-01T09:00:00-06:00",
+    "end": "2027-01-01T11:00:00-06:00",
+    "allDay": false,
+    "venue": "City of Blaine",
+    "venueKey": "city-of-blaine",
+    "city": "Blaine",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+    "sources": [
+      {
+        "name": "city-of-blaine",
+        "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "3b38b4331450",
+    "title": "Yoga - Special New Year Fresh Start Yoga",
+    "start": "2027-01-01T10:00:00-06:00",
+    "end": "2027-01-01T11:00:00-06:00",
+    "allDay": false,
+    "venue": "City of Oakdale",
+    "venueKey": "city-of-oakdale",
+    "city": "Oakdale",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.oakdalemn.gov/Calendar.aspx",
+    "sources": [
+      {
+        "name": "city-of-oakdale",
+        "url": "https://www.oakdalemn.gov/Calendar.aspx",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "6af914b82da7",
+    "title": "10AM Int Ukulele",
+    "start": "2027-01-01T10:00:00-06:00",
+    "end": "2027-01-01T11:00:00-06:00",
+    "allDay": false,
+    "venue": "City of Blaine",
+    "venueKey": "city-of-blaine",
+    "city": "Blaine",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+    "sources": [
+      {
+        "name": "city-of-blaine",
+        "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "bbbaf80e1c23",
+    "title": "New Year’s Day Beer Hall Bowl",
+    "start": "2027-01-01T10:00:00-06:00",
+    "end": "2027-01-01T23:00:00-06:00",
+    "allDay": false,
+    "venue": "Surly Brewing",
+    "venueKey": "surly-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://surlybrewing.com/event/new-years-day-beer-hall-bowl/",
+    "description": "Some people start the New Year with a workout. We’re starting ours with three bowl games, a Big Ass TV, and breakfast frites. To each their own. We’ll be showing all THREE bowl games on January 1, with kickoff times at 11AM, 3PM and 7PM. And to make the day even better, we’re bringing back Surly...",
+    "sources": [
+      {
+        "name": "surly-brewing",
+        "url": "https://surlybrewing.com/event/new-years-day-beer-hall-bowl/",
+        "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "c71360592b32",
+    "title": "Shakopee Public Computer Aide",
+    "start": "2027-01-01T10:00:00-06:00",
+    "end": "2027-01-01T12:00:00-06:00",
+    "allDay": false,
+    "venue": "Shakopee Library",
+    "venueKey": "shakopee-library",
+    "city": "Shakopee",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://scottlib.libcal.com/event/18327409",
+    "description": "Volunteers work on a one-to-one basis with customers in the library. They will assist customers who want help with basic computer skills, the use of the Internet, or with applications provided by the library system.",
+    "sources": [
+      {
+        "name": "scott-county-library-shakopee",
+        "url": "https://scottlib.libcal.com/event/18327409",
+        "fetchedAt": "2026-12-24T07:00:18Z"
+      }
+    ]
+  },
+  {
+    "id": "7a1434474fb9",
+    "title": "Climbing VE Bloomington",
+    "start": "2027-01-01T10:30:00-06:00",
+    "end": "2027-01-01T12:30:00-06:00",
+    "allDay": false,
+    "venue": "Vertical Endeavors - Bloomington",
+    "venueKey": "vertical-endeavors-bloomington",
+    "city": "Bloomington",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/twin-cities-rock-climbing-meetup-group/events/317927948/",
+    "description": "All ability levels welcome! If you haven't been to this gym before you will be required to do a short orientation. Rental equipment is available if you don't own shoes or a harness. Refer to [www.verticalendeavors.com](http://www.verticalendeavors.com/) for admission and rental prices We will mee...",
+    "sources": [
+      {
+        "name": "meetup-twin-cities-rock-climbing-meetup-group",
+        "url": "https://www.meetup.com/twin-cities-rock-climbing-meetup-group/events/317927948/",
+        "fetchedAt": "2026-12-23T06:05:20Z"
+      }
+    ]
+  },
+  {
+    "id": "82082dd9419b",
+    "title": "Stick and Puck",
+    "start": "2027-01-01T11:00:00-06:00",
+    "end": "2027-01-01T12:30:00-06:00",
+    "allDay": false,
+    "venue": "Burnsville Ice Center",
+    "venueKey": "burnsville-ice-center",
+    "city": "Burnsville",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22735",
+    "description": "These sessions are for hockey skaters of any age to come and skate with sticks & pucks! Come work on your skating skills, drills & stick handling. All equipment is required for any skater 17 & under. Helmets are required for any skater 18 & older. Scrimmages, games, & lessons of any kind are not...",
+    "sources": [
+      {
+        "name": "city-of-burnsville",
+        "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22735",
+        "fetchedAt": "2026-12-11T06:07:22Z"
+      }
+    ]
+  },
+  {
+    "id": "d65bde0a5a5a",
+    "title": "Public Skating",
+    "start": "2027-01-01T11:00:00-06:00",
+    "end": "2027-01-01T12:30:00-06:00",
+    "allDay": false,
+    "venue": "Burnsville Ice Center",
+    "venueKey": "burnsville-ice-center",
+    "city": "Burnsville",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22756",
+    "sources": [
+      {
+        "name": "city-of-burnsville",
+        "url": "https://www.burnsvillemn.gov/Calendar.aspx?EID=22756",
+        "fetchedAt": "2026-12-11T06:07:22Z"
+      }
+    ]
+  },
+  {
+    "id": "a5c58b17afd8",
+    "title": "Twin Cities Tabletop & Board Game Festival",
+    "start": "2027-01-01T12:00:00-06:00",
+    "end": "2027-01-01T17:00:00-06:00",
+    "allDay": false,
+    "venue": "Utepils",
+    "venueKey": "utepils",
+    "city": "Minneapolis",
+    "category": "festivals",
+    "tags": [
+      "board-games",
+      "festival"
+    ],
+    "size": "S",
+    "url": "https://utepilsbrewing.com/events/twin-cities-tabletop-board-game-festival/",
+    "description": "Northstar Backgammon (NorthstarBackgammon.com) and the Minneapolis Mah Jongg Club ( mplsmahjclub.com ) will host scheduled gaming activities in Bay 10 on Friday, January 1, 2027. For event details and registration: Backgammon (1:00 to 5:00 PM): https://luma.com/2t1ib91b Mah Jongg (1:00 to 4:00 PM...",
+    "sources": [
+      {
+        "name": "utepils-brewing",
+        "url": "https://utepilsbrewing.com/events/twin-cities-tabletop-board-game-festival/",
+        "fetchedAt": "2026-12-12T06:05:59Z"
+      }
+    ]
+  },
+  {
+    "id": "a9fb16eee6b8",
+    "title": "1PM Bowling Blainbrook",
+    "start": "2027-01-01T13:00:00-06:00",
+    "end": "2027-01-01T14:00:00-06:00",
+    "allDay": false,
+    "venue": "City of Blaine",
+    "venueKey": "city-of-blaine",
+    "city": "Blaine",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+    "sources": [
+      {
+        "name": "city-of-blaine",
+        "url": "https://www.blainemn.gov/Calendar.aspx?view=list",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "c38a8a2e0393",
+    "title": "Dorit’s Tavern Cinematic Holiday Pop-Up",
+    "start": "2027-01-01T15:00:00-06:00",
+    "end": "2027-01-01T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Surly Brewing",
+    "venueKey": "surly-brewing",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://surlybrewing.com/event/dorits-tavern-cinematic-holiday-pop-up/2027-01-01/",
+    "description": "Dorit’s Tavern is back with a new take on our Surly holiday pop-up! This year, we’re giving Dorit’s a cinematic holiday makeover inspired by the holiday movies we know and love. And yes, we believe a certain action-packed Christmas Eve story belongs in the holiday movie lineup, too. From Tuesday,...",
+    "sources": [
+      {
+        "name": "surly-brewing",
+        "url": "https://surlybrewing.com/event/dorits-tavern-cinematic-holiday-pop-up/2027-01-01/",
+        "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "98b2da81922d",
+    "title": "Assault on Precinct 13 in 35mm",
+    "start": "2027-01-01T15:45:00-06:00",
+    "end": "2027-01-01T16:45:00-06:00",
+    "allDay": false,
+    "venue": "Trylon Cinema",
+    "venueKey": "trylon-cinema",
+    "city": "Minneapolis",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.trylon.org/?post_type=film&p=219236",
+    "description": "Friday, January 1–Sunday, January 3",
+    "sources": [
+      {
+        "name": "trylon-cinema",
+        "url": "https://www.trylon.org/?post_type=film&p=219236",
+        "fetchedAt": "2027-01-02T07:00:20Z"
+      }
+    ]
+  },
+  {
+    "id": "634768d60d57",
+    "title": "Game meet up",
+    "start": "2027-01-01T16:00:00-06:00",
+    "end": "2027-01-01T19:00:00-06:00",
+    "allDay": false,
+    "venue": "The Coven",
+    "venueKey": "the-coven",
+    "city": "Richfield",
+    "category": "nightlife-social",
+    "tags": [
+      "meetup"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/minnesota-board-game-get-together/events/317804245/",
+    "description": "First Friday of the Month-Richfield Game Meet up ( Friday Oct. 2). Oct 2 is World Smile Day. We will have snacks and beverages. Bring your favorite card or board games to play or learn a new one. There will be old favorites, as well as new games to try out. We bring many games for example, Domino...",
+    "sources": [
+      {
+        "name": "meetup-minnesota-board-game-get-together",
+        "url": "https://www.meetup.com/minnesota-board-game-get-together/events/317804245/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "bfdd199cecfe",
+    "title": "CLOSED New Years Day",
+    "start": "2027-01-01T16:30:00-06:00",
+    "end": "2027-01-01T17:30:00-06:00",
+    "allDay": false,
+    "venue": "Midtown Global Market",
+    "venueKey": "midtown-global-market",
+    "city": "Minneapolis",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.midtownglobalmarket.org/new-events/2027/1/1/closed-new-years-day",
+    "sources": [
+      {
+        "name": "midtown-global-market",
+        "url": "https://www.midtownglobalmarket.org/new-events/2027/1/1/closed-new-years-day",
+        "fetchedAt": "2026-12-21T06:07:08Z"
+      }
+    ]
+  },
+  {
+    "id": "0234c8421af6",
+    "title": "Luce Line State Trail Candlelight First Day Hike",
+    "start": "2027-01-01T17:00:00-06:00",
+    "end": "2027-01-01T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Wayzata Gleason Elementary School,",
+    "venueKey": "wayzata-gleason-elementary-school",
+    "city": "Plymouth",
+    "category": "outdoors-recreation",
+    "tags": [
+      "hike"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/2022-twincities-fun/events/317968911/",
+    "description": "We had such a nice time at Cleary Lake, I thought I’d try another one. Details are in the link below and since I’ve never done this event or trail before, it’s the best I have: https://www.dnr.state.mn.us/state-parks/event.html?id=3680 Please do your best to arrive on time.",
+    "sources": [
+      {
+        "name": "meetup-2022-twincities-fun",
+        "url": "https://www.meetup.com/2022-twincities-fun/events/317968911/",
+        "fetchedAt": "2026-12-27T07:00:22Z"
+      }
+    ]
+  },
+  {
+    "id": "9887a1d9f608",
+    "title": "Augsburg University Men's Wrestling vs Augustana University (SD)",
+    "start": "2027-01-01T17:00:00-06:00",
+    "end": "2027-01-01T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Augsburg University",
+    "venueKey": "augsburg-university",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [
+      "combat-sports"
+    ],
+    "size": "M",
+    "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21387&sport_id=19",
+    "description": "L 18-24 Streaming Video: https://miacsportsnetwork.com/augsburg/?B=4663902 Tickets: https://athletics.augsburg.edu/sports/2022/9/26/tickets.aspx",
+    "sources": [
+      {
+        "name": "augsburg-athletics",
+        "url": "https://athletics.augsburg.edu/calendar.aspx?game_id=21387&sport_id=19",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "10af8853eaad",
+    "title": "Friday Night Live - FNL",
+    "start": "2027-01-01T18:00:00-06:00",
+    "end": "2027-01-01T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Utepils",
+    "venueKey": "utepils",
+    "city": "Minneapolis",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://utepilsbrewing.com/events/friday-night-live-fnl/2027-01-01/",
+    "description": "Friday Night Live is a FREE Live Music Series open to ALL AGES. Every Friday from 6:00PM - 8:00PM (subject to change) for the next few months, FNL will be bringing in music from all over and all different genres. Make sure to get here early so that you have time to shop and enjoy some live music!...",
+    "sources": [
+      {
+        "name": "utepils-brewing",
+        "url": "https://utepilsbrewing.com/events/friday-night-live-fnl/2027-01-01/",
+        "fetchedAt": "2026-12-06T19:48:09Z"
+      }
+    ]
+  },
+  {
+    "id": "10e84360c007",
+    "title": "Live Music: Tyler Herwig",
+    "start": "2027-01-01T18:00:00-06:00",
+    "end": "2027-01-01T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Xfinity Warming Haus",
+    "venueKey": "xfinity-warming-haus",
+    "city": "Eagan",
+    "category": "music",
+    "tags": [
+      "concert",
+      "family-friendly"
+    ],
+    "size": "M",
+    "url": "https://winterskolstice.com/event/live-music-7/",
+    "description": "🎶Live Music at Winter SKOLstice!❄️ Make Friday night a little more magical at Winter SKOLstice at Viking Lakes! Join us on Friday night for live music featuring Tyler Herwig performing inside the Warming Haus, powered by Xfinity. Enjoy an evening of live entertainment, hit the skating rink, grab...",
+    "sources": [
+      {
+        "name": "winter-skolstice",
+        "url": "https://winterskolstice.com/event/live-music-7/",
+        "fetchedAt": "2026-12-17T06:05:20Z"
+      }
+    ]
+  },
+  {
+    "id": "95f79bfd41b8",
+    "title": "Miners & Gardeners w. Sam Ryden",
+    "start": "2027-01-01T18:00:00-06:00",
+    "end": "2027-01-01T20:00:00-06:00",
+    "allDay": false,
+    "venue": "The White Squirrel Bar",
+    "venueKey": "white-squirrel-bar",
+    "city": "Saint Paul",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://whitesquirrelbar.com/event/miners-gardeners/",
+    "description": "Miners and Gardeners: Miners and Gardeners is a musical act led by Dan Moriarty, an indie rock songwriter based in Minneapolis, MN. Inspired by the space between indie rock and folk — think REM, Death Cab for Cutie, Band of Horses, and The National. Sam Ryden: Sam Ryden is a Minnesota-based songw...",
+    "sources": [
+      {
+        "name": "white-squirrel-bar",
+        "url": "https://whitesquirrelbar.com/event/miners-gardeners/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "a0772ab13ccc",
+    "title": "Drunken Philosophy - Westside ... at Luce Line Brewing in Plymouth",
+    "start": "2027-01-01T18:00:00-06:00",
+    "end": "2027-01-01T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Luce Line Brewing",
+    "venueKey": "luce-line-brewing",
+    "city": "Plymouth",
+    "category": "food-drink",
+    "tags": [
+      "brewery"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/drunk-philosophy/events/317891087/",
+    "description": "Come prepared to listen, to learn and to figure out what you really think. We like to focus on topics that are interesting and somewhat controversial. Topics run the rhetorical gauntlet from silly to consequential. People are respectful, curious and smart. Ideas are vulnerable. You are assured to...",
+    "sources": [
+      {
+        "name": "meetup-drunk-philosophy",
+        "url": "https://www.meetup.com/drunk-philosophy/events/317891087/",
+        "fetchedAt": "2026-12-20T06:05:01Z"
+      }
+    ]
+  },
+  {
+    "id": "a3c452853f7d",
+    "title": "Friday Night Mah Jongg at New Brighton Community Center",
+    "start": "2027-01-01T18:00:00-06:00",
+    "end": "2027-01-01T21:00:00-06:00",
+    "allDay": false,
+    "venue": "New Brighton Community Center,",
+    "venueKey": "new-brighton-community-center",
+    "city": "New Brighton",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317805002/",
+    "description": "Updated 2.14.26 We average 2 tables of Mahjong! Japanese Riichi and American Style Mah Jongg Venue American Style bring the current NMJL card The climate at New Brighton TC Metro & Suburban Mah Jongg Club is beginner friendly. It's the best kept secret.",
+    "sources": [
+      {
+        "name": "meetup-tc-metro-suburban-mah-jongg-club",
+        "url": "https://www.meetup.com/tc-metro-suburban-mah-jongg-club/events/317805002/",
+        "fetchedAt": "2026-12-26T07:00:28Z"
+      }
+    ]
+  },
+  {
+    "id": "678394edf236",
+    "title": "Dune: Part Three",
+    "start": "2027-01-01T19:00:00-06:00",
+    "end": "2027-01-01T21:45:00-06:00",
+    "allDay": false,
+    "venue": "Science Museum of Minnesota",
+    "venueKey": "science-museum-of-minnesota",
+    "city": "Saint Paul",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "M",
+    "url": "https://smm.org/event/dune-part-three-1-1/",
+    "description": "| The journey to Arrakis ends in the iconic Omnitheater, bringing Denis Villeneuve’s epic trilogy to a breathtaking conclusion. Dune: Part Three is set nearly two decades after Paul Atreides seized control of the Imperium. Now a ruthless Emperor, Paul must face the consequences of his reign as ol...",
+    "sources": [
+      {
+        "name": "science-museum-of-minnesota",
+        "url": "https://smm.org/event/dune-part-three-1-1/",
+        "fetchedAt": "2026-12-06T16:33:14Z"
+      }
+    ]
+  },
+  {
+    "id": "b81768a4196b",
+    "title": "Harlem Globetrotters",
+    "start": "2027-01-01T19:00:00-06:00",
+    "allDay": false,
+    "venue": "Target Center",
+    "venueKey": "target-center",
+    "city": "Minneapolis",
+    "category": "sports",
+    "tags": [
+      "family-friendly"
+    ],
+    "size": "XL",
+    "url": "https://www.targetcenter.com/events/detail/harlemglobetrotters27",
+    "description": "The Harlem Globetrotters return to Minneapolis on January 1, 2027 with the new Rivalry Tour. New Challengers, New Rules. A whole new game.",
+    "sources": [
+      {
+        "name": "target-center",
+        "url": "https://www.targetcenter.com/events/detail/harlemglobetrotters27",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "758b9194fcd3",
+    "title": "WWE Holiday Live Tour",
+    "start": "2027-01-01T19:30:00-06:00",
+    "allDay": false,
+    "venue": "Grand Casino Arena",
+    "venueKey": "grand-casino-arena",
+    "city": "Saint Paul",
+    "category": "sports",
+    "tags": [],
+    "size": "XL",
+    "url": "https://www.grandcasinoarena.com/events/detail/wwe-holiday-live-tour",
+    "description": "The WWE Holiday Live Tour comes to Saint Paul for the first time ever! See your favorite WWE Superstars from Monday Night RAW and Friday Night SmackDown, including The American Nightmare Cody Rhodes, CM Punk, Charlotte Flair, Alexa Bliss, and more at Grand Casino Arena on January 1. Witness a Tri...",
+    "sources": [
+      {
+        "name": "grand-casino-arena",
+        "url": "https://www.grandcasinoarena.com/events/detail/wwe-holiday-live-tour",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  },
+  {
+    "id": "76a33b1bf75d",
+    "title": "Triple Espresso Comedy Show",
+    "start": "2027-01-01T19:30:00-06:00",
+    "end": "2027-01-01T21:00:00-06:00",
+    "allDay": false,
+    "venue": "Luminary Arts Center",
+    "venueKey": "luminary-arts-center",
+    "city": "Minneapolis",
+    "category": "performing-arts",
+    "tags": [
+      "comedy"
+    ],
+    "size": "M",
+    "url": "https://northloop.org/event/triple-espresso-comedy-show/2027-01-01/",
+    "description": "Triple Espresso: A Highly Caffeinated Comedy is back in Minneapolis, MN for 3 weeks only at the Luminary Arts Center (North Loop near Target Field). Triple Espresso tells the story of three guys whose bid for showbiz fame and fortune ended in 4-minutes of magnificent failure on national televisio...",
+    "sources": [
+      {
+        "name": "north-loop-neighborhood-association",
+        "url": "https://northloop.org/event/triple-espresso-comedy-show/2027-01-01/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "620fc9c38b1e",
+    "title": "Auld Laugh Syne",
+    "start": "2027-01-01T20:00:00-06:00",
+    "end": "2027-01-01T21:30:00-06:00",
+    "allDay": false,
+    "venue": "Comedy Corner Underground",
+    "venueKey": "comedy-corner-underground",
+    "city": "Minneapolis",
+    "category": "performing-arts",
+    "tags": [],
+    "size": "M",
+    "costTier": "$$",
+    "url": "https://ccu.stageti.me/e/auld-laugh-syne",
+    "description": "Ring in the new year with a joke you have never told before. Auld Laugh Syne is our New Year's Day send-off to the old year: one host and a whole lineup of comics, each taking the stage for exactly one brand-new joke. No old bits, no greatest hits, just fresh material getting its very first laugh...",
+    "sources": [
+      {
+        "name": "comedy-corner-underground",
+        "url": "https://ccu.stageti.me/e/auld-laugh-syne",
+        "fetchedAt": "2026-12-21T06:07:08Z"
+      }
+    ]
+  },
+  {
+    "id": "afc05efc5ced",
+    "title": "TailSpin w. Simple Motions, Dirty930",
+    "start": "2027-01-01T21:00:00-06:00",
+    "end": "2027-01-02T00:00:00-06:00",
+    "allDay": false,
+    "venue": "The White Squirrel Bar",
+    "venueKey": "white-squirrel-bar",
+    "city": "Saint Paul",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://whitesquirrelbar.com/event/tailspin/",
+    "description": "Tailspin: Know for high energy garage band indie rock. With relatable, catchy lyrics written by Frontman Owen Piehl. Tailspin tied catchy pop choruses and electric rock guitars to create indie rock anthems straight from the Midwest. Simple motions: Simple Motions is a St. Cloud, Minnesota-based i...",
+    "sources": [
+      {
+        "name": "white-squirrel-bar",
+        "url": "https://whitesquirrelbar.com/event/tailspin/",
+        "fetchedAt": "2026-12-07T15:51:23Z"
+      }
+    ]
+  },
+  {
+    "id": "350efe281457",
+    "title": "Friday Night Open Mic",
+    "start": "2027-01-01T22:00:00-06:00",
+    "allDay": false,
+    "venue": "Comedy Corner Underground",
+    "venueKey": "comedy-corner-underground",
+    "city": "Minneapolis",
+    "category": "music",
+    "tags": [
+      "open-mic"
+    ],
+    "size": "M",
+    "url": "https://ccu.stageti.me/e/friday-night-open-mic",
+    "sources": [
+      {
+        "name": "comedy-corner-underground",
+        "url": "https://ccu.stageti.me/e/friday-night-open-mic",
+        "fetchedAt": "2026-12-06T18:43:18Z"
+      }
+    ]
+  }
+]

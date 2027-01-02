@@ -3200,11 +3200,8 @@
     "checked": "2026-12-20"
   },
   "trylon-cinema": {
-    "lat": 44.943003753544,
-    "lon": -93.23156831462,
-    "address": "2820 E 33rd St, Minneapolis, MN 55406",
-    "from": "page",
-    "checked": "2026-12-06"
+    "from": "placeholder",
+    "checked": "2027-01-02"
   },
   "tu-dance-center": {
     "from": "none",
